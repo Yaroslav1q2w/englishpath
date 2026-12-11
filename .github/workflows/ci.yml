@@ -17,27 +17,32 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: actions/setup-node@v7
         with:
-          enable-cache: true
-
-      - name: Install Python
-        run: uv python install
+          node-version: 24
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
 
       - name: Install dependencies
-        run: uv sync --locked
+        run: npm ci
 
       - name: Lint
-        run: uv run ruff check .
+        run: npm run lint
 
       - name: Check formatting
-        run: uv run ruff format --check .
+        run: npm run format:check
 
       - name: Type check
-        run: uv run mypy app tests
+        run: npm run typecheck
 
-      - name: Test
-        run: uv run pytest
+      - name: Unit tests
+        run: npm test
+
+      - name: E2E tests
+        run: npm run test:e2e
+
+      - name: Build
+        run: npm run build
 
   frontend:
     runs-on: ubuntu-latest

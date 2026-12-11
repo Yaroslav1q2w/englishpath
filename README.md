@@ -3,22 +3,22 @@
 A self-study platform for learning English in Ukrainian: a clear path from A1 to B2.
 Open a lesson, finish it in 45–60 minutes, know the topic is done and what comes next.
 
-> 🚧 Early development: project foundation is in place, the lesson player is next.
+> 🚧 Early development: project foundation and lesson format are in place, the lesson player is next.
 
 ## Tech stack
 
-| Part     | Technology                                                       |
-| -------- | ---------------------------------------------------------------- |
-| Frontend | React 19, TypeScript (strict), Vite                              |
-| Backend  | Python 3.13, FastAPI, uv                                         |
-| Quality  | oxlint, Prettier, ruff, mypy (strict), pytest                    |
-| Planned  | PostgreSQL, SQLAlchemy 2.0, Alembic, Redis, Docker, S3, LLM API  |
+| Part     | Technology                                             |
+| -------- | ------------------------------------------------------ |
+| Frontend | React 19, TypeScript (strict), Vite                    |
+| Backend  | Node.js 24, NestJS 12, TypeScript (strict), Zod        |
+| Quality  | oxlint, Prettier, Vitest, Supertest, GitHub Actions    |
+| Planned  | PostgreSQL, ORM + migrations, Redis, Docker, S3, LLM API |
 
 ## Project structure
 
 ```
 frontend/   React SPA
-backend/    FastAPI app and content scripts
+backend/    NestJS API and content scripts
 content/    lesson JSON files
 docs/       technical decisions, data formats
 ```
@@ -26,7 +26,7 @@ docs/       technical decisions, data formats
 ## Roadmap
 
 - **v0.1** — lesson player without a backend: course map, words, grammar, reading, exercises, 80% pass rule
-- **v0.2** — FastAPI + PostgreSQL: lessons API, accounts, saved progress, server-side answer checking
+- **v0.2** — NestJS + PostgreSQL: lessons API, accounts, saved progress, server-side answer checking
 - **v0.3** — spaced repetition, audio (TTS) and background jobs, email reminders
 - **v0.4** — Docker, CI/CD, cloud deploy with a custom domain, S3 for media
 - **v0.5** — AI: translation checking with explanations in Ukrainian, lesson generation pipeline
@@ -34,7 +34,7 @@ docs/       technical decisions, data formats
 
 ## Getting started
 
-Requirements: Node.js 24+, Python 3.13, [uv](https://docs.astral.sh/uv/).
+Requirements: Node.js 24+.
 
 ```bash
 # frontend → http://localhost:5173
@@ -42,23 +42,25 @@ cd frontend
 npm install
 npm run dev
 
-# backend → http://localhost:8000, API docs at /docs
+# backend → http://localhost:3000 (health check: /health)
 cd backend
-uv sync
-uv run fastapi dev app/main.py
+npm install
+npm run start:dev
 ```
 
 ## Commands
 
-|            | `frontend/`         | `backend/`                       |
-| ---------- | ------------------- | -------------------------------- |
-| Dev server | `npm run dev`       | `uv run fastapi dev app/main.py` |
-| Tests      | —                   | `uv run pytest`                  |
-| Lint       | `npm run lint`      | `uv run ruff check .`            |
-| Format     | `npm run format`    | `uv run ruff format .`           |
-| Type check | `npm run typecheck` | `uv run mypy app tests`          |
-| Build      | `npm run build`     | —                                |
+|                  | `frontend/`         | `backend/`                         |
+| ---------------- | ------------------- | ---------------------------------- |
+| Dev server       | `npm run dev`       | `npm run start:dev`                |
+| Tests            | —                   | `npm test` / `npm run test:e2e`    |
+| Lint             | `npm run lint`      | `npm run lint`                     |
+| Format           | `npm run format`    | `npm run format`                   |
+| Type check       | `npm run typecheck` | `npm run typecheck`                |
+| Build            | `npm run build`     | `npm run build`                    |
+| Validate lessons | —                   | `npm run content:validate`         |
 
 ## Docs (Ukrainian)
 
 - [docs/decisions.md](docs/decisions.md) — technical decisions and why
+- [docs/lesson-format.md](docs/lesson-format.md) — lesson JSON format
