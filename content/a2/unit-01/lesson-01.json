@@ -1,0 +1,262 @@
+{
+  "id": "a2-u01-l01",
+  "level": "A2",
+  "unit": 1,
+  "lesson": 1,
+  "title": "Мій звичайний тиждень",
+  "intro": "Після уроку ти зможеш розповісти про свій звичайний тиждень: що робиш зазвичай, іноді й ніколи.",
+  "studyTip": "Складай приклади про себе: речення про власне життя запам'ятовуються краще за чужі.",
+  "newWords": [
+    {
+      "id": "usually-adv",
+      "word": "usually",
+      "partOfSpeech": "adv",
+      "translation": "зазвичай",
+      "ipa": "/ˈjuː.ʒu.ə.li/",
+      "example": { "en": "I usually get up at seven.", "uk": "Я зазвичай встаю о сьомій." }
+    },
+    {
+      "id": "sometimes-adv",
+      "word": "sometimes",
+      "partOfSpeech": "adv",
+      "translation": "іноді",
+      "ipa": "/ˈsʌm.taɪmz/",
+      "example": { "en": "I sometimes work from home.", "uk": "Я іноді працюю з дому." }
+    },
+    {
+      "id": "never-adv",
+      "word": "never",
+      "partOfSpeech": "adv",
+      "translation": "ніколи",
+      "ipa": "/ˈnev.ə/",
+      "example": {
+        "en": "She never drinks coffee in the evening.",
+        "uk": "Вона ніколи не п'є каву ввечері."
+      }
+    },
+    {
+      "id": "get-up-verb",
+      "word": "get up",
+      "partOfSpeech": "verb",
+      "translation": "вставати (з ліжка)",
+      "ipa": "/ɡet ˈʌp/",
+      "example": { "en": "He gets up early on Mondays.", "uk": "Він рано встає по понеділках." }
+    },
+    {
+      "id": "early-adv",
+      "word": "early",
+      "partOfSpeech": "adv",
+      "translation": "рано",
+      "ipa": "/ˈɜː.li/",
+      "example": { "en": "We start work early.", "uk": "Ми починаємо роботу рано." }
+    },
+    {
+      "id": "busy-adj",
+      "word": "busy",
+      "partOfSpeech": "adj",
+      "translation": "зайнятий",
+      "ipa": "/ˈbɪz.i/",
+      "example": { "en": "I am very busy on weekdays.", "uk": "Я дуже зайнятий у будні." }
+    },
+    {
+      "id": "weekend-noun",
+      "word": "weekend",
+      "partOfSpeech": "noun",
+      "translation": "вихідні",
+      "ipa": "/ˌwiːkˈend/",
+      "example": {
+        "en": "What do you do at the weekend?",
+        "uk": "Що ти робиш на вихідних?"
+      }
+    },
+    {
+      "id": "free-time-noun",
+      "word": "free time",
+      "partOfSpeech": "noun",
+      "translation": "вільний час",
+      "ipa": "/ˌfriː ˈtaɪm/",
+      "example": {
+        "en": "In my free time I read books.",
+        "uk": "У вільний час я читаю книжки."
+      }
+    },
+    {
+      "id": "cook-verb",
+      "word": "cook",
+      "partOfSpeech": "verb",
+      "translation": "готувати (їжу)",
+      "ipa": "/kʊk/",
+      "example": {
+        "en": "My brother cooks dinner every day.",
+        "uk": "Мій брат готує вечерю щодня."
+      }
+    },
+    {
+      "id": "relax-verb",
+      "word": "relax",
+      "partOfSpeech": "verb",
+      "translation": "відпочивати",
+      "ipa": "/rɪˈlæks/",
+      "example": { "en": "On Sundays I relax at home.", "uk": "У неділю я відпочиваю вдома." }
+    }
+  ],
+  "reviewWords": [],
+  "grammar": {
+    "topic": "Present Simple: звички й розпорядок",
+    "summary": "Present Simple описує те, що відбувається регулярно: звички, розпорядок дня, факти про тебе.",
+    "usage": [
+      "Звички й розпорядок: I get up at seven.",
+      "Як часто щось робимо — зі словами usually, sometimes, never.",
+      "Факти про себе: I work in IT."
+    ],
+    "formation": [
+      {
+        "label": "Ствердження",
+        "pattern": "I / you / we / they + дієслово; he / she / it + дієслово + -s",
+        "example": { "en": "She works from home.", "uk": "Вона працює з дому." }
+      },
+      {
+        "label": "Заперечення",
+        "pattern": "don't / doesn't + дієслово",
+        "example": { "en": "He doesn't cook.", "uk": "Він не готує." }
+      },
+      {
+        "label": "Питання",
+        "pattern": "Do / Does + підмет + дієслово?",
+        "example": { "en": "Do you relax at the weekend?", "uk": "Ти відпочиваєш на вихідних?" }
+      }
+    ],
+    "examples": [
+      { "en": "I usually get up at seven.", "uk": "Я зазвичай встаю о сьомій." },
+      { "en": "My sister works in a bank.", "uk": "Моя сестра працює в банку." },
+      { "en": "We sometimes cook together.", "uk": "Ми іноді готуємо разом." },
+      { "en": "He never relaxes on weekdays.", "uk": "Він ніколи не відпочиває в будні." },
+      { "en": "Does she get up early?", "uk": "Вона рано встає?" }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "She work from home.",
+        "right": "She works from home.",
+        "note": "Після he / she / it додаємо -s."
+      },
+      {
+        "wrong": "I am usually get up at seven.",
+        "right": "I usually get up at seven.",
+        "note": "У Present Simple перед дієсловом не потрібні am / is / are."
+      },
+      {
+        "wrong": "I don't never cook.",
+        "right": "I never cook.",
+        "note": "never вже означає заперечення, don't не потрібне."
+      },
+      {
+        "wrong": "Does she works?",
+        "right": "Does she work?",
+        "note": "Після does дієслово без -s."
+      }
+    ],
+    "tip": "Слова usually, sometimes, never стоять перед основним дієсловом: I usually cook."
+  },
+  "reading": {
+    "title": "My week",
+    "text": "Hi! My name is Olena. I work in an office in Kyiv, so I am [busy](busy-adj) on weekdays. I [usually](usually-adv) [get up](get-up-verb) [early](early-adv), at half past six. I [sometimes](sometimes-adv) work from home on Fridays. In the evening I [cook](cook-verb) dinner with my husband. At the [weekend](weekend-noun) I [relax](relax-verb). I [never](never-adv) [get up](get-up-verb) [early](early-adv) on Saturdays! In my [free time](free-time-noun) I read books and walk in the park.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Where does Olena work?",
+        "options": [
+          { "id": "a", "text": "In a shop" },
+          { "id": "b", "text": "In an office" },
+          { "id": "c", "text": "At home every day" }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "q2",
+        "question": "When does she sometimes work from home?",
+        "options": [
+          { "id": "a", "text": "On Mondays" },
+          { "id": "b", "text": "On Fridays" },
+          { "id": "c", "text": "On Sundays" }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "q3",
+        "question": "What does she do at the weekend?",
+        "options": [
+          { "id": "a", "text": "She relaxes." },
+          { "id": "b", "text": "She works in the office." },
+          { "id": "c", "text": "She gets up at six." }
+        ],
+        "answer": "a"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choose_translation",
+      "id": "e1",
+      "wordId": "usually-adv",
+      "options": [
+        { "id": "a", "text": "завжди" },
+        { "id": "b", "text": "зазвичай" },
+        { "id": "c", "text": "ніколи" },
+        { "id": "d", "text": "іноді" }
+      ],
+      "answer": "b"
+    },
+    {
+      "type": "choose_translation",
+      "id": "e2",
+      "wordId": "busy-adj",
+      "options": [
+        { "id": "a", "text": "вільний" },
+        { "id": "b", "text": "зайнятий" },
+        { "id": "c", "text": "втомлений" },
+        { "id": "d", "text": "щасливий" }
+      ],
+      "answer": "b"
+    },
+    {
+      "type": "match_pairs",
+      "id": "e3",
+      "wordIds": ["get-up-verb", "cook-verb", "relax-verb", "weekend-noun", "free-time-noun"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e4",
+      "sentence": "She ___ from home on Fridays.",
+      "hint": "work",
+      "accepted": ["works"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e5",
+      "sentence": "He ___ dinner.",
+      "hint": "not / cook",
+      "accepted": ["doesn't cook", "does not cook"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e6",
+      "sentence": "I ___ get up early on Saturdays.",
+      "hint": "ніколи",
+      "accepted": ["never"]
+    },
+    {
+      "type": "build_sentence",
+      "id": "e7",
+      "uk": "Я зазвичай встаю рано.",
+      "answer": "I usually get up early"
+    },
+    {
+      "type": "build_sentence",
+      "id": "e8",
+      "uk": "У вільний час я готую.",
+      "answer": "In my free time I cook",
+      "alternatives": ["I cook in my free time"]
+    }
+  ],
+  "writingTask": "Напиши 3 речення про свій звичайний тиждень. Використай usually, sometimes і never."
+}
