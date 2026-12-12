@@ -1,8 +1,11 @@
 /**
- * Validates every lesson file in content/.
+ * Validates every lesson file in content/: each file against the lesson schema,
+ * then the rules that span lessons (where each word is introduced).
  * Run from backend/: npm run content:validate
  */
-import { join } from 'node:path'
+import { glob, readFile } from 'node:fs/promises'
+import { join, relative } from 'node:path'
+import { Lesson, lessonId } from './lesson.schema.js'
 
 // src/content/ (or dist/content/ after build): three levels up is the repository root
 export const CONTENT_DIR = join(
@@ -13,36 +16,149 @@ export const CONTENT_DIR = join(
   'content',
 )
 
+/** Result of validating one file: the parsed lesson, or what is wrong with the file. */
+export type FileResult =
+  { ok: true; lesson: Lesson } | { ok: false; errors: string[] }
+
 /** Return full paths of all lesson-*.json files under contentDir, sorted. */
 export async function findLessonFiles(contentDir: string): Promise<string[]> {
-  // TODO:
-  // 1. glob('**/lesson-*.json', { cwd: contentDir }) з 'node:fs/promises' — вбудований glob у Node.
-  //    Він повертає async-ітератор: збери результати через Array.fromAsync(...).
-  // 2. Відсортуй (.sort()), щоб порядок був стабільним.
-  // 3. Перетвори в повні шляхи: join(contentDir, file).
-  throw new Error(`Not implemented: findLessonFiles(${contentDir})`)
+  const files: string[] = []
+  for await (const file of glob('**/lesson-*.json', { cwd: contentDir })) {
+    files.push(file)
+  }
+  return files.sort().map((file) => join(contentDir, file))
 }
 
-/** Validate one lesson file. Return error messages; an empty array means the file is OK. */
-export async function validateFile(path: string): Promise<string[]> {
-  // TODO:
-  // 1. Прочитай файл: readFile(path, 'utf-8') з 'node:fs/promises'.
-  // 2. JSON.parse кидає SyntaxError, якщо JSON зламаний: обгорни в try / catch.
-  // 3. Lesson.safeParse(data) не кидає помилку, а повертає { success: true, data }
-  //    або { success: false, error }. Імпорт: import { Lesson } from './lesson.schema.js'
-  //    (в ESM пишемо .js навіть для .ts-файлів: так буде називатися файл після збірки).
-  // 4. Помилки: z.prettifyError(result.error) з 'zod' робить з них читабельний текст.
-  // 5. Бонус: перевір, що id уроку збігається зі шляхом: a2/unit-01/lesson-01.json -> a2-u01-l01.
-  throw new Error(`Not implemented: validateFile(${path})`)
+/** Lesson id implied by the file location: .../a2/unit-01/lesson-01.json -> 'a2-u01-l01'. */
+export function lessonIdFromPath(path: string): string | null {
+  const match = /(a1|a2|b1|b2)[/\\]unit-(\d{2})[/\\]lesson-(\d{2})\.json$/.exec(
+    path,
+  )
+  if (!match) {
+    return null
+  }
+  const [, level, unit, lesson] = match
+  return lessonId(level, Number(unit), Number(lesson))
+}
+
+/** Read, parse and validate one lesson file. */
+export async function validateFile(path: string): Promise<FileResult> {
+  let text: string
+  try {
+    text = await readFile(path, 'utf-8')
+  } catch (error) {
+    return { ok: false, errors: [`cannot read file: ${errorMessage(error)}`] }
+  }
+
+  let data: unknown
+  try {
+    data = JSON.parse(text)
+  } catch (error) {
+    return { ok: false, errors: [`invalid JSON: ${errorMessage(error)}`] }
+  }
+
+  const result = Lesson.safeParse(data)
+  if (!result.success) {
+    return {
+      ok: false,
+      errors: result.error.issues.map((issue) => {
+        const where = issue.path.map(String).join('.') || '(lesson)'
+        return `${where}: ${issue.message}`
+      }),
+    }
+  }
+
+  const expectedId = lessonIdFromPath(path)
+  if (expectedId === null) {
+    return {
+      ok: false,
+      errors: ['file must be at <level>/unit-XX/lesson-XX.json'],
+    }
+  }
+  if (result.data.id !== expectedId) {
+    return {
+      ok: false,
+      errors: [
+        `id "${result.data.id}" does not match the file path (expected "${expectedId}")`,
+      ],
+    }
+  }
+
+  return { ok: true, lesson: result.data }
+}
+
+/**
+ * Rules across lessons, in course order (a1 → b2, unit by unit):
+ * - a word is introduced (newWords) in exactly one lesson;
+ * - reviewWords point to words introduced in an earlier lesson.
+ */
+export function checkWordReferences(lessons: Lesson[]): string[] {
+  const errors: string[] = []
+  const introducedIn = new Map<string, string>()
+  const inCourseOrder = [...lessons].sort((a, b) => a.id.localeCompare(b.id))
+
+  for (const lesson of inCourseOrder) {
+    for (const wordId of lesson.reviewWords) {
+      if (!introducedIn.has(wordId)) {
+        errors.push(
+          `${lesson.id}: review word "${wordId}" is not introduced in an earlier lesson`,
+        )
+      }
+    }
+    for (const word of lesson.newWords) {
+      const firstLesson = introducedIn.get(word.id)
+      if (firstLesson === undefined) {
+        introducedIn.set(word.id, lesson.id)
+      } else {
+        errors.push(
+          `${lesson.id}: word "${word.id}" is already introduced in ${firstLesson}`,
+        )
+      }
+    }
+  }
+  return errors
+}
+
+function errorMessage(error: unknown): string {
+  return error instanceof Error ? error.message : String(error)
 }
 
 async function main(): Promise<number> {
-  // TODO:
-  // 1. const files = await findLessonFiles(CONTENT_DIR)
-  // 2. Для кожного файлу виклич validateFile і надрукуй OK або помилки (console.log / console.error).
-  //    Шлях коротше друкувати відносно CONTENT_DIR: relative(CONTENT_DIR, file) з 'node:path'.
-  // 3. Поверни 1, якщо хоч один файл з помилками, інакше 0: CI дивиться на код виходу.
-  throw new Error('Not implemented: main()')
+  const files = await findLessonFiles(CONTENT_DIR)
+  if (files.length === 0) {
+    console.error(`No lesson files found in ${CONTENT_DIR}`)
+    return 1
+  }
+
+  const lessons: Lesson[] = []
+  let invalidFiles = 0
+  for (const file of files) {
+    const name = relative(CONTENT_DIR, file)
+    const result = await validateFile(file)
+    if (result.ok) {
+      lessons.push(result.lesson)
+      console.log(`✓ ${name}`)
+    } else {
+      invalidFiles++
+      console.error(`✗ ${name}`)
+      for (const error of result.errors) {
+        console.error(`    ${error}`)
+      }
+    }
+  }
+
+  const crossErrors = checkWordReferences(lessons)
+  for (const error of crossErrors) {
+    console.error(`✗ ${error}`)
+  }
+
+  const ok = invalidFiles === 0 && crossErrors.length === 0
+  console.log(
+    ok
+      ? `\nAll ${files.length} lesson(s) are valid.`
+      : `\n${invalidFiles} invalid file(s), ${crossErrors.length} cross-lesson error(s).`,
+  )
+  return ok ? 0 : 1
 }
 
 // Runs only when this file is started directly (node dist/content/validate-content.js),

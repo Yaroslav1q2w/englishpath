@@ -159,6 +159,13 @@ export const Lesson = z
     writingTask: z.string().nullish(),
   })
   .superRefine((lesson, ctx) => {
+    const expectedId = lessonId(lesson.level, lesson.unit, lesson.lesson)
+    if (lesson.id !== expectedId) {
+      report(ctx, [
+        `id "${lesson.id}" does not match level/unit/lesson (expected "${expectedId}")`,
+      ])
+    }
+
     const newIds = lesson.newWords.map((word) => word.id)
     report(ctx, duplicates('word id', [...newIds, ...lesson.reviewWords]))
     report(
@@ -191,6 +198,12 @@ export const Lesson = z
     }
   })
 export type Lesson = z.infer<typeof Lesson>
+
+/** Lesson id from its position in the course: ('A2', 1, 1) -> 'a2-u01-l01'. */
+export function lessonId(level: string, unit: number, lesson: number): string {
+  const pad = (n: number) => String(n).padStart(2, '0')
+  return `${level.toLowerCase()}-u${pad(unit)}-l${pad(lesson)}`
+}
 
 /** Word ids referenced in a reading text: '[worked](work-verb)' -> 'work-verb'. */
 export function wordRefs(text: string): string[] {

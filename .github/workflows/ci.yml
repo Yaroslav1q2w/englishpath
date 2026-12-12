@@ -44,6 +44,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Validate lessons
+        run: node dist/content/validate-content.js
+
   frontend:
     runs-on: ubuntu-latest
     defaults:
