@@ -20,7 +20,7 @@ Open a lesson, finish it in 45–60 minutes, know the topic is done and what com
 frontend/   React SPA
 backend/    NestJS API and content scripts
 content/    lesson JSON files
-docs/       technical decisions, data formats
+docs/       architecture, feature specs, technical decisions
 ```
 
 ## Roadmap
@@ -62,5 +62,9 @@ npm run start:dev
 
 ## Docs (Ukrainian)
 
-- [docs/decisions.md](docs/decisions.md) — technical decisions and why
+- [docs/architecture.md](docs/architecture.md) — system overview, repository structure, how features are built
+- [docs/frontend.md](docs/frontend.md) — frontend stack, state management, Feature-Sliced Design
+- [docs/backend.md](docs/backend.md) — backend stack, layers, API contracts, security
+- [docs/specs/](docs/specs/) — feature specs
 - [docs/lesson-format.md](docs/lesson-format.md) — lesson JSON format
+- [docs/decisions.md](docs/decisions.md) — technical decisions and why
