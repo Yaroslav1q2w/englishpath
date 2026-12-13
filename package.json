@@ -11,10 +11,14 @@
     "node": ">=24"
   },
   "scripts": {
+    "dev": "npm run build -w packages/domain && concurrently -k -n domain,api,web -c gray,green,blue \"npm run dev -w packages/domain\" \"npm run start:dev -w backend\" \"npm run dev -w frontend\"",
     "dev:backend": "npm run start:dev -w backend",
     "dev:frontend": "npm run dev -w frontend",
     "build": "npm run build --workspaces --if-present",
     "format": "npm run format --workspaces --if-present",
     "check": "npm run build && npm run lint --workspaces --if-present && npm run format:check --workspaces --if-present && npm run typecheck --workspaces --if-present && npm test --workspaces --if-present && npm run test:e2e -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
   }
 }

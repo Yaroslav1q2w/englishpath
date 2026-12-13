@@ -57,11 +57,11 @@ const [step, setStep] = useState('intro')
 const [answers, setAnswers] = useState({})
 const [score, setScore] = useState(0)
 
-// Добре: у кожного стану свій власник, score обчислюється
+// Добре: у кожного стану свій власник, результат обчислюється
 const { lessonId, step } = useLessonParams()                     // URL
 const { data: lesson } = useQuery(lessonQueries.detail(lessonId)) // сервер
-const answers = useLessonAnswers(lessonId)                        // Zustand
-const score = lesson && lessonScore(lesson, answers)              // обчислення
+const session = useSession(lessonId)                              // Zustand
+const result = lesson && lessonResult(lesson, session)            // обчислення
 ```
 
 Якщо після цього лишилося три й більше пов'язаних `useState` — `useReducer` або власний хук у сегменті `model/`.
@@ -92,7 +92,7 @@ src/
 
 Усередині слайса — сегменти за призначенням: `ui/`, `model/` (стан і логіка), `api/` (запити), `lib/`, `config/`. Папок `components/`, `hooks/`, `types/` немає: вони кажуть, чим є файл, а не навіщо він.
 
-**Публічний API.** Кожен слайс має `index.ts`, і ззовні імпортуємо лише з нього: `@/entities/lesson`. Усередині слайса — відносні шляхи. Виняток — `shared/ui`: кожен компонент імпортуємо окремо (`@/shared/ui/button`), щоб не тягнути всі разом.
+**Публічний API.** Кожен слайс має `index.ts`, і ззовні імпортуємо лише з нього: `@/entities/lesson`. Усередині слайса — відносні шляхи. Так само `shared/api` і `shared/config`. Виняток — `shared/ui` і `shared/lib`: там кожен файл імпортуємо окремо (`@/shared/ui/button`), щоб не тягнути всі разом.
 
 **Назви файлів:** компоненти — `PascalCase.tsx`, решта — `kebab-case.ts` (`lesson.queries.ts`, `lesson-session.store.ts`). У `shared/ui` лишаємо назви, які генерує shadcn.
 
@@ -116,6 +116,8 @@ export const lessonQueries = {
 
 `fetchLesson` робить запит через обгортку в `shared/api` і повертає дані, перевірені схемою.
 
+Сторінки завантажуються окремими частинами (`lazy` у `app/routes`): відкриваючи список уроків, користувач не завантажує плеєр.
+
 У розробці Vite перенаправляє `/api` на `localhost:3000` (`server.proxy`), тому адреса API в коді однакова всюди, а CORS локально не потрібен.
 
 Мутації (`useMutation`) лежать поруч із місцем використання — у `pages/*/api` або `features/*/api`. Після успіху оновлюємо дані через `queryClient.invalidateQueries`.
@@ -123,37 +125,33 @@ export const lessonQueries = {
 ### Стор
 
 ```ts
-// pages/lesson/model/lesson-session.store.ts
-const NO_ANSWERS: LessonAnswers = {}
-
-const useLessonSessionStore = create<LessonSessionState>()(
-  persist(
-    (set) => ({
-      answersByLesson: {},
-      saveAnswer: (lessonId, taskId, answer) =>
-        set((state) => ({
-          answersByLesson: {
-            ...state.answersByLesson,
-            [lessonId]: { ...state.answersByLesson[lessonId], [taskId]: answer },
-          },
-        })),
-    }),
-    {
-      name: 'englishpath:lesson-session',
-      version: 1,
-      partialize: (state) => ({ answersByLesson: state.answersByLesson }),
-    },
-  ),
+// pages/lesson/model/lesson-session.store.ts (скорочено)
+export const useLessonSessionStore = create<LessonSessionState>()(
+  persist((): LessonSessionState => ({ sessions: {} }), {
+    name: 'englishpath:lesson-session',
+    version: 1,
+    merge: mergePersisted(SavedSessions), // схема Zod
+  }),
 )
 
-export const useLessonAnswers = (lessonId: string) =>
-  useLessonSessionStore((state) => state.answersByLesson[lessonId] ?? NO_ANSWERS)
+export function useSession(lessonId: string): LessonSession {
+  return useLessonSessionStore(
+    (state) => state.sessions[lessonId] ?? EMPTY_SESSION,
+  )
+}
+
+export function markWordsSeen(lessonId: string, count: number): void {
+  update(lessonId, (session) => ({
+    ...session,
+    wordsSeen: Math.max(session.wordsSeen, count),
+  }))
+}
 ```
 
 - Один стор — одна задача. Загального `useAppStore` немає.
-- Назовні віддаємо хуки (`useLessonAnswers`), а не сам стор: тоді його можна замінити запитом до API.
+- Компоненти беруть хуки й функції (`useSession`, `markWordsSeen`), а не сам стор: тоді його можна замінити запитом до API.
 - Селектор повертає те саме посилання, якщо дані не змінилися. Новий об'єкт у селекторі (`?? {}`) спричиняє нескінченний рендер, тому порожнє значення — константа. Для вибірки кількох полів — `useShallow`.
-- `persist` завжди має `version`. Змінили форму даних — піднімаємо версію і додаємо `migrate`.
+- `persist` завжди має `version` і перевірку схемою через `mergePersisted`: пошкоджені дані ігноруємо, застосунок починає з початкового стану. Змінили форму даних — піднімаємо версію і додаємо `migrate`.
 
 ### Форма
 
@@ -211,6 +209,8 @@ React Hook Form — для форм із кількома полями й від
 - Розмір натискних елементів — від 44×44 px.
 
 ## Тести
+
+Файли `*.test.ts(x)` лежать поруч із кодом. API підмінює MSW.
 
 | Що | Як |
 | --- | --- |

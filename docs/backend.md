@@ -34,6 +34,7 @@ REST API на NestJS 12. Загальна картина — в [architecture.md
 ```
 src/
   main.ts               запуск
+  configure-app.ts      префікс /api, перевірка й фільтр схемами — спільне для сервера й e2e-тестів
   app.module.ts         кореневий модуль
   config/               схема змінних оточення
   database/             підключення, міграції
@@ -89,7 +90,7 @@ export class LessonsController {
 }
 ```
 
-У `main.ts` підключаємо глобально `StandardSchemaValidationPipe` і `StandardSchemaSerializerInterceptor`. Обидва діють лише там, де вказано схему, тому:
+У `configure-app.ts` підключаємо глобально `StandardSchemaValidationPipe` і `StandardSchemaSerializerInterceptor`. Обидва діють лише там, де вказано схему, тому:
 
 - **кожен** `@Body`, `@Query` і `@Param` має `schema`;
 - **кожен** ендпоінт, що повертає дані, має `@SerializeOptions({ schema })`. Для масиву вказуємо схему одного елемента.

@@ -3,15 +3,15 @@
 A self-study platform for learning English in Ukrainian: a clear path from A1 to B2.
 Open a lesson, finish it in 45–60 minutes, know the topic is done and what comes next.
 
-> 🚧 Early development: project foundation and lesson format are in place, the lesson player is next.
+> 🚧 Early development: the lesson player works, accounts and saved progress are next.
 
 ## Tech stack
 
 | Part     | Technology                                             |
 | -------- | ------------------------------------------------------ |
-| Frontend | React 19, TypeScript (strict), Vite                    |
+| Frontend | React 19, TypeScript (strict), Vite, React Router, TanStack Query, Zustand, Tailwind CSS, shadcn/ui |
 | Backend  | Node.js 24, NestJS 12, TypeScript (strict), Zod        |
-| Quality  | oxlint, Prettier, Vitest, Supertest, GitHub Actions    |
+| Quality  | Vitest, Testing Library, MSW, Supertest, oxlint, Prettier, Steiger, GitHub Actions |
 | Planned  | PostgreSQL, ORM + migrations, Redis, Docker, S3, LLM API |
 
 ## Project structure
@@ -40,8 +40,7 @@ Requirements: Node.js 24+.
 ```bash
 npm install            # once, from the repository root
 
-npm run dev:frontend   # http://localhost:5173
-npm run dev:backend    # http://localhost:3000 (health check: /health)
+npm run dev            # site: http://localhost:5173, API: http://localhost:3000
 ```
 
 ## Commands
@@ -50,6 +49,7 @@ Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/do
 
 | Command                               | What it does                                        |
 | ------------------------------------- | --------------------------------------------------- |
+| `npm run dev`                         | Site, API and shared package with reload            |
 | `npm run check`                       | Everything CI checks: build, lint, format, types, tests |
 | `npm run build`                       | Build all workspaces                                |
 | `npm run format`                      | Format all workspaces                               |

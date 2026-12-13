@@ -12,7 +12,7 @@
 
 ## Стек
 
-- `frontend/`: React 19 + TypeScript (strict), Vite, oxlint, Prettier
+- `frontend/`: React 19 + TypeScript (strict), Vite, React Router 8, TanStack Query, Zustand, Tailwind CSS 4 + shadcn/ui, Vitest + MSW, oxlint, Steiger, Prettier
 - `backend/`: Node.js 24, NestJS 12, TypeScript (strict), oxlint (type-aware), Prettier, Vitest, Supertest
 - `packages/domain/` (`@englishpath/domain`): схеми Zod і чисті правила, спільні для обох
 - Далі: див. таблиці стеку в docs/frontend.md і docs/backend.md — там версія продукту, з якої потрібна кожна бібліотека. Раніше за неї не додаємо.
@@ -22,7 +22,7 @@
 - `frontend/src/` — FSD: `app/`, `pages/`, `widgets/`, `features/`, `entities/`, `shared/`. Шар створюємо, коли в ньому з'являється код. Імпорти через `@/`.
 - `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `content/`, далі `lessons/`, `auth/`…). У модулі: controller → service; з появою бази — repository.
 - `backend/src/**/*.spec.ts` — unit-тести поруч із кодом; `backend/test/*.e2e-spec.ts` — e2e-тести через HTTP.
-- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`. Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
+- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
 - `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`).
 
 ## NestJS 12: на що зважати
@@ -35,6 +35,7 @@
 
 - Інтерфейс і пояснення для користувача — українською.
 - Код, назви змінних і коміти — англійською.
+- Коментарів — мінімум. Код пояснюють назви й структура, а не текст над ним. Коментар в один рядок доречний лише тоді, коли з коду не видно, **чому** так: обхід чужого обмеження, неочевидне рішення. Не пишемо, що робить функція, компонент чи проп, і не лишаємо TODO та закоментований код.
 - Типізація всюди (TypeScript strict на фронті й бекенді).
 - Кожен новий ендпоінт — з тестом (unit або e2e).
 - Секрети лише в `.env`, ніколи в коді.
@@ -49,9 +50,8 @@
 
 npm workspaces: один `npm install` і один `package-lock.json` у корені. Команди — з кореня, одна частина — через `-w frontend`, `-w backend`, `-w packages/domain`.
 
+- `npm run dev` — усе разом: сайт http://localhost:5173, API http://localhost:3000 (перевірка: `/health`), збірка `packages/domain`. Окремо — `npm run dev:frontend`, `npm run dev:backend`
 - `npm run check` — усе, що перевіряє CI: збірка, лінтер, формат, типи, тести
-- `npm run dev:frontend` — http://localhost:5173
-- `npm run dev:backend` — http://localhost:3000, перевірка: `/health`
 - `npm test -w packages/domain`, `npm run test:watch -w packages/domain` — тести правил
 - `npm test -w backend`, `npm run test:e2e -w backend`
 - `npm run format` — відформатувати все

@@ -88,5 +88,8 @@ jobs:
       - name: Check formatting
         run: npm run format:check -w frontend
 
+      - name: Tests
+        run: npm test -w frontend
+
       - name: Type check and build
         run: npm run build -w frontend
