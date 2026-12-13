@@ -1,7 +1,7 @@
 # Формат уроку
 
 Урок — один JSON-файл: `content/<рівень>/unit-XX/lesson-XX.json`, наприклад `content/a2/unit-01/lesson-01.json`.
-Схема — Zod-схема `Lesson` у [backend/src/content/lesson.schema.ts](../backend/src/content/lesson.schema.ts). Повний приклад — [content/a2/unit-01/lesson-01.json](../content/a2/unit-01/lesson-01.json).
+Схема — Zod-схема `Lesson` у [packages/domain/src/lesson.schema.ts](../packages/domain/src/lesson.schema.ts). Повний приклад — [content/a2/unit-01/lesson-01.json](../content/a2/unit-01/lesson-01.json).
 
 ## Верхній рівень
 

@@ -1,7 +1,7 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import type { Lesson } from './lesson.schema.js'
+import type { Lesson } from '@englishpath/domain'
 import {
   CONTENT_DIR,
   checkWordReferences,

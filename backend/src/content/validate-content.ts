@@ -5,7 +5,7 @@
  */
 import { glob, readFile } from 'node:fs/promises'
 import { join, relative } from 'node:path'
-import { Lesson, lessonId } from './lesson.schema.js'
+import { Lesson, lessonId } from '@englishpath/domain'
 
 // src/content/ (or dist/content/ after build): three levels up is the repository root
 export const CONTENT_DIR = join(

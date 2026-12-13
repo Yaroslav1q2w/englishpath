@@ -7,12 +7,13 @@
 - docs/backend.md — **читати перед роботою у `backend/`**: стек, шари, контракти, помилки, безпека.
 - docs/specs/ — специфікації фіч. Фічу реалізуємо за її специфікацією; якщо специфікації немає — спершу пишемо її.
 - docs/decisions.md — технічні рішення і чому.
-- docs/lesson-format.md — формат JSON-уроку; схема — `backend/src/content/lesson.schema.ts` (Zod).
+- docs/lesson-format.md — формат JSON-уроку; схема — `packages/domain/src/lesson.schema.ts` (Zod).
 
 ## Стек
 
 - `frontend/`: React 19 + TypeScript (strict), Vite, oxlint, Prettier
-- `backend/`: Node.js 24, NestJS 12, TypeScript (strict), Zod, oxlint (type-aware), Prettier, Vitest, Supertest
+- `backend/`: Node.js 24, NestJS 12, TypeScript (strict), oxlint (type-aware), Prettier, Vitest, Supertest
+- `packages/domain/` (`@englishpath/domain`): схеми Zod і чисті правила, спільні для обох
 - Далі: див. таблиці стеку в docs/frontend.md і docs/backend.md — там версія продукту, з якої потрібна кожна бібліотека. Раніше за неї не додаємо.
 
 ## Структура
@@ -20,6 +21,7 @@
 - `frontend/src/` — FSD: `app/`, `pages/`, `widgets/`, `features/`, `entities/`, `shared/`. Шар створюємо, коли в ньому з'являється код. Імпорти через `@/`.
 - `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `content/`, далі `lessons/`, `auth/`…). У модулі: controller → service; з появою бази — repository.
 - `backend/src/**/*.spec.ts` — unit-тести поруч із кодом; `backend/test/*.e2e-spec.ts` — e2e-тести через HTTP.
+- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`. Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
 - `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`).
 
 ## NestJS 12: на що зважати
@@ -42,13 +44,12 @@
 
 ## Команди
 
-Фронтенд (`cd frontend`):
-- `npm run dev` — dev-сервер (http://localhost:5173)
-- `npm run lint` / `npm run format` / `npm run typecheck` / `npm run build`
+npm workspaces: один `npm install` і один `package-lock.json` у корені. Команди — з кореня, одна частина — через `-w frontend`, `-w backend`, `-w packages/domain`.
 
-Бекенд (`cd backend`):
-- `npm install` — встановити залежності
-- `npm run start:dev` — dev-сервер з перезапуском (http://localhost:3000, перевірка: `/health`)
-- `npm test` — unit-тести, `npm run test:e2e` — e2e-тести
-- `npm run lint` / `npm run format` / `npm run typecheck` / `npm run build`
-- `npm run content:validate` — перевірити всі уроки в `content/`
+- `npm run check` — усе, що перевіряє CI: збірка, лінтер, формат, типи, тести
+- `npm run dev:frontend` — http://localhost:5173
+- `npm run dev:backend` — http://localhost:3000, перевірка: `/health`
+- `npm test -w packages/domain`, `npm run test:watch -w packages/domain` — тести правил
+- `npm test -w backend`, `npm run test:e2e -w backend`
+- `npm run format` — відформатувати все
+- `npm run content:validate -w backend` — перевірити всі уроки в `content/`

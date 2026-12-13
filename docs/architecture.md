@@ -25,7 +25,7 @@ NestJS API (backend/) ──► PostgreSQL      уроки, користувач
 ```
 frontend/          React SPA
 backend/           NestJS API і скрипти контенту
-packages/domain/   схеми Zod і чисті правила, спільні для фронтенду й бекенду (з v0.1)
+packages/domain/   схеми Zod і чисті правила, спільні для фронтенду й бекенду
 content/           уроки в JSON
 docs/              архітектура, специфікації, рішення
 ```
@@ -36,13 +36,16 @@ docs/              архітектура, специфікації, рішен�
 
 | Що | Приклад |
 | --- | --- |
-| Схеми контенту | `Lesson`, `Word`, `Exercise` — переїдуть з `backend/src/content/lesson.schema.ts` |
+| Схеми контенту | `Lesson`, `Word`, `Exercise` |
+| Завдання й відповіді | `Task`, `Answer`, `lessonTasks` |
 | Правила продукту — чисті функції | `checkAnswer`, `calculateScore`, `PASS_PERCENT = 80` |
 | Контракти API (з v0.2) | `PublicLesson`, `LoginRequest` |
 
 Єдина залежність пакета — Zod. React, Nest, запитів до бази й мережі тут немає.
 
 Перевірка відповідей живе саме тут, бо у v0.1 її викликає фронтенд, а з v0.2 — бекенд. Правила й тести при цьому не змінюються.
+
+Фронтенд і бекенд беруть зібрану версію з `dist/`. Її створює `npm install`, а після змін у пакеті — `npm run build -w packages/domain` (або `npm run dev -w packages/domain`, щоб збирати автоматично).
 
 ## Принципи
 

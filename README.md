@@ -17,10 +17,11 @@ Open a lesson, finish it in 45–60 minutes, know the topic is done and what com
 ## Project structure
 
 ```
-frontend/   React SPA
-backend/    NestJS API and content scripts
-content/    lesson JSON files
-docs/       architecture, feature specs, technical decisions
+frontend/          React SPA
+backend/           NestJS API and content scripts
+packages/domain/   Zod schemas and pure rules shared by both apps
+content/           lesson JSON files
+docs/              architecture, feature specs, technical decisions
 ```
 
 ## Roadmap
@@ -37,28 +38,22 @@ docs/       architecture, feature specs, technical decisions
 Requirements: Node.js 24+.
 
 ```bash
-# frontend → http://localhost:5173
-cd frontend
-npm install
-npm run dev
+npm install            # once, from the repository root
 
-# backend → http://localhost:3000 (health check: /health)
-cd backend
-npm install
-npm run start:dev
+npm run dev:frontend   # http://localhost:5173
+npm run dev:backend    # http://localhost:3000 (health check: /health)
 ```
 
 ## Commands
 
-|                  | `frontend/`         | `backend/`                         |
-| ---------------- | ------------------- | ---------------------------------- |
-| Dev server       | `npm run dev`       | `npm run start:dev`                |
-| Tests            | —                   | `npm test` / `npm run test:e2e`    |
-| Lint             | `npm run lint`      | `npm run lint`                     |
-| Format           | `npm run format`    | `npm run format`                   |
-| Type check       | `npm run typecheck` | `npm run typecheck`                |
-| Build            | `npm run build`     | `npm run build`                    |
-| Validate lessons | —                   | `npm run content:validate`         |
+Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/domain` to run a script in one workspace, e.g. `npm test -w packages/domain`.
+
+| Command                               | What it does                                        |
+| ------------------------------------- | --------------------------------------------------- |
+| `npm run check`                       | Everything CI checks: build, lint, format, types, tests |
+| `npm run build`                       | Build all workspaces                                |
+| `npm run format`                      | Format all workspaces                               |
+| `npm run content:validate -w backend` | Validate lesson files                               |
 
 ## Docs (Ukrainian)
 

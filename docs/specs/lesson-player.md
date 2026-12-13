@@ -89,7 +89,7 @@ checkAnswer(task, answer): boolean
 calculateScore(lesson, answers): { correct: number; total: number; percent: number; passed: boolean }
 ```
 
-`answer` — розмічене об'єднання за типом завдання. Обидві функції чисті.
+`answer` — розмічене об'єднання за типом завдання (`Answer`). Список завдань із префіксами дає `lessonTasks(lesson)`. Усі функції чисті.
 
 ## Структура
 

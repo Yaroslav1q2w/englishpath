@@ -76,9 +76,11 @@ function refineChoice(
   }
 }
 
-const ReadingQuestion = z
+export const ReadingQuestion = z
   .strictObject({ id: NonEmpty, question: NonEmpty, ...choiceFields })
   .superRefine(refineChoice)
+
+export type ReadingQuestion = z.infer<typeof ReadingQuestion>
 
 const Reading = z.strictObject({
   title: NonEmpty,
