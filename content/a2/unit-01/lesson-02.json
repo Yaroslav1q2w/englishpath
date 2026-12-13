@@ -1,0 +1,655 @@
+{
+  "id": "a2-u01-l02",
+  "level": "A2",
+  "unit": 1,
+  "lesson": 2,
+  "title": "Зовнішність і характер",
+  "intro": "Після уроку ти зможеш описати людину: як вона виглядає, який у неї характер і що вона робить зараз.",
+  "studyTip": "Вчи слова парами протилежностей: tall — short, polite — rude, lazy — hard-working. Так вони запам'ятовуються швидше.",
+  "newWords": [
+    {
+      "id": "tall-adj",
+      "word": "tall",
+      "partOfSpeech": "adj",
+      "translation": "високий (про людину)",
+      "ipa": "/tɔːl/",
+      "example": {
+        "en": "My brother is tall.",
+        "uk": "Мій брат високий."
+      }
+    },
+    {
+      "id": "short-adj",
+      "word": "short",
+      "partOfSpeech": "adj",
+      "translation": "низький; короткий",
+      "ipa": "/ʃɔːt/",
+      "example": {
+        "en": "She is short, but her sister is tall.",
+        "uk": "Вона низька, а її сестра висока."
+      }
+    },
+    {
+      "id": "slim-adj",
+      "word": "slim",
+      "partOfSpeech": "adj",
+      "translation": "стрункий",
+      "ipa": "/slɪm/",
+      "example": {
+        "en": "He is tall and slim.",
+        "uk": "Він високий і стрункий."
+      }
+    },
+    {
+      "id": "curly-hair-noun",
+      "word": "curly hair",
+      "partOfSpeech": "noun",
+      "translation": "кучеряве волосся",
+      "ipa": "/ˌkɜː.li ˈheə/",
+      "example": {
+        "en": "My daughter has curly hair.",
+        "uk": "У моєї доньки кучеряве волосся."
+      }
+    },
+    {
+      "id": "straight-hair-noun",
+      "word": "straight hair",
+      "partOfSpeech": "noun",
+      "translation": "пряме волосся",
+      "ipa": "/ˌstreɪt ˈheə/",
+      "example": {
+        "en": "Does she have straight hair?",
+        "uk": "У неї пряме волосся?"
+      }
+    },
+    {
+      "id": "bald-adj",
+      "word": "bald",
+      "partOfSpeech": "adj",
+      "translation": "лисий",
+      "ipa": "/bɔːld/",
+      "example": {
+        "en": "My uncle is bald.",
+        "uk": "Мій дядько лисий."
+      }
+    },
+    {
+      "id": "beard-noun",
+      "word": "beard",
+      "partOfSpeech": "noun",
+      "translation": "борода",
+      "ipa": "/bɪəd/",
+      "example": {
+        "en": "He has a long beard.",
+        "uk": "У нього довга борода."
+      }
+    },
+    {
+      "id": "good-looking-adj",
+      "word": "good-looking",
+      "partOfSpeech": "adj",
+      "translation": "привабливий",
+      "ipa": "/ˌɡʊdˈlʊk.ɪŋ/",
+      "example": {
+        "en": "Your friend is very good-looking.",
+        "uk": "Твій друг дуже привабливий."
+      }
+    },
+    {
+      "id": "look-like-verb",
+      "word": "look like",
+      "partOfSpeech": "verb",
+      "translation": "бути схожим на",
+      "ipa": "/ˈlʊk ˌlaɪk/",
+      "example": {
+        "en": "I look like my mum.",
+        "uk": "Я схожий на маму."
+      }
+    },
+    {
+      "id": "friendly-adj",
+      "word": "friendly",
+      "partOfSpeech": "adj",
+      "translation": "дружній, привітний",
+      "ipa": "/ˈfrend.li/",
+      "example": {
+        "en": "Our neighbours are friendly.",
+        "uk": "Наші сусіди привітні."
+      }
+    },
+    {
+      "id": "shy-adj",
+      "word": "shy",
+      "partOfSpeech": "adj",
+      "translation": "сором'язливий",
+      "ipa": "/ʃaɪ/",
+      "example": {
+        "en": "He is shy with new people.",
+        "uk": "Він сором'язливий з новими людьми."
+      }
+    },
+    {
+      "id": "lazy-adj",
+      "word": "lazy",
+      "partOfSpeech": "adj",
+      "translation": "лінивий",
+      "ipa": "/ˈleɪ.zi/",
+      "example": {
+        "en": "My cat is very lazy.",
+        "uk": "Мій кіт дуже лінивий."
+      }
+    },
+    {
+      "id": "hard-working-adj",
+      "word": "hard-working",
+      "partOfSpeech": "adj",
+      "translation": "працьовитий",
+      "ipa": "/ˌhɑːdˈwɜː.kɪŋ/",
+      "example": {
+        "en": "She is a hard-working student.",
+        "uk": "Вона працьовита студентка."
+      }
+    },
+    {
+      "id": "clever-adj",
+      "word": "clever",
+      "partOfSpeech": "adj",
+      "translation": "розумний",
+      "ipa": "/ˈklev.ə/",
+      "example": {
+        "en": "What a clever idea!",
+        "uk": "Яка розумна ідея!"
+      }
+    },
+    {
+      "id": "polite-adj",
+      "word": "polite",
+      "partOfSpeech": "adj",
+      "translation": "ввічливий",
+      "ipa": "/pəˈlaɪt/",
+      "example": {
+        "en": "Please be polite to everyone.",
+        "uk": "Будь ласка, будь ввічливим з усіма."
+      }
+    },
+    {
+      "id": "rude-adj",
+      "word": "rude",
+      "partOfSpeech": "adj",
+      "translation": "грубий, нечемний",
+      "ipa": "/ruːd/",
+      "example": {
+        "en": "Don't be rude!",
+        "uk": "Не груби!"
+      }
+    },
+    {
+      "id": "generous-adj",
+      "word": "generous",
+      "partOfSpeech": "adj",
+      "translation": "щедрий",
+      "ipa": "/ˈdʒen.ər.əs/",
+      "example": {
+        "en": "My grandparents are very generous.",
+        "uk": "Мої бабуся й дідусь дуже щедрі."
+      }
+    },
+    {
+      "id": "honest-adj",
+      "word": "honest",
+      "partOfSpeech": "adj",
+      "translation": "чесний",
+      "ipa": "/ˈɒn.ɪst/",
+      "example": {
+        "en": "She is always honest with me.",
+        "uk": "Вона завжди чесна зі мною."
+      }
+    },
+    {
+      "id": "confident-adj",
+      "word": "confident",
+      "partOfSpeech": "adj",
+      "translation": "впевнений",
+      "ipa": "/ˈkɒn.fɪ.dənt/",
+      "example": {
+        "en": "He feels confident today.",
+        "uk": "Сьогодні він почувається впевнено."
+      }
+    },
+    {
+      "id": "patient-adj",
+      "word": "patient",
+      "partOfSpeech": "adj",
+      "translation": "терплячий",
+      "ipa": "/ˈpeɪ.ʃənt/",
+      "example": {
+        "en": "Our teacher is patient.",
+        "uk": "Наша вчителька терпляча."
+      }
+    }
+  ],
+  "reviewWords": [
+    "usually-adv",
+    "never-adv",
+    "get-up-verb",
+    "early-adv",
+    "busy-adj",
+    "relax-verb"
+  ],
+  "grammar": {
+    "topic": "Present Simple чи Present Continuous. Дієслова стану",
+    "summary": "Present Simple — про те, що буває зазвичай. Present Continuous — про те, що відбувається зараз або тимчасово.",
+    "usage": [
+      "Present Simple — звички й факти: She works in a bank. Слова-підказки: usually, often, every day.",
+      "Present Continuous — дія зараз: Look! He is sleeping. Слова-підказки: now, at the moment.",
+      "Present Continuous — тимчасова ситуація: This week she is working from home.",
+      "Дієслова стану (know, understand, like, love, want, need, seem) зазвичай не вживаємо в Continuous: I know, а не I'm knowing."
+    ],
+    "formation": [
+      {
+        "label": "Present Simple",
+        "pattern": "I / you / we / they + дієслово; he / she / it + дієслово + -s",
+        "example": {
+          "en": "He usually wears glasses.",
+          "uk": "Він зазвичай носить окуляри."
+        }
+      },
+      {
+        "label": "Present Continuous",
+        "pattern": "am / is / are + дієслово + -ing",
+        "example": {
+          "en": "Today she is wearing a red dress.",
+          "uk": "Сьогодні вона в червоній сукні."
+        }
+      },
+      {
+        "label": "Заперечення",
+        "pattern": "don't / doesn't + дієслово; am not / isn't / aren't + дієслово + -ing",
+        "example": {
+          "en": "I don't know him. He isn't working today.",
+          "uk": "Я його не знаю. Він сьогодні не працює."
+        }
+      },
+      {
+        "label": "Питання",
+        "pattern": "Do / Does + підмет + дієслово? Am / Is / Are + підмет + дієслово + -ing?",
+        "example": {
+          "en": "Does she work here? What are you doing?",
+          "uk": "Вона тут працює? Що ти робиш?"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "en": "She usually wears glasses, but today she's wearing contact lenses.",
+        "uk": "Зазвичай вона носить окуляри, але сьогодні в неї контактні лінзи."
+      },
+      {
+        "en": "My brother looks like my dad, but he's more confident.",
+        "uk": "Мій брат схожий на тата, але він впевненіший."
+      },
+      {
+        "en": "I don't understand why he's so rude.",
+        "uk": "Я не розумію, чому він такий грубий."
+      },
+      {
+        "en": "Does your sister have curly hair? — No, it's straight.",
+        "uk": "У твоєї сестри кучеряве волосся? — Ні, пряме."
+      },
+      {
+        "en": "What are you doing? — I'm looking for my glasses.",
+        "uk": "Що ти робиш? — Шукаю свої окуляри."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "I'm knowing him.",
+        "right": "I know him.",
+        "note": "know — дієслово стану, тому без -ing."
+      },
+      {
+        "wrong": "He doesn't likes coffee.",
+        "right": "He doesn't like coffee.",
+        "note": "Після doesn't дієслово без -s."
+      },
+      {
+        "wrong": "She working now.",
+        "right": "She is working now.",
+        "note": "У Continuous завжди потрібне am / is / are."
+      },
+      {
+        "wrong": "How does she look like?",
+        "right": "What does she look like?",
+        "note": "Питаємо про зовнішність через What, а не How."
+      }
+    ],
+    "tip": "Бачиш usually або every day — Simple. Бачиш now або this week — Continuous. Але know, like, want — майже завжди Simple."
+  },
+  "reading": {
+    "title": "My flatmates",
+    "text": "I share a flat with three friends, and they are all very different.\n\nMax is [tall](tall-adj) and [slim](slim-adj). He has [straight hair](straight-hair-noun) and a [beard](beard-noun). He works in IT and he is very [hard-working](hard-working-adj). He [usually](usually-adv) [gets up](get-up-verb) [early](early-adv), at six! But he is [shy](shy-adj), so he doesn't talk much.\n\nJulia is [short](short-adj) and she has [curly hair](curly-hair-noun). She [looks like](look-like-verb) her mum. Julia is very [friendly](friendly-adj) and [confident](confident-adj). She works in an office, but this week she is working from home. She has a big project, so she is very [busy](busy-adj).\n\nThen there is Tom. He is [bald](bald-adj) and very [good-looking](good-looking-adj). Tom is [clever](clever-adj) and [generous](generous-adj): he often buys dinner for us. But he is a bit [lazy](lazy-adj). Today is Saturday. Max and Julia are cleaning the flat, and Tom is [relaxing](relax-verb) on the sofa!\n\nI am not angry with him. He is an [honest](honest-adj) and [patient](patient-adj) friend. He is always [polite](polite-adj) and [never](never-adv) [rude](rude-adj). I like living with them.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What does Max look like?",
+        "options": [
+          {
+            "id": "a",
+            "text": "He is short and has curly hair."
+          },
+          {
+            "id": "b",
+            "text": "He is tall and slim."
+          },
+          {
+            "id": "c",
+            "text": "He is bald."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "q2",
+        "question": "Where is Julia working this week?",
+        "options": [
+          {
+            "id": "a",
+            "text": "In the office"
+          },
+          {
+            "id": "b",
+            "text": "In a bank"
+          },
+          {
+            "id": "c",
+            "text": "At home"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "q3",
+        "question": "What is Tom doing now?",
+        "options": [
+          {
+            "id": "a",
+            "text": "He is relaxing on the sofa."
+          },
+          {
+            "id": "b",
+            "text": "He is cleaning the flat."
+          },
+          {
+            "id": "c",
+            "text": "He is cooking dinner."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "q4",
+        "question": "Why does Max not talk much?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Because he is rude."
+          },
+          {
+            "id": "b",
+            "text": "Because he is busy."
+          },
+          {
+            "id": "c",
+            "text": "Because he is shy."
+          }
+        ],
+        "answer": "c"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choose_translation",
+      "id": "e1",
+      "wordId": "shy-adj",
+      "options": [
+        {
+          "id": "a",
+          "text": "сміливий"
+        },
+        {
+          "id": "b",
+          "text": "сором'язливий"
+        },
+        {
+          "id": "c",
+          "text": "щедрий"
+        },
+        {
+          "id": "d",
+          "text": "терплячий"
+        }
+      ],
+      "answer": "b"
+    },
+    {
+      "type": "choose_translation",
+      "id": "e2",
+      "wordId": "generous-adj",
+      "options": [
+        {
+          "id": "a",
+          "text": "щедрий"
+        },
+        {
+          "id": "b",
+          "text": "розумний"
+        },
+        {
+          "id": "c",
+          "text": "впевнений"
+        },
+        {
+          "id": "d",
+          "text": "чесний"
+        }
+      ],
+      "answer": "a"
+    },
+    {
+      "type": "choose_translation",
+      "id": "e3",
+      "wordId": "rude-adj",
+      "options": [
+        {
+          "id": "a",
+          "text": "ввічливий"
+        },
+        {
+          "id": "b",
+          "text": "лінивий"
+        },
+        {
+          "id": "c",
+          "text": "грубий, нечемний"
+        },
+        {
+          "id": "d",
+          "text": "лисий"
+        }
+      ],
+      "answer": "c"
+    },
+    {
+      "type": "choose_translation",
+      "id": "e4",
+      "wordId": "hard-working-adj",
+      "options": [
+        {
+          "id": "a",
+          "text": "втомлений"
+        },
+        {
+          "id": "b",
+          "text": "дружній, привітний"
+        },
+        {
+          "id": "c",
+          "text": "привабливий"
+        },
+        {
+          "id": "d",
+          "text": "працьовитий"
+        }
+      ],
+      "answer": "d"
+    },
+    {
+      "type": "choose_translation",
+      "id": "e5",
+      "wordId": "look-like-verb",
+      "options": [
+        {
+          "id": "a",
+          "text": "шукати"
+        },
+        {
+          "id": "b",
+          "text": "бути схожим на"
+        },
+        {
+          "id": "c",
+          "text": "дивитися на"
+        },
+        {
+          "id": "d",
+          "text": "подобатися"
+        }
+      ],
+      "answer": "b"
+    },
+    {
+      "type": "match_pairs",
+      "id": "e6",
+      "wordIds": ["tall-adj", "short-adj", "slim-adj", "bald-adj", "beard-noun"]
+    },
+    {
+      "type": "match_pairs",
+      "id": "e7",
+      "wordIds": [
+        "polite-adj",
+        "honest-adj",
+        "patient-adj",
+        "confident-adj",
+        "clever-adj"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "id": "e8",
+      "wordIds": [
+        "curly-hair-noun",
+        "straight-hair-noun",
+        "good-looking-adj",
+        "friendly-adj",
+        "lazy-adj"
+      ]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e9",
+      "sentence": "She ___ in a bank. It is her job.",
+      "hint": "work",
+      "accepted": ["works"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e10",
+      "sentence": "This week he ___ from home.",
+      "hint": "work",
+      "accepted": ["is working", "'s working"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e11",
+      "sentence": "I ___ the answer!",
+      "hint": "know",
+      "accepted": ["know"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e12",
+      "sentence": "Look! Tom ___ on the sofa.",
+      "hint": "relax",
+      "accepted": ["is relaxing", "'s relaxing"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e13",
+      "sentence": "He ___ his new job.",
+      "hint": "not / like",
+      "accepted": ["doesn't like", "does not like"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e14",
+      "sentence": "What ___ you doing?",
+      "hint": "be",
+      "accepted": ["are"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e15",
+      "sentence": "___ your sister have curly hair?",
+      "hint": "do",
+      "accepted": ["does"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e16",
+      "sentence": "My brother ___ my dad.",
+      "hint": "схожий на",
+      "accepted": ["looks like"]
+    },
+    {
+      "type": "fill_gap",
+      "id": "e17",
+      "sentence": "They ___ the flat at the moment.",
+      "hint": "clean",
+      "accepted": ["are cleaning", "'re cleaning"]
+    },
+    {
+      "type": "build_sentence",
+      "id": "e18",
+      "uk": "Мій брат високий і стрункий.",
+      "answer": "My brother is tall and slim",
+      "alternatives": ["My brother is slim and tall"]
+    },
+    {
+      "type": "build_sentence",
+      "id": "e19",
+      "uk": "Вона зазвичай носить окуляри.",
+      "answer": "She usually wears glasses"
+    },
+    {
+      "type": "build_sentence",
+      "id": "e20",
+      "uk": "Що він зараз робить?",
+      "answer": "What is he doing now"
+    },
+    {
+      "type": "build_sentence",
+      "id": "e21",
+      "uk": "Сьогодні вони працюють з дому.",
+      "answer": "Today they are working from home",
+      "alternatives": ["They are working from home today"]
+    },
+    {
+      "type": "build_sentence",
+      "id": "e22",
+      "uk": "Я не розумію, чому він такий грубий.",
+      "answer": "I don't understand why he is so rude"
+    }
+  ],
+  "writingTask": "Опиши себе, друга й когось із родини: по одному реченню про зовнішність і характер. Використай look like і 4 прикметники з уроку."
+}

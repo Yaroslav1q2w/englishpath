@@ -26,8 +26,8 @@ docs/              architecture, feature specs, technical decisions
 
 ## Roadmap
 
-- **v0.1** — lesson player without a backend: course map, words, grammar, reading, exercises, 80% pass rule
-- **v0.2** — NestJS + PostgreSQL: lessons API, accounts, saved progress, server-side answer checking
+- **v0.1** — lesson player with a NestJS API: words, grammar, reading, exercises checked on the server, 80% pass rule
+- **v0.2** — PostgreSQL: accounts, saved progress, course map
 - **v0.3** — spaced repetition, audio (TTS) and background jobs, email reminders
 - **v0.4** — Docker, CI/CD, cloud deploy with a custom domain, S3 for media
 - **v0.5** — AI: translation checking with explanations in Ukrainian, lesson generation pipeline
@@ -60,6 +60,7 @@ Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/do
 - [docs/architecture.md](docs/architecture.md) — system overview, repository structure, how features are built
 - [docs/frontend.md](docs/frontend.md) — frontend stack, state management, Feature-Sliced Design
 - [docs/backend.md](docs/backend.md) — backend stack, layers, API contracts, security
+- [docs/design.md](docs/design.md) — colors, typography, components, screens
 - [docs/specs/](docs/specs/) — feature specs
 - [docs/lesson-format.md](docs/lesson-format.md) — lesson JSON format
 - [docs/decisions.md](docs/decisions.md) — technical decisions and why

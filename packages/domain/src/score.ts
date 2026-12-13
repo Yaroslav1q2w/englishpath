@@ -1,6 +1,3 @@
-import type { Lesson } from './lesson.schema.js'
-import type { LessonAnswers } from './task.js'
-
 /** A lesson is passed from this percentage of correct tasks. */
 export const PASS_PERCENT = 80
 
@@ -12,8 +9,7 @@ export interface Score {
   passed: boolean
 }
 
-/** Score of a lesson. A task without an answer counts as not correct. */
-export function calculateScore(lesson: Lesson, answers: LessonAnswers): Score {
-  const answered = Object.keys(answers).length
-  throw new Error(`Not implemented: calculateScore(${lesson.id}, ${answered})`)
+/** Score of a lesson: `correct` tasks out of all its tasks (`total`, at least 1). */
+export function calculateScore(correct: number, total: number): Score {
+  throw new Error(`Not implemented: calculateScore(${correct}, ${total})`)
 }

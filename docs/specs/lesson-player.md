@@ -2,6 +2,8 @@
 
 **Версія:** v0.1 · **Статус:** готово до реалізації
 
+Вигляд — за [design.md](../design.md).
+
 ## Мета
 
 Користувач відкриває урок, проходить його крок за кроком і в кінці бачить, чи засвоїв тему. Він завжди розуміє, де він зараз і що далі.
@@ -63,8 +65,21 @@
 | Завантаження | Скелет кроку |
 | Уроку немає | «Такого уроку немає» і посилання на список уроків |
 | Помилка завантаження | «Не вдалося завантажити урок» і «Спробувати ще раз» |
+| Помилка перевірки | «Не вдалося перевірити відповідь» і «Спробувати ще раз» |
 | Незавершений урок | Відкривається на першому невиконаному кроці |
 | Збережені дані пошкоджені | Урок починається спочатку, без помилки на екрані |
+
+## API
+
+| Запит | Відповідь |
+| --- | --- |
+| `GET /api/lessons/:lessonId` | `PublicLesson` — урок без `answer`, `accepted`, `alternatives` |
+| `POST /api/lessons/:lessonId/answers` з `{ taskId, answer }` | `{ correct, correctAnswer }` |
+
+- `correctAnswer` має той самий вигляд, що й `answer`, тому відгук показує той самий компонент.
+- Слова для `build_sentence` API віддає вже перемішаними: початковий порядок — це і є відповідь.
+- Невідомий урок або завдання — 404 з `LESSON_NOT_FOUND` чи `TASK_NOT_FOUND`. Відповідь іншого типу, ніж завдання, — 400 з `ANSWER_TYPE_MISMATCH`.
+- Під час перевірки кнопка показує очікування і не натискається вдруге. Якщо запит не вдався, введена відповідь лишається, а поруч є «Спробувати ще раз».
 
 ## Дані
 
@@ -72,9 +87,10 @@
 
 | Що | Де | Примітка |
 | --- | --- | --- |
-| Урок | TanStack Query, `lessonQueries.detail(lessonId)` | Перевірений схемою `Lesson` |
+| Урок | TanStack Query, `lessonQueries.detail(lessonId)` | Перевірений схемою `PublicLesson` |
+| Запит на перевірку | `useMutation` у `pages/lesson/api` | Результат записуємо в стор |
 | Поточний крок | URL | — |
-| Відповіді | Zustand + `localStorage`, `pages/lesson/model` | Ключ — `lessonId` і id завдання |
+| Відповіді та їхній результат | Zustand + `localStorage`, `pages/lesson/model` | Ключ — `lessonId` і id завдання; значення — `answer`, `correct`, `correctAnswer` |
 | Виконані кроки без завдань: `intro`, `words`, `grammar` | Там само | — |
 | Найкращий результат | Zustand + `localStorage`, `entities/lesson-progress` | Потрібен і списку уроків |
 | Поточне завдання, відсоток, доступність кроку | Обчислюємо | З уроку й відповідей |
@@ -85,8 +101,8 @@
 ### Правила в `packages/domain`
 
 ```ts
-checkAnswer(task, answer): boolean
-calculateScore(lesson, answers): { correct: number; total: number; percent: number; passed: boolean }
+checkAnswer(task, answer): boolean                     // викликає бекенд
+calculateScore(correct, total): Score                  // викликає фронтенд, з v0.2 — і бекенд
 ```
 
 `answer` — розмічене об'єднання за типом завдання (`Answer`). Список завдань із префіксами дає `lessonTasks(lesson)`. Усі функції чисті.
@@ -98,6 +114,7 @@ pages/lesson/
   ui/LessonPage.tsx         завантаження, вибір кроку, навігація
   ui/steps/                 IntroStep, WordsStep, GrammarStep, ReadingStep, PracticeStep, SummaryStep
   ui/tasks/                 TaskCard (перевірка і відгук), ChoiceTask, MatchPairsTask, FillGapTask, BuildSentenceTask
+  api/                      мутація перевірки відповіді
   model/                    стор відповідей, порядок і доступність кроків
 entities/lesson/            запит уроку
 entities/lesson-progress/   найкращий результат
@@ -118,6 +135,10 @@ entities/lesson-progress/   найкращий результат
 - [ ] `Doesn’t  cook.` зараховано там, де очікується `doesn't cook`.
 - [ ] Після перевірки відповідь можна змінити лише в роботі над помилками.
 - [ ] Натискання на слово в тексті показує його переклад.
+
+**API**
+- [ ] У відповіді `GET /api/lessons/:lessonId` немає правильних відповідей: це перевіряє e2e-тест.
+- [ ] Обидва ендпоінти мають тести на успіх і на кожну помилку з розділу «API».
 
 **Результат**
 - [ ] 9 з 11 — урок пройдено, 8 з 11 — ні.

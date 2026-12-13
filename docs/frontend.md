@@ -1,6 +1,6 @@
 # Архітектура фронтенду
 
-React SPA за Feature-Sliced Design 2.1. Загальна картина — в [architecture.md](architecture.md).
+React SPA за Feature-Sliced Design 2.1. Загальна картина — в [architecture.md](architecture.md), кольори й компоненти — у [design.md](design.md).
 
 ## Стек
 
@@ -15,7 +15,7 @@ React SPA за Feature-Sliced Design 2.1. Загальна картина — в
 | Тести | Vitest, Testing Library | v0.1 | Той самий раннер, що на бекенді |
 | Межі шарів | Steiger | v0.1 | Лінтер від авторів FSD. Версія ще 0.x, тому фіксуємо точну |
 | Форми | React Hook Form 7 + `@hookform/resolvers` | v0.2 | Перші справжні форми — вхід і реєстрація |
-| Підміна API в тестах | MSW | v0.2 | Разом із першими запитами до API |
+| Підміна API в тестах | MSW | v0.1 | Тести компонентів не залежать від запущеного бекенду |
 | Тести в браузері | Playwright | v0.2 | Сценарій «вхід → урок → прогрес» |
 
 Не беремо:
@@ -61,7 +61,7 @@ const [score, setScore] = useState(0)
 const { lessonId, step } = useLessonParams()                     // URL
 const { data: lesson } = useQuery(lessonQueries.detail(lessonId)) // сервер
 const answers = useLessonAnswers(lessonId)                        // Zustand
-const score = lesson && calculateScore(lesson, answers)           // обчислення
+const score = lesson && lessonScore(lesson, answers)              // обчислення
 ```
 
 Якщо після цього лишилося три й більше пов'язаних `useState` — `useReducer` або власний хук у сегменті `model/`.
@@ -114,7 +114,9 @@ export const lessonQueries = {
 }
 ```
 
-`fetchLesson` повертає дані, перевірені схемою. У v0.1 він читає JSON, з v0.2 звертається до API: змінюється лише ця функція.
+`fetchLesson` робить запит через обгортку в `shared/api` і повертає дані, перевірені схемою.
+
+У розробці Vite перенаправляє `/api` на `localhost:3000` (`server.proxy`), тому адреса API в коді однакова всюди, а CORS локально не потрібен.
 
 Мутації (`useMutation`) лежать поруч із місцем використання — у `pages/*/api` або `features/*/api`. Після успіху оновлюємо дані через `queryClient.invalidateQueries`.
 
