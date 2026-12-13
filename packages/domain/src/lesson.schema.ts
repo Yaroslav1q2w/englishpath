@@ -1,18 +1,14 @@
-/**
- * Zod schema for lesson files in content/. Format description: docs/lesson-format.md.
- * Each schema has a type with the same name: `Lesson` (schema) and `Lesson` (type).
- */
+// Format description: docs/lesson-format.md
 import { z } from 'zod'
+import { wordRefs } from './reading-text.js'
 
 export const GAP = '___'
-/** A clickable word in a reading text: [worked](work-verb) */
-const WORD_REF = /\[([^\]]+)\]\(([^)]+)\)/g
 
 const NonEmpty = z.string().min(1)
-const LessonId = z.string().regex(/^(a1|a2|b1|b2)-u\d{2}-l\d{2}$/)
-const WordId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+export const LessonId = z.string().regex(/^(a1|a2|b1|b2)-u\d{2}-l\d{2}$/)
+export const WordId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
-const Level = z.enum(['A1', 'A2', 'B1', 'B2'])
+export const Level = z.enum(['A1', 'A2', 'B1', 'B2'])
 const PartOfSpeech = z.enum([
   'noun',
   'verb',
@@ -39,7 +35,7 @@ export const Word = z.strictObject({
 })
 export type Word = z.infer<typeof Word>
 
-const Grammar = z.strictObject({
+export const Grammar = z.strictObject({
   topic: NonEmpty,
   summary: NonEmpty,
   usage: z.array(NonEmpty).min(1),
@@ -54,10 +50,12 @@ const Grammar = z.strictObject({
     .default([]),
   tip: z.string().nullish(),
 })
+export type Grammar = z.infer<typeof Grammar>
 
-const Option = z.strictObject({ id: NonEmpty, text: NonEmpty })
+export const Option = z.strictObject({ id: NonEmpty, text: NonEmpty })
+export type Option = z.infer<typeof Option>
 
-/** Fields of a question with options. `answer` is an option id, not an index: options get shuffled. */
+// `answer` is an option id, not an index: options get shuffled.
 const choiceFields = {
   options: z.array(Option).min(2),
   answer: NonEmpty,
@@ -201,15 +199,9 @@ export const Lesson = z
   })
 export type Lesson = z.infer<typeof Lesson>
 
-/** Lesson id from its position in the course: ('A2', 1, 1) -> 'a2-u01-l01'. */
 export function lessonId(level: string, unit: number, lesson: number): string {
   const pad = (n: number) => String(n).padStart(2, '0')
   return `${level.toLowerCase()}-u${pad(unit)}-l${pad(lesson)}`
-}
-
-/** Word ids referenced in a reading text: '[worked](work-verb)' -> 'work-verb'. */
-export function wordRefs(text: string): string[] {
-  return [...text.matchAll(WORD_REF)].map((match) => match[2])
 }
 
 function exerciseWordRefs(exercise: Exercise): string[] {

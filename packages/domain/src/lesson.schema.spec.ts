@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { Lesson, lessonId, wordRefs } from './lesson.schema.js'
+import { Lesson, lessonId } from './lesson.schema.js'
 
 const LESSON_PATH = join(
   import.meta.dirname,
@@ -10,7 +10,6 @@ const validLesson: Record<string, any> = JSON.parse(
   await readFile(LESSON_PATH, 'utf-8'),
 )
 
-/** A copy of the real lesson with one thing broken. The original stays untouched. */
 function brokenLesson(
   breakIt: (lesson: Record<string, any>) => void,
 ): Record<string, any> {
@@ -117,18 +116,6 @@ describe('Lesson schema', () => {
     const messages = errorMessages(brokenLesson(breakIt))
 
     expect(messages.some((m) => m.includes(message))).toBe(true)
-  })
-})
-
-describe('wordRefs', () => {
-  it('returns word ids linked in a text, in order', () => {
-    expect(wordRefs('I [usually](usually-adv) [get up](get-up-verb).')).toEqual(
-      ['usually-adv', 'get-up-verb'],
-    )
-  })
-
-  it('returns an empty list for plain text', () => {
-    expect(wordRefs('No links here.')).toEqual([])
   })
 })
 
