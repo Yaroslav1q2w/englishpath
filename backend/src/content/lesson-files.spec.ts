@@ -8,7 +8,7 @@ import {
   findLessonFiles,
   lessonIdFromPath,
   validateFile,
-} from './validate-content.js'
+} from './lesson-files.js'
 
 const REAL_LESSON = join(CONTENT_DIR, 'a2', 'unit-01', 'lesson-01.json')
 
@@ -49,7 +49,6 @@ describe('validateFile', () => {
     await rm(tempDir, { recursive: true, force: true })
   })
 
-  /** Write a file at <tempDir>/<relativePath> and return its full path. */
   async function writeLessonFile(
     relativePath: string,
     content: string,
@@ -116,7 +115,7 @@ describe('validateFile', () => {
 })
 
 describe('checkWordReferences', () => {
-  /** Only the fields checkWordReferences reads; the rest of a lesson does not matter here. */
+  // Only the fields checkWordReferences reads.
   function lesson(
     id: string,
     newWords: string[],

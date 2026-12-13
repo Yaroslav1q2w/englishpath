@@ -3,6 +3,7 @@ import { Test } from '@nestjs/testing'
 import request from 'supertest'
 import type { App } from 'supertest/types.js'
 import { AppModule } from '../src/app.module.js'
+import { configureApp } from '../src/configure-app.js'
 
 describe('GET /health (e2e)', () => {
   let app: INestApplication<App>
@@ -13,6 +14,7 @@ describe('GET /health (e2e)', () => {
     }).compile()
 
     app = moduleRef.createNestApplication()
+    configureApp(app)
     await app.init()
   })
 
