@@ -4,6 +4,11 @@
   "names": {
     "A1": "Протилежності"
   },
+  "lessonWords": {
+    "busy-adj": "A1",
+    "short-adj": "A1",
+    "tall-adj": "A1"
+  },
   "words": [
     {
       "id": "bad-adj",
@@ -162,6 +167,18 @@
       }
     },
     {
+      "id": "false-adj",
+      "word": "false",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "хибний, неправдивий",
+      "ipa": "/fɒls/",
+      "example": {
+        "en": "Is this sentence true or false?",
+        "uk": "Це речення правдиве чи хибне?"
+      }
+    },
+    {
       "id": "fast-adj",
       "word": "fast",
       "partOfSpeech": "adj",
@@ -186,6 +203,18 @@
       }
     },
     {
+      "id": "full-adj",
+      "word": "full",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "повний",
+      "ipa": "/fʊl/",
+      "example": {
+        "en": "The fridge is full.",
+        "uk": "Холодильник повний."
+      }
+    },
+    {
       "id": "good-adj",
       "word": "good",
       "partOfSpeech": "adj",
@@ -195,6 +224,42 @@
       "example": {
         "en": "He is a good friend.",
         "uk": "Він хороший друг."
+      }
+    },
+    {
+      "id": "hard-adj",
+      "word": "hard",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "твердий; складний",
+      "ipa": "/hɑːd/",
+      "example": {
+        "en": "This bed is too hard.",
+        "uk": "Це ліжко затверде."
+      }
+    },
+    {
+      "id": "heavy-adj",
+      "word": "heavy",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "важкий (про вагу)",
+      "ipa": "/ˈhev.i/",
+      "example": {
+        "en": "This box is very heavy.",
+        "uk": "Ця коробка дуже важка."
+      }
+    },
+    {
+      "id": "high-adj",
+      "word": "high",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "високий (не про людину)",
+      "ipa": "/haɪ/",
+      "example": {
+        "en": "These mountains are very high.",
+        "uk": "Ці гори дуже високі."
       }
     },
     {
@@ -243,6 +308,18 @@
       "example": {
         "en": "These trousers are too long.",
         "uk": "Ці штани задовгі."
+      }
+    },
+    {
+      "id": "low-adj",
+      "word": "low",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "низький",
+      "ipa": "/ləʊ/",
+      "example": {
+        "en": "This chair is too low for me.",
+        "uk": "Цей стілець для мене занизький."
       }
     },
     {
@@ -306,6 +383,30 @@
       }
     },
     {
+      "id": "ready-adj",
+      "word": "ready",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "готовий",
+      "ipa": "/ˈred.i/",
+      "example": {
+        "en": "Are you ready? Let's go!",
+        "uk": "Ти готовий? Ходімо!"
+      }
+    },
+    {
+      "id": "real-adj",
+      "word": "real",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "справжній",
+      "ipa": "/rɪəl/",
+      "example": {
+        "en": "Is that your real name?",
+        "uk": "Це твоє справжнє ім'я?"
+      }
+    },
+    {
       "id": "rich-adj",
       "word": "rich",
       "partOfSpeech": "adj",
@@ -339,6 +440,30 @@
       "example": {
         "en": "This house is too small for us.",
         "uk": "Цей будинок для нас замалий."
+      }
+    },
+    {
+      "id": "soft-adj",
+      "word": "soft",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "м'який",
+      "ipa": "/sɒft/",
+      "example": {
+        "en": "This pillow is very soft.",
+        "uk": "Ця подушка дуже м'яка."
+      }
+    },
+    {
+      "id": "true-adj",
+      "word": "true",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "правдивий",
+      "ipa": "/truː/",
+      "example": {
+        "en": "This is a true story.",
+        "uk": "Це правдива історія."
       }
     },
     {

@@ -6,6 +6,18 @@
   },
   "words": [
     {
+      "id": "bye-interj",
+      "word": "bye",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "бувай, па-па",
+      "ipa": "/baɪ/",
+      "example": {
+        "en": "Bye, see you tomorrow!",
+        "uk": "Бувай, до завтра!"
+      }
+    },
+    {
       "id": "excuse-me-phrase",
       "word": "excuse me",
       "partOfSpeech": "phrase",
@@ -15,6 +27,102 @@
       "example": {
         "en": "Excuse me, where is the bank?",
         "uk": "Перепрошую, де тут банк?"
+      }
+    },
+    {
+      "id": "fine-adj",
+      "word": "fine",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "добре, у порядку",
+      "ipa": "/faɪn/",
+      "example": {
+        "en": "I'm fine, thanks. And you?",
+        "uk": "У мене все добре, дякую. А в тебе?"
+      }
+    },
+    {
+      "id": "good-afternoon-interj",
+      "word": "good afternoon",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "добрий день",
+      "ipa": "/ɡʊd ˌɑːf.təˈnuːn/",
+      "example": {
+        "en": "Good afternoon, can I help you?",
+        "uk": "Добрий день, чим можу допомогти?"
+      }
+    },
+    {
+      "id": "good-evening-interj",
+      "word": "good evening",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "добрий вечір",
+      "ipa": "/ˌɡʊd ˈiːv.nɪŋ/",
+      "example": {
+        "en": "Good evening, a table for two, please.",
+        "uk": "Добрий вечір, столик на двох, будь ласка."
+      }
+    },
+    {
+      "id": "good-morning-interj",
+      "word": "good morning",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "доброго ранку",
+      "ipa": "/ˌɡʊd ˈmɔː.nɪŋ/",
+      "example": {
+        "en": "Good morning! Breakfast is ready.",
+        "uk": "Доброго ранку! Сніданок готовий."
+      }
+    },
+    {
+      "id": "good-night-interj",
+      "word": "good night",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "на добраніч",
+      "ipa": "/ˌɡʊd ˈnaɪt/",
+      "example": {
+        "en": "Good night, Mum!",
+        "uk": "На добраніч, мамо!"
+      }
+    },
+    {
+      "id": "goodbye-interj",
+      "word": "goodbye",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "до побачення",
+      "ipa": "/ɡʊdˈbaɪ/",
+      "example": {
+        "en": "Goodbye! Have a nice day!",
+        "uk": "До побачення! Гарного дня!"
+      }
+    },
+    {
+      "id": "hello-interj",
+      "word": "hello",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "привіт, вітаю",
+      "ipa": "/həˈləʊ/",
+      "example": {
+        "en": "Hello, my name is Oksana.",
+        "uk": "Привіт, мене звати Оксана."
+      }
+    },
+    {
+      "id": "hi-interj",
+      "word": "hi",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "привіт",
+      "ipa": "/haɪ/",
+      "example": {
+        "en": "Hi, how are you?",
+        "uk": "Привіт, як справи?"
       }
     },
     {
@@ -51,6 +159,30 @@
       "example": {
         "en": "I meet my friends on Saturdays.",
         "uk": "Щосуботи я зустрічаюся з друзями."
+      }
+    },
+    {
+      "id": "mr-noun",
+      "word": "Mr",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пан (перед прізвищем)",
+      "ipa": "/ˈmɪs.tə/",
+      "example": {
+        "en": "Mr Brown is our teacher.",
+        "uk": "Пан Браун — наш учитель."
+      }
+    },
+    {
+      "id": "mrs-noun",
+      "word": "Mrs",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пані (про заміжню жінку)",
+      "ipa": "/ˈmɪs.ɪz/",
+      "example": {
+        "en": "Good morning, Mrs Green!",
+        "uk": "Доброго ранку, пані Грін!"
       }
     },
     {
@@ -111,6 +243,42 @@
       "example": {
         "en": "I'm sorry I'm late.",
         "uk": "Перепрошую за запізнення."
+      }
+    },
+    {
+      "id": "thank-you-interj",
+      "word": "thank you",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "дякую",
+      "ipa": "/ˈθæŋk ˌjuː/",
+      "example": {
+        "en": "Thank you for your help.",
+        "uk": "Дякую за допомогу."
+      }
+    },
+    {
+      "id": "thanks-interj",
+      "word": "thanks",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "дякую, спасибі",
+      "ipa": "/θæŋks/",
+      "example": {
+        "en": "Thanks, you are very kind.",
+        "uk": "Дякую, ви дуже люб'язні."
+      }
+    },
+    {
+      "id": "welcome-interj",
+      "word": "welcome",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "ласкаво просимо",
+      "ipa": "/ˈwel.kəm/",
+      "example": {
+        "en": "Welcome to our school!",
+        "uk": "Ласкаво просимо до нашої школи!"
       }
     },
     {

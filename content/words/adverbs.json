@@ -132,6 +132,18 @@
       }
     },
     {
+      "id": "carefully-adv",
+      "word": "carefully",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "обережно, уважно",
+      "ipa": "/ˈkeə.fəl.i/",
+      "example": {
+        "en": "Cross the road carefully.",
+        "uk": "Переходь дорогу обережно."
+      }
+    },
+    {
       "id": "each-det",
       "word": "each",
       "partOfSpeech": "det",
@@ -300,6 +312,18 @@
       }
     },
     {
+      "id": "quickly-adv",
+      "word": "quickly",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "швидко",
+      "ipa": "/ˈkwɪk.li/",
+      "example": {
+        "en": "He eats very quickly.",
+        "uk": "Він дуже швидко їсть."
+      }
+    },
+    {
       "id": "really-adv",
       "word": "really",
       "partOfSpeech": "adv",
@@ -309,6 +333,18 @@
       "example": {
         "en": "I really like this song.",
         "uk": "Мені справді подобається ця пісня."
+      }
+    },
+    {
+      "id": "slowly-adv",
+      "word": "slowly",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "повільно",
+      "ipa": "/ˈsləʊ.li/",
+      "example": {
+        "en": "Please speak slowly.",
+        "uk": "Говоріть, будь ласка, повільно."
       }
     },
     {

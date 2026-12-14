@@ -8,15 +8,22 @@
   "lessonWords": {
     "clever-adj": "A1",
     "lazy-adj": "A1",
+    "look-like-verb": "A1",
     "rude-adj": "A1",
     "shy-adj": "A1",
+    "bald-adj": "A2",
+    "beard-noun": "A2",
     "confident-adj": "A2",
+    "curly-hair-noun": "A2",
     "friendly-adj": "A2",
     "generous-adj": "A2",
+    "good-looking-adj": "A2",
     "hard-working-adj": "A2",
     "honest-adj": "A2",
     "patient-adj": "A2",
-    "polite-adj": "A2"
+    "polite-adj": "A2",
+    "slim-adj": "A2",
+    "straight-hair-noun": "A2"
   },
   "words": [
     {

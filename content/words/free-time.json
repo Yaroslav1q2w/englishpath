@@ -5,6 +5,10 @@
     "A1": "Вільний час",
     "A2": "Розваги й захоплення"
   },
+  "lessonWords": {
+    "free-time-noun": "A1",
+    "relax-verb": "A2"
+  },
   "words": [
     {
       "id": "activity-noun",

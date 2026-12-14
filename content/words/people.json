@@ -186,6 +186,18 @@
       }
     },
     {
+      "id": "life-noun",
+      "word": "life",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "життя",
+      "ipa": "/laɪf/",
+      "example": {
+        "en": "Life in a big city is expensive.",
+        "uk": "Життя у великому місті дороге."
+      }
+    },
+    {
       "id": "man-noun",
       "word": "man",
       "partOfSpeech": "noun",

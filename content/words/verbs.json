@@ -4,7 +4,70 @@
   "names": {
     "A1": "Головні дієслова"
   },
+  "lessonWords": {
+    "get-up-verb": "A1"
+  },
   "words": [
+    {
+      "id": "agree-verb",
+      "word": "agree",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "погоджуватися",
+      "ipa": "/əˈɡriː/",
+      "example": {
+        "en": "I agree with you.",
+        "uk": "Я з тобою погоджуюся."
+      }
+    },
+    {
+      "id": "become-verb",
+      "word": "become",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ставати (кимось, якимось)",
+      "ipa": "/bɪˈkʌm/",
+      "example": {
+        "en": "She wants to become a doctor.",
+        "uk": "Вона хоче стати лікаркою."
+      }
+    },
+    {
+      "id": "begin-verb",
+      "word": "begin",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "починати, починатися",
+      "ipa": "/bɪˈɡɪn/",
+      "example": {
+        "en": "The film begins at eight.",
+        "uk": "Фільм починається о восьмій."
+      }
+    },
+    {
+      "id": "carry-verb",
+      "word": "carry",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "нести, носити",
+      "ipa": "/ˈkær.i/",
+      "example": {
+        "en": "Can you carry this bag, please?",
+        "uk": "Можеш понести цю сумку, будь ласка?"
+      }
+    },
+    {
+      "id": "catch-verb",
+      "word": "catch",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ловити",
+      "ipa": "/kætʃ/",
+      "example": {
+        "en": "Catch the ball!",
+        "uk": "Лови м'яч!"
+      }
+    },
     {
       "id": "come-verb",
       "word": "come",
@@ -15,6 +78,30 @@
       "example": {
         "en": "Can you come at five?",
         "uk": "Можеш прийти о п'ятій?"
+      }
+    },
+    {
+      "id": "cut-verb",
+      "word": "cut",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "різати",
+      "ipa": "/kʌt/",
+      "example": {
+        "en": "Cut the apple into four pieces.",
+        "uk": "Розріж яблуко на чотири частини."
+      }
+    },
+    {
+      "id": "describe-verb",
+      "word": "describe",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "описувати",
+      "ipa": "/dɪˈskraɪb/",
+      "example": {
+        "en": "Describe your room.",
+        "uk": "Опиши свою кімнату."
       }
     },
     {
@@ -66,6 +153,102 @@
       }
     },
     {
+      "id": "guess-verb",
+      "word": "guess",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вгадувати, здогадуватися",
+      "ipa": "/ɡes/",
+      "example": {
+        "en": "Guess how old I am!",
+        "uk": "Вгадай, скільки мені років!"
+      }
+    },
+    {
+      "id": "happen-verb",
+      "word": "happen",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "траплятися, відбуватися",
+      "ipa": "/ˈhæp.ən/",
+      "example": {
+        "en": "What is happening here?",
+        "uk": "Що тут відбувається?"
+      }
+    },
+    {
+      "id": "have-verb",
+      "word": "have",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "мати",
+      "ipa": "/hæv/",
+      "example": {
+        "en": "I have two brothers.",
+        "uk": "У мене двоє братів."
+      }
+    },
+    {
+      "id": "hear-verb",
+      "word": "hear",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "чути",
+      "ipa": "/hɪə/",
+      "example": {
+        "en": "I can't hear you.",
+        "uk": "Я тебе не чую."
+      }
+    },
+    {
+      "id": "hide-verb",
+      "word": "hide",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ховати, ховатися",
+      "ipa": "/haɪd/",
+      "example": {
+        "en": "The cat is hiding under the bed.",
+        "uk": "Кіт ховається під ліжком."
+      }
+    },
+    {
+      "id": "hold-verb",
+      "word": "hold",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тримати (в руках)",
+      "ipa": "/həʊld/",
+      "example": {
+        "en": "Hold my hand.",
+        "uk": "Тримай мене за руку."
+      }
+    },
+    {
+      "id": "jump-verb",
+      "word": "jump",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "стрибати",
+      "ipa": "/dʒʌmp/",
+      "example": {
+        "en": "My dog can jump very high.",
+        "uk": "Мій собака вміє дуже високо стрибати."
+      }
+    },
+    {
+      "id": "keep-verb",
+      "word": "keep",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тримати, зберігати",
+      "ipa": "/kiːp/",
+      "example": {
+        "en": "I keep my keys in this bag.",
+        "uk": "Я тримаю ключі в цій сумці."
+      }
+    },
+    {
       "id": "know-verb",
       "word": "know",
       "partOfSpeech": "verb",
@@ -75,6 +258,18 @@
       "example": {
         "en": "I know the answer!",
         "uk": "Я знаю відповідь!"
+      }
+    },
+    {
+      "id": "look-verb",
+      "word": "look",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "дивитися (на щось)",
+      "ipa": "/lʊk/",
+      "example": {
+        "en": "Look at the map.",
+        "uk": "Подивися на карту."
       }
     },
     {
@@ -102,6 +297,90 @@
       }
     },
     {
+      "id": "pull-verb",
+      "word": "pull",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тягнути",
+      "ipa": "/pʊl/",
+      "example": {
+        "en": "Pull the door, don't push it.",
+        "uk": "Тягни двері на себе, а не штовхай."
+      }
+    },
+    {
+      "id": "push-verb",
+      "word": "push",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "штовхати",
+      "ipa": "/pʊʃ/",
+      "example": {
+        "en": "Don't push me!",
+        "uk": "Не штовхай мене!"
+      }
+    },
+    {
+      "id": "put-verb",
+      "word": "put",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "класти, ставити",
+      "ipa": "/pʊt/",
+      "example": {
+        "en": "Put the milk in the fridge, please.",
+        "uk": "Постав молоко в холодильник, будь ласка."
+      }
+    },
+    {
+      "id": "say-verb",
+      "word": "say",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "казати, говорити",
+      "ipa": "/seɪ/",
+      "example": {
+        "en": "How do you say this in English?",
+        "uk": "Як це сказати англійською?"
+      }
+    },
+    {
+      "id": "see-verb",
+      "word": "see",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "бачити",
+      "ipa": "/siː/",
+      "example": {
+        "en": "I can see a bird in the tree.",
+        "uk": "Я бачу пташку на дереві."
+      }
+    },
+    {
+      "id": "sit-verb",
+      "word": "sit",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "сидіти, сідати",
+      "ipa": "/sɪt/",
+      "example": {
+        "en": "Sit here, next to me.",
+        "uk": "Сідай тут, поруч зі мною."
+      }
+    },
+    {
+      "id": "stand-verb",
+      "word": "stand",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "стояти",
+      "ipa": "/stænd/",
+      "example": {
+        "en": "The teacher is standing by the window.",
+        "uk": "Учитель стоїть біля вікна."
+      }
+    },
+    {
       "id": "start-verb",
       "word": "start",
       "partOfSpeech": "verb",
@@ -111,6 +390,18 @@
       "example": {
         "en": "I start work at nine.",
         "uk": "Я починаю працювати о дев'ятій."
+      }
+    },
+    {
+      "id": "stop-verb",
+      "word": "stop",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "зупинятися, припиняти",
+      "ipa": "/stɒp/",
+      "example": {
+        "en": "The bus stops near my house.",
+        "uk": "Автобус зупиняється біля мого будинку."
       }
     },
     {
@@ -126,6 +417,30 @@
       }
     },
     {
+      "id": "tell-verb",
+      "word": "tell",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "розповідати, казати",
+      "ipa": "/tel/",
+      "example": {
+        "en": "Tell me about your family.",
+        "uk": "Розкажи мені про свою сім'ю."
+      }
+    },
+    {
+      "id": "thank-verb",
+      "word": "thank",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "дякувати",
+      "ipa": "/θæŋk/",
+      "example": {
+        "en": "I want to thank my parents.",
+        "uk": "Я хочу подякувати батькам."
+      }
+    },
+    {
       "id": "think-verb",
       "word": "think",
       "partOfSpeech": "verb",
@@ -135,6 +450,42 @@
       "example": {
         "en": "Think before you answer.",
         "uk": "Подумай, перш ніж відповідати."
+      }
+    },
+    {
+      "id": "try-verb",
+      "word": "try",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "пробувати, намагатися",
+      "ipa": "/traɪ/",
+      "example": {
+        "en": "Try this cake, it's very good!",
+        "uk": "Спробуй цей торт, він дуже смачний!"
+      }
+    },
+    {
+      "id": "use-verb",
+      "word": "use",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "користуватися, використовувати",
+      "ipa": "/juːz/",
+      "example": {
+        "en": "Can I use your phone?",
+        "uk": "Можна скористатися твоїм телефоном?"
+      }
+    },
+    {
+      "id": "wait-verb",
+      "word": "wait",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "чекати",
+      "ipa": "/weɪt/",
+      "example": {
+        "en": "Wait for me, please!",
+        "uk": "Зачекай на мене, будь ласка!"
       }
     },
     {

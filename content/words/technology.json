@@ -138,6 +138,18 @@
       }
     },
     {
+      "id": "tv-noun",
+      "word": "TV",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "телевізор, телебачення",
+      "ipa": "/ˌtiːˈviː/",
+      "example": {
+        "en": "There is a TV in my bedroom.",
+        "uk": "У моїй спальні є телевізор."
+      }
+    },
+    {
       "id": "video-noun",
       "word": "video",
       "partOfSpeech": "noun",

@@ -163,6 +163,18 @@
       }
     },
     {
+      "id": "swimming-noun",
+      "word": "swimming",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "плавання",
+      "ipa": "/ˈswɪm.ɪŋ/",
+      "example": {
+        "en": "Swimming is good for you.",
+        "uk": "Плавання корисне для здоров'я."
+      }
+    },
+    {
       "id": "swimming-pool-noun",
       "word": "swimming pool",
       "partOfSpeech": "noun",
