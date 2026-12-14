@@ -1,0 +1,979 @@
+{
+  "id": "travel",
+  "name": "Подорожі",
+  "section": "topics",
+  "words": [
+    {
+      "id": "airport-noun",
+      "word": "airport",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "аеропорт",
+      "ipa": "/ˈeə.pɔːt/",
+      "example": {
+        "en": "The airport is far from the city.",
+        "uk": "Аеропорт далеко від міста."
+      }
+    },
+    {
+      "id": "arrive-verb",
+      "word": "arrive",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "прибувати, приїжджати",
+      "ipa": "/əˈraɪv/",
+      "example": {
+        "en": "The train arrives at six.",
+        "uk": "Потяг прибуває о шостій."
+      }
+    },
+    {
+      "id": "bicycle-noun",
+      "word": "bicycle",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "велосипед",
+      "ipa": "/ˈbaɪ.sɪ.kəl/",
+      "example": {
+        "en": "She goes to school by bicycle.",
+        "uk": "Вона їздить до школи велосипедом."
+      }
+    },
+    {
+      "id": "bike-noun",
+      "word": "bike",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "велосипед (розмовне)",
+      "ipa": "/baɪk/",
+      "example": {
+        "en": "My bike is old but good.",
+        "uk": "Мій велосипед старий, але хороший."
+      }
+    },
+    {
+      "id": "boat-noun",
+      "word": "boat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "човен",
+      "ipa": "/bəʊt/",
+      "example": {
+        "en": "There are three boats on the river.",
+        "uk": "На річці три човни."
+      }
+    },
+    {
+      "id": "bus-noun",
+      "word": "bus",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автобус",
+      "ipa": "/bʌs/",
+      "example": {
+        "en": "I go to work by bus.",
+        "uk": "Я їжджу на роботу автобусом."
+      }
+    },
+    {
+      "id": "camp-noun",
+      "word": "camp",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "табір",
+      "ipa": "/kæmp/",
+      "example": {
+        "en": "The children are at a summer camp.",
+        "uk": "Діти в літньому таборі."
+      }
+    },
+    {
+      "id": "car-noun",
+      "word": "car",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автомобіль, машина",
+      "ipa": "/kɑː/",
+      "example": {
+        "en": "Their car is very fast.",
+        "uk": "Їхня машина дуже швидка."
+      }
+    },
+    {
+      "id": "coach-noun",
+      "word": "coach",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автобус (міжміський)",
+      "ipa": "/kəʊtʃ/",
+      "example": {
+        "en": "The coach to London leaves at nine.",
+        "uk": "Автобус до Лондона відправляється о дев'ятій."
+      }
+    },
+    {
+      "id": "come-verb",
+      "word": "come",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "приходити, приїжджати",
+      "ipa": "/kʌm/",
+      "example": {
+        "en": "Can you come at five?",
+        "uk": "Можеш прийти о п'ятій?"
+      }
+    },
+    {
+      "id": "culture-noun",
+      "word": "culture",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "культура",
+      "ipa": "/ˈkʌl.tʃə/",
+      "example": {
+        "en": "I want to learn about Japanese culture.",
+        "uk": "Я хочу дізнатися про японську культуру."
+      }
+    },
+    {
+      "id": "drive-verb",
+      "word": "drive",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "їздити за кермом, водити",
+      "ipa": "/draɪv/",
+      "example": {
+        "en": "My mum drives to work.",
+        "uk": "Моя мама їздить на роботу машиною."
+      }
+    },
+    {
+      "id": "driver-noun",
+      "word": "driver",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "водій, водійка",
+      "ipa": "/ˈdraɪ.və/",
+      "example": {
+        "en": "He is a good driver.",
+        "uk": "Він хороший водій."
+      }
+    },
+    {
+      "id": "fast-adj",
+      "word": "fast",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "швидкий",
+      "ipa": "/fɑːst/",
+      "example": {
+        "en": "This train is very fast.",
+        "uk": "Цей потяг дуже швидкий."
+      }
+    },
+    {
+      "id": "fly-verb",
+      "word": "fly",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "літати, летіти",
+      "ipa": "/flaɪ/",
+      "example": {
+        "en": "We fly to Spain every summer.",
+        "uk": "Щоліта ми літаємо до Іспанії."
+      }
+    },
+    {
+      "id": "foreign-adj",
+      "word": "foreign",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "іноземний, закордонний",
+      "ipa": "/ˈfɒr.ən/",
+      "example": {
+        "en": "Do you speak any foreign languages?",
+        "uk": "Ти розмовляєш якоюсь іноземною мовою?"
+      }
+    },
+    {
+      "id": "foreigner-noun",
+      "word": "foreigner",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "іноземець, іноземка",
+      "ipa": "/ˈfɒr.ə.nə/",
+      "example": {
+        "en": "Many foreigners visit our city.",
+        "uk": "Наше місто відвідує багато іноземців."
+      }
+    },
+    {
+      "id": "go-verb",
+      "word": "go",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "іти, їхати",
+      "ipa": "/ɡəʊ/",
+      "example": {
+        "en": "Let's go to the beach!",
+        "uk": "Ходімо на пляж!"
+      }
+    },
+    {
+      "id": "holiday-noun",
+      "word": "holiday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відпустка, канікули",
+      "ipa": "/ˈhɒl.ə.deɪ/",
+      "example": {
+        "en": "We are on holiday in Italy.",
+        "uk": "Ми у відпустці в Італії."
+      }
+    },
+    {
+      "id": "hotel-noun",
+      "word": "hotel",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "готель",
+      "ipa": "/həʊˈtel/",
+      "example": {
+        "en": "The hotel is near the sea.",
+        "uk": "Готель біля моря."
+      }
+    },
+    {
+      "id": "jet-noun",
+      "word": "jet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "реактивний літак",
+      "ipa": "/dʒet/",
+      "example": {
+        "en": "Jets fly very fast.",
+        "uk": "Реактивні літаки літають дуже швидко."
+      }
+    },
+    {
+      "id": "leave-verb",
+      "word": "leave",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вирушати, їхати геть",
+      "ipa": "/liːv/",
+      "example": {
+        "en": "We leave tomorrow morning.",
+        "uk": "Ми їдемо завтра вранці."
+      }
+    },
+    {
+      "id": "map-noun",
+      "word": "map",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "карта, мапа",
+      "ipa": "/mæp/",
+      "example": {
+        "en": "Can you show me the hotel on the map?",
+        "uk": "Можете показати мені готель на карті?"
+      }
+    },
+    {
+      "id": "plane-noun",
+      "word": "plane",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "літак",
+      "ipa": "/pleɪn/",
+      "example": {
+        "en": "The plane is two hours late.",
+        "uk": "Літак запізнюється на дві години."
+      }
+    },
+    {
+      "id": "ride-verb",
+      "word": "ride",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "їздити (на велосипеді, коні)",
+      "ipa": "/raɪd/",
+      "example": {
+        "en": "I can ride a bike.",
+        "uk": "Я вмію їздити на велосипеді."
+      }
+    },
+    {
+      "id": "seat-noun",
+      "word": "seat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місце, сидіння",
+      "ipa": "/siːt/",
+      "example": {
+        "en": "Is this seat free?",
+        "uk": "Це місце вільне?"
+      }
+    },
+    {
+      "id": "ship-noun",
+      "word": "ship",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "корабель",
+      "ipa": "/ʃɪp/",
+      "example": {
+        "en": "The ship goes to Greece.",
+        "uk": "Корабель пливе до Греції."
+      }
+    },
+    {
+      "id": "slow-adj",
+      "word": "slow",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "повільний",
+      "ipa": "/sləʊ/",
+      "example": {
+        "en": "The old bus is slow.",
+        "uk": "Старий автобус повільний."
+      }
+    },
+    {
+      "id": "station-noun",
+      "word": "station",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вокзал, станція",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "example": {
+        "en": "Where is the train station?",
+        "uk": "Де залізничний вокзал?"
+      }
+    },
+    {
+      "id": "stay-verb",
+      "word": "stay",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "зупинятися, залишатися",
+      "ipa": "/steɪ/",
+      "example": {
+        "en": "We always stay at this hotel.",
+        "uk": "Ми завжди зупиняємося в цьому готелі."
+      }
+    },
+    {
+      "id": "subway-noun",
+      "word": "subway",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "метро (у США)",
+      "ipa": "/ˈsʌb.weɪ/",
+      "example": {
+        "en": "I take the subway to work.",
+        "uk": "Я їжджу на роботу на метро."
+      }
+    },
+    {
+      "id": "taxi-noun",
+      "word": "taxi",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "таксі",
+      "ipa": "/ˈtæk.si/",
+      "example": {
+        "en": "Let's take a taxi.",
+        "uk": "Візьмімо таксі."
+      }
+    },
+    {
+      "id": "ticket-noun",
+      "word": "ticket",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квиток",
+      "ipa": "/ˈtɪk.ɪt/",
+      "example": {
+        "en": "Two tickets to Kyiv, please.",
+        "uk": "Два квитки до Києва, будь ласка."
+      }
+    },
+    {
+      "id": "train-noun",
+      "word": "train",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "потяг",
+      "ipa": "/treɪn/",
+      "example": {
+        "en": "I like travelling by train.",
+        "uk": "Я люблю подорожувати потягом."
+      }
+    },
+    {
+      "id": "travel-verb",
+      "word": "travel",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "подорожувати",
+      "ipa": "/ˈtræv.əl/",
+      "example": {
+        "en": "They travel a lot.",
+        "uk": "Вони багато подорожують."
+      }
+    },
+    {
+      "id": "trip-noun",
+      "word": "trip",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "поїздка",
+      "ipa": "/trɪp/",
+      "example": {
+        "en": "Have a good trip!",
+        "uk": "Гарної поїздки!"
+      }
+    },
+    {
+      "id": "truck-noun",
+      "word": "truck",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вантажівка",
+      "ipa": "/trʌk/",
+      "example": {
+        "en": "He drives a big truck.",
+        "uk": "Він водить велику вантажівку."
+      }
+    },
+    {
+      "id": "vacation-noun",
+      "word": "vacation",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відпустка, канікули (у США)",
+      "ipa": "/vəˈkeɪ.ʃən/",
+      "example": {
+        "en": "Our vacation starts in July.",
+        "uk": "Наша відпустка починається в липні."
+      }
+    },
+    {
+      "id": "way-noun",
+      "word": "way",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шлях, дорога",
+      "ipa": "/weɪ/",
+      "example": {
+        "en": "Can you tell me the way to the station?",
+        "uk": "Підкажіть, будь ласка, дорогу до вокзалу."
+      }
+    },
+    {
+      "id": "wheel-noun",
+      "word": "wheel",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "колесо",
+      "ipa": "/wiːl/",
+      "example": {
+        "en": "A bike has two wheels.",
+        "uk": "Велосипед має два колеса."
+      }
+    },
+    {
+      "id": "world-noun",
+      "word": "world",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "світ",
+      "ipa": "/wɜːld/",
+      "example": {
+        "en": "I want to see the world.",
+        "uk": "Я хочу побачити світ."
+      }
+    },
+    {
+      "id": "aisle-noun",
+      "word": "aisle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "прохід (між рядами)",
+      "ipa": "/aɪl/",
+      "example": {
+        "en": "I'd like an aisle seat, please.",
+        "uk": "Мені, будь ласка, місце біля проходу."
+      }
+    },
+    {
+      "id": "book-verb",
+      "word": "book",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "бронювати",
+      "ipa": "/bʊk/",
+      "example": {
+        "en": "I booked a room for two nights.",
+        "uk": "Я забронював номер на дві ночі."
+      }
+    },
+    {
+      "id": "bus-station-noun",
+      "word": "bus station",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "автовокзал",
+      "ipa": "/ˈbʌs ˌsteɪ.ʃən/",
+      "example": {
+        "en": "Our coach leaves from the bus station.",
+        "uk": "Наш автобус відправляється з автовокзалу."
+      }
+    },
+    {
+      "id": "bus-stop-noun",
+      "word": "bus stop",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "автобусна зупинка",
+      "ipa": "/ˈbʌs ˌstɒp/",
+      "example": {
+        "en": "I waited at the bus stop for an hour.",
+        "uk": "Я годину чекав на автобусній зупинці."
+      }
+    },
+    {
+      "id": "cab-noun",
+      "word": "cab",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "таксі (розмовне)",
+      "ipa": "/kæb/",
+      "example": {
+        "en": "We took a cab to the theatre.",
+        "uk": "Ми поїхали в театр на таксі."
+      }
+    },
+    {
+      "id": "country-noun",
+      "word": "country",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "країна",
+      "ipa": "/ˈkʌn.tri/",
+      "example": {
+        "en": "She has visited twelve countries.",
+        "uk": "Вона побувала у дванадцятьох країнах."
+      }
+    },
+    {
+      "id": "cruise-noun",
+      "word": "cruise",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "круїз",
+      "ipa": "/kruːz/",
+      "example": {
+        "en": "They went on a cruise last winter.",
+        "uk": "Минулої зими вони їздили в круїз."
+      }
+    },
+    {
+      "id": "custom-noun",
+      "word": "custom",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "звичай",
+      "ipa": "/ˈkʌs.təm/",
+      "example": {
+        "en": "Every country has its own customs.",
+        "uk": "У кожної країни свої звичаї."
+      }
+    },
+    {
+      "id": "dangerous-adj",
+      "word": "dangerous",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "небезпечний",
+      "ipa": "/ˈdeɪn.dʒər.əs/",
+      "example": {
+        "en": "This road is dangerous at night.",
+        "uk": "Уночі ця дорога небезпечна."
+      }
+    },
+    {
+      "id": "delay-noun",
+      "word": "delay",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "затримка",
+      "ipa": "/dɪˈleɪ/",
+      "example": {
+        "en": "There is a delay of forty minutes.",
+        "uk": "Затримка — сорок хвилин."
+      }
+    },
+    {
+      "id": "driving-licence-noun",
+      "word": "driving licence",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "водійське посвідчення",
+      "ipa": "/ˈdraɪ.vɪŋ ˌlaɪ.səns/",
+      "example": {
+        "en": "Can I see your driving licence?",
+        "uk": "Покажіть, будь ласка, водійське посвідчення."
+      }
+    },
+    {
+      "id": "enter-verb",
+      "word": "enter",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "входити, в'їжджати",
+      "ipa": "/ˈen.tə/",
+      "example": {
+        "en": "You need a passport to enter the country.",
+        "uk": "Щоб в'їхати до країни, потрібен паспорт."
+      }
+    },
+    {
+      "id": "fare-noun",
+      "word": "fare",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "плата за проїзд",
+      "ipa": "/feə/",
+      "example": {
+        "en": "The bus fare is two pounds.",
+        "uk": "Проїзд в автобусі коштує два фунти."
+      }
+    },
+    {
+      "id": "flight-noun",
+      "word": "flight",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рейс, політ",
+      "ipa": "/flaɪt/",
+      "example": {
+        "en": "Our flight is at ten in the evening.",
+        "uk": "Наш рейс о десятій вечора."
+      }
+    },
+    {
+      "id": "guidebook-noun",
+      "word": "guidebook",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "путівник",
+      "ipa": "/ˈɡaɪd.bʊk/",
+      "example": {
+        "en": "The guidebook has a map of the city.",
+        "uk": "У путівнику є карта міста."
+      }
+    },
+    {
+      "id": "hike-noun",
+      "word": "hike",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "похід, піша прогулянка",
+      "ipa": "/haɪk/",
+      "example": {
+        "en": "We went on a hike in the Carpathians.",
+        "uk": "Ми ходили в похід у Карпати."
+      }
+    },
+    {
+      "id": "international-adj",
+      "word": "international",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "міжнародний",
+      "ipa": "/ˌɪn.təˈnæʃ.ən.əl/",
+      "example": {
+        "en": "This is an international airport.",
+        "uk": "Це міжнародний аеропорт."
+      }
+    },
+    {
+      "id": "journey-noun",
+      "word": "journey",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "подорож, поїздка",
+      "ipa": "/ˈdʒɜː.ni/",
+      "example": {
+        "en": "The journey took five hours.",
+        "uk": "Поїздка тривала п'ять годин."
+      }
+    },
+    {
+      "id": "kilometre-noun",
+      "word": "kilometre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кілометр",
+      "ipa": "/ˈkɪl.ə.miː.tə/",
+      "example": {
+        "en": "The beach is two kilometres from here.",
+        "uk": "Пляж за два кілометри звідси."
+      }
+    },
+    {
+      "id": "lost-adj",
+      "word": "lost",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "який заблукав",
+      "ipa": "/lɒst/",
+      "example": {
+        "en": "Excuse me, I'm lost. Can you help me?",
+        "uk": "Перепрошую, я заблукав. Ви мені допоможете?"
+      }
+    },
+    {
+      "id": "luggage-noun",
+      "word": "luggage",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "багаж",
+      "ipa": "/ˈlʌɡ.ɪdʒ/",
+      "example": {
+        "en": "You can leave your luggage here.",
+        "uk": "Ви можете залишити багаж тут."
+      }
+    },
+    {
+      "id": "motorway-noun",
+      "word": "motorway",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "автомагістраль",
+      "ipa": "/ˈməʊ.tə.weɪ/",
+      "example": {
+        "en": "There was a lot of traffic on the motorway.",
+        "uk": "На автомагістралі було багато машин."
+      }
+    },
+    {
+      "id": "pack-verb",
+      "word": "pack",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пакувати, складати речі",
+      "ipa": "/pæk/",
+      "example": {
+        "en": "Have you packed your suitcase?",
+        "uk": "Ти вже спакував валізу?"
+      }
+    },
+    {
+      "id": "passenger-noun",
+      "word": "passenger",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пасажир, пасажирка",
+      "ipa": "/ˈpæs.ən.dʒə/",
+      "example": {
+        "en": "All passengers must show their tickets.",
+        "uk": "Усі пасажири мають показати квитки."
+      }
+    },
+    {
+      "id": "passport-noun",
+      "word": "passport",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "паспорт",
+      "ipa": "/ˈpɑːs.pɔːt/",
+      "example": {
+        "en": "I keep my passport in my bag.",
+        "uk": "Я тримаю паспорт у сумці."
+      }
+    },
+    {
+      "id": "petrol-noun",
+      "word": "petrol",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бензин",
+      "ipa": "/ˈpet.rəl/",
+      "example": {
+        "en": "We stopped to buy some petrol.",
+        "uk": "Ми зупинилися, щоб купити бензину."
+      }
+    },
+    {
+      "id": "petrol-station-noun",
+      "word": "petrol station",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "автозаправка",
+      "ipa": "/ˈpet.rəl ˌsteɪ.ʃən/",
+      "example": {
+        "en": "Is there a petrol station near here?",
+        "uk": "Тут поблизу є автозаправка?"
+      }
+    },
+    {
+      "id": "return-verb",
+      "word": "return",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "повертатися",
+      "ipa": "/rɪˈtɜːn/",
+      "example": {
+        "en": "They returned home on Sunday.",
+        "uk": "Вони повернулися додому в неділю."
+      }
+    },
+    {
+      "id": "safe-adj",
+      "word": "safe",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "безпечний",
+      "ipa": "/seɪf/",
+      "example": {
+        "en": "Is it safe to swim here?",
+        "uk": "Тут безпечно плавати?"
+      }
+    },
+    {
+      "id": "seaside-noun",
+      "word": "seaside",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "морське узбережжя",
+      "ipa": "/ˈsiː.saɪd/",
+      "example": {
+        "en": "We spent a week at the seaside.",
+        "uk": "Ми провели тиждень на морі."
+      }
+    },
+    {
+      "id": "sightseeing-noun",
+      "word": "sightseeing",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "огляд визначних місць",
+      "ipa": "/ˈsaɪtˌsiː.ɪŋ/",
+      "example": {
+        "en": "We went sightseeing in Rome.",
+        "uk": "У Римі ми оглядали визначні місця."
+      }
+    },
+    {
+      "id": "speed-noun",
+      "word": "speed",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "швидкість",
+      "ipa": "/spiːd/",
+      "example": {
+        "en": "The speed of this train is 300 kilometres an hour.",
+        "uk": "Швидкість цього потяга — 300 кілометрів на годину."
+      }
+    },
+    {
+      "id": "suitcase-noun",
+      "word": "suitcase",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "валіза",
+      "ipa": "/ˈsuːt.keɪs/",
+      "example": {
+        "en": "My suitcase is too heavy.",
+        "uk": "Моя валіза заважка."
+      }
+    },
+    {
+      "id": "timetable-noun",
+      "word": "timetable",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "розклад",
+      "ipa": "/ˈtaɪmˌteɪ.bəl/",
+      "example": {
+        "en": "Check the timetable before you go.",
+        "uk": "Перш ніж їхати, перевір розклад."
+      }
+    },
+    {
+      "id": "tour-noun",
+      "word": "tour",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "екскурсія, тур",
+      "ipa": "/tʊə/",
+      "example": {
+        "en": "The tour of the castle starts at noon.",
+        "uk": "Екскурсія замком починається опівдні."
+      }
+    },
+    {
+      "id": "tour-guide-noun",
+      "word": "tour guide",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "екскурсовод",
+      "ipa": "/ˈtʊə ˌɡaɪd/",
+      "example": {
+        "en": "Our tour guide spoke four languages.",
+        "uk": "Наш екскурсовод розмовляв чотирма мовами."
+      }
+    },
+    {
+      "id": "tourist-noun",
+      "word": "tourist",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "турист, туристка",
+      "ipa": "/ˈtʊə.rɪst/",
+      "example": {
+        "en": "There are too many tourists in August.",
+        "uk": "У серпні забагато туристів."
+      }
+    },
+    {
+      "id": "tradition-noun",
+      "word": "tradition",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "традиція",
+      "ipa": "/trəˈdɪʃ.ən/",
+      "example": {
+        "en": "It's a tradition to eat this dish at Christmas.",
+        "uk": "За традицією цю страву їдять на Різдво."
+      }
+    },
+    {
+      "id": "tram-noun",
+      "word": "tram",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "трамвай",
+      "ipa": "/træm/",
+      "example": {
+        "en": "You can get there by tram.",
+        "uk": "Туди можна доїхати трамваєм."
+      }
+    },
+    {
+      "id": "traveller-noun",
+      "word": "traveller",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "мандрівник, мандрівниця",
+      "ipa": "/ˈtræv.əl.ə/",
+      "example": {
+        "en": "The travellers were tired but happy.",
+        "uk": "Мандрівники були втомлені, але щасливі."
+      }
+    }
+  ]
+}

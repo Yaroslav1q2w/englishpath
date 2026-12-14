@@ -1,0 +1,919 @@
+{
+  "id": "health",
+  "name": "Здоров’я",
+  "section": "topics",
+  "words": [
+    {
+      "id": "arm-noun",
+      "word": "arm",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рука (від плеча до кисті)",
+      "ipa": "/ɑːm/",
+      "example": {
+        "en": "My arm hurts.",
+        "uk": "У мене болить рука."
+      }
+    },
+    {
+      "id": "back-noun",
+      "word": "back",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "спина",
+      "ipa": "/bæk/",
+      "example": {
+        "en": "I have a problem with my back.",
+        "uk": "У мене проблеми зі спиною."
+      }
+    },
+    {
+      "id": "body-noun",
+      "word": "body",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тіло",
+      "ipa": "/ˈbɒd.i/",
+      "example": {
+        "en": "Sport is good for your body.",
+        "uk": "Спорт корисний для тіла."
+      }
+    },
+    {
+      "id": "bone-noun",
+      "word": "bone",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кістка",
+      "ipa": "/bəʊn/",
+      "example": {
+        "en": "Milk is good for your bones.",
+        "uk": "Молоко корисне для кісток."
+      }
+    },
+    {
+      "id": "brain-noun",
+      "word": "brain",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мозок",
+      "ipa": "/breɪn/",
+      "example": {
+        "en": "Your brain needs water and sleep.",
+        "uk": "Мозку потрібні вода й сон."
+      }
+    },
+    {
+      "id": "breathe-verb",
+      "word": "breathe",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "дихати",
+      "ipa": "/briːð/",
+      "example": {
+        "en": "Breathe slowly, please.",
+        "uk": "Дихайте, будь ласка, повільно."
+      }
+    },
+    {
+      "id": "cold-noun",
+      "word": "cold",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "застуда",
+      "ipa": "/kəʊld/",
+      "example": {
+        "en": "I have a cold.",
+        "uk": "У мене застуда."
+      }
+    },
+    {
+      "id": "doctor-noun",
+      "word": "doctor",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лікар, лікарка",
+      "ipa": "/ˈdɒk.tə/",
+      "example": {
+        "en": "I need to see a doctor.",
+        "uk": "Мені треба до лікаря."
+      }
+    },
+    {
+      "id": "ear-noun",
+      "word": "ear",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вухо",
+      "ipa": "/ɪə/",
+      "example": {
+        "en": "Rabbits have long ears.",
+        "uk": "У кроликів довгі вуха."
+      }
+    },
+    {
+      "id": "exercise-verb",
+      "word": "exercise",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тренуватися, робити вправи",
+      "ipa": "/ˈek.sə.saɪz/",
+      "example": {
+        "en": "I exercise three times a week.",
+        "uk": "Я тренуюся тричі на тиждень."
+      }
+    },
+    {
+      "id": "eye-noun",
+      "word": "eye",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "око",
+      "ipa": "/aɪ/",
+      "example": {
+        "en": "She has blue eyes.",
+        "uk": "У неї блакитні очі."
+      }
+    },
+    {
+      "id": "face-noun",
+      "word": "face",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "обличчя",
+      "ipa": "/feɪs/",
+      "example": {
+        "en": "Wash your face with cold water.",
+        "uk": "Умий обличчя холодною водою."
+      }
+    },
+    {
+      "id": "fat-adj",
+      "word": "fat",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "товстий, гладкий",
+      "ipa": "/fæt/",
+      "example": {
+        "en": "Our cat is fat and lazy.",
+        "uk": "Наш кіт товстий і лінивий."
+      }
+    },
+    {
+      "id": "fever-noun",
+      "word": "fever",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гарячка, висока температура",
+      "ipa": "/ˈfiː.və/",
+      "example": {
+        "en": "The baby has a fever.",
+        "uk": "У малюка висока температура."
+      }
+    },
+    {
+      "id": "hair-noun",
+      "word": "hair",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "волосся",
+      "ipa": "/heə/",
+      "example": {
+        "en": "Her hair is long and dark.",
+        "uk": "У неї довге темне волосся."
+      }
+    },
+    {
+      "id": "haircut-noun",
+      "word": "haircut",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "стрижка",
+      "ipa": "/ˈheə.kʌt/",
+      "example": {
+        "en": "I like your new haircut.",
+        "uk": "Мені подобається твоя нова стрижка."
+      }
+    },
+    {
+      "id": "hand-noun",
+      "word": "hand",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рука (кисть)",
+      "ipa": "/hænd/",
+      "example": {
+        "en": "Give me your hand.",
+        "uk": "Дай мені руку."
+      }
+    },
+    {
+      "id": "head-noun",
+      "word": "head",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "голова",
+      "ipa": "/hed/",
+      "example": {
+        "en": "He has a hat on his head.",
+        "uk": "У нього на голові капелюх."
+      }
+    },
+    {
+      "id": "headache-noun",
+      "word": "headache",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "головний біль",
+      "ipa": "/ˈhed.eɪk/",
+      "example": {
+        "en": "I have a headache today.",
+        "uk": "У мене сьогодні болить голова."
+      }
+    },
+    {
+      "id": "health-noun",
+      "word": "health",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "здоров'я",
+      "ipa": "/helθ/",
+      "example": {
+        "en": "Fresh air is good for your health.",
+        "uk": "Свіже повітря корисне для здоров'я."
+      }
+    },
+    {
+      "id": "healthy-adj",
+      "word": "healthy",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "здоровий; корисний для здоров'я",
+      "ipa": "/ˈhel.θi/",
+      "example": {
+        "en": "Fruit is healthy food.",
+        "uk": "Фрукти — здорова їжа."
+      }
+    },
+    {
+      "id": "heart-noun",
+      "word": "heart",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "серце",
+      "ipa": "/hɑːt/",
+      "example": {
+        "en": "Walking is good for your heart.",
+        "uk": "Ходити пішки корисно для серця."
+      }
+    },
+    {
+      "id": "hospital-noun",
+      "word": "hospital",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лікарня",
+      "ipa": "/ˈhɒs.pɪ.təl/",
+      "example": {
+        "en": "My mother works in a hospital.",
+        "uk": "Моя мама працює в лікарні."
+      }
+    },
+    {
+      "id": "hurt-verb",
+      "word": "hurt",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "боліти",
+      "ipa": "/hɜːt/",
+      "example": {
+        "en": "Where does it hurt?",
+        "uk": "Де болить?"
+      }
+    },
+    {
+      "id": "knee-noun",
+      "word": "knee",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "коліно",
+      "ipa": "/niː/",
+      "example": {
+        "en": "My knees hurt when I run.",
+        "uk": "Коли я бігаю, у мене болять коліна."
+      }
+    },
+    {
+      "id": "leg-noun",
+      "word": "leg",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "нога",
+      "ipa": "/leɡ/",
+      "example": {
+        "en": "He has very long legs.",
+        "uk": "У нього дуже довгі ноги."
+      }
+    },
+    {
+      "id": "medicine-noun",
+      "word": "medicine",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ліки",
+      "ipa": "/ˈmed.sən/",
+      "example": {
+        "en": "Take this medicine after meals.",
+        "uk": "Приймайте ці ліки після їжі."
+      }
+    },
+    {
+      "id": "mouth-noun",
+      "word": "mouth",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рот",
+      "ipa": "/maʊθ/",
+      "example": {
+        "en": "Open your mouth, please.",
+        "uk": "Відкрийте, будь ласка, рот."
+      }
+    },
+    {
+      "id": "neck-noun",
+      "word": "neck",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шия",
+      "ipa": "/nek/",
+      "example": {
+        "en": "She has a scarf around her neck.",
+        "uk": "У неї на шиї шарф."
+      }
+    },
+    {
+      "id": "nose-noun",
+      "word": "nose",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ніс",
+      "ipa": "/nəʊz/",
+      "example": {
+        "en": "My nose is cold.",
+        "uk": "У мене змерз ніс."
+      }
+    },
+    {
+      "id": "nurse-noun",
+      "word": "nurse",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "медсестра, медбрат",
+      "ipa": "/nɜːs/",
+      "example": {
+        "en": "The nurse is very kind.",
+        "uk": "Медсестра дуже добра."
+      }
+    },
+    {
+      "id": "shoulder-noun",
+      "word": "shoulder",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "плече",
+      "ipa": "/ˈʃəʊl.də/",
+      "example": {
+        "en": "The bag is on his shoulder.",
+        "uk": "Сумка в нього на плечі."
+      }
+    },
+    {
+      "id": "sick-adj",
+      "word": "sick",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "хворий",
+      "ipa": "/sɪk/",
+      "example": {
+        "en": "She is at home because she is sick.",
+        "uk": "Вона вдома, бо хвора."
+      }
+    },
+    {
+      "id": "sleep-verb",
+      "word": "sleep",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "спати",
+      "ipa": "/sliːp/",
+      "example": {
+        "en": "I sleep eight hours a night.",
+        "uk": "Я сплю вісім годин на добу."
+      }
+    },
+    {
+      "id": "strong-adj",
+      "word": "strong",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сильний, міцний",
+      "ipa": "/strɒŋ/",
+      "example": {
+        "en": "My father is very strong.",
+        "uk": "Мій батько дуже сильний."
+      }
+    },
+    {
+      "id": "thin-adj",
+      "word": "thin",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "худий, тонкий",
+      "ipa": "/θɪn/",
+      "example": {
+        "en": "The dog is hungry and thin.",
+        "uk": "Собака голодний і худий."
+      }
+    },
+    {
+      "id": "tired-adj",
+      "word": "tired",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "втомлений",
+      "ipa": "/taɪəd/",
+      "example": {
+        "en": "I'm tired. Let's go home.",
+        "uk": "Я втомився. Ходімо додому."
+      }
+    },
+    {
+      "id": "tooth-noun",
+      "word": "tooth",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "зуб",
+      "ipa": "/tuːθ/",
+      "example": {
+        "en": "The baby has two teeth.",
+        "uk": "У малюка два зуби."
+      }
+    },
+    {
+      "id": "accident-noun",
+      "word": "accident",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "нещасний випадок, аварія",
+      "ipa": "/ˈæk.sɪ.dənt/",
+      "example": {
+        "en": "He had a car accident last year.",
+        "uk": "Торік він потрапив в автомобільну аварію."
+      }
+    },
+    {
+      "id": "alive-adj",
+      "word": "alive",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "живий",
+      "ipa": "/əˈlaɪv/",
+      "example": {
+        "en": "My great-grandfather is still alive.",
+        "uk": "Мій прадідусь досі живий."
+      }
+    },
+    {
+      "id": "ambulance-noun",
+      "word": "ambulance",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "швидка допомога",
+      "ipa": "/ˈæm.bjə.ləns/",
+      "example": {
+        "en": "Call an ambulance!",
+        "uk": "Викличте швидку!"
+      }
+    },
+    {
+      "id": "ankle-noun",
+      "word": "ankle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "щиколотка",
+      "ipa": "/ˈæŋ.kəl/",
+      "example": {
+        "en": "I hurt my ankle when I fell.",
+        "uk": "Я впала й пошкодила щиколотку."
+      }
+    },
+    {
+      "id": "asleep-adj",
+      "word": "asleep",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "який спить",
+      "ipa": "/əˈsliːp/",
+      "example": {
+        "en": "Be quiet! The children are asleep.",
+        "uk": "Тихо! Діти сплять."
+      }
+    },
+    {
+      "id": "blood-noun",
+      "word": "blood",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кров",
+      "ipa": "/blʌd/",
+      "example": {
+        "en": "There was some blood on his hand.",
+        "uk": "На його руці було трохи крові."
+      }
+    },
+    {
+      "id": "cheek-noun",
+      "word": "cheek",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "щока",
+      "ipa": "/tʃiːk/",
+      "example": {
+        "en": "She kissed him on the cheek.",
+        "uk": "Вона поцілувала його в щоку."
+      }
+    },
+    {
+      "id": "chest-noun",
+      "word": "chest",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "груди, грудна клітка",
+      "ipa": "/tʃest/",
+      "example": {
+        "en": "He went to the doctor with chest pain.",
+        "uk": "Він пішов до лікаря з болем у грудях."
+      }
+    },
+    {
+      "id": "chin-noun",
+      "word": "chin",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "підборіддя",
+      "ipa": "/tʃɪn/",
+      "example": {
+        "en": "He has a small beard on his chin.",
+        "uk": "У нього на підборідді невелика борідка."
+      }
+    },
+    {
+      "id": "cigarette-noun",
+      "word": "cigarette",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "цигарка",
+      "ipa": "/ˌsɪɡ.ərˈet/",
+      "example": {
+        "en": "He smoked his last cigarette a year ago.",
+        "uk": "Він викурив останню цигарку рік тому."
+      }
+    },
+    {
+      "id": "dead-adj",
+      "word": "dead",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "мертвий",
+      "ipa": "/ded/",
+      "example": {
+        "en": "We found a dead mouse in the garage.",
+        "uk": "У гаражі ми знайшли мертву мишу."
+      }
+    },
+    {
+      "id": "dentist-noun",
+      "word": "dentist",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стоматолог, стоматологиня",
+      "ipa": "/ˈden.tɪst/",
+      "example": {
+        "en": "I go to the dentist twice a year.",
+        "uk": "Я ходжу до стоматолога двічі на рік."
+      }
+    },
+    {
+      "id": "die-verb",
+      "word": "die",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "помирати",
+      "ipa": "/daɪ/",
+      "example": {
+        "en": "The writer died in 1913.",
+        "uk": "Письменниця померла 1913 року."
+      }
+    },
+    {
+      "id": "drug-noun",
+      "word": "drug",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ліки, препарат",
+      "ipa": "/drʌɡ/",
+      "example": {
+        "en": "Scientists are testing a new drug.",
+        "uk": "Учені випробовують нові ліки."
+      }
+    },
+    {
+      "id": "emergency-noun",
+      "word": "emergency",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "надзвичайна ситуація",
+      "ipa": "/ɪˈmɜː.dʒən.si/",
+      "example": {
+        "en": "In an emergency, call 112.",
+        "uk": "У надзвичайній ситуації телефонуйте 112."
+      }
+    },
+    {
+      "id": "finger-noun",
+      "word": "finger",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "палець (на руці)",
+      "ipa": "/ˈfɪŋ.ɡə/",
+      "example": {
+        "en": "I cut my finger with a knife.",
+        "uk": "Я порізав палець ножем."
+      }
+    },
+    {
+      "id": "foot-noun",
+      "word": "foot",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стопа, нога",
+      "ipa": "/fʊt/",
+      "example": {
+        "en": "My feet hurt after the long walk.",
+        "uk": "Після довгої прогулянки в мене болять ноги."
+      }
+    },
+    {
+      "id": "ill-adj",
+      "word": "ill",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "хворий",
+      "ipa": "/ɪl/",
+      "example": {
+        "en": "He was ill and stayed in bed.",
+        "uk": "Він хворів і лежав у ліжку."
+      }
+    },
+    {
+      "id": "injure-verb",
+      "word": "injure",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "поранити, травмувати",
+      "ipa": "/ˈɪn.dʒə/",
+      "example": {
+        "en": "Nobody was injured in the accident.",
+        "uk": "В аварії ніхто не постраждав."
+      }
+    },
+    {
+      "id": "lifestyle-noun",
+      "word": "lifestyle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "спосіб життя",
+      "ipa": "/ˈlaɪf.staɪl/",
+      "example": {
+        "en": "They have a healthy lifestyle.",
+        "uk": "Вони ведуть здоровий спосіб життя."
+      }
+    },
+    {
+      "id": "lip-noun",
+      "word": "lip",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "губа",
+      "ipa": "/lɪp/",
+      "example": {
+        "en": "My lips are dry.",
+        "uk": "У мене сухі губи."
+      }
+    },
+    {
+      "id": "overweight-adj",
+      "word": "overweight",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "із зайвою вагою",
+      "ipa": "/ˌəʊ.vəˈweɪt/",
+      "example": {
+        "en": "The doctor says he is overweight.",
+        "uk": "Лікар каже, що в нього зайва вага."
+      }
+    },
+    {
+      "id": "pain-noun",
+      "word": "pain",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "біль",
+      "ipa": "/peɪn/",
+      "example": {
+        "en": "I have a pain in my back.",
+        "uk": "У мене біль у спині."
+      }
+    },
+    {
+      "id": "patient-noun",
+      "word": "patient",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пацієнт, пацієнтка",
+      "ipa": "/ˈpeɪ.ʃənt/",
+      "example": {
+        "en": "The doctor saw ten patients this morning.",
+        "uk": "Сьогодні вранці лікар прийняв десять пацієнтів."
+      }
+    },
+    {
+      "id": "pill-noun",
+      "word": "pill",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "таблетка",
+      "ipa": "/pɪl/",
+      "example": {
+        "en": "Take one pill in the morning.",
+        "uk": "Приймайте одну таблетку вранці."
+      }
+    },
+    {
+      "id": "skin-noun",
+      "word": "skin",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шкіра",
+      "ipa": "/skɪn/",
+      "example": {
+        "en": "The sun is bad for your skin.",
+        "uk": "Сонце шкодить шкірі."
+      }
+    },
+    {
+      "id": "smoke-verb",
+      "word": "smoke",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "курити, палити",
+      "ipa": "/sməʊk/",
+      "example": {
+        "en": "You can't smoke here.",
+        "uk": "Тут не можна курити."
+      }
+    },
+    {
+      "id": "stomach-noun",
+      "word": "stomach",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "живіт, шлунок",
+      "ipa": "/ˈstʌm.ək/",
+      "example": {
+        "en": "Don't swim on a full stomach.",
+        "uk": "Не плавай із повним шлунком."
+      }
+    },
+    {
+      "id": "stomachache-noun",
+      "word": "stomachache",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "біль у животі",
+      "ipa": "/ˈstʌm.ək.eɪk/",
+      "example": {
+        "en": "I ate too much and got a stomachache.",
+        "uk": "Я з'їв забагато, і в мене заболів живіт."
+      }
+    },
+    {
+      "id": "sweat-verb",
+      "word": "sweat",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пітніти",
+      "ipa": "/swet/",
+      "example": {
+        "en": "I always sweat in the gym.",
+        "uk": "У спортзалі я завжди пітнію."
+      }
+    },
+    {
+      "id": "throat-noun",
+      "word": "throat",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "горло",
+      "ipa": "/θrəʊt/",
+      "example": {
+        "en": "I have a sore throat.",
+        "uk": "У мене болить горло."
+      }
+    },
+    {
+      "id": "toe-noun",
+      "word": "toe",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "палець ноги",
+      "ipa": "/təʊ/",
+      "example": {
+        "en": "The baby is playing with his toes.",
+        "uk": "Малюк грається пальчиками ніг."
+      }
+    },
+    {
+      "id": "toothache-noun",
+      "word": "toothache",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "зубний біль",
+      "ipa": "/ˈtuːθ.eɪk/",
+      "example": {
+        "en": "I had a terrible toothache last night.",
+        "uk": "Уночі в мене страшенно болів зуб."
+      }
+    },
+    {
+      "id": "unhealthy-adj",
+      "word": "unhealthy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нездоровий, шкідливий",
+      "ipa": "/ʌnˈhel.θi/",
+      "example": {
+        "en": "Too much sugar is unhealthy.",
+        "uk": "Забагато цукру — це шкідливо."
+      }
+    },
+    {
+      "id": "voice-noun",
+      "word": "voice",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "голос",
+      "ipa": "/vɔɪs/",
+      "example": {
+        "en": "She has a beautiful voice.",
+        "uk": "У неї чудовий голос."
+      }
+    },
+    {
+      "id": "weak-adj",
+      "word": "weak",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "слабкий",
+      "ipa": "/wiːk/",
+      "example": {
+        "en": "She was ill, and she still feels weak.",
+        "uk": "Вона хворіла й досі почувається слабкою."
+      }
+    },
+    {
+      "id": "weight-noun",
+      "word": "weight",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вага",
+      "ipa": "/weɪt/",
+      "example": {
+        "en": "She wants to lose weight.",
+        "uk": "Вона хоче схуднути."
+      }
+    },
+    {
+      "id": "wheelchair-noun",
+      "word": "wheelchair",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "інвалідний візок",
+      "ipa": "/ˈwiːl.tʃeə/",
+      "example": {
+        "en": "The hotel has rooms for people in wheelchairs.",
+        "uk": "У готелі є номери для людей на візках."
+      }
+    }
+  ]
+}

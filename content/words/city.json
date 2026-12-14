@@ -1,0 +1,799 @@
+{
+  "id": "city",
+  "name": "Місто",
+  "section": "topics",
+  "words": [
+    {
+      "id": "bank-noun",
+      "word": "bank",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "банк",
+      "ipa": "/bæŋk/",
+      "example": {
+        "en": "The bank opens at nine.",
+        "uk": "Банк відчиняється о дев'ятій."
+      }
+    },
+    {
+      "id": "block-noun",
+      "word": "block",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квартал",
+      "ipa": "/blɒk/",
+      "example": {
+        "en": "The school is two blocks from here.",
+        "uk": "Школа за два квартали звідси."
+      }
+    },
+    {
+      "id": "bridge-noun",
+      "word": "bridge",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "міст",
+      "ipa": "/brɪdʒ/",
+      "example": {
+        "en": "There are many bridges in this city.",
+        "uk": "У цьому місті багато мостів."
+      }
+    },
+    {
+      "id": "build-verb",
+      "word": "build",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "будувати",
+      "ipa": "/bɪld/",
+      "example": {
+        "en": "They are building a new school.",
+        "uk": "Тут будують нову школу."
+      }
+    },
+    {
+      "id": "building-noun",
+      "word": "building",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "будівля",
+      "ipa": "/ˈbɪl.dɪŋ/",
+      "example": {
+        "en": "This building is very old.",
+        "uk": "Ця будівля дуже стара."
+      }
+    },
+    {
+      "id": "church-noun",
+      "word": "church",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "церква",
+      "ipa": "/tʃɜːtʃ/",
+      "example": {
+        "en": "The church is next to the park.",
+        "uk": "Церква поруч із парком."
+      }
+    },
+    {
+      "id": "city-noun",
+      "word": "city",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місто (велике)",
+      "ipa": "/ˈsɪt.i/",
+      "example": {
+        "en": "Kharkiv is a big city.",
+        "uk": "Харків — велике місто."
+      }
+    },
+    {
+      "id": "corner-noun",
+      "word": "corner",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ріг (вулиці), кут",
+      "ipa": "/ˈkɔː.nə/",
+      "example": {
+        "en": "There is a café on the corner.",
+        "uk": "На розі є кафе."
+      }
+    },
+    {
+      "id": "famous-adj",
+      "word": "famous",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "відомий, знаменитий",
+      "ipa": "/ˈfeɪ.məs/",
+      "example": {
+        "en": "This is a famous street in Lviv.",
+        "uk": "Це відома вулиця у Львові."
+      }
+    },
+    {
+      "id": "hometown-noun",
+      "word": "hometown",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рідне місто",
+      "ipa": "/ˈhəʊm.taʊn/",
+      "example": {
+        "en": "My hometown is Poltava.",
+        "uk": "Моє рідне місто — Полтава."
+      }
+    },
+    {
+      "id": "noise-noun",
+      "word": "noise",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шум",
+      "ipa": "/nɔɪz/",
+      "example": {
+        "en": "There is a lot of noise in the street.",
+        "uk": "На вулиці багато шуму."
+      }
+    },
+    {
+      "id": "palace-noun",
+      "word": "palace",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "палац",
+      "ipa": "/ˈpæl.ɪs/",
+      "example": {
+        "en": "The king lives in this palace.",
+        "uk": "У цьому палаці живе король."
+      }
+    },
+    {
+      "id": "park-noun",
+      "word": "park",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "парк",
+      "ipa": "/pɑːk/",
+      "example": {
+        "en": "I run in the park every morning.",
+        "uk": "Я щоранку бігаю в парку."
+      }
+    },
+    {
+      "id": "place-noun",
+      "word": "place",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місце",
+      "ipa": "/pleɪs/",
+      "example": {
+        "en": "This is my favourite place in the city.",
+        "uk": "Це моє улюблене місце в місті."
+      }
+    },
+    {
+      "id": "quiet-adj",
+      "word": "quiet",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "тихий",
+      "ipa": "/ˈkwaɪ.ət/",
+      "example": {
+        "en": "We live in a quiet street.",
+        "uk": "Ми живемо на тихій вулиці."
+      }
+    },
+    {
+      "id": "sign-noun",
+      "word": "sign",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "знак, вивіска",
+      "ipa": "/saɪn/",
+      "example": {
+        "en": "The sign says \"No parking\".",
+        "uk": "На знаку написано: «Паркуватися заборонено»."
+      }
+    },
+    {
+      "id": "street-noun",
+      "word": "street",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вулиця",
+      "ipa": "/striːt/",
+      "example": {
+        "en": "What is the name of this street?",
+        "uk": "Як називається ця вулиця?"
+      }
+    },
+    {
+      "id": "temple-noun",
+      "word": "temple",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "храм",
+      "ipa": "/ˈtem.pəl/",
+      "example": {
+        "en": "This temple is a thousand years old.",
+        "uk": "Цьому храму тисяча років."
+      }
+    },
+    {
+      "id": "tower-noun",
+      "word": "tower",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вежа",
+      "ipa": "/ˈtaʊ.ə/",
+      "example": {
+        "en": "You can see the whole city from the tower.",
+        "uk": "З вежі видно все місто."
+      }
+    },
+    {
+      "id": "town-noun",
+      "word": "town",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місто (невелике)",
+      "ipa": "/taʊn/",
+      "example": {
+        "en": "There is one cinema in our town.",
+        "uk": "У нашому місті один кінотеатр."
+      }
+    },
+    {
+      "id": "turn-verb",
+      "word": "turn",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "повертати",
+      "ipa": "/tɜːn/",
+      "example": {
+        "en": "Turn left at the bank.",
+        "uk": "Біля банку поверни ліворуч."
+      }
+    },
+    {
+      "id": "walk-verb",
+      "word": "walk",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ходити пішки, гуляти",
+      "ipa": "/wɔːk/",
+      "example": {
+        "en": "I walk to work every day.",
+        "uk": "Я щодня ходжу на роботу пішки."
+      }
+    },
+    {
+      "id": "ancient-adj",
+      "word": "ancient",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "давній, стародавній",
+      "ipa": "/ˈeɪn.ʃənt/",
+      "example": {
+        "en": "Athens is an ancient city.",
+        "uk": "Афіни — стародавнє місто."
+      }
+    },
+    {
+      "id": "area-noun",
+      "word": "area",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "район, територія",
+      "ipa": "/ˈeə.ri.ə/",
+      "example": {
+        "en": "This is a safe area for families.",
+        "uk": "Це безпечний район для сімей."
+      }
+    },
+    {
+      "id": "bench-noun",
+      "word": "bench",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "лавка",
+      "ipa": "/bentʃ/",
+      "example": {
+        "en": "We sat on a bench in the park.",
+        "uk": "Ми сиділи на лавці в парку."
+      }
+    },
+    {
+      "id": "capital-noun",
+      "word": "capital",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "столиця",
+      "ipa": "/ˈkæp.ɪ.təl/",
+      "example": {
+        "en": "Kyiv is the capital of Ukraine.",
+        "uk": "Київ — столиця України."
+      }
+    },
+    {
+      "id": "car-park-noun",
+      "word": "car park",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стоянка, паркінг",
+      "ipa": "/ˈkɑː ˌpɑːk/",
+      "example": {
+        "en": "The car park behind the hotel is free.",
+        "uk": "Стоянка за готелем безкоштовна."
+      }
+    },
+    {
+      "id": "castle-noun",
+      "word": "castle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "замок",
+      "ipa": "/ˈkɑː.səl/",
+      "example": {
+        "en": "The castle was built in the 14th century.",
+        "uk": "Замок збудували в XIV столітті."
+      }
+    },
+    {
+      "id": "centre-noun",
+      "word": "centre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "центр",
+      "ipa": "/ˈsen.tə/",
+      "example": {
+        "en": "They live in the city centre.",
+        "uk": "Вони живуть у центрі міста."
+      }
+    },
+    {
+      "id": "citizen-noun",
+      "word": "citizen",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "громадянин, громадянка",
+      "ipa": "/ˈsɪt.ɪ.zən/",
+      "example": {
+        "en": "She is a citizen of Canada.",
+        "uk": "Вона громадянка Канади."
+      }
+    },
+    {
+      "id": "crime-noun",
+      "word": "crime",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "злочин, злочинність",
+      "ipa": "/kraɪm/",
+      "example": {
+        "en": "There isn't much crime in our town.",
+        "uk": "У нашому місті мало злочинів."
+      }
+    },
+    {
+      "id": "cross-verb",
+      "word": "cross",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "переходити, перетинати",
+      "ipa": "/krɒs/",
+      "example": {
+        "en": "Look both ways before you cross the road.",
+        "uk": "Перш ніж переходити дорогу, подивися в обидва боки."
+      }
+    },
+    {
+      "id": "crowd-noun",
+      "word": "crowd",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "натовп",
+      "ipa": "/kraʊd/",
+      "example": {
+        "en": "There was a crowd in front of the theatre.",
+        "uk": "Перед театром стояв натовп."
+      }
+    },
+    {
+      "id": "crowded-adj",
+      "word": "crowded",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "переповнений, людний",
+      "ipa": "/ˈkraʊ.dɪd/",
+      "example": {
+        "en": "The buses are crowded in the morning.",
+        "uk": "Уранці автобуси переповнені."
+      }
+    },
+    {
+      "id": "elevator-noun",
+      "word": "elevator",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ліфт (у США)",
+      "ipa": "/ˈel.ɪ.veɪ.tə/",
+      "example": {
+        "en": "Take the elevator to the tenth floor.",
+        "uk": "Підніміться ліфтом на десятий поверх."
+      }
+    },
+    {
+      "id": "entrance-noun",
+      "word": "entrance",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вхід",
+      "ipa": "/ˈen.trəns/",
+      "example": {
+        "en": "Let's meet at the entrance to the park.",
+        "uk": "Зустріньмося біля входу в парк."
+      }
+    },
+    {
+      "id": "escalator-noun",
+      "word": "escalator",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ескалатор",
+      "ipa": "/ˈes.kə.leɪ.tə/",
+      "example": {
+        "en": "The escalator in the metro is very long.",
+        "uk": "Ескалатор у метро дуже довгий."
+      }
+    },
+    {
+      "id": "fountain-noun",
+      "word": "fountain",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фонтан",
+      "ipa": "/ˈfaʊn.tɪn/",
+      "example": {
+        "en": "There is a fountain in the main square.",
+        "uk": "На головній площі є фонтан."
+      }
+    },
+    {
+      "id": "gallery-noun",
+      "word": "gallery",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "галерея",
+      "ipa": "/ˈɡæl.ər.i/",
+      "example": {
+        "en": "The gallery is closed on Mondays.",
+        "uk": "У понеділок галерея зачинена."
+      }
+    },
+    {
+      "id": "government-noun",
+      "word": "government",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "уряд",
+      "ipa": "/ˈɡʌv.ən.mənt/",
+      "example": {
+        "en": "The government wants to build new roads.",
+        "uk": "Уряд хоче будувати нові дороги."
+      }
+    },
+    {
+      "id": "law-noun",
+      "word": "law",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "закон",
+      "ipa": "/lɔː/",
+      "example": {
+        "en": "There is a new law about parking.",
+        "uk": "Є новий закон про паркування."
+      }
+    },
+    {
+      "id": "lift-noun",
+      "word": "lift",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ліфт",
+      "ipa": "/lɪft/",
+      "example": {
+        "en": "The lift doesn't work, so we took the stairs.",
+        "uk": "Ліфт не працює, тому ми пішли сходами."
+      }
+    },
+    {
+      "id": "local-adj",
+      "word": "local",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "місцевий",
+      "ipa": "/ˈləʊ.kəl/",
+      "example": {
+        "en": "We buy bread at the local bakery.",
+        "uk": "Ми купуємо хліб у місцевій пекарні."
+      }
+    },
+    {
+      "id": "monument-noun",
+      "word": "monument",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пам'ятник",
+      "ipa": "/ˈmɒn.jə.mənt/",
+      "example": {
+        "en": "We took a photo in front of the monument.",
+        "uk": "Ми сфотографувалися біля пам'ятника."
+      }
+    },
+    {
+      "id": "mosque-noun",
+      "word": "mosque",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "мечеть",
+      "ipa": "/mɒsk/",
+      "example": {
+        "en": "The mosque is near the old market.",
+        "uk": "Мечеть біля старого ринку."
+      }
+    },
+    {
+      "id": "museum-noun",
+      "word": "museum",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "музей",
+      "ipa": "/mjuːˈziː.əm/",
+      "example": {
+        "en": "We spent three hours in the museum.",
+        "uk": "Ми провели в музеї три години."
+      }
+    },
+    {
+      "id": "noisy-adj",
+      "word": "noisy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "шумний, галасливий",
+      "ipa": "/ˈnɔɪ.zi/",
+      "example": {
+        "en": "Our street is very noisy at night.",
+        "uk": "Уночі наша вулиця дуже шумна."
+      }
+    },
+    {
+      "id": "park-verb",
+      "word": "park",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "паркувати, паркуватися",
+      "ipa": "/pɑːk/",
+      "example": {
+        "en": "You can't park here.",
+        "uk": "Тут не можна паркуватися."
+      }
+    },
+    {
+      "id": "path-noun",
+      "word": "path",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стежка",
+      "ipa": "/pɑːθ/",
+      "example": {
+        "en": "This path goes to the river.",
+        "uk": "Ця стежка веде до річки."
+      }
+    },
+    {
+      "id": "playground-noun",
+      "word": "playground",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дитячий майданчик",
+      "ipa": "/ˈpleɪ.ɡraʊnd/",
+      "example": {
+        "en": "The children ran to the playground.",
+        "uk": "Діти побігли на дитячий майданчик."
+      }
+    },
+    {
+      "id": "police-noun",
+      "word": "police",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "поліція",
+      "ipa": "/pəˈliːs/",
+      "example": {
+        "en": "Someone called the police.",
+        "uk": "Хтось викликав поліцію."
+      }
+    },
+    {
+      "id": "police-officer-noun",
+      "word": "police officer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "поліцейський, поліцейська",
+      "ipa": "/pəˈliːs ˌɒf.ɪ.sə/",
+      "example": {
+        "en": "The police officer showed us the way.",
+        "uk": "Поліцейський показав нам дорогу."
+      }
+    },
+    {
+      "id": "police-station-noun",
+      "word": "police station",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відділок поліції",
+      "ipa": "/pəˈliːs ˌsteɪ.ʃən/",
+      "example": {
+        "en": "The police station is across the road.",
+        "uk": "Відділок поліції через дорогу."
+      }
+    },
+    {
+      "id": "popular-adj",
+      "word": "popular",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "популярний",
+      "ipa": "/ˈpɒp.jə.lə/",
+      "example": {
+        "en": "This park is popular with families.",
+        "uk": "Цей парк популярний серед сімей."
+      }
+    },
+    {
+      "id": "population-noun",
+      "word": "population",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "населення",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "example": {
+        "en": "The city has a population of two million.",
+        "uk": "Населення міста — два мільйони."
+      }
+    },
+    {
+      "id": "post-office-noun",
+      "word": "post office",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пошта, поштове відділення",
+      "ipa": "/ˈpəʊst ˌɒf.ɪs/",
+      "example": {
+        "en": "I need to go to the post office.",
+        "uk": "Мені треба на пошту."
+      }
+    },
+    {
+      "id": "road-noun",
+      "word": "road",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дорога",
+      "ipa": "/rəʊd/",
+      "example": {
+        "en": "Be careful when you cross the road.",
+        "uk": "Будь обережний, коли переходиш дорогу."
+      }
+    },
+    {
+      "id": "roundabout-noun",
+      "word": "roundabout",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кільце, кругове перехрестя",
+      "ipa": "/ˈraʊnd.əˌbaʊt/",
+      "example": {
+        "en": "Turn right at the roundabout.",
+        "uk": "На кільці поверніть праворуч."
+      }
+    },
+    {
+      "id": "square-noun",
+      "word": "square",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "площа",
+      "ipa": "/skweə/",
+      "example": {
+        "en": "There is a market on the square every Sunday.",
+        "uk": "Щонеділі на площі працює ринок."
+      }
+    },
+    {
+      "id": "stadium-noun",
+      "word": "stadium",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стадіон",
+      "ipa": "/ˈsteɪ.di.əm/",
+      "example": {
+        "en": "The stadium was full of fans.",
+        "uk": "На стадіоні було повно вболівальників."
+      }
+    },
+    {
+      "id": "statue-noun",
+      "word": "statue",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "статуя",
+      "ipa": "/ˈstætʃ.uː/",
+      "example": {
+        "en": "There is a statue of a horse in the park.",
+        "uk": "У парку є статуя коня."
+      }
+    },
+    {
+      "id": "steal-verb",
+      "word": "steal",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "красти",
+      "ipa": "/stiːl/",
+      "example": {
+        "en": "Someone stole my bike.",
+        "uk": "Хтось украв мій велосипед."
+      }
+    },
+    {
+      "id": "thief-noun",
+      "word": "thief",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "злодій, злодійка",
+      "ipa": "/θiːf/",
+      "example": {
+        "en": "The police caught the thief.",
+        "uk": "Поліція спіймала злодія."
+      }
+    },
+    {
+      "id": "traffic-noun",
+      "word": "traffic",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дорожній рух",
+      "ipa": "/ˈtræf.ɪk/",
+      "example": {
+        "en": "There is always a lot of traffic at five o'clock.",
+        "uk": "О п'ятій на дорогах завжди багато машин."
+      }
+    },
+    {
+      "id": "traffic-light-noun",
+      "word": "traffic light",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "світлофор",
+      "ipa": "/ˈtræf.ɪk ˌlaɪt/",
+      "example": {
+        "en": "Stop! The traffic light is red.",
+        "uk": "Стій! На світлофорі червоне."
+      }
+    },
+    {
+      "id": "village-noun",
+      "word": "village",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "село",
+      "ipa": "/ˈvɪl.ɪdʒ/",
+      "example": {
+        "en": "There is only one shop in the village.",
+        "uk": "У селі лише одна крамниця."
+      }
+    }
+  ]
+}

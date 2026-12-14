@@ -1,0 +1,1063 @@
+{
+  "id": "education",
+  "name": "Навчання",
+  "section": "topics",
+  "words": [
+    {
+      "id": "answer-noun",
+      "word": "answer",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відповідь",
+      "ipa": "/ˈɑːn.sə/",
+      "example": {
+        "en": "This answer is correct.",
+        "uk": "Ця відповідь правильна."
+      }
+    },
+    {
+      "id": "answer-verb",
+      "word": "answer",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "відповідати",
+      "ipa": "/ˈɑːn.sə/",
+      "example": {
+        "en": "Answer the question, please.",
+        "uk": "Дай, будь ласка, відповідь на запитання."
+      }
+    },
+    {
+      "id": "ask-verb",
+      "word": "ask",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "запитувати, просити",
+      "ipa": "/ɑːsk/",
+      "example": {
+        "en": "Can I ask a question?",
+        "uk": "Можна запитати?"
+      }
+    },
+    {
+      "id": "board-noun",
+      "word": "board",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дошка",
+      "ipa": "/bɔːd/",
+      "example": {
+        "en": "Look at the board, please.",
+        "uk": "Подивіться, будь ласка, на дошку."
+      }
+    },
+    {
+      "id": "book-noun",
+      "word": "book",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "книжка",
+      "ipa": "/bʊk/",
+      "example": {
+        "en": "This is a book about animals.",
+        "uk": "Це книжка про тварин."
+      }
+    },
+    {
+      "id": "class-noun",
+      "word": "class",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "клас (група учнів)",
+      "ipa": "/klɑːs/",
+      "example": {
+        "en": "There are twenty students in my class.",
+        "uk": "У моєму класі двадцять учнів."
+      }
+    },
+    {
+      "id": "classmate-noun",
+      "word": "classmate",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "однокласник, однокласниця",
+      "ipa": "/ˈklɑːs.meɪt/",
+      "example": {
+        "en": "My classmates are very friendly.",
+        "uk": "Мої однокласники дуже привітні."
+      }
+    },
+    {
+      "id": "classroom-noun",
+      "word": "classroom",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "клас (кімната)",
+      "ipa": "/ˈklɑːs.ruːm/",
+      "example": {
+        "en": "Our classroom is big and light.",
+        "uk": "Наш клас великий і світлий."
+      }
+    },
+    {
+      "id": "college-noun",
+      "word": "college",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "коледж",
+      "ipa": "/ˈkɒl.ɪdʒ/",
+      "example": {
+        "en": "My brother goes to college.",
+        "uk": "Мій брат навчається в коледжі."
+      }
+    },
+    {
+      "id": "correct-adj",
+      "word": "correct",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "правильний",
+      "ipa": "/kəˈrekt/",
+      "example": {
+        "en": "Choose the correct word.",
+        "uk": "Вибери правильне слово."
+      }
+    },
+    {
+      "id": "course-noun",
+      "word": "course",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "курс",
+      "ipa": "/kɔːs/",
+      "example": {
+        "en": "I'm doing an English course.",
+        "uk": "Я проходжу курс англійської."
+      }
+    },
+    {
+      "id": "dictionary-noun",
+      "word": "dictionary",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "словник",
+      "ipa": "/ˈdɪk.ʃən.ər.i/",
+      "example": {
+        "en": "Use a dictionary if you don't know a word.",
+        "uk": "Якщо не знаєш слова, користуйся словником."
+      }
+    },
+    {
+      "id": "difficult-adj",
+      "word": "difficult",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "складний, важкий",
+      "ipa": "/ˈdɪf.ɪ.kəlt/",
+      "example": {
+        "en": "This exercise is difficult.",
+        "uk": "Ця вправа складна."
+      }
+    },
+    {
+      "id": "easy-adj",
+      "word": "easy",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "легкий, простий",
+      "ipa": "/ˈiː.zi/",
+      "example": {
+        "en": "The test is easy.",
+        "uk": "Тест легкий."
+      }
+    },
+    {
+      "id": "example-noun",
+      "word": "example",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "приклад",
+      "ipa": "/ɪɡˈzɑːm.pəl/",
+      "example": {
+        "en": "Can you give me an example?",
+        "uk": "Можеш навести приклад?"
+      }
+    },
+    {
+      "id": "find-verb",
+      "word": "find",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знаходити",
+      "ipa": "/faɪnd/",
+      "example": {
+        "en": "Find the verbs in this text.",
+        "uk": "Знайди в цьому тексті дієслова."
+      }
+    },
+    {
+      "id": "finish-verb",
+      "word": "finish",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "закінчувати",
+      "ipa": "/ˈfɪn.ɪʃ/",
+      "example": {
+        "en": "Our lessons finish at two.",
+        "uk": "Наші уроки закінчуються о другій."
+      }
+    },
+    {
+      "id": "forget-verb",
+      "word": "forget",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "забувати",
+      "ipa": "/fəˈɡet/",
+      "example": {
+        "en": "I always forget this word.",
+        "uk": "Я завжди забуваю це слово."
+      }
+    },
+    {
+      "id": "grade-noun",
+      "word": "grade",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "клас (рік навчання, у США)",
+      "ipa": "/ɡreɪd/",
+      "example": {
+        "en": "My son is in the first grade.",
+        "uk": "Мій син у першому класі."
+      }
+    },
+    {
+      "id": "grammar-noun",
+      "word": "grammar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "граматика",
+      "ipa": "/ˈɡræm.ə/",
+      "example": {
+        "en": "English grammar is interesting.",
+        "uk": "Англійська граматика цікава."
+      }
+    },
+    {
+      "id": "group-noun",
+      "word": "group",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "група",
+      "ipa": "/ɡruːp/",
+      "example": {
+        "en": "We work in small groups.",
+        "uk": "Ми працюємо в маленьких групах."
+      }
+    },
+    {
+      "id": "history-noun",
+      "word": "history",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "історія",
+      "ipa": "/ˈhɪs.tər.i/",
+      "example": {
+        "en": "My favourite subject is history.",
+        "uk": "Мій улюблений предмет — історія."
+      }
+    },
+    {
+      "id": "homework-noun",
+      "word": "homework",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "домашнє завдання",
+      "ipa": "/ˈhəʊm.wɜːk/",
+      "example": {
+        "en": "I do my homework after dinner.",
+        "uk": "Я роблю домашнє завдання після вечері."
+      }
+    },
+    {
+      "id": "know-verb",
+      "word": "know",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знати",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "I know the answer!",
+        "uk": "Я знаю відповідь!"
+      }
+    },
+    {
+      "id": "language-noun",
+      "word": "language",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мова",
+      "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+      "example": {
+        "en": "She speaks four languages.",
+        "uk": "Вона розмовляє чотирма мовами."
+      }
+    },
+    {
+      "id": "learn-verb",
+      "word": "learn",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вчити, вчитися",
+      "ipa": "/lɜːn/",
+      "example": {
+        "en": "I learn ten new words every day.",
+        "uk": "Щодня я вчу десять нових слів."
+      }
+    },
+    {
+      "id": "lesson-noun",
+      "word": "lesson",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "урок",
+      "ipa": "/ˈles.ən/",
+      "example": {
+        "en": "The English lesson is on Monday.",
+        "uk": "Урок англійської в понеділок."
+      }
+    },
+    {
+      "id": "library-noun",
+      "word": "library",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бібліотека",
+      "ipa": "/ˈlaɪ.brər.i/",
+      "example": {
+        "en": "The library is open on Saturdays.",
+        "uk": "У суботу бібліотека відчинена."
+      }
+    },
+    {
+      "id": "listen-verb",
+      "word": "listen",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "слухати",
+      "ipa": "/ˈlɪs.ən/",
+      "example": {
+        "en": "Listen and repeat.",
+        "uk": "Слухай і повторюй."
+      }
+    },
+    {
+      "id": "maths-noun",
+      "word": "maths",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "математика",
+      "ipa": "/mæθs/",
+      "example": {
+        "en": "He is good at maths.",
+        "uk": "Він добре знає математику."
+      }
+    },
+    {
+      "id": "mean-verb",
+      "word": "mean",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "означати",
+      "ipa": "/miːn/",
+      "example": {
+        "en": "What does this word mean?",
+        "uk": "Що означає це слово?"
+      }
+    },
+    {
+      "id": "notebook-noun",
+      "word": "notebook",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "зошит, блокнот",
+      "ipa": "/ˈnəʊt.bʊk/",
+      "example": {
+        "en": "Write the words in your notebook.",
+        "uk": "Запиши слова в зошит."
+      }
+    },
+    {
+      "id": "page-noun",
+      "word": "page",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сторінка",
+      "ipa": "/peɪdʒ/",
+      "example": {
+        "en": "Open your books at page ten.",
+        "uk": "Відкрийте книжки на десятій сторінці."
+      }
+    },
+    {
+      "id": "paper-noun",
+      "word": "paper",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "папір",
+      "ipa": "/ˈpeɪ.pə/",
+      "example": {
+        "en": "I need some paper and a pen.",
+        "uk": "Мені потрібні папір і ручка."
+      }
+    },
+    {
+      "id": "pen-noun",
+      "word": "pen",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ручка",
+      "ipa": "/pen/",
+      "example": {
+        "en": "Can I use your pen?",
+        "uk": "Можна взяти твою ручку?"
+      }
+    },
+    {
+      "id": "pencil-noun",
+      "word": "pencil",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "олівець",
+      "ipa": "/ˈpen.səl/",
+      "example": {
+        "en": "Draw a house with a pencil.",
+        "uk": "Намалюй олівцем будинок."
+      }
+    },
+    {
+      "id": "practise-verb",
+      "word": "practise",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тренуватися, практикувати",
+      "ipa": "/ˈpræk.tɪs/",
+      "example": {
+        "en": "I practise my English every day.",
+        "uk": "Я щодня практикую англійську."
+      }
+    },
+    {
+      "id": "question-noun",
+      "word": "question",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "запитання, питання",
+      "ipa": "/ˈkwes.tʃən/",
+      "example": {
+        "en": "That's a good question.",
+        "uk": "Це гарне запитання."
+      }
+    },
+    {
+      "id": "read-verb",
+      "word": "read",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "читати",
+      "ipa": "/riːd/",
+      "example": {
+        "en": "I read before bed.",
+        "uk": "Я читаю перед сном."
+      }
+    },
+    {
+      "id": "remember-verb",
+      "word": "remember",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "пам'ятати, пригадувати",
+      "ipa": "/rɪˈmem.bə/",
+      "example": {
+        "en": "Do you remember this rule?",
+        "uk": "Ти пам'ятаєш це правило?"
+      }
+    },
+    {
+      "id": "repeat-verb",
+      "word": "repeat",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "повторювати",
+      "ipa": "/rɪˈpiːt/",
+      "example": {
+        "en": "Can you repeat that, please?",
+        "uk": "Повторіть, будь ласка."
+      }
+    },
+    {
+      "id": "rule-noun",
+      "word": "rule",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "правило",
+      "ipa": "/ruːl/",
+      "example": {
+        "en": "This rule is very important.",
+        "uk": "Це правило дуже важливе."
+      }
+    },
+    {
+      "id": "ruler-noun",
+      "word": "ruler",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лінійка",
+      "ipa": "/ˈruː.lə/",
+      "example": {
+        "en": "I have a pen, a pencil and a ruler.",
+        "uk": "У мене є ручка, олівець і лінійка."
+      }
+    },
+    {
+      "id": "school-noun",
+      "word": "school",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "школа",
+      "ipa": "/skuːl/",
+      "example": {
+        "en": "The children walk to school.",
+        "uk": "Діти ходять до школи пішки."
+      }
+    },
+    {
+      "id": "science-noun",
+      "word": "science",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "наука, природничі науки",
+      "ipa": "/saɪəns/",
+      "example": {
+        "en": "We have science on Tuesdays.",
+        "uk": "Щовівторка в нас природничі науки."
+      }
+    },
+    {
+      "id": "sentence-noun",
+      "word": "sentence",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "речення",
+      "ipa": "/ˈsen.təns/",
+      "example": {
+        "en": "Write three sentences about your family.",
+        "uk": "Напиши три речення про свою сім'ю."
+      }
+    },
+    {
+      "id": "speak-verb",
+      "word": "speak",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "говорити, розмовляти",
+      "ipa": "/spiːk/",
+      "example": {
+        "en": "Do you speak English?",
+        "uk": "Ти розмовляєш англійською?"
+      }
+    },
+    {
+      "id": "student-noun",
+      "word": "student",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "студент, студентка; учень, учениця",
+      "ipa": "/ˈstjuː.dənt/",
+      "example": {
+        "en": "She is a student at our university.",
+        "uk": "Вона студентка нашого університету."
+      }
+    },
+    {
+      "id": "study-verb",
+      "word": "study",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вчитися, вивчати",
+      "ipa": "/ˈstʌd.i/",
+      "example": {
+        "en": "They study at the same school.",
+        "uk": "Вони вчаться в одній школі."
+      }
+    },
+    {
+      "id": "subject-noun",
+      "word": "subject",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "предмет (навчальний)",
+      "ipa": "/ˈsʌb.dʒekt/",
+      "example": {
+        "en": "What is your favourite subject?",
+        "uk": "Який твій улюблений предмет?"
+      }
+    },
+    {
+      "id": "teach-verb",
+      "word": "teach",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "викладати, навчати",
+      "ipa": "/tiːtʃ/",
+      "example": {
+        "en": "He teaches English to children.",
+        "uk": "Він навчає дітей англійської."
+      }
+    },
+    {
+      "id": "teacher-noun",
+      "word": "teacher",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "учитель, учителька",
+      "ipa": "/ˈtiː.tʃə/",
+      "example": {
+        "en": "Our teacher is very kind.",
+        "uk": "Наша вчителька дуже добра."
+      }
+    },
+    {
+      "id": "test-noun",
+      "word": "test",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тест, контрольна",
+      "ipa": "/test/",
+      "example": {
+        "en": "We have a test on Friday.",
+        "uk": "У п'ятницю в нас контрольна."
+      }
+    },
+    {
+      "id": "think-verb",
+      "word": "think",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "думати",
+      "ipa": "/θɪŋk/",
+      "example": {
+        "en": "Think before you answer.",
+        "uk": "Подумай, перш ніж відповідати."
+      }
+    },
+    {
+      "id": "word-noun",
+      "word": "word",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "слово",
+      "ipa": "/wɜːd/",
+      "example": {
+        "en": "How do you spell this word?",
+        "uk": "Як пишеться це слово?"
+      }
+    },
+    {
+      "id": "write-verb",
+      "word": "write",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "писати",
+      "ipa": "/raɪt/",
+      "example": {
+        "en": "Write your name here.",
+        "uk": "Напиши тут своє ім'я."
+      }
+    },
+    {
+      "id": "wrong-adj",
+      "word": "wrong",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "неправильний",
+      "ipa": "/rɒŋ/",
+      "example": {
+        "en": "This answer is wrong.",
+        "uk": "Ця відповідь неправильна."
+      }
+    },
+    {
+      "id": "adjective-noun",
+      "word": "adjective",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "прикметник",
+      "ipa": "/ˈædʒ.ek.tɪv/",
+      "example": {
+        "en": "\"Beautiful\" is an adjective.",
+        "uk": "«Beautiful» — це прикметник."
+      }
+    },
+    {
+      "id": "beginner-noun",
+      "word": "beginner",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "початківець",
+      "ipa": "/bɪˈɡɪn.ə/",
+      "example": {
+        "en": "This course is for beginners.",
+        "uk": "Цей курс для початківців."
+      }
+    },
+    {
+      "id": "break-noun",
+      "word": "break",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "перерва",
+      "ipa": "/breɪk/",
+      "example": {
+        "en": "Let's have a short break.",
+        "uk": "Зробімо коротку перерву."
+      }
+    },
+    {
+      "id": "capital-letter-noun",
+      "word": "capital letter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "велика літера",
+      "ipa": "/ˌkæp.ɪ.təl ˈlet.ə/",
+      "example": {
+        "en": "Names start with a capital letter.",
+        "uk": "Імена пишуться з великої літери."
+      }
+    },
+    {
+      "id": "check-verb",
+      "word": "check",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "перевіряти",
+      "ipa": "/tʃek/",
+      "example": {
+        "en": "Check your answers with a partner.",
+        "uk": "Перевір відповіді разом із партнером."
+      }
+    },
+    {
+      "id": "copy-verb",
+      "word": "copy",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "переписувати, копіювати",
+      "ipa": "/ˈkɒp.i/",
+      "example": {
+        "en": "Copy these words into your notebook.",
+        "uk": "Перепиши ці слова в зошит."
+      }
+    },
+    {
+      "id": "education-noun",
+      "word": "education",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "освіта",
+      "ipa": "/ˌedʒ.uˈkeɪ.ʃən/",
+      "example": {
+        "en": "Education is important for everyone.",
+        "uk": "Освіта важлива для всіх."
+      }
+    },
+    {
+      "id": "essay-noun",
+      "word": "essay",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "есе, твір",
+      "ipa": "/ˈes.eɪ/",
+      "example": {
+        "en": "I wrote an essay about my summer.",
+        "uk": "Я написав твір про своє літо."
+      }
+    },
+    {
+      "id": "exam-noun",
+      "word": "exam",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "іспит",
+      "ipa": "/ɪɡˈzæm/",
+      "example": {
+        "en": "She passed all her exams.",
+        "uk": "Вона склала всі іспити."
+      }
+    },
+    {
+      "id": "exercise-noun",
+      "word": "exercise",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вправа",
+      "ipa": "/ˈek.sə.saɪz/",
+      "example": {
+        "en": "Do exercise five at home.",
+        "uk": "Зробіть удома п'яту вправу."
+      }
+    },
+    {
+      "id": "explain-verb",
+      "word": "explain",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пояснювати",
+      "ipa": "/ɪkˈspleɪn/",
+      "example": {
+        "en": "Could you explain this rule again?",
+        "uk": "Можете пояснити це правило ще раз?"
+      }
+    },
+    {
+      "id": "fail-verb",
+      "word": "fail",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "не скласти (іспит), зазнати невдачі",
+      "ipa": "/feɪl/",
+      "example": {
+        "en": "He failed his driving test twice.",
+        "uk": "Він двічі не склав іспит з водіння."
+      }
+    },
+    {
+      "id": "headteacher-noun",
+      "word": "headteacher",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "директор школи, директорка школи",
+      "ipa": "/ˌhedˈtiː.tʃə/",
+      "example": {
+        "en": "The headteacher knows every student.",
+        "uk": "Директорка знає кожного учня."
+      }
+    },
+    {
+      "id": "high-school-noun",
+      "word": "high school",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "старша школа (у США)",
+      "ipa": "/ˈhaɪ ˌskuːl/",
+      "example": {
+        "en": "They met in high school.",
+        "uk": "Вони познайомилися у старшій школі."
+      }
+    },
+    {
+      "id": "knowledge-noun",
+      "word": "knowledge",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "знання",
+      "ipa": "/ˈnɒl.ɪdʒ/",
+      "example": {
+        "en": "His knowledge of history is amazing.",
+        "uk": "Його знання історії вражають."
+      }
+    },
+    {
+      "id": "mark-noun",
+      "word": "mark",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "оцінка",
+      "ipa": "/mɑːk/",
+      "example": {
+        "en": "I got a good mark for my essay.",
+        "uk": "Я отримав за твір гарну оцінку."
+      }
+    },
+    {
+      "id": "meaning-noun",
+      "word": "meaning",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "значення",
+      "ipa": "/ˈmiː.nɪŋ/",
+      "example": {
+        "en": "This word has two meanings.",
+        "uk": "Це слово має два значення."
+      }
+    },
+    {
+      "id": "mistake-noun",
+      "word": "mistake",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "помилка",
+      "ipa": "/mɪˈsteɪk/",
+      "example": {
+        "en": "Everybody makes mistakes.",
+        "uk": "Усі роблять помилки."
+      }
+    },
+    {
+      "id": "noun-noun",
+      "word": "noun",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "іменник",
+      "ipa": "/naʊn/",
+      "example": {
+        "en": "\"Table\" is a noun.",
+        "uk": "«Table» — це іменник."
+      }
+    },
+    {
+      "id": "pass-verb",
+      "word": "pass",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "складати (іспит)",
+      "ipa": "/pɑːs/",
+      "example": {
+        "en": "I hope I pass the test.",
+        "uk": "Сподіваюся, я складу тест."
+      }
+    },
+    {
+      "id": "plural-noun",
+      "word": "plural",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "множина",
+      "ipa": "/ˈplʊə.rəl/",
+      "example": {
+        "en": "The plural of \"child\" is \"children\".",
+        "uk": "Множина від «child» — «children»."
+      }
+    },
+    {
+      "id": "pronounce-verb",
+      "word": "pronounce",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "вимовляти",
+      "ipa": "/prəˈnaʊns/",
+      "example": {
+        "en": "How do you pronounce this word?",
+        "uk": "Як вимовляється це слово?"
+      }
+    },
+    {
+      "id": "pronunciation-noun",
+      "word": "pronunciation",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вимова",
+      "ipa": "/prəˌnʌn.siˈeɪ.ʃən/",
+      "example": {
+        "en": "Her pronunciation is very good.",
+        "uk": "У неї дуже хороша вимова."
+      }
+    },
+    {
+      "id": "quiz-noun",
+      "word": "quiz",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вікторина, короткий тест",
+      "ipa": "/kwɪz/",
+      "example": {
+        "en": "We had a quiz about animals.",
+        "uk": "У нас була вікторина про тварин."
+      }
+    },
+    {
+      "id": "text-noun",
+      "word": "text",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "текст",
+      "ipa": "/tekst/",
+      "example": {
+        "en": "Read the text and answer the questions.",
+        "uk": "Прочитай текст і дай відповіді на запитання."
+      }
+    },
+    {
+      "id": "textbook-noun",
+      "word": "textbook",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "підручник",
+      "ipa": "/ˈtekst.bʊk/",
+      "example": {
+        "en": "This textbook has good pictures.",
+        "uk": "У цьому підручнику гарні малюнки."
+      }
+    },
+    {
+      "id": "translate-verb",
+      "word": "translate",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "перекладати",
+      "ipa": "/trænzˈleɪt/",
+      "example": {
+        "en": "Translate these sentences into English.",
+        "uk": "Переклади ці речення англійською."
+      }
+    },
+    {
+      "id": "understand-verb",
+      "word": "understand",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "розуміти",
+      "ipa": "/ˌʌn.dəˈstænd/",
+      "example": {
+        "en": "I don't understand this question.",
+        "uk": "Я не розумію цього запитання."
+      }
+    },
+    {
+      "id": "university-noun",
+      "word": "university",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "університет",
+      "ipa": "/ˌjuː.nɪˈvɜː.sə.ti/",
+      "example": {
+        "en": "He studied physics at university.",
+        "uk": "Він вивчав фізику в університеті."
+      }
+    },
+    {
+      "id": "verb-noun",
+      "word": "verb",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дієслово",
+      "ipa": "/vɜːb/",
+      "example": {
+        "en": "Every sentence needs a verb.",
+        "uk": "У кожному реченні має бути дієслово."
+      }
+    },
+    {
+      "id": "vocabulary-noun",
+      "word": "vocabulary",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "словниковий запас",
+      "ipa": "/vəˈkæb.jə.lər.i/",
+      "example": {
+        "en": "Reading helps you build your vocabulary.",
+        "uk": "Читання збагачує словниковий запас."
+      }
+    }
+  ]
+}

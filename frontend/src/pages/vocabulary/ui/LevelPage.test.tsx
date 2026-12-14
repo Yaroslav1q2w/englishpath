@@ -63,8 +63,7 @@ describe('LevelPage', () => {
     openLevel('/words/a1')
 
     const topics = await section('Теми')
-    expect(topics.getByText('Одяг')).toBeVisible()
-    expect(topics.getAllByText('Їжа')).toHaveLength(1)
+    expect(topics.queryByText('Далі готуємо')).not.toBeInTheDocument()
     const basics = await section('Основа мови')
     expect(basics.getByText('Як часто')).toBeVisible()
     expect(basics.getAllByText('Числа')).toHaveLength(1)

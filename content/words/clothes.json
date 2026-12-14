@@ -1,0 +1,871 @@
+{
+  "id": "clothes",
+  "name": "Одяг",
+  "section": "topics",
+  "words": [
+    {
+      "id": "black-adj",
+      "word": "black",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чорний",
+      "ipa": "/blæk/",
+      "example": {
+        "en": "He has a black jacket.",
+        "uk": "У нього чорна куртка."
+      }
+    },
+    {
+      "id": "blue-adj",
+      "word": "blue",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "синій, блакитний",
+      "ipa": "/bluː/",
+      "example": {
+        "en": "I like your blue shirt.",
+        "uk": "Мені подобається твоя синя сорочка."
+      }
+    },
+    {
+      "id": "brown-adj",
+      "word": "brown",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "коричневий",
+      "ipa": "/braʊn/",
+      "example": {
+        "en": "Her brown bag is on the chair.",
+        "uk": "Її коричнева сумка на стільці."
+      }
+    },
+    {
+      "id": "button-noun",
+      "word": "button",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ґудзик",
+      "ipa": "/ˈbʌt.ən/",
+      "example": {
+        "en": "My coat has five buttons.",
+        "uk": "На моєму пальті п'ять ґудзиків."
+      }
+    },
+    {
+      "id": "cap-noun",
+      "word": "cap",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кепка",
+      "ipa": "/kæp/",
+      "example": {
+        "en": "The boy is wearing a red cap.",
+        "uk": "На хлопчику червона кепка."
+      }
+    },
+    {
+      "id": "clothes-noun",
+      "word": "clothes",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "одяг",
+      "ipa": "/kləʊðz/",
+      "example": {
+        "en": "I need some warm clothes.",
+        "uk": "Мені потрібен теплий одяг."
+      }
+    },
+    {
+      "id": "coat-noun",
+      "word": "coat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пальто",
+      "ipa": "/kəʊt/",
+      "example": {
+        "en": "It's cold. Put on your coat.",
+        "uk": "Холодно. Одягни пальто."
+      }
+    },
+    {
+      "id": "colour-noun",
+      "word": "colour",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "колір",
+      "ipa": "/ˈkʌl.ə/",
+      "example": {
+        "en": "What colour is your dress?",
+        "uk": "Якого кольору твоя сукня?"
+      }
+    },
+    {
+      "id": "dress-noun",
+      "word": "dress",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сукня",
+      "ipa": "/dres/",
+      "example": {
+        "en": "She is wearing a long dress.",
+        "uk": "На ній довга сукня."
+      }
+    },
+    {
+      "id": "glasses-noun",
+      "word": "glasses",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "окуляри",
+      "ipa": "/ˈɡlɑː.sɪz/",
+      "example": {
+        "en": "I can't read without my glasses.",
+        "uk": "Я не можу читати без окулярів."
+      }
+    },
+    {
+      "id": "green-adj",
+      "word": "green",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "зелений",
+      "ipa": "/ɡriːn/",
+      "example": {
+        "en": "My green sweater is very warm.",
+        "uk": "Мій зелений светр дуже теплий."
+      }
+    },
+    {
+      "id": "grey-adj",
+      "word": "grey",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сірий",
+      "ipa": "/ɡreɪ/",
+      "example": {
+        "en": "He wears a grey suit to work.",
+        "uk": "На роботу він одягає сірий костюм."
+      }
+    },
+    {
+      "id": "hat-noun",
+      "word": "hat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "капелюх, шапка",
+      "ipa": "/hæt/",
+      "example": {
+        "en": "This hat is too big for me.",
+        "uk": "Цей капелюх для мене завеликий."
+      }
+    },
+    {
+      "id": "jacket-noun",
+      "word": "jacket",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "куртка, піджак",
+      "ipa": "/ˈdʒæk.ɪt/",
+      "example": {
+        "en": "Where is my jacket?",
+        "uk": "Де моя куртка?"
+      }
+    },
+    {
+      "id": "jeans-noun",
+      "word": "jeans",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "джинси",
+      "ipa": "/dʒiːnz/",
+      "example": {
+        "en": "I wear jeans every day.",
+        "uk": "Я щодня ношу джинси."
+      }
+    },
+    {
+      "id": "jewellery-noun",
+      "word": "jewellery",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прикраси (ювелірні)",
+      "ipa": "/ˈdʒuː.əl.ri/",
+      "example": {
+        "en": "She never wears jewellery at work.",
+        "uk": "На роботі вона ніколи не носить прикрас."
+      }
+    },
+    {
+      "id": "long-adj",
+      "word": "long",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "довгий",
+      "ipa": "/lɒŋ/",
+      "example": {
+        "en": "These trousers are too long.",
+        "uk": "Ці штани задовгі."
+      }
+    },
+    {
+      "id": "orange-adj",
+      "word": "orange",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "помаранчевий, оранжевий",
+      "ipa": "/ˈɒr.ɪndʒ/",
+      "example": {
+        "en": "Do you like orange T-shirts?",
+        "uk": "Тобі подобаються помаранчеві футболки?"
+      }
+    },
+    {
+      "id": "pair-noun",
+      "word": "pair",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пара",
+      "ipa": "/peə/",
+      "example": {
+        "en": "I need a new pair of shoes.",
+        "uk": "Мені потрібна нова пара взуття."
+      }
+    },
+    {
+      "id": "pants-noun",
+      "word": "pants",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "штани (у США)",
+      "ipa": "/pænts/",
+      "example": {
+        "en": "His pants are black.",
+        "uk": "У нього чорні штани."
+      }
+    },
+    {
+      "id": "pink-adj",
+      "word": "pink",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "рожевий",
+      "ipa": "/pɪŋk/",
+      "example": {
+        "en": "My daughter loves her pink dress.",
+        "uk": "Моя донька обожнює свою рожеву сукню."
+      }
+    },
+    {
+      "id": "pocket-noun",
+      "word": "pocket",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кишеня",
+      "ipa": "/ˈpɒk.ɪt/",
+      "example": {
+        "en": "My keys are in my pocket.",
+        "uk": "Мої ключі в кишені."
+      }
+    },
+    {
+      "id": "put-on-verb",
+      "word": "put on",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "одягати, взувати",
+      "ipa": "/ˌpʊt ˈɒn/",
+      "example": {
+        "en": "Put on your hat and gloves.",
+        "uk": "Одягни шапку й рукавички."
+      }
+    },
+    {
+      "id": "red-adj",
+      "word": "red",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "червоний",
+      "ipa": "/red/",
+      "example": {
+        "en": "She has a red bag.",
+        "uk": "У неї червона сумка."
+      }
+    },
+    {
+      "id": "shirt-noun",
+      "word": "shirt",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сорочка",
+      "ipa": "/ʃɜːt/",
+      "example": {
+        "en": "This shirt is clean.",
+        "uk": "Ця сорочка чиста."
+      }
+    },
+    {
+      "id": "shoe-noun",
+      "word": "shoe",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "черевик, туфля",
+      "ipa": "/ʃuː/",
+      "example": {
+        "en": "I like your new shoes.",
+        "uk": "Мені подобаються твої нові черевики."
+      }
+    },
+    {
+      "id": "size-noun",
+      "word": "size",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "розмір",
+      "ipa": "/saɪz/",
+      "example": {
+        "en": "What size are you?",
+        "uk": "Який у вас розмір?"
+      }
+    },
+    {
+      "id": "skirt-noun",
+      "word": "skirt",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "спідниця",
+      "ipa": "/skɜːt/",
+      "example": {
+        "en": "This skirt is very short.",
+        "uk": "Ця спідниця дуже коротка."
+      }
+    },
+    {
+      "id": "t-shirt-noun",
+      "word": "T-shirt",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "футболка",
+      "ipa": "/ˈtiː.ʃɜːt/",
+      "example": {
+        "en": "He has ten white T-shirts.",
+        "uk": "У нього десять білих футболок."
+      }
+    },
+    {
+      "id": "take-off-verb",
+      "word": "take off",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знімати (одяг, взуття)",
+      "ipa": "/ˌteɪk ˈɒf/",
+      "example": {
+        "en": "Take off your shoes, please.",
+        "uk": "Зніми, будь ласка, взуття."
+      }
+    },
+    {
+      "id": "tight-adj",
+      "word": "tight",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "тісний, вузький",
+      "ipa": "/taɪt/",
+      "example": {
+        "en": "These jeans are too tight.",
+        "uk": "Ці джинси затісні."
+      }
+    },
+    {
+      "id": "trousers-noun",
+      "word": "trousers",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "штани",
+      "ipa": "/ˈtraʊ.zəz/",
+      "example": {
+        "en": "These trousers are very comfortable.",
+        "uk": "Ці штани дуже зручні."
+      }
+    },
+    {
+      "id": "umbrella-noun",
+      "word": "umbrella",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "парасолька",
+      "ipa": "/ʌmˈbrel.ə/",
+      "example": {
+        "en": "Take an umbrella. It's raining.",
+        "uk": "Візьми парасольку. Іде дощ."
+      }
+    },
+    {
+      "id": "watch-noun",
+      "word": "watch",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "наручний годинник",
+      "ipa": "/wɒtʃ/",
+      "example": {
+        "en": "My watch is on the table.",
+        "uk": "Мій годинник на столі."
+      }
+    },
+    {
+      "id": "wear-verb",
+      "word": "wear",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "носити (одяг), бути одягненим",
+      "ipa": "/weə/",
+      "example": {
+        "en": "She often wears skirts.",
+        "uk": "Вона часто носить спідниці."
+      }
+    },
+    {
+      "id": "white-adj",
+      "word": "white",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "білий",
+      "ipa": "/waɪt/",
+      "example": {
+        "en": "I have a white coat.",
+        "uk": "У мене біле пальто."
+      }
+    },
+    {
+      "id": "yellow-adj",
+      "word": "yellow",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "жовтий",
+      "ipa": "/ˈjel.əʊ/",
+      "example": {
+        "en": "Your yellow umbrella is beautiful.",
+        "uk": "Твоя жовта парасолька дуже гарна."
+      }
+    },
+    {
+      "id": "belt-noun",
+      "word": "belt",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пояс, ремінь",
+      "ipa": "/belt/",
+      "example": {
+        "en": "These trousers are too big. I need a belt.",
+        "uk": "Ці штани завеликі. Мені потрібен ремінь."
+      }
+    },
+    {
+      "id": "boot-noun",
+      "word": "boot",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чобіт, черевик (високий)",
+      "ipa": "/buːt/",
+      "example": {
+        "en": "I bought warm boots for the winter.",
+        "uk": "Я купила теплі чоботи на зиму."
+      }
+    },
+    {
+      "id": "colourful-adj",
+      "word": "colourful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "барвистий, різнокольоровий",
+      "ipa": "/ˈkʌl.ə.fəl/",
+      "example": {
+        "en": "She likes colourful scarves.",
+        "uk": "Їй подобаються барвисті шарфи."
+      }
+    },
+    {
+      "id": "cotton-noun",
+      "word": "cotton",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бавовна",
+      "ipa": "/ˈkɒt.ən/",
+      "example": {
+        "en": "This T-shirt is made of cotton.",
+        "uk": "Ця футболка з бавовни."
+      }
+    },
+    {
+      "id": "dress-verb",
+      "word": "dress",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "одягатися, одягати",
+      "ipa": "/dres/",
+      "example": {
+        "en": "He washed and dressed quickly.",
+        "uk": "Він швидко вмився й одягнувся."
+      }
+    },
+    {
+      "id": "dressed-adj",
+      "word": "dressed",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "одягнений",
+      "ipa": "/drest/",
+      "example": {
+        "en": "Are you dressed? We're late!",
+        "uk": "Ти вже одягнений? Ми запізнюємося!"
+      }
+    },
+    {
+      "id": "earring-noun",
+      "word": "earring",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "сережка",
+      "ipa": "/ˈɪə.rɪŋ/",
+      "example": {
+        "en": "I lost one of my earrings.",
+        "uk": "Я загубила одну сережку."
+      }
+    },
+    {
+      "id": "fashion-noun",
+      "word": "fashion",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "мода",
+      "ipa": "/ˈfæʃ.ən/",
+      "example": {
+        "en": "My sister knows a lot about fashion.",
+        "uk": "Моя сестра багато знає про моду."
+      }
+    },
+    {
+      "id": "glove-noun",
+      "word": "glove",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рукавичка",
+      "ipa": "/ɡlʌv/",
+      "example": {
+        "en": "My hands are cold without gloves.",
+        "uk": "Без рукавичок у мене мерзнуть руки."
+      }
+    },
+    {
+      "id": "golden-adj",
+      "word": "golden",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "золотистий, золотий",
+      "ipa": "/ˈɡəʊl.dən/",
+      "example": {
+        "en": "She has long golden hair.",
+        "uk": "У неї довге золотисте волосся."
+      }
+    },
+    {
+      "id": "handbag-noun",
+      "word": "handbag",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "жіноча сумочка",
+      "ipa": "/ˈhænd.bæɡ/",
+      "example": {
+        "en": "There is a phone in her handbag.",
+        "uk": "У її сумочці є телефон."
+      }
+    },
+    {
+      "id": "jumper-noun",
+      "word": "jumper",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "светр, джемпер",
+      "ipa": "/ˈdʒʌm.pə/",
+      "example": {
+        "en": "Take a jumper. It's cold outside.",
+        "uk": "Візьми светр. Надворі холодно."
+      }
+    },
+    {
+      "id": "leather-noun",
+      "word": "leather",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шкіра (матеріал)",
+      "ipa": "/ˈleð.ə/",
+      "example": {
+        "en": "These shoes are made of leather.",
+        "uk": "Ці туфлі зі шкіри."
+      }
+    },
+    {
+      "id": "loose-adj",
+      "word": "loose",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "вільний, просторий (про одяг)",
+      "ipa": "/luːs/",
+      "example": {
+        "en": "In summer I wear loose clothes.",
+        "uk": "Улітку я ношу вільний одяг."
+      }
+    },
+    {
+      "id": "make-up-noun",
+      "word": "make-up",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "макіяж, косметика",
+      "ipa": "/ˈmeɪk.ʌp/",
+      "example": {
+        "en": "She doesn't wear make-up.",
+        "uk": "Вона не користується косметикою."
+      }
+    },
+    {
+      "id": "purple-adj",
+      "word": "purple",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "фіолетовий",
+      "ipa": "/ˈpɜː.pəl/",
+      "example": {
+        "en": "He gave her a purple scarf.",
+        "uk": "Він подарував їй фіолетовий шарф."
+      }
+    },
+    {
+      "id": "raincoat-noun",
+      "word": "raincoat",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "плащ, дощовик",
+      "ipa": "/ˈreɪn.kəʊt/",
+      "example": {
+        "en": "Take your raincoat. It may rain.",
+        "uk": "Візьми дощовик. Може піти дощ."
+      }
+    },
+    {
+      "id": "ring-noun",
+      "word": "ring",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "каблучка, перстень",
+      "ipa": "/rɪŋ/",
+      "example": {
+        "en": "This ring was my grandmother's.",
+        "uk": "Ця каблучка належала моїй бабусі."
+      }
+    },
+    {
+      "id": "scarf-noun",
+      "word": "scarf",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шарф",
+      "ipa": "/skɑːf/",
+      "example": {
+        "en": "I bought a scarf for my mum.",
+        "uk": "Я купив мамі шарф."
+      }
+    },
+    {
+      "id": "sew-verb",
+      "word": "sew",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "шити",
+      "ipa": "/səʊ/",
+      "example": {
+        "en": "My grandmother taught me to sew.",
+        "uk": "Бабуся навчила мене шити."
+      }
+    },
+    {
+      "id": "shorts-noun",
+      "word": "shorts",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шорти",
+      "ipa": "/ʃɔːts/",
+      "example": {
+        "en": "You can't wear shorts to the office.",
+        "uk": "В офіс не можна ходити в шортах."
+      }
+    },
+    {
+      "id": "sock-noun",
+      "word": "sock",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шкарпетка",
+      "ipa": "/sɒk/",
+      "example": {
+        "en": "I can't find my other sock.",
+        "uk": "Не можу знайти другу шкарпетку."
+      }
+    },
+    {
+      "id": "striped-adj",
+      "word": "striped",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "смугастий",
+      "ipa": "/straɪpt/",
+      "example": {
+        "en": "He was wearing a striped T-shirt.",
+        "uk": "На ньому була смугаста футболка."
+      }
+    },
+    {
+      "id": "style-noun",
+      "word": "style",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стиль",
+      "ipa": "/staɪl/",
+      "example": {
+        "en": "I like her style.",
+        "uk": "Мені подобається її стиль."
+      }
+    },
+    {
+      "id": "suit-noun",
+      "word": "suit",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "костюм",
+      "ipa": "/suːt/",
+      "example": {
+        "en": "He wore a dark suit to the wedding.",
+        "uk": "На весілля він одягнув темний костюм."
+      }
+    },
+    {
+      "id": "suit-verb",
+      "word": "suit",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пасувати, личити",
+      "ipa": "/suːt/",
+      "example": {
+        "en": "Blue suits you very well.",
+        "uk": "Тобі дуже личить синій."
+      }
+    },
+    {
+      "id": "sunglasses-noun",
+      "word": "sunglasses",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "сонцезахисні окуляри",
+      "ipa": "/ˈsʌnˌɡlɑː.sɪz/",
+      "example": {
+        "en": "It's sunny, so take your sunglasses.",
+        "uk": "Сонячно, тож візьми сонцезахисні окуляри."
+      }
+    },
+    {
+      "id": "sweater-noun",
+      "word": "sweater",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "светр",
+      "ipa": "/ˈswet.ə/",
+      "example": {
+        "en": "This sweater is too warm for spring.",
+        "uk": "Цей светр затеплий для весни."
+      }
+    },
+    {
+      "id": "swimsuit-noun",
+      "word": "swimsuit",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "купальник",
+      "ipa": "/ˈswɪm.suːt/",
+      "example": {
+        "en": "Don't forget your swimsuit!",
+        "uk": "Не забудь купальник!"
+      }
+    },
+    {
+      "id": "tie-noun",
+      "word": "tie",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "краватка",
+      "ipa": "/taɪ/",
+      "example": {
+        "en": "My dad wears a tie to work.",
+        "uk": "Мій тато ходить на роботу в краватці."
+      }
+    },
+    {
+      "id": "tights-noun",
+      "word": "tights",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "колготки",
+      "ipa": "/taɪts/",
+      "example": {
+        "en": "She bought a pair of black tights.",
+        "uk": "Вона купила чорні колготки."
+      }
+    },
+    {
+      "id": "trainers-noun",
+      "word": "trainers",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кросівки",
+      "ipa": "/ˈtreɪ.nəz/",
+      "example": {
+        "en": "I need new trainers for running.",
+        "uk": "Мені потрібні нові кросівки для бігу."
+      }
+    },
+    {
+      "id": "try-on-verb",
+      "word": "try on",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "приміряти",
+      "ipa": "/ˌtraɪ ˈɒn/",
+      "example": {
+        "en": "Can I try on this jacket?",
+        "uk": "Можна приміряти цю куртку?"
+      }
+    },
+    {
+      "id": "uniform-noun",
+      "word": "uniform",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "форма (одяг)",
+      "ipa": "/ˈjuː.nɪ.fɔːm/",
+      "example": {
+        "en": "Do you wear a uniform at school?",
+        "uk": "Ви носите у школі форму?"
+      }
+    },
+    {
+      "id": "wool-noun",
+      "word": "wool",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вовна, шерсть",
+      "ipa": "/wʊl/",
+      "example": {
+        "en": "This scarf is made of wool.",
+        "uk": "Цей шарф із вовни."
+      }
+    }
+  ]
+}

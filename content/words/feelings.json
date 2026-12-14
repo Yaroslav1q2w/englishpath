@@ -1,0 +1,1063 @@
+{
+  "id": "feelings",
+  "name": "Характер і почуття",
+  "section": "topics",
+  "words": [
+    {
+      "id": "afraid-adj",
+      "word": "afraid",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "який боїться",
+      "ipa": "/əˈfreɪd/",
+      "example": {
+        "en": "Don't be afraid. Our dog is very nice.",
+        "uk": "Не бійся. Наш собака дуже добрий."
+      }
+    },
+    {
+      "id": "angry-adj",
+      "word": "angry",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сердитий, злий",
+      "ipa": "/ˈæŋ.ɡri/",
+      "example": {
+        "en": "Why are you angry with me?",
+        "uk": "Чому ти на мене сердишся?"
+      }
+    },
+    {
+      "id": "bad-adj",
+      "word": "bad",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "поганий",
+      "ipa": "/bæd/",
+      "example": {
+        "en": "He is in a bad mood today.",
+        "uk": "Він сьогодні в поганому настрої."
+      }
+    },
+    {
+      "id": "beautiful-adj",
+      "word": "beautiful",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гарний, красивий",
+      "ipa": "/ˈbjuː.tɪ.fəl/",
+      "example": {
+        "en": "She has a beautiful smile.",
+        "uk": "У неї гарна усмішка."
+      }
+    },
+    {
+      "id": "believe-verb",
+      "word": "believe",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вірити",
+      "ipa": "/bɪˈliːv/",
+      "example": {
+        "en": "I believe you.",
+        "uk": "Я тобі вірю."
+      }
+    },
+    {
+      "id": "boring-adj",
+      "word": "boring",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "нудний",
+      "ipa": "/ˈbɔː.rɪŋ/",
+      "example": {
+        "en": "This film is boring.",
+        "uk": "Цей фільм нудний."
+      }
+    },
+    {
+      "id": "careful-adj",
+      "word": "careful",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "обережний, уважний",
+      "ipa": "/ˈkeə.fəl/",
+      "example": {
+        "en": "Be careful! The soup is hot.",
+        "uk": "Обережно! Суп гарячий."
+      }
+    },
+    {
+      "id": "cute-adj",
+      "word": "cute",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "милий, чарівний",
+      "ipa": "/kjuːt/",
+      "example": {
+        "en": "Your little sister is so cute!",
+        "uk": "Твоя сестричка така мила!"
+      }
+    },
+    {
+      "id": "dream-noun",
+      "word": "dream",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мрія",
+      "ipa": "/driːm/",
+      "example": {
+        "en": "My dream is to see the ocean.",
+        "uk": "Моя мрія — побачити океан."
+      }
+    },
+    {
+      "id": "excited-adj",
+      "word": "excited",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "схвильований, у захваті",
+      "ipa": "/ɪkˈsaɪ.tɪd/",
+      "example": {
+        "en": "The children are excited about the trip.",
+        "uk": "Діти в захваті від майбутньої поїздки."
+      }
+    },
+    {
+      "id": "exciting-adj",
+      "word": "exciting",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "захопливий",
+      "ipa": "/ɪkˈsaɪ.tɪŋ/",
+      "example": {
+        "en": "It's a very exciting game.",
+        "uk": "Це дуже захоплива гра."
+      }
+    },
+    {
+      "id": "favourite-adj",
+      "word": "favourite",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "улюблений",
+      "ipa": "/ˈfeɪ.vər.ɪt/",
+      "example": {
+        "en": "Blue is my favourite colour.",
+        "uk": "Синій — мій улюблений колір."
+      }
+    },
+    {
+      "id": "feel-verb",
+      "word": "feel",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "почуватися, відчувати",
+      "ipa": "/fiːl/",
+      "example": {
+        "en": "I feel happy today.",
+        "uk": "Сьогодні я почуваюся щасливим."
+      }
+    },
+    {
+      "id": "feeling-noun",
+      "word": "feeling",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "почуття, відчуття",
+      "ipa": "/ˈfiː.lɪŋ/",
+      "example": {
+        "en": "Love is a wonderful feeling.",
+        "uk": "Любов — чудове почуття."
+      }
+    },
+    {
+      "id": "funny-adj",
+      "word": "funny",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "смішний, кумедний",
+      "ipa": "/ˈfʌn.i/",
+      "example": {
+        "en": "My uncle is very funny.",
+        "uk": "Мій дядько дуже кумедний."
+      }
+    },
+    {
+      "id": "glad-adj",
+      "word": "glad",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "радий",
+      "ipa": "/ɡlæd/",
+      "example": {
+        "en": "I'm glad to see you.",
+        "uk": "Я радий тебе бачити."
+      }
+    },
+    {
+      "id": "good-adj",
+      "word": "good",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "хороший, добрий",
+      "ipa": "/ɡʊd/",
+      "example": {
+        "en": "He is a good friend.",
+        "uk": "Він хороший друг."
+      }
+    },
+    {
+      "id": "great-adj",
+      "word": "great",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чудовий",
+      "ipa": "/ɡreɪt/",
+      "example": {
+        "en": "You look great today!",
+        "uk": "Ти сьогодні чудово виглядаєш!"
+      }
+    },
+    {
+      "id": "handsome-adj",
+      "word": "handsome",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "вродливий (про чоловіка)",
+      "ipa": "/ˈhæn.səm/",
+      "example": {
+        "en": "Her brother is tall and handsome.",
+        "uk": "Її брат високий і вродливий."
+      }
+    },
+    {
+      "id": "happy-adj",
+      "word": "happy",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "щасливий",
+      "ipa": "/ˈhæp.i/",
+      "example": {
+        "en": "The children are very happy.",
+        "uk": "Діти дуже щасливі."
+      }
+    },
+    {
+      "id": "important-adj",
+      "word": "important",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "важливий",
+      "ipa": "/ɪmˈpɔː.tənt/",
+      "example": {
+        "en": "My family is very important to me.",
+        "uk": "Моя сім'я дуже важлива для мене."
+      }
+    },
+    {
+      "id": "interested-adj",
+      "word": "interested",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "зацікавлений",
+      "ipa": "/ˈɪn.trə.stɪd/",
+      "example": {
+        "en": "She is interested in history.",
+        "uk": "Вона цікавиться історією."
+      }
+    },
+    {
+      "id": "interesting-adj",
+      "word": "interesting",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "цікавий",
+      "ipa": "/ˈɪn.trə.stɪŋ/",
+      "example": {
+        "en": "He is a very interesting person.",
+        "uk": "Він дуже цікава людина."
+      }
+    },
+    {
+      "id": "laugh-verb",
+      "word": "laugh",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "сміятися",
+      "ipa": "/lɑːf/",
+      "example": {
+        "en": "We always laugh at his stories.",
+        "uk": "Ми завжди сміємося з його історій."
+      }
+    },
+    {
+      "id": "like-verb",
+      "word": "like",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "любити, подобатися",
+      "ipa": "/laɪk/",
+      "example": {
+        "en": "I like your idea.",
+        "uk": "Мені подобається твоя ідея."
+      }
+    },
+    {
+      "id": "lonely-adj",
+      "word": "lonely",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "самотній",
+      "ipa": "/ˈləʊn.li/",
+      "example": {
+        "en": "He is lonely in the new city.",
+        "uk": "У новому місті йому самотньо."
+      }
+    },
+    {
+      "id": "love-noun",
+      "word": "love",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "любов, кохання",
+      "ipa": "/lʌv/",
+      "example": {
+        "en": "This song is about love.",
+        "uk": "Ця пісня про кохання."
+      }
+    },
+    {
+      "id": "love-verb",
+      "word": "love",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "любити, кохати",
+      "ipa": "/lʌv/",
+      "example": {
+        "en": "I love my family.",
+        "uk": "Я люблю свою родину."
+      }
+    },
+    {
+      "id": "lovely-adj",
+      "word": "lovely",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чудовий, милий",
+      "ipa": "/ˈlʌv.li/",
+      "example": {
+        "en": "What a lovely day!",
+        "uk": "Який чудовий день!"
+      }
+    },
+    {
+      "id": "lucky-adj",
+      "word": "lucky",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "щасливий, якому щастить",
+      "ipa": "/ˈlʌk.i/",
+      "example": {
+        "en": "You are lucky to have such good friends.",
+        "uk": "Тобі пощастило мати таких хороших друзів."
+      }
+    },
+    {
+      "id": "miss-verb",
+      "word": "miss",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "сумувати (за кимось)",
+      "ipa": "/mɪs/",
+      "example": {
+        "en": "I miss my grandparents.",
+        "uk": "Я сумую за бабусею й дідусем."
+      }
+    },
+    {
+      "id": "nice-adj",
+      "word": "nice",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "приємний, гарний",
+      "ipa": "/naɪs/",
+      "example": {
+        "en": "Your neighbours are very nice.",
+        "uk": "Твої сусіди дуже приємні."
+      }
+    },
+    {
+      "id": "pretty-adj",
+      "word": "pretty",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гарненький, гарний",
+      "ipa": "/ˈprɪt.i/",
+      "example": {
+        "en": "Your daughter is very pretty.",
+        "uk": "У вас дуже гарна донька."
+      }
+    },
+    {
+      "id": "sad-adj",
+      "word": "sad",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сумний",
+      "ipa": "/sæd/",
+      "example": {
+        "en": "Why are you so sad?",
+        "uk": "Чому ти такий сумний?"
+      }
+    },
+    {
+      "id": "smart-adj",
+      "word": "smart",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "розумний, кмітливий",
+      "ipa": "/smɑːt/",
+      "example": {
+        "en": "Our dog is very smart.",
+        "uk": "Наш собака дуже розумний."
+      }
+    },
+    {
+      "id": "smile-noun",
+      "word": "smile",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "усмішка",
+      "ipa": "/smaɪl/",
+      "example": {
+        "en": "He always has a smile on his face.",
+        "uk": "У нього на обличчі завжди усмішка."
+      }
+    },
+    {
+      "id": "sorry-adj",
+      "word": "sorry",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "якому шкода",
+      "ipa": "/ˈsɒr.i/",
+      "example": {
+        "en": "I'm sorry I'm late.",
+        "uk": "Перепрошую за запізнення."
+      }
+    },
+    {
+      "id": "strange-adj",
+      "word": "strange",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "дивний",
+      "ipa": "/streɪndʒ/",
+      "example": {
+        "en": "That's a strange question.",
+        "uk": "Це дивне запитання."
+      }
+    },
+    {
+      "id": "strict-adj",
+      "word": "strict",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "суворий",
+      "ipa": "/strɪkt/",
+      "example": {
+        "en": "Our teacher is strict but fair.",
+        "uk": "Наш учитель суворий, але справедливий."
+      }
+    },
+    {
+      "id": "surprise-noun",
+      "word": "surprise",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сюрприз, несподіванка",
+      "ipa": "/səˈpraɪz/",
+      "example": {
+        "en": "I have a surprise for you!",
+        "uk": "У мене для тебе сюрприз!"
+      }
+    },
+    {
+      "id": "terrible-adj",
+      "word": "terrible",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "жахливий",
+      "ipa": "/ˈter.ə.bəl/",
+      "example": {
+        "en": "This is a terrible idea.",
+        "uk": "Це жахлива ідея."
+      }
+    },
+    {
+      "id": "ugly-adj",
+      "word": "ugly",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "потворний, негарний",
+      "ipa": "/ˈʌɡ.li/",
+      "example": {
+        "en": "This building is really ugly.",
+        "uk": "Ця будівля справді негарна."
+      }
+    },
+    {
+      "id": "wonderful-adj",
+      "word": "wonderful",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чудовий, дивовижний",
+      "ipa": "/ˈwʌn.də.fəl/",
+      "example": {
+        "en": "You have a wonderful family.",
+        "uk": "У тебе чудова родина."
+      }
+    },
+    {
+      "id": "anxious-adj",
+      "word": "anxious",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "стривожений, тривожний",
+      "ipa": "/ˈæŋk.ʃəs/",
+      "example": {
+        "en": "She felt anxious before the interview.",
+        "uk": "Перед співбесідою їй було тривожно."
+      }
+    },
+    {
+      "id": "attractive-adj",
+      "word": "attractive",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "привабливий",
+      "ipa": "/əˈtræk.tɪv/",
+      "example": {
+        "en": "He is an attractive man.",
+        "uk": "Він привабливий чоловік."
+      }
+    },
+    {
+      "id": "bored-adj",
+      "word": "bored",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "знуджений",
+      "ipa": "/bɔːd/",
+      "example": {
+        "en": "I was bored at the party.",
+        "uk": "На вечірці мені було нудно."
+      }
+    },
+    {
+      "id": "brave-adj",
+      "word": "brave",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "хоробрий, сміливий",
+      "ipa": "/breɪv/",
+      "example": {
+        "en": "It was brave of you to say that.",
+        "uk": "З твого боку було сміливо це сказати."
+      }
+    },
+    {
+      "id": "calm-adj",
+      "word": "calm",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "спокійний",
+      "ipa": "/kɑːm/",
+      "example": {
+        "en": "Stay calm and call the doctor.",
+        "uk": "Зберігай спокій і виклич лікаря."
+      }
+    },
+    {
+      "id": "confused-adj",
+      "word": "confused",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "збентежений, розгублений",
+      "ipa": "/kənˈfjuːzd/",
+      "example": {
+        "en": "I was confused by his question.",
+        "uk": "Його запитання мене збентежило."
+      }
+    },
+    {
+      "id": "crazy-adj",
+      "word": "crazy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "божевільний",
+      "ipa": "/ˈkreɪ.zi/",
+      "example": {
+        "en": "My friends thought the idea was crazy.",
+        "uk": "Друзі подумали, що це божевільна ідея."
+      }
+    },
+    {
+      "id": "creative-adj",
+      "word": "creative",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "творчий",
+      "ipa": "/kriˈeɪ.tɪv/",
+      "example": {
+        "en": "She is a creative person who loves art.",
+        "uk": "Вона творча людина, яка любить мистецтво."
+      }
+    },
+    {
+      "id": "cry-verb",
+      "word": "cry",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "плакати",
+      "ipa": "/kraɪ/",
+      "example": {
+        "en": "She cried at the end of the film.",
+        "uk": "Наприкінці фільму вона плакала."
+      }
+    },
+    {
+      "id": "disappointed-adj",
+      "word": "disappointed",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "розчарований",
+      "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+      "example": {
+        "en": "We were disappointed with the hotel.",
+        "uk": "Готель нас розчарував."
+      }
+    },
+    {
+      "id": "dishonest-adj",
+      "word": "dishonest",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нечесний",
+      "ipa": "/dɪˈsɒn.ɪst/",
+      "example": {
+        "en": "It's dishonest to copy in a test.",
+        "uk": "Списувати на контрольній нечесно."
+      }
+    },
+    {
+      "id": "embarrassed-adj",
+      "word": "embarrassed",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "зніяковілий, збентежений",
+      "ipa": "/ɪmˈbær.əst/",
+      "example": {
+        "en": "I was embarrassed when I forgot her name.",
+        "uk": "Мені стало ніяково, коли я забув її ім'я."
+      }
+    },
+    {
+      "id": "energetic-adj",
+      "word": "energetic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "енергійний",
+      "ipa": "/ˌen.əˈdʒet.ɪk/",
+      "example": {
+        "en": "My grandmother is very energetic.",
+        "uk": "Моя бабуся дуже енергійна."
+      }
+    },
+    {
+      "id": "fear-noun",
+      "word": "fear",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "страх",
+      "ipa": "/fɪə/",
+      "example": {
+        "en": "She has a fear of flying.",
+        "uk": "Вона боїться літати."
+      }
+    },
+    {
+      "id": "frightened-adj",
+      "word": "frightened",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "наляканий",
+      "ipa": "/ˈfraɪ.tənd/",
+      "example": {
+        "en": "The cat was frightened by the noise.",
+        "uk": "Кота налякав шум."
+      }
+    },
+    {
+      "id": "gentle-adj",
+      "word": "gentle",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "лагідний, ніжний",
+      "ipa": "/ˈdʒen.təl/",
+      "example": {
+        "en": "He is very gentle with animals.",
+        "uk": "Він дуже лагідний із тваринами."
+      }
+    },
+    {
+      "id": "grateful-adj",
+      "word": "grateful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "вдячний",
+      "ipa": "/ˈɡreɪt.fəl/",
+      "example": {
+        "en": "I'm grateful for your help.",
+        "uk": "Я вдячна тобі за допомогу."
+      }
+    },
+    {
+      "id": "greedy-adj",
+      "word": "greedy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жадібний",
+      "ipa": "/ˈɡriː.di/",
+      "example": {
+        "en": "Don't be greedy! Leave some cake for me.",
+        "uk": "Не будь жадібним! Залиш мені торта."
+      }
+    },
+    {
+      "id": "happiness-noun",
+      "word": "happiness",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "щастя",
+      "ipa": "/ˈhæp.i.nəs/",
+      "example": {
+        "en": "Money can't buy happiness.",
+        "uk": "Щастя за гроші не купиш."
+      }
+    },
+    {
+      "id": "hate-verb",
+      "word": "hate",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "ненавидіти",
+      "ipa": "/heɪt/",
+      "example": {
+        "en": "I hate getting up early.",
+        "uk": "Ненавиджу рано вставати."
+      }
+    },
+    {
+      "id": "helpful-adj",
+      "word": "helpful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "готовий допомогти",
+      "ipa": "/ˈhelp.fəl/",
+      "example": {
+        "en": "The staff were very helpful.",
+        "uk": "Працівники охоче нам допомагали."
+      }
+    },
+    {
+      "id": "hope-verb",
+      "word": "hope",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "сподіватися",
+      "ipa": "/həʊp/",
+      "example": {
+        "en": "I hope you like it.",
+        "uk": "Сподіваюся, тобі подобається."
+      }
+    },
+    {
+      "id": "impatient-adj",
+      "word": "impatient",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нетерплячий",
+      "ipa": "/ɪmˈpeɪ.ʃənt/",
+      "example": {
+        "en": "Don't be so impatient!",
+        "uk": "Не будь таким нетерплячим!"
+      }
+    },
+    {
+      "id": "intelligent-adj",
+      "word": "intelligent",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "розумний",
+      "ipa": "/ɪnˈtel.ɪ.dʒənt/",
+      "example": {
+        "en": "She is the most intelligent person I know.",
+        "uk": "Вона найрозумніша людина з усіх, кого я знаю."
+      }
+    },
+    {
+      "id": "joke-noun",
+      "word": "joke",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "жарт",
+      "ipa": "/dʒəʊk/",
+      "example": {
+        "en": "He told us a funny joke.",
+        "uk": "Він розповів нам смішний жарт."
+      }
+    },
+    {
+      "id": "joy-noun",
+      "word": "joy",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "радість",
+      "ipa": "/dʒɔɪ/",
+      "example": {
+        "en": "Her children bring her a lot of joy.",
+        "uk": "Діти приносять їй багато радості."
+      }
+    },
+    {
+      "id": "kind-adj",
+      "word": "kind",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "добрий",
+      "ipa": "/kaɪnd/",
+      "example": {
+        "en": "Our neighbours are kind people.",
+        "uk": "Наші сусіди — добрі люди."
+      }
+    },
+    {
+      "id": "lively-adj",
+      "word": "lively",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жвавий",
+      "ipa": "/ˈlaɪv.li/",
+      "example": {
+        "en": "They have three lively children.",
+        "uk": "У них троє жвавих дітей."
+      }
+    },
+    {
+      "id": "mood-noun",
+      "word": "mood",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "настрій",
+      "ipa": "/muːd/",
+      "example": {
+        "en": "Music can change your mood.",
+        "uk": "Музика може змінити настрій."
+      }
+    },
+    {
+      "id": "nervous-adj",
+      "word": "nervous",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нервовий, знервований",
+      "ipa": "/ˈnɜː.vəs/",
+      "example": {
+        "en": "I'm always nervous before exams.",
+        "uk": "Я завжди хвилююся перед іспитами."
+      }
+    },
+    {
+      "id": "personality-noun",
+      "word": "personality",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "характер, особистість",
+      "ipa": "/ˌpɜː.sənˈæl.ə.ti/",
+      "example": {
+        "en": "She has a strong personality.",
+        "uk": "У неї сильний характер."
+      }
+    },
+    {
+      "id": "pleased-adj",
+      "word": "pleased",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "задоволений",
+      "ipa": "/pliːzd/",
+      "example": {
+        "en": "The teacher was pleased with our work.",
+        "uk": "Учителька була задоволена нашою роботою."
+      }
+    },
+    {
+      "id": "proud-adj",
+      "word": "proud",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "гордий",
+      "ipa": "/praʊd/",
+      "example": {
+        "en": "We are proud of our daughter.",
+        "uk": "Ми пишаємося своєю донькою."
+      }
+    },
+    {
+      "id": "relaxed-adj",
+      "word": "relaxed",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "розслаблений, спокійний",
+      "ipa": "/rɪˈlækst/",
+      "example": {
+        "en": "I feel relaxed after yoga.",
+        "uk": "Після йоги я почуваюся розслабленою."
+      }
+    },
+    {
+      "id": "romantic-adj",
+      "word": "romantic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "романтичний",
+      "ipa": "/rəʊˈmæn.tɪk/",
+      "example": {
+        "en": "They had a romantic dinner by the sea.",
+        "uk": "Вони романтично повечеряли біля моря."
+      }
+    },
+    {
+      "id": "serious-adj",
+      "word": "serious",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "серйозний",
+      "ipa": "/ˈsɪə.ri.əs/",
+      "example": {
+        "en": "He looks serious, but he is very funny.",
+        "uk": "Він здається серйозним, але насправді дуже дотепний."
+      }
+    },
+    {
+      "id": "silly-adj",
+      "word": "silly",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дурненький, безглуздий",
+      "ipa": "/ˈsɪl.i/",
+      "example": {
+        "en": "That was a silly mistake.",
+        "uk": "Це була безглузда помилка."
+      }
+    },
+    {
+      "id": "surprised-adj",
+      "word": "surprised",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "здивований",
+      "ipa": "/səˈpraɪzd/",
+      "example": {
+        "en": "I was surprised to see him there.",
+        "uk": "Я здивувався, коли побачив його там."
+      }
+    },
+    {
+      "id": "talent-noun",
+      "word": "talent",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "талант",
+      "ipa": "/ˈtæl.ənt/",
+      "example": {
+        "en": "She has a talent for music.",
+        "uk": "У неї талант до музики."
+      }
+    },
+    {
+      "id": "trust-verb",
+      "word": "trust",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "довіряти",
+      "ipa": "/trʌst/",
+      "example": {
+        "en": "You can trust me.",
+        "uk": "Ти можеш мені довіряти."
+      }
+    },
+    {
+      "id": "unhappy-adj",
+      "word": "unhappy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нещасливий, невдоволений",
+      "ipa": "/ʌnˈhæp.i/",
+      "example": {
+        "en": "He was unhappy in his old job.",
+        "uk": "На старій роботі він був нещасливий."
+      }
+    },
+    {
+      "id": "upset-adj",
+      "word": "upset",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "засмучений",
+      "ipa": "/ʌpˈset/",
+      "example": {
+        "en": "She was upset because she lost her ring.",
+        "uk": "Вона засмутилася, бо загубила каблучку."
+      }
+    },
+    {
+      "id": "wise-adj",
+      "word": "wise",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "мудрий",
+      "ipa": "/waɪz/",
+      "example": {
+        "en": "My grandfather is a wise man.",
+        "uk": "Мій дідусь — мудра людина."
+      }
+    },
+    {
+      "id": "worried-adj",
+      "word": "worried",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "стурбований, занепокоєний",
+      "ipa": "/ˈwʌr.id/",
+      "example": {
+        "en": "My parents were worried about me.",
+        "uk": "Батьки хвилювалися за мене."
+      }
+    },
+    {
+      "id": "worry-verb",
+      "word": "worry",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "хвилюватися",
+      "ipa": "/ˈwʌr.i/",
+      "example": {
+        "en": "Don't worry, everything will be fine.",
+        "uk": "Не хвилюйся, усе буде добре."
+      }
+    }
+  ]
+}

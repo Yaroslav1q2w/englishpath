@@ -1,0 +1,1207 @@
+{
+  "id": "free-time",
+  "name": "Вільний час",
+  "section": "topics",
+  "words": [
+    {
+      "id": "activity-noun",
+      "word": "activity",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "заняття",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "example": {
+        "en": "What is your favourite activity?",
+        "uk": "Яке твоє улюблене заняття?"
+      }
+    },
+    {
+      "id": "actor-noun",
+      "word": "actor",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "актор",
+      "ipa": "/ˈæk.tə/",
+      "example": {
+        "en": "My favourite actor is in this film.",
+        "uk": "У цьому фільмі грає мій улюблений актор."
+      }
+    },
+    {
+      "id": "art-noun",
+      "word": "art",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мистецтво",
+      "ipa": "/ɑːt/",
+      "example": {
+        "en": "She is interested in art.",
+        "uk": "Вона цікавиться мистецтвом."
+      }
+    },
+    {
+      "id": "ball-noun",
+      "word": "ball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "м'яч",
+      "ipa": "/bɔːl/",
+      "example": {
+        "en": "The dog is playing with a ball.",
+        "uk": "Собака грається з м'ячем."
+      }
+    },
+    {
+      "id": "band-noun",
+      "word": "band",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гурт, група",
+      "ipa": "/bænd/",
+      "example": {
+        "en": "My brother plays in a band.",
+        "uk": "Мій брат грає в гурті."
+      }
+    },
+    {
+      "id": "baseball-noun",
+      "word": "baseball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бейсбол",
+      "ipa": "/ˈbeɪs.bɔːl/",
+      "example": {
+        "en": "Baseball is popular in America.",
+        "uk": "Бейсбол популярний в Америці."
+      }
+    },
+    {
+      "id": "basketball-noun",
+      "word": "basketball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "баскетбол",
+      "ipa": "/ˈbɑː.skɪt.bɔːl/",
+      "example": {
+        "en": "We play basketball after school.",
+        "uk": "Після школи ми граємо в баскетбол."
+      }
+    },
+    {
+      "id": "camera-noun",
+      "word": "camera",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фотоапарат, камера",
+      "ipa": "/ˈkæm.rə/",
+      "example": {
+        "en": "I take my camera everywhere.",
+        "uk": "Я всюди беру із собою фотоапарат."
+      }
+    },
+    {
+      "id": "cartoon-noun",
+      "word": "cartoon",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мультфільм",
+      "ipa": "/kɑːˈtuːn/",
+      "example": {
+        "en": "The children are watching a cartoon.",
+        "uk": "Діти дивляться мультфільм."
+      }
+    },
+    {
+      "id": "cinema-noun",
+      "word": "cinema",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кінотеатр, кіно",
+      "ipa": "/ˈsɪn.ə.mə/",
+      "example": {
+        "en": "Let's go to the cinema tonight.",
+        "uk": "Ходімо сьогодні ввечері в кіно."
+      }
+    },
+    {
+      "id": "club-noun",
+      "word": "club",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "клуб, гурток",
+      "ipa": "/klʌb/",
+      "example": {
+        "en": "I'm in a book club.",
+        "uk": "Я ходжу до книжкового клубу."
+      }
+    },
+    {
+      "id": "collect-verb",
+      "word": "collect",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "збирати, колекціонувати",
+      "ipa": "/kəˈlekt/",
+      "example": {
+        "en": "My uncle collects old coins.",
+        "uk": "Мій дядько колекціонує старі монети."
+      }
+    },
+    {
+      "id": "concert-noun",
+      "word": "concert",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "концерт",
+      "ipa": "/ˈkɒn.sət/",
+      "example": {
+        "en": "The concert starts at seven.",
+        "uk": "Концерт починається о сьомій."
+      }
+    },
+    {
+      "id": "dance-noun",
+      "word": "dance",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "танець",
+      "ipa": "/dɑːns/",
+      "example": {
+        "en": "This dance is very fast.",
+        "uk": "Цей танець дуже швидкий."
+      }
+    },
+    {
+      "id": "dance-verb",
+      "word": "dance",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "танцювати",
+      "ipa": "/dɑːns/",
+      "example": {
+        "en": "She dances very well.",
+        "uk": "Вона дуже добре танцює."
+      }
+    },
+    {
+      "id": "doll-noun",
+      "word": "doll",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лялька",
+      "ipa": "/dɒl/",
+      "example": {
+        "en": "The little girl has a new doll.",
+        "uk": "У маленької дівчинки нова лялька."
+      }
+    },
+    {
+      "id": "draw-verb",
+      "word": "draw",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "малювати (олівцем)",
+      "ipa": "/drɔː/",
+      "example": {
+        "en": "I can draw a cat.",
+        "uk": "Я вмію малювати кота."
+      }
+    },
+    {
+      "id": "drum-noun",
+      "word": "drum",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "барабан",
+      "ipa": "/drʌm/",
+      "example": {
+        "en": "He plays the drums.",
+        "uk": "Він грає на барабанах."
+      }
+    },
+    {
+      "id": "enjoy-verb",
+      "word": "enjoy",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "насолоджуватися, отримувати задоволення",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "example": {
+        "en": "I enjoy long walks.",
+        "uk": "Я люблю довгі прогулянки."
+      }
+    },
+    {
+      "id": "fan-noun",
+      "word": "fan",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фанат, уболівальник",
+      "ipa": "/fæn/",
+      "example": {
+        "en": "My dad is a big football fan.",
+        "uk": "Мій тато — завзятий футбольний уболівальник."
+      }
+    },
+    {
+      "id": "festival-noun",
+      "word": "festival",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фестиваль",
+      "ipa": "/ˈfes.tɪ.vəl/",
+      "example": {
+        "en": "There is a music festival in our city.",
+        "uk": "У нашому місті проходить музичний фестиваль."
+      }
+    },
+    {
+      "id": "fishing-noun",
+      "word": "fishing",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "риболовля",
+      "ipa": "/ˈfɪʃ.ɪŋ/",
+      "example": {
+        "en": "Grandpa goes fishing on Sundays.",
+        "uk": "Щонеділі дідусь ходить на риболовлю."
+      }
+    },
+    {
+      "id": "football-noun",
+      "word": "football",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "футбол",
+      "ipa": "/ˈfʊt.bɔːl/",
+      "example": {
+        "en": "Do you play football?",
+        "uk": "Ти граєш у футбол?"
+      }
+    },
+    {
+      "id": "fun-noun",
+      "word": "fun",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "розвага, веселощі",
+      "ipa": "/fʌn/",
+      "example": {
+        "en": "Have fun at the party!",
+        "uk": "Гарно тобі повеселитися на вечірці!"
+      }
+    },
+    {
+      "id": "game-noun",
+      "word": "game",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гра",
+      "ipa": "/ɡeɪm/",
+      "example": {
+        "en": "Let's play a game.",
+        "uk": "Пограймо в гру."
+      }
+    },
+    {
+      "id": "goal-noun",
+      "word": "goal",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гол",
+      "ipa": "/ɡəʊl/",
+      "example": {
+        "en": "It's a goal!",
+        "uk": "Це гол!"
+      }
+    },
+    {
+      "id": "guitar-noun",
+      "word": "guitar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гітара",
+      "ipa": "/ɡɪˈtɑː/",
+      "example": {
+        "en": "Can you play the guitar?",
+        "uk": "Ти вмієш грати на гітарі?"
+      }
+    },
+    {
+      "id": "hobby-noun",
+      "word": "hobby",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "хобі, захоплення",
+      "ipa": "/ˈhɒb.i/",
+      "example": {
+        "en": "My hobby is painting.",
+        "uk": "Моє хобі — малювання."
+      }
+    },
+    {
+      "id": "kite-noun",
+      "word": "kite",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "повітряний змій",
+      "ipa": "/kaɪt/",
+      "example": {
+        "en": "We fly kites on the beach.",
+        "uk": "На пляжі ми запускаємо повітряних зміїв."
+      }
+    },
+    {
+      "id": "magazine-noun",
+      "word": "magazine",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "журнал",
+      "ipa": "/ˌmæɡ.əˈziːn/",
+      "example": {
+        "en": "She reads fashion magazines.",
+        "uk": "Вона читає журнали про моду."
+      }
+    },
+    {
+      "id": "match-noun",
+      "word": "match",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "матч",
+      "ipa": "/mætʃ/",
+      "example": {
+        "en": "The match is on Saturday.",
+        "uk": "Матч у суботу."
+      }
+    },
+    {
+      "id": "movie-noun",
+      "word": "movie",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фільм (у США)",
+      "ipa": "/ˈmuː.vi/",
+      "example": {
+        "en": "This movie is very funny.",
+        "uk": "Цей фільм дуже смішний."
+      }
+    },
+    {
+      "id": "music-noun",
+      "word": "music",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "музика",
+      "ipa": "/ˈmjuː.zɪk/",
+      "example": {
+        "en": "I listen to music every day.",
+        "uk": "Я щодня слухаю музику."
+      }
+    },
+    {
+      "id": "musician-noun",
+      "word": "musician",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "музикант, музикантка",
+      "ipa": "/mjuːˈzɪʃ.ən/",
+      "example": {
+        "en": "My cousin is a musician.",
+        "uk": "Мій двоюрідний брат — музикант."
+      }
+    },
+    {
+      "id": "news-noun",
+      "word": "news",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "новини",
+      "ipa": "/njuːz/",
+      "example": {
+        "en": "I watch the news in the evening.",
+        "uk": "Увечері я дивлюся новини."
+      }
+    },
+    {
+      "id": "newspaper-noun",
+      "word": "newspaper",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "газета",
+      "ipa": "/ˈnjuːzˌpeɪ.pə/",
+      "example": {
+        "en": "Grandma reads the newspaper every morning.",
+        "uk": "Бабуся щоранку читає газету."
+      }
+    },
+    {
+      "id": "opera-noun",
+      "word": "opera",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "опера",
+      "ipa": "/ˈɒp.ər.ə/",
+      "example": {
+        "en": "We are going to the opera tonight.",
+        "uk": "Сьогодні ввечері ми йдемо в оперу."
+      }
+    },
+    {
+      "id": "paint-verb",
+      "word": "paint",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "малювати (фарбами), фарбувати",
+      "ipa": "/peɪnt/",
+      "example": {
+        "en": "She paints beautiful pictures.",
+        "uk": "Вона малює чудові картини."
+      }
+    },
+    {
+      "id": "painting-noun",
+      "word": "painting",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "картина",
+      "ipa": "/ˈpeɪn.tɪŋ/",
+      "example": {
+        "en": "This painting is very famous.",
+        "uk": "Ця картина дуже відома."
+      }
+    },
+    {
+      "id": "party-noun",
+      "word": "party",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вечірка, свято",
+      "ipa": "/ˈpɑː.ti/",
+      "example": {
+        "en": "Are you coming to my party?",
+        "uk": "Ти прийдеш на мою вечірку?"
+      }
+    },
+    {
+      "id": "photo-noun",
+      "word": "photo",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фотографія, світлина",
+      "ipa": "/ˈfəʊ.təʊ/",
+      "example": {
+        "en": "This is a photo of my family.",
+        "uk": "Це фотографія моєї родини."
+      }
+    },
+    {
+      "id": "piano-noun",
+      "word": "piano",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "піаніно, фортепіано",
+      "ipa": "/piˈæn.əʊ/",
+      "example": {
+        "en": "She plays the piano.",
+        "uk": "Вона грає на піаніно."
+      }
+    },
+    {
+      "id": "picnic-noun",
+      "word": "picnic",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пікнік",
+      "ipa": "/ˈpɪk.nɪk/",
+      "example": {
+        "en": "Let's have a picnic in the park.",
+        "uk": "Влаштуймо пікнік у парку."
+      }
+    },
+    {
+      "id": "picture-noun",
+      "word": "picture",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "малюнок, картинка",
+      "ipa": "/ˈpɪk.tʃə/",
+      "example": {
+        "en": "Look at this picture of a lion.",
+        "uk": "Подивися на цей малюнок лева."
+      }
+    },
+    {
+      "id": "play-verb",
+      "word": "play",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "грати, гратися",
+      "ipa": "/pleɪ/",
+      "example": {
+        "en": "The children play in the garden.",
+        "uk": "Діти граються в саду."
+      }
+    },
+    {
+      "id": "player-noun",
+      "word": "player",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гравець, гравчиня",
+      "ipa": "/ˈpleɪ.ə/",
+      "example": {
+        "en": "He is the best player in our team.",
+        "uk": "Він найкращий гравець у нашій команді."
+      }
+    },
+    {
+      "id": "programme-noun",
+      "word": "programme",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "програма, передача",
+      "ipa": "/ˈprəʊ.ɡræm/",
+      "example": {
+        "en": "I like programmes about nature.",
+        "uk": "Я люблю передачі про природу."
+      }
+    },
+    {
+      "id": "radio-noun",
+      "word": "radio",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "радіо",
+      "ipa": "/ˈreɪ.di.əʊ/",
+      "example": {
+        "en": "We listen to the radio in the car.",
+        "uk": "У машині ми слухаємо радіо."
+      }
+    },
+    {
+      "id": "run-verb",
+      "word": "run",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "бігати, бігти",
+      "ipa": "/rʌn/",
+      "example": {
+        "en": "I run five kilometres every morning.",
+        "uk": "Щоранку я бігаю п'ять кілометрів."
+      }
+    },
+    {
+      "id": "sing-verb",
+      "word": "sing",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "співати",
+      "ipa": "/sɪŋ/",
+      "example": {
+        "en": "My sister sings very well.",
+        "uk": "Моя сестра дуже добре співає."
+      }
+    },
+    {
+      "id": "singer-noun",
+      "word": "singer",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "співак, співачка",
+      "ipa": "/ˈsɪŋ.ə/",
+      "example": {
+        "en": "Who is your favourite singer?",
+        "uk": "Хто твій улюблений співак?"
+      }
+    },
+    {
+      "id": "song-noun",
+      "word": "song",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пісня",
+      "ipa": "/sɒŋ/",
+      "example": {
+        "en": "I love this song!",
+        "uk": "Обожнюю цю пісню!"
+      }
+    },
+    {
+      "id": "sport-noun",
+      "word": "sport",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "спорт",
+      "ipa": "/spɔːt/",
+      "example": {
+        "en": "What sports do you like?",
+        "uk": "Які види спорту ти любиш?"
+      }
+    },
+    {
+      "id": "stage-noun",
+      "word": "stage",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сцена",
+      "ipa": "/steɪdʒ/",
+      "example": {
+        "en": "The singer is on the stage.",
+        "uk": "Співачка на сцені."
+      }
+    },
+    {
+      "id": "story-noun",
+      "word": "story",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "історія, оповідання",
+      "ipa": "/ˈstɔː.ri/",
+      "example": {
+        "en": "Tell me a story, please.",
+        "uk": "Розкажи мені, будь ласка, історію."
+      }
+    },
+    {
+      "id": "swim-verb",
+      "word": "swim",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "плавати",
+      "ipa": "/swɪm/",
+      "example": {
+        "en": "My grandmother swims every day.",
+        "uk": "Моя бабуся щодня плаває."
+      }
+    },
+    {
+      "id": "swimming-pool-noun",
+      "word": "swimming pool",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "басейн",
+      "ipa": "/ˈswɪm.ɪŋ ˌpuːl/",
+      "example": {
+        "en": "The hotel has a big swimming pool.",
+        "uk": "У готелі є великий басейн."
+      }
+    },
+    {
+      "id": "team-noun",
+      "word": "team",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "команда",
+      "ipa": "/tiːm/",
+      "example": {
+        "en": "Our team is very strong.",
+        "uk": "Наша команда дуже сильна."
+      }
+    },
+    {
+      "id": "television-noun",
+      "word": "television",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "телебачення, телевізор",
+      "ipa": "/ˈtel.ɪ.vɪʒ.ən/",
+      "example": {
+        "en": "I don't watch television.",
+        "uk": "Я не дивлюся телевізор."
+      }
+    },
+    {
+      "id": "tennis-noun",
+      "word": "tennis",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "теніс",
+      "ipa": "/ˈten.ɪs/",
+      "example": {
+        "en": "They play tennis on Sundays.",
+        "uk": "Щонеділі вони грають у теніс."
+      }
+    },
+    {
+      "id": "theatre-noun",
+      "word": "theatre",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "театр",
+      "ipa": "/ˈθɪə.tə/",
+      "example": {
+        "en": "The theatre is in the city centre.",
+        "uk": "Театр у центрі міста."
+      }
+    },
+    {
+      "id": "toy-noun",
+      "word": "toy",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "іграшка",
+      "ipa": "/tɔɪ/",
+      "example": {
+        "en": "The floor is covered with toys.",
+        "uk": "Уся підлога в іграшках."
+      }
+    },
+    {
+      "id": "video-noun",
+      "word": "video",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відео",
+      "ipa": "/ˈvɪd.i.əʊ/",
+      "example": {
+        "en": "I watch videos in English.",
+        "uk": "Я дивлюся відео англійською."
+      }
+    },
+    {
+      "id": "volleyball-noun",
+      "word": "volleyball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "волейбол",
+      "ipa": "/ˈvɒl.i.bɔːl/",
+      "example": {
+        "en": "We play volleyball on the beach.",
+        "uk": "Ми граємо у волейбол на пляжі."
+      }
+    },
+    {
+      "id": "walk-noun",
+      "word": "walk",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прогулянка",
+      "ipa": "/wɔːk/",
+      "example": {
+        "en": "Let's go for a walk.",
+        "uk": "Ходімо на прогулянку."
+      }
+    },
+    {
+      "id": "watch-verb",
+      "word": "watch",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "дивитися",
+      "ipa": "/wɒtʃ/",
+      "example": {
+        "en": "We watch films on Fridays.",
+        "uk": "Щоп'ятниці ми дивимося фільми."
+      }
+    },
+    {
+      "id": "win-verb",
+      "word": "win",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вигравати, перемагати",
+      "ipa": "/wɪn/",
+      "example": {
+        "en": "Our team often wins.",
+        "uk": "Наша команда часто перемагає."
+      }
+    },
+    {
+      "id": "adventure-noun",
+      "word": "adventure",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пригода",
+      "ipa": "/ədˈven.tʃə/",
+      "example": {
+        "en": "The trip was a real adventure.",
+        "uk": "Поїздка була справжньою пригодою."
+      }
+    },
+    {
+      "id": "audience-noun",
+      "word": "audience",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "глядачі, публіка",
+      "ipa": "/ˈɔː.di.əns/",
+      "example": {
+        "en": "The audience loved the show.",
+        "uk": "Глядачі були в захваті від вистави."
+      }
+    },
+    {
+      "id": "badminton-noun",
+      "word": "badminton",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бадмінтон",
+      "ipa": "/ˈbæd.mɪn.tən/",
+      "example": {
+        "en": "We played badminton in the garden.",
+        "uk": "Ми грали в саду в бадмінтон."
+      }
+    },
+    {
+      "id": "barbecue-noun",
+      "word": "barbecue",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "барбекю",
+      "ipa": "/ˈbɑː.bɪ.kjuː/",
+      "example": {
+        "en": "We had a barbecue on Saturday.",
+        "uk": "У суботу ми влаштували барбекю."
+      }
+    },
+    {
+      "id": "board-game-noun",
+      "word": "board game",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "настільна гра",
+      "ipa": "/ˈbɔːd ˌɡeɪm/",
+      "example": {
+        "en": "We play board games when it rains.",
+        "uk": "Коли йде дощ, ми граємо в настільні ігри."
+      }
+    },
+    {
+      "id": "camping-noun",
+      "word": "camping",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відпочинок із наметами",
+      "ipa": "/ˈkæm.pɪŋ/",
+      "example": {
+        "en": "We went camping in the mountains.",
+        "uk": "Ми їздили з наметами в гори."
+      }
+    },
+    {
+      "id": "chess-noun",
+      "word": "chess",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шахи",
+      "ipa": "/tʃes/",
+      "example": {
+        "en": "My grandfather taught me to play chess.",
+        "uk": "Дідусь навчив мене грати в шахи."
+      }
+    },
+    {
+      "id": "climb-verb",
+      "word": "climb",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "підніматися, лазити",
+      "ipa": "/klaɪm/",
+      "example": {
+        "en": "My son likes climbing trees.",
+        "uk": "Мій син любить лазити по деревах."
+      }
+    },
+    {
+      "id": "comic-noun",
+      "word": "comic",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "комікс",
+      "ipa": "/ˈkɒm.ɪk/",
+      "example": {
+        "en": "He has a big collection of comics.",
+        "uk": "У нього велика колекція коміксів."
+      }
+    },
+    {
+      "id": "competition-noun",
+      "word": "competition",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "змагання, конкурс",
+      "ipa": "/ˌkɒm.pəˈtɪʃ.ən/",
+      "example": {
+        "en": "She won a singing competition.",
+        "uk": "Вона виграла конкурс співу."
+      }
+    },
+    {
+      "id": "cycling-noun",
+      "word": "cycling",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "їзда на велосипеді",
+      "ipa": "/ˈsaɪ.klɪŋ/",
+      "example": {
+        "en": "Cycling is cheap and healthy.",
+        "uk": "Їздити на велосипеді дешево й корисно."
+      }
+    },
+    {
+      "id": "dancer-noun",
+      "word": "dancer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "танцівник, танцівниця",
+      "ipa": "/ˈdɑːn.sə/",
+      "example": {
+        "en": "She wants to be a professional dancer.",
+        "uk": "Вона хоче стати професійною танцівницею."
+      }
+    },
+    {
+      "id": "drawing-noun",
+      "word": "drawing",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "малюнок",
+      "ipa": "/ˈdrɔː.ɪŋ/",
+      "example": {
+        "en": "There are children's drawings on the wall.",
+        "uk": "На стіні висять дитячі малюнки."
+      }
+    },
+    {
+      "id": "entertainment-noun",
+      "word": "entertainment",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "розваги",
+      "ipa": "/ˌen.təˈteɪn.mənt/",
+      "example": {
+        "en": "There isn't much entertainment in the village.",
+        "uk": "У селі мало розваг."
+      }
+    },
+    {
+      "id": "episode-noun",
+      "word": "episode",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "серія, епізод",
+      "ipa": "/ˈep.ɪ.səʊd/",
+      "example": {
+        "en": "I watched three episodes last night.",
+        "uk": "Учора ввечері я подивився три серії."
+      }
+    },
+    {
+      "id": "exhibition-noun",
+      "word": "exhibition",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "виставка",
+      "ipa": "/ˌek.sɪˈbɪʃ.ən/",
+      "example": {
+        "en": "There is an exhibition of old cars in the museum.",
+        "uk": "У музеї проходить виставка старих автомобілів."
+      }
+    },
+    {
+      "id": "film-noun",
+      "word": "film",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фільм",
+      "ipa": "/fɪlm/",
+      "example": {
+        "en": "The film was too long.",
+        "uk": "Фільм був задовгий."
+      }
+    },
+    {
+      "id": "golf-noun",
+      "word": "golf",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "гольф",
+      "ipa": "/ɡɒlf/",
+      "example": {
+        "en": "He plays golf with his friends.",
+        "uk": "Він грає в гольф із друзями."
+      }
+    },
+    {
+      "id": "hiking-noun",
+      "word": "hiking",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "піші походи",
+      "ipa": "/ˈhaɪ.kɪŋ/",
+      "example": {
+        "en": "You need good boots for hiking.",
+        "uk": "Для походів потрібні хороші черевики."
+      }
+    },
+    {
+      "id": "hockey-noun",
+      "word": "hockey",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "хокей",
+      "ipa": "/ˈhɒk.i/",
+      "example": {
+        "en": "Hockey is a very fast game.",
+        "uk": "Хокей — дуже швидка гра."
+      }
+    },
+    {
+      "id": "instrument-noun",
+      "word": "instrument",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "інструмент (музичний)",
+      "ipa": "/ˈɪn.strə.mənt/",
+      "example": {
+        "en": "Do you play any instruments?",
+        "uk": "Ти граєш на якомусь інструменті?"
+      }
+    },
+    {
+      "id": "lose-verb",
+      "word": "lose",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "програвати",
+      "ipa": "/luːz/",
+      "example": {
+        "en": "We lost the match two to one.",
+        "uk": "Ми програли матч два — один."
+      }
+    },
+    {
+      "id": "novel-noun",
+      "word": "novel",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "роман",
+      "ipa": "/ˈnɒv.əl/",
+      "example": {
+        "en": "I am reading a novel about the war.",
+        "uk": "Я читаю роман про війну."
+      }
+    },
+    {
+      "id": "photography-noun",
+      "word": "photography",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фотографування, фотографія",
+      "ipa": "/fəˈtɒɡ.rə.fi/",
+      "example": {
+        "en": "He is interested in photography.",
+        "uk": "Він захоплюється фотографією."
+      }
+    },
+    {
+      "id": "running-noun",
+      "word": "running",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "біг",
+      "ipa": "/ˈrʌn.ɪŋ/",
+      "example": {
+        "en": "Running helps me to relax.",
+        "uk": "Біг допомагає мені розслабитися."
+      }
+    },
+    {
+      "id": "show-noun",
+      "word": "show",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шоу, вистава",
+      "ipa": "/ʃəʊ/",
+      "example": {
+        "en": "The show starts in ten minutes.",
+        "uk": "Вистава починається за десять хвилин."
+      }
+    },
+    {
+      "id": "skate-verb",
+      "word": "skate",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кататися на ковзанах",
+      "ipa": "/skeɪt/",
+      "example": {
+        "en": "We skated on the lake last winter.",
+        "uk": "Минулої зими ми каталися на ковзанах на озері."
+      }
+    },
+    {
+      "id": "ski-verb",
+      "word": "ski",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кататися на лижах",
+      "ipa": "/skiː/",
+      "example": {
+        "en": "I learned to ski when I was six.",
+        "uk": "Я навчився кататися на лижах у шість років."
+      }
+    },
+    {
+      "id": "surfing-noun",
+      "word": "surfing",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "серфінг",
+      "ipa": "/ˈsɜː.fɪŋ/",
+      "example": {
+        "en": "The waves are good for surfing today.",
+        "uk": "Сьогодні гарні хвилі для серфінгу."
+      }
+    },
+    {
+      "id": "table-tennis-noun",
+      "word": "table tennis",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "настільний теніс",
+      "ipa": "/ˈteɪ.bəl ˌten.ɪs/",
+      "example": {
+        "en": "There is a table tennis table at school.",
+        "uk": "У школі є стіл для настільного тенісу."
+      }
+    },
+    {
+      "id": "video-game-noun",
+      "word": "video game",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відеогра",
+      "ipa": "/ˈvɪd.i.əʊ ˌɡeɪm/",
+      "example": {
+        "en": "My son plays too many video games.",
+        "uk": "Мій син забагато грає у відеоігри."
+      }
+    },
+    {
+      "id": "violin-noun",
+      "word": "violin",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "скрипка",
+      "ipa": "/ˌvaɪəˈlɪn/",
+      "example": {
+        "en": "She started to play the violin at five.",
+        "uk": "Вона почала грати на скрипці в п'ять років."
+      }
+    },
+    {
+      "id": "winner-noun",
+      "word": "winner",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "переможець, переможниця",
+      "ipa": "/ˈwɪn.ə/",
+      "example": {
+        "en": "The winner gets a gold medal.",
+        "uk": "Переможець отримує золоту медаль."
+      }
+    }
+  ]
+}

@@ -31,7 +31,10 @@ describe('Topics API (e2e)', () => {
       id: 'place',
       name: 'Де і куди',
       section: 'basics',
-      words: [word('abroad', 'A1')],
+      words: [
+        word('outside', 'A1'),
+        { ...word('outside', 'A1'), id: 'outside-adv', partOfSpeech: 'adv' },
+      ],
     })
     await insertDrafts(db, [
       { id: 'onion-noun', word: 'onion', partOfSpeech: 'noun', level: 'A2' },
@@ -88,6 +91,15 @@ describe('Topics API (e2e)', () => {
       expect(food.levels.map(({ examples }) => examples.toSorted())).toEqual([
         ['tea'],
         ['garlic', 'pear', 'pâté'],
+      ])
+    })
+
+    it('shows a word once in the examples, even if it is two parts of speech', async () => {
+      const response = await get('/api/topics').expect(200)
+
+      const [place] = TopicSummary.array().parse(response.body)
+      expect(place.levels).toEqual([
+        { level: 'A1', wordCount: 2, examples: ['outside'] },
       ])
     })
   })

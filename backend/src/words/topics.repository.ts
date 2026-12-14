@@ -4,24 +4,26 @@ import { Pool } from 'pg'
 
 // Hash order: the examples look random but stay the same between requests.
 const FIND_SUMMARIES = `
-  WITH topic_levels AS (
-    SELECT
-      topics.id,
-      topics.name,
-      topics.section,
-      words.level,
-      count(*) AS word_count,
-      (array_agg(words.word ORDER BY md5(words.id)))[:$1] AS examples
-    FROM topics
-    JOIN word_topics ON word_topics.topic_id = topics.id
+  WITH spellings AS (
+    SELECT word_topics.topic_id, words.level, words.word, count(*) AS word_count
+    FROM word_topics
     JOIN words ON words.id = word_topics.word_id
     WHERE words.is_published
-    GROUP BY topics.id, words.level
+    GROUP BY word_topics.topic_id, words.level, words.word
+  ),
+  topic_levels AS (
+    SELECT
+      topic_id,
+      level,
+      sum(word_count) AS word_count,
+      (array_agg(word ORDER BY md5(word)))[:$1] AS examples
+    FROM spellings
+    GROUP BY topic_id, level
   )
   SELECT
-    id,
-    name,
-    section,
+    topics.id,
+    topics.name,
+    topics.section,
     json_agg(
       json_build_object(
         'level', level,
@@ -31,8 +33,9 @@ const FIND_SUMMARIES = `
       ORDER BY level
     ) AS levels
   FROM topic_levels
-  GROUP BY id, name, section
-  ORDER BY name COLLATE "uk-x-icu"
+  JOIN topics ON topics.id = topic_levels.topic_id
+  GROUP BY topics.id
+  ORDER BY topics.name COLLATE "uk-x-icu"
 `
 
 const FIND_TOPIC = `

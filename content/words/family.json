@@ -1,0 +1,1003 @@
+{
+  "id": "family",
+  "name": "Сім’я і друзі",
+  "section": "topics",
+  "words": [
+    {
+      "id": "address-noun",
+      "word": "address",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "адреса",
+      "ipa": "/əˈdres/",
+      "example": {
+        "en": "What's your address?",
+        "uk": "Яка в тебе адреса?"
+      }
+    },
+    {
+      "id": "age-noun",
+      "word": "age",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вік",
+      "ipa": "/eɪdʒ/",
+      "example": {
+        "en": "We are the same age.",
+        "uk": "Ми одного віку."
+      }
+    },
+    {
+      "id": "aunt-noun",
+      "word": "aunt",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тітка",
+      "ipa": "/ɑːnt/",
+      "example": {
+        "en": "My aunt lives in Lviv.",
+        "uk": "Моя тітка живе у Львові."
+      }
+    },
+    {
+      "id": "baby-noun",
+      "word": "baby",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "немовля, малюк",
+      "ipa": "/ˈbeɪ.bi/",
+      "example": {
+        "en": "The baby is sleeping.",
+        "uk": "Малюк спить."
+      }
+    },
+    {
+      "id": "birth-noun",
+      "word": "birth",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "народження",
+      "ipa": "/bɜːθ/",
+      "example": {
+        "en": "What is your date of birth?",
+        "uk": "Яка твоя дата народження?"
+      }
+    },
+    {
+      "id": "birthday-noun",
+      "word": "birthday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "день народження",
+      "ipa": "/ˈbɜːθ.deɪ/",
+      "example": {
+        "en": "My birthday is in May.",
+        "uk": "Мій день народження у травні."
+      }
+    },
+    {
+      "id": "boy-noun",
+      "word": "boy",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "хлопчик, хлопець",
+      "ipa": "/bɔɪ/",
+      "example": {
+        "en": "There are ten boys in my class.",
+        "uk": "У моєму класі десять хлопців."
+      }
+    },
+    {
+      "id": "boyfriend-noun",
+      "word": "boyfriend",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "хлопець (коханий)",
+      "ipa": "/ˈbɔɪ.frend/",
+      "example": {
+        "en": "Her boyfriend is from Odesa.",
+        "uk": "Її хлопець з Одеси."
+      }
+    },
+    {
+      "id": "brother-noun",
+      "word": "brother",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "брат",
+      "ipa": "/ˈbrʌð.ə/",
+      "example": {
+        "en": "My brother is a student.",
+        "uk": "Мій брат — студент."
+      }
+    },
+    {
+      "id": "celebrate-verb",
+      "word": "celebrate",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "святкувати",
+      "ipa": "/ˈsel.ə.breɪt/",
+      "example": {
+        "en": "We celebrate my birthday at home.",
+        "uk": "Мій день народження ми святкуємо вдома."
+      }
+    },
+    {
+      "id": "child-noun",
+      "word": "child",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дитина",
+      "ipa": "/tʃaɪld/",
+      "example": {
+        "en": "They have one child.",
+        "uk": "У них одна дитина."
+      }
+    },
+    {
+      "id": "cousin-noun",
+      "word": "cousin",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "двоюрідний брат, двоюрідна сестра",
+      "ipa": "/ˈkʌz.ən/",
+      "example": {
+        "en": "My cousin is ten years old.",
+        "uk": "Моїй двоюрідній сестрі десять років."
+      }
+    },
+    {
+      "id": "dad-noun",
+      "word": "dad",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тато",
+      "ipa": "/dæd/",
+      "example": {
+        "en": "My dad is at work.",
+        "uk": "Мій тато на роботі."
+      }
+    },
+    {
+      "id": "daughter-noun",
+      "word": "daughter",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "донька",
+      "ipa": "/ˈdɔː.tə/",
+      "example": {
+        "en": "Their daughter is five.",
+        "uk": "Їхній доньці п'ять років."
+      }
+    },
+    {
+      "id": "family-noun",
+      "word": "family",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сім'я, родина",
+      "ipa": "/ˈfæm.əl.i/",
+      "example": {
+        "en": "I have a big family.",
+        "uk": "У мене велика сім'я."
+      }
+    },
+    {
+      "id": "father-noun",
+      "word": "father",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "батько",
+      "ipa": "/ˈfɑː.ðə/",
+      "example": {
+        "en": "Her father is a doctor.",
+        "uk": "Її батько — лікар."
+      }
+    },
+    {
+      "id": "friend-noun",
+      "word": "friend",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "друг, подруга",
+      "ipa": "/frend/",
+      "example": {
+        "en": "She is my best friend.",
+        "uk": "Вона моя найкраща подруга."
+      }
+    },
+    {
+      "id": "gift-noun",
+      "word": "gift",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "подарунок",
+      "ipa": "/ɡɪft/",
+      "example": {
+        "en": "Thank you for the gift!",
+        "uk": "Дякую за подарунок!"
+      }
+    },
+    {
+      "id": "girl-noun",
+      "word": "girl",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дівчинка, дівчина",
+      "ipa": "/ɡɜːl/",
+      "example": {
+        "en": "Who is that girl?",
+        "uk": "Хто ця дівчина?"
+      }
+    },
+    {
+      "id": "girlfriend-noun",
+      "word": "girlfriend",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дівчина (кохана)",
+      "ipa": "/ˈɡɜːl.frend/",
+      "example": {
+        "en": "His girlfriend speaks three languages.",
+        "uk": "Його дівчина розмовляє трьома мовами."
+      }
+    },
+    {
+      "id": "grandfather-noun",
+      "word": "grandfather",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дідусь",
+      "ipa": "/ˈɡrænˌfɑː.ðə/",
+      "example": {
+        "en": "My grandfather has a big garden.",
+        "uk": "У мого дідуся великий сад."
+      }
+    },
+    {
+      "id": "grandma-noun",
+      "word": "grandma",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бабуся (розмовне)",
+      "ipa": "/ˈɡræn.mɑː/",
+      "example": {
+        "en": "Grandma makes the best soup.",
+        "uk": "Бабуся варить найкращий суп."
+      }
+    },
+    {
+      "id": "grandmother-noun",
+      "word": "grandmother",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бабуся",
+      "ipa": "/ˈɡrænˌmʌð.ə/",
+      "example": {
+        "en": "My grandmother is seventy.",
+        "uk": "Моїй бабусі сімдесят років."
+      }
+    },
+    {
+      "id": "grandpa-noun",
+      "word": "grandpa",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дідусь (розмовне)",
+      "ipa": "/ˈɡræn.pɑː/",
+      "example": {
+        "en": "Grandpa reads a book every evening.",
+        "uk": "Дідусь щовечора читає книжку."
+      }
+    },
+    {
+      "id": "grandparent-noun",
+      "word": "grandparents",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бабуся й дідусь",
+      "ipa": "/ˈɡrænˌpeə.rənts/",
+      "example": {
+        "en": "My grandparents live in a village.",
+        "uk": "Мої бабуся й дідусь живуть у селі."
+      }
+    },
+    {
+      "id": "guest-noun",
+      "word": "guest",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гість",
+      "ipa": "/ɡest/",
+      "example": {
+        "en": "We have guests today.",
+        "uk": "У нас сьогодні гості."
+      }
+    },
+    {
+      "id": "guy-noun",
+      "word": "guy",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "хлопець (розмовне)",
+      "ipa": "/ɡaɪ/",
+      "example": {
+        "en": "He's a nice guy.",
+        "uk": "Він приємний хлопець."
+      }
+    },
+    {
+      "id": "help-verb",
+      "word": "help",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "допомагати",
+      "ipa": "/help/",
+      "example": {
+        "en": "I help my mum in the kitchen.",
+        "uk": "Я допомагаю мамі на кухні."
+      }
+    },
+    {
+      "id": "husband-noun",
+      "word": "husband",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "чоловік (у шлюбі)",
+      "ipa": "/ˈhʌz.bənd/",
+      "example": {
+        "en": "This is my husband, Andrii.",
+        "uk": "Це мій чоловік Андрій."
+      }
+    },
+    {
+      "id": "introduce-verb",
+      "word": "introduce",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знайомити, представляти",
+      "ipa": "/ˌɪn.trəˈdjuːs/",
+      "example": {
+        "en": "Let me introduce my sister.",
+        "uk": "Дозвольте представити мою сестру."
+      }
+    },
+    {
+      "id": "kid-noun",
+      "word": "kid",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дитина (розмовне)",
+      "ipa": "/kɪd/",
+      "example": {
+        "en": "The kids are in the garden.",
+        "uk": "Діти в саду."
+      }
+    },
+    {
+      "id": "lady-noun",
+      "word": "lady",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пані, жінка",
+      "ipa": "/ˈleɪ.di/",
+      "example": {
+        "en": "An old lady lives next door.",
+        "uk": "Поруч живе старенька пані."
+      }
+    },
+    {
+      "id": "last-name-noun",
+      "word": "last name",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прізвище",
+      "ipa": "/ˈlɑːst ˌneɪm/",
+      "example": {
+        "en": "What's your last name?",
+        "uk": "Яке твоє прізвище?"
+      }
+    },
+    {
+      "id": "man-noun",
+      "word": "man",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "чоловік",
+      "ipa": "/mæn/",
+      "example": {
+        "en": "Who is that tall man?",
+        "uk": "Хто цей високий чоловік?"
+      }
+    },
+    {
+      "id": "meet-verb",
+      "word": "meet",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "зустрічатися, знайомитися",
+      "ipa": "/miːt/",
+      "example": {
+        "en": "I meet my friends on Saturdays.",
+        "uk": "Щосуботи я зустрічаюся з друзями."
+      }
+    },
+    {
+      "id": "mom-noun",
+      "word": "mom",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мама (у США)",
+      "ipa": "/mɒm/",
+      "example": {
+        "en": "Mom, where are you?",
+        "uk": "Мамо, ти де?"
+      }
+    },
+    {
+      "id": "mother-noun",
+      "word": "mother",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мати",
+      "ipa": "/ˈmʌð.ə/",
+      "example": {
+        "en": "My mother is a teacher.",
+        "uk": "Моя мати — вчителька."
+      }
+    },
+    {
+      "id": "mum-noun",
+      "word": "mum",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мама",
+      "ipa": "/mʌm/",
+      "example": {
+        "en": "I call my mum every day.",
+        "uk": "Я щодня телефоную мамі."
+      }
+    },
+    {
+      "id": "name-noun",
+      "word": "name",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ім'я, назва",
+      "ipa": "/neɪm/",
+      "example": {
+        "en": "My name is Olena.",
+        "uk": "Мене звати Олена."
+      }
+    },
+    {
+      "id": "neighbour-noun",
+      "word": "neighbour",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сусід, сусідка",
+      "ipa": "/ˈneɪ.bə/",
+      "example": {
+        "en": "Our neighbours have two dogs.",
+        "uk": "У наших сусідів два собаки."
+      }
+    },
+    {
+      "id": "old-adj",
+      "word": "old",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "старий",
+      "ipa": "/əʊld/",
+      "example": {
+        "en": "Our dog is very old.",
+        "uk": "Наш собака дуже старий."
+      }
+    },
+    {
+      "id": "parent-noun",
+      "word": "parent",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "один із батьків",
+      "ipa": "/ˈpeə.rənt/",
+      "example": {
+        "en": "My parents are at home.",
+        "uk": "Мої батьки вдома."
+      }
+    },
+    {
+      "id": "partner-noun",
+      "word": "partner",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "партнер, партнерка",
+      "ipa": "/ˈpɑːt.nə/",
+      "example": {
+        "en": "I live with my partner.",
+        "uk": "Я живу зі своїм партнером."
+      }
+    },
+    {
+      "id": "people-noun",
+      "word": "people",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "люди",
+      "ipa": "/ˈpiː.pəl/",
+      "example": {
+        "en": "There are six people in my family.",
+        "uk": "У моїй сім'ї шестеро людей."
+      }
+    },
+    {
+      "id": "person-noun",
+      "word": "person",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "людина, особа",
+      "ipa": "/ˈpɜː.sən/",
+      "example": {
+        "en": "He is a very kind person.",
+        "uk": "Він дуже добра людина."
+      }
+    },
+    {
+      "id": "pet-noun",
+      "word": "pet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "домашній улюбленець",
+      "ipa": "/pet/",
+      "example": {
+        "en": "Do you have any pets?",
+        "uk": "У тебе є домашні улюбленці?"
+      }
+    },
+    {
+      "id": "present-noun",
+      "word": "present",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "подарунок",
+      "ipa": "/ˈprez.ənt/",
+      "example": {
+        "en": "This present is for you.",
+        "uk": "Цей подарунок для тебе."
+      }
+    },
+    {
+      "id": "share-verb",
+      "word": "share",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ділитися, користуватися разом",
+      "ipa": "/ʃeə/",
+      "example": {
+        "en": "I share a room with my brother.",
+        "uk": "Я живу в одній кімнаті з братом."
+      }
+    },
+    {
+      "id": "sister-noun",
+      "word": "sister",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сестра",
+      "ipa": "/ˈsɪs.tə/",
+      "example": {
+        "en": "My sister is fifteen.",
+        "uk": "Моїй сестрі п'ятнадцять років."
+      }
+    },
+    {
+      "id": "son-noun",
+      "word": "son",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "син",
+      "ipa": "/sʌn/",
+      "example": {
+        "en": "Their son goes to school.",
+        "uk": "Їхній син ходить до школи."
+      }
+    },
+    {
+      "id": "talk-verb",
+      "word": "talk",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "розмовляти",
+      "ipa": "/tɔːk/",
+      "example": {
+        "en": "We talk on the phone every evening.",
+        "uk": "Ми щовечора розмовляємо телефоном."
+      }
+    },
+    {
+      "id": "uncle-noun",
+      "word": "uncle",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дядько",
+      "ipa": "/ˈʌŋ.kəl/",
+      "example": {
+        "en": "My uncle has a farm.",
+        "uk": "Мій дядько має ферму."
+      }
+    },
+    {
+      "id": "visit-verb",
+      "word": "visit",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "відвідувати",
+      "ipa": "/ˈvɪz.ɪt/",
+      "example": {
+        "en": "We visit our grandparents in summer.",
+        "uk": "Улітку ми відвідуємо бабусю й дідуся."
+      }
+    },
+    {
+      "id": "wife-noun",
+      "word": "wife",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дружина",
+      "ipa": "/waɪf/",
+      "example": {
+        "en": "His wife is a nurse.",
+        "uk": "Його дружина — медсестра."
+      }
+    },
+    {
+      "id": "woman-noun",
+      "word": "woman",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "жінка",
+      "ipa": "/ˈwʊm.ən/",
+      "example": {
+        "en": "That woman is my teacher.",
+        "uk": "Ця жінка — моя вчителька."
+      }
+    },
+    {
+      "id": "young-adj",
+      "word": "young",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "молодий",
+      "ipa": "/jʌŋ/",
+      "example": {
+        "en": "My parents are young.",
+        "uk": "Мої батьки молоді."
+      }
+    },
+    {
+      "id": "adult-noun",
+      "word": "adult",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дорослий",
+      "ipa": "/ˈæd.ʌlt/",
+      "example": {
+        "en": "Tickets for adults are ten euros.",
+        "uk": "Квитки для дорослих коштують десять євро."
+      }
+    },
+    {
+      "id": "anniversary-noun",
+      "word": "anniversary",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "річниця",
+      "ipa": "/ˌæn.ɪˈvɜː.sər.i/",
+      "example": {
+        "en": "Today is our wedding anniversary.",
+        "uk": "Сьогодні річниця нашого весілля."
+      }
+    },
+    {
+      "id": "argue-verb",
+      "word": "argue",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "сперечатися, сваритися",
+      "ipa": "/ˈɑːɡ.juː/",
+      "example": {
+        "en": "My brothers often argue about football.",
+        "uk": "Мої брати часто сперечаються про футбол."
+      }
+    },
+    {
+      "id": "bride-noun",
+      "word": "bride",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "наречена",
+      "ipa": "/braɪd/",
+      "example": {
+        "en": "The bride wore a white dress.",
+        "uk": "Наречена була в білій сукні."
+      }
+    },
+    {
+      "id": "childhood-noun",
+      "word": "childhood",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дитинство",
+      "ipa": "/ˈtʃaɪld.hʊd/",
+      "example": {
+        "en": "I had a happy childhood.",
+        "uk": "У мене було щасливе дитинство."
+      }
+    },
+    {
+      "id": "couple-noun",
+      "word": "couple",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пара (двоє людей)",
+      "ipa": "/ˈkʌp.əl/",
+      "example": {
+        "en": "A young couple lives next door.",
+        "uk": "Поруч живе молода пара."
+      }
+    },
+    {
+      "id": "elderly-adj",
+      "word": "elderly",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "літній, похилого віку",
+      "ipa": "/ˈel.dəl.i/",
+      "example": {
+        "en": "She helps her elderly neighbour.",
+        "uk": "Вона допомагає своїй літній сусідці."
+      }
+    },
+    {
+      "id": "female-adj",
+      "word": "female",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жіночий, жіночої статі",
+      "ipa": "/ˈfiː.meɪl/",
+      "example": {
+        "en": "Most of our teachers are female.",
+        "uk": "Більшість наших учителів — жінки."
+      }
+    },
+    {
+      "id": "first-name-noun",
+      "word": "first name",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ім'я (не прізвище)",
+      "ipa": "/ˈfɜːst ˌneɪm/",
+      "example": {
+        "en": "Write your first name here.",
+        "uk": "Напишіть тут своє ім'я."
+      }
+    },
+    {
+      "id": "friendship-noun",
+      "word": "friendship",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дружба",
+      "ipa": "/ˈfrend.ʃɪp/",
+      "example": {
+        "en": "Our friendship started at school.",
+        "uk": "Наша дружба почалася у школі."
+      }
+    },
+    {
+      "id": "generation-noun",
+      "word": "generation",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "покоління",
+      "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+      "example": {
+        "en": "Three generations live in this house.",
+        "uk": "У цьому будинку живуть три покоління."
+      }
+    },
+    {
+      "id": "grandchild-noun",
+      "word": "grandchild",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "онук, онучка",
+      "ipa": "/ˈɡræn.tʃaɪld/",
+      "example": {
+        "en": "She has five grandchildren.",
+        "uk": "У неї п'ятеро онуків."
+      }
+    },
+    {
+      "id": "granddaughter-noun",
+      "word": "granddaughter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "онучка",
+      "ipa": "/ˈɡrænˌdɔː.tə/",
+      "example": {
+        "en": "Her granddaughter is a pilot.",
+        "uk": "Її онучка — пілотка."
+      }
+    },
+    {
+      "id": "grandson-noun",
+      "word": "grandson",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "онук",
+      "ipa": "/ˈɡræn.sʌn/",
+      "example": {
+        "en": "He plays chess with his grandson.",
+        "uk": "Він грає в шахи з онуком."
+      }
+    },
+    {
+      "id": "grow-up-verb",
+      "word": "grow up",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "виростати, дорослішати",
+      "ipa": "/ˌɡrəʊ ˈʌp/",
+      "example": {
+        "en": "I grew up in a small town.",
+        "uk": "Я виріс у маленькому місті."
+      }
+    },
+    {
+      "id": "hug-verb",
+      "word": "hug",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "обіймати",
+      "ipa": "/hʌɡ/",
+      "example": {
+        "en": "She hugged her son and smiled.",
+        "uk": "Вона обійняла сина й усміхнулася."
+      }
+    },
+    {
+      "id": "invite-verb",
+      "word": "invite",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "запрошувати",
+      "ipa": "/ɪnˈvaɪt/",
+      "example": {
+        "en": "They invited us to dinner.",
+        "uk": "Вони запросили нас на вечерю."
+      }
+    },
+    {
+      "id": "male-adj",
+      "word": "male",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "чоловічий, чоловічої статі",
+      "ipa": "/meɪl/",
+      "example": {
+        "en": "There are three male nurses in our hospital.",
+        "uk": "У нашій лікарні працює три медбрати."
+      }
+    },
+    {
+      "id": "married-adj",
+      "word": "married",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "одружений, заміжня",
+      "ipa": "/ˈmær.id/",
+      "example": {
+        "en": "They have been married for twenty years.",
+        "uk": "Вони одружені вже двадцять років."
+      }
+    },
+    {
+      "id": "marry-verb",
+      "word": "marry",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "одружуватися, виходити заміж",
+      "ipa": "/ˈmær.i/",
+      "example": {
+        "en": "She married her school friend.",
+        "uk": "Вона вийшла заміж за шкільного друга."
+      }
+    },
+    {
+      "id": "penfriend-noun",
+      "word": "penfriend",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "друг за листуванням",
+      "ipa": "/ˈpen.frend/",
+      "example": {
+        "en": "I have a penfriend in Canada.",
+        "uk": "У мене є друг за листуванням у Канаді."
+      }
+    },
+    {
+      "id": "relative-noun",
+      "word": "relative",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "родич, родичка",
+      "ipa": "/ˈrel.ə.tɪv/",
+      "example": {
+        "en": "We have relatives in Poland.",
+        "uk": "У нас є родичі в Польщі."
+      }
+    },
+    {
+      "id": "single-adj",
+      "word": "single",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "неодружений, незаміжня",
+      "ipa": "/ˈsɪŋ.ɡəl/",
+      "example": {
+        "en": "My older brother is still single.",
+        "uk": "Мій старший брат досі неодружений."
+      }
+    },
+    {
+      "id": "stranger-noun",
+      "word": "stranger",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "незнайомець, незнайомка",
+      "ipa": "/ˈstreɪn.dʒə/",
+      "example": {
+        "en": "Don't talk to strangers.",
+        "uk": "Не розмовляй із незнайомцями."
+      }
+    },
+    {
+      "id": "surname-noun",
+      "word": "surname",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "прізвище",
+      "ipa": "/ˈsɜː.neɪm/",
+      "example": {
+        "en": "How do you spell your surname?",
+        "uk": "Як пишеться ваше прізвище?"
+      }
+    },
+    {
+      "id": "teenager-noun",
+      "word": "teenager",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "підліток",
+      "ipa": "/ˈtiːnˌeɪ.dʒə/",
+      "example": {
+        "en": "This film is popular with teenagers.",
+        "uk": "Цей фільм популярний серед підлітків."
+      }
+    },
+    {
+      "id": "wedding-noun",
+      "word": "wedding",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "весілля",
+      "ipa": "/ˈwed.ɪŋ/",
+      "example": {
+        "en": "We danced all night at their wedding.",
+        "uk": "На їхньому весіллі ми танцювали всю ніч."
+      }
+    }
+  ]
+}

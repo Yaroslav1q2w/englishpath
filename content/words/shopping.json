@@ -1,0 +1,847 @@
+{
+  "id": "shopping",
+  "name": "Покупки",
+  "section": "topics",
+  "words": [
+    {
+      "id": "bag-noun",
+      "word": "bag",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сумка, пакет",
+      "ipa": "/bæɡ/",
+      "example": {
+        "en": "Do you need a bag?",
+        "uk": "Вам потрібен пакет?"
+      }
+    },
+    {
+      "id": "borrow-verb",
+      "word": "borrow",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "позичати (у когось)",
+      "ipa": "/ˈbɒr.əʊ/",
+      "example": {
+        "en": "Can I borrow ten dollars?",
+        "uk": "Можна позичити в тебе десять доларів?"
+      }
+    },
+    {
+      "id": "bring-verb",
+      "word": "bring",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "приносити",
+      "ipa": "/brɪŋ/",
+      "example": {
+        "en": "Bring some water, please.",
+        "uk": "Принеси, будь ласка, води."
+      }
+    },
+    {
+      "id": "buy-verb",
+      "word": "buy",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "купувати",
+      "ipa": "/baɪ/",
+      "example": {
+        "en": "I buy vegetables at the market.",
+        "uk": "Я купую овочі на ринку."
+      }
+    },
+    {
+      "id": "card-noun",
+      "word": "card",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "картка (банківська)",
+      "ipa": "/kɑːd/",
+      "example": {
+        "en": "Can I pay by card?",
+        "uk": "Можна заплатити карткою?"
+      }
+    },
+    {
+      "id": "choose-verb",
+      "word": "choose",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вибирати",
+      "ipa": "/tʃuːz/",
+      "example": {
+        "en": "I can't choose between these two dresses.",
+        "uk": "Я не можу вибрати між цими двома сукнями."
+      }
+    },
+    {
+      "id": "closed-adj",
+      "word": "closed",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "зачинений",
+      "ipa": "/kləʊzd/",
+      "example": {
+        "en": "The shop is closed on Sundays.",
+        "uk": "У неділю крамниця зачинена."
+      }
+    },
+    {
+      "id": "credit-card-noun",
+      "word": "credit card",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кредитна картка",
+      "ipa": "/ˈkred.ɪt ˌkɑːd/",
+      "example": {
+        "en": "I don't have a credit card.",
+        "uk": "У мене немає кредитної картки."
+      }
+    },
+    {
+      "id": "different-adj",
+      "word": "different",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "інший, різний",
+      "ipa": "/ˈdɪf.ər.ənt/",
+      "example": {
+        "en": "Do you have this bag in a different colour?",
+        "uk": "У вас є ця сумка іншого кольору?"
+      }
+    },
+    {
+      "id": "dollar-noun",
+      "word": "dollar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "долар",
+      "ipa": "/ˈdɒl.ə/",
+      "example": {
+        "en": "This book is five dollars.",
+        "uk": "Ця книжка коштує п'ять доларів."
+      }
+    },
+    {
+      "id": "expensive-adj",
+      "word": "expensive",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "дорогий",
+      "ipa": "/ɪkˈspen.sɪv/",
+      "example": {
+        "en": "That watch is too expensive.",
+        "uk": "Той годинник задорогий."
+      }
+    },
+    {
+      "id": "free-adj",
+      "word": "free",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "безкоштовний",
+      "ipa": "/friː/",
+      "example": {
+        "en": "The coffee here is free.",
+        "uk": "Кава тут безкоштовна."
+      }
+    },
+    {
+      "id": "get-verb",
+      "word": "get",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "отримувати, діставати",
+      "ipa": "/ɡet/",
+      "example": {
+        "en": "Where can I get a map?",
+        "uk": "Де можна взяти карту?"
+      }
+    },
+    {
+      "id": "give-verb",
+      "word": "give",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "давати",
+      "ipa": "/ɡɪv/",
+      "example": {
+        "en": "Can you give me a bag, please?",
+        "uk": "Дайте мені, будь ласка, пакет."
+      }
+    },
+    {
+      "id": "large-adj",
+      "word": "large",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "великий",
+      "ipa": "/lɑːdʒ/",
+      "example": {
+        "en": "Do you have this shirt in a large size?",
+        "uk": "У вас є ця сорочка великого розміру?"
+      }
+    },
+    {
+      "id": "look-for-verb",
+      "word": "look for",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "шукати",
+      "ipa": "/ˈlʊk ˌfɔː/",
+      "example": {
+        "en": "I'm looking for a present for my mum.",
+        "uk": "Я шукаю подарунок для мами."
+      }
+    },
+    {
+      "id": "money-noun",
+      "word": "money",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гроші",
+      "ipa": "/ˈmʌn.i/",
+      "example": {
+        "en": "I don't have any money.",
+        "uk": "У мене немає грошей."
+      }
+    },
+    {
+      "id": "need-verb",
+      "word": "need",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "потребувати",
+      "ipa": "/niːd/",
+      "example": {
+        "en": "We need some bread and milk.",
+        "uk": "Нам потрібні хліб і молоко."
+      }
+    },
+    {
+      "id": "new-adj",
+      "word": "new",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "новий",
+      "ipa": "/njuː/",
+      "example": {
+        "en": "I want a new phone.",
+        "uk": "Я хочу новий телефон."
+      }
+    },
+    {
+      "id": "open-adj",
+      "word": "open",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "відчинений, відкритий",
+      "ipa": "/ˈəʊ.pən/",
+      "example": {
+        "en": "The supermarket is open all night.",
+        "uk": "Супермаркет працює цілу ніч."
+      }
+    },
+    {
+      "id": "pay-verb",
+      "word": "pay",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "платити",
+      "ipa": "/peɪ/",
+      "example": {
+        "en": "You can pay here.",
+        "uk": "Заплатити можна тут."
+      }
+    },
+    {
+      "id": "poor-adj",
+      "word": "poor",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "бідний",
+      "ipa": "/pɔː/",
+      "example": {
+        "en": "They are poor but happy.",
+        "uk": "Вони бідні, але щасливі."
+      }
+    },
+    {
+      "id": "price-noun",
+      "word": "price",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ціна",
+      "ipa": "/praɪs/",
+      "example": {
+        "en": "What is the price of this lamp?",
+        "uk": "Яка ціна цієї лампи?"
+      }
+    },
+    {
+      "id": "rich-adj",
+      "word": "rich",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "багатий",
+      "ipa": "/rɪtʃ/",
+      "example": {
+        "en": "She is rich and famous.",
+        "uk": "Вона багата й відома."
+      }
+    },
+    {
+      "id": "sale-noun",
+      "word": "sale",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "розпродаж",
+      "ipa": "/seɪl/",
+      "example": {
+        "en": "There is a big sale this week.",
+        "uk": "Цього тижня великий розпродаж."
+      }
+    },
+    {
+      "id": "save-verb",
+      "word": "save",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "заощаджувати, відкладати",
+      "ipa": "/seɪv/",
+      "example": {
+        "en": "I save money every month.",
+        "uk": "Я щомісяця відкладаю гроші."
+      }
+    },
+    {
+      "id": "sell-verb",
+      "word": "sell",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "продавати",
+      "ipa": "/sel/",
+      "example": {
+        "en": "They sell fresh fish here.",
+        "uk": "Тут продають свіжу рибу."
+      }
+    },
+    {
+      "id": "shop-noun",
+      "word": "shop",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "крамниця, магазин",
+      "ipa": "/ʃɒp/",
+      "example": {
+        "en": "There is a shop near my house.",
+        "uk": "Біля мого будинку є магазин."
+      }
+    },
+    {
+      "id": "shopping-noun",
+      "word": "shopping",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "покупки, шопінг",
+      "ipa": "/ˈʃɒp.ɪŋ/",
+      "example": {
+        "en": "We go shopping on Saturdays.",
+        "uk": "Щосуботи ми ходимо по магазинах."
+      }
+    },
+    {
+      "id": "show-verb",
+      "word": "show",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "показувати",
+      "ipa": "/ʃəʊ/",
+      "example": {
+        "en": "Can you show me that ring?",
+        "uk": "Покажіть мені, будь ласка, ту каблучку."
+      }
+    },
+    {
+      "id": "spend-verb",
+      "word": "spend",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "витрачати",
+      "ipa": "/spend/",
+      "example": {
+        "en": "I spend a lot of money on books.",
+        "uk": "Я витрачаю на книжки багато грошей."
+      }
+    },
+    {
+      "id": "store-noun",
+      "word": "store",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "магазин (у США)",
+      "ipa": "/stɔː/",
+      "example": {
+        "en": "The store opens at eight.",
+        "uk": "Магазин відчиняється о восьмій."
+      }
+    },
+    {
+      "id": "supermarket-noun",
+      "word": "supermarket",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "супермаркет",
+      "ipa": "/ˈsuː.pəˌmɑː.kɪt/",
+      "example": {
+        "en": "The supermarket is across the street.",
+        "uk": "Супермаркет через дорогу."
+      }
+    },
+    {
+      "id": "take-verb",
+      "word": "take",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "брати",
+      "ipa": "/teɪk/",
+      "example": {
+        "en": "I'll take this one, please.",
+        "uk": "Я візьму ось цей."
+      }
+    },
+    {
+      "id": "thing-noun",
+      "word": "thing",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "річ",
+      "ipa": "/θɪŋ/",
+      "example": {
+        "en": "I have a lot of things to buy.",
+        "uk": "Мені треба купити багато речей."
+      }
+    },
+    {
+      "id": "want-verb",
+      "word": "want",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "хотіти",
+      "ipa": "/wɒnt/",
+      "example": {
+        "en": "What do you want to buy?",
+        "uk": "Що ти хочеш купити?"
+      }
+    },
+    {
+      "id": "account-noun",
+      "word": "account",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рахунок (у банку)",
+      "ipa": "/əˈkaʊnt/",
+      "example": {
+        "en": "I opened a bank account last week.",
+        "uk": "Минулого тижня я відкрив рахунок у банку."
+      }
+    },
+    {
+      "id": "advertisement-noun",
+      "word": "advertisement",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "реклама, оголошення",
+      "ipa": "/ədˈvɜː.tɪs.mənt/",
+      "example": {
+        "en": "I saw an advertisement for this shop online.",
+        "uk": "Я бачила рекламу цього магазину в інтернеті."
+      }
+    },
+    {
+      "id": "bargain-noun",
+      "word": "bargain",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вигідна покупка",
+      "ipa": "/ˈbɑː.ɡɪn/",
+      "example": {
+        "en": "These boots were a real bargain.",
+        "uk": "Ці чоботи були справді вигідною покупкою."
+      }
+    },
+    {
+      "id": "bookshop-noun",
+      "word": "bookshop",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "книгарня",
+      "ipa": "/ˈbʊk.ʃɒp/",
+      "example": {
+        "en": "There is a small bookshop near the university.",
+        "uk": "Біля університету є маленька книгарня."
+      }
+    },
+    {
+      "id": "brand-noun",
+      "word": "brand",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бренд, марка",
+      "ipa": "/brænd/",
+      "example": {
+        "en": "This brand is popular with young people.",
+        "uk": "Ця марка популярна серед молоді."
+      }
+    },
+    {
+      "id": "can-noun",
+      "word": "can",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бляшанка, консервна банка",
+      "ipa": "/kæn/",
+      "example": {
+        "en": "I bought two cans of cola.",
+        "uk": "Я купив дві бляшанки коли."
+      }
+    },
+    {
+      "id": "cash-noun",
+      "word": "cash",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "готівка",
+      "ipa": "/kæʃ/",
+      "example": {
+        "en": "You can only pay in cash here.",
+        "uk": "Тут можна заплатити лише готівкою."
+      }
+    },
+    {
+      "id": "cent-noun",
+      "word": "cent",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "цент",
+      "ipa": "/sent/",
+      "example": {
+        "en": "A pencil costs fifty cents.",
+        "uk": "Олівець коштує п'ятдесят центів."
+      }
+    },
+    {
+      "id": "change-noun",
+      "word": "change",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "решта, дрібні гроші",
+      "ipa": "/tʃeɪndʒ/",
+      "example": {
+        "en": "Here's your change.",
+        "uk": "Ось ваша решта."
+      }
+    },
+    {
+      "id": "cheap-adj",
+      "word": "cheap",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дешевий",
+      "ipa": "/tʃiːp/",
+      "example": {
+        "en": "The tickets were very cheap.",
+        "uk": "Квитки були дуже дешеві."
+      }
+    },
+    {
+      "id": "cheque-noun",
+      "word": "cheque",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чек (банківський)",
+      "ipa": "/tʃek/",
+      "example": {
+        "en": "She paid by cheque.",
+        "uk": "Вона заплатила чеком."
+      }
+    },
+    {
+      "id": "choice-noun",
+      "word": "choice",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вибір",
+      "ipa": "/tʃɔɪs/",
+      "example": {
+        "en": "This shop has a good choice of shoes.",
+        "uk": "У цьому магазині хороший вибір взуття."
+      }
+    },
+    {
+      "id": "coin-noun",
+      "word": "coin",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "монета",
+      "ipa": "/kɔɪn/",
+      "example": {
+        "en": "I found a coin in my pocket.",
+        "uk": "Я знайшла в кишені монету."
+      }
+    },
+    {
+      "id": "cost-verb",
+      "word": "cost",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "коштувати",
+      "ipa": "/kɒst/",
+      "example": {
+        "en": "How much does this jacket cost?",
+        "uk": "Скільки коштує ця куртка?"
+      }
+    },
+    {
+      "id": "customer-noun",
+      "word": "customer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "покупець, клієнт",
+      "ipa": "/ˈkʌs.tə.mə/",
+      "example": {
+        "en": "The shop was full of customers.",
+        "uk": "У магазині було повно покупців."
+      }
+    },
+    {
+      "id": "department-store-noun",
+      "word": "department store",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "універмаг",
+      "ipa": "/dɪˈpɑːt.mənt ˌstɔː/",
+      "example": {
+        "en": "She bought a coat in a department store.",
+        "uk": "Вона купила пальто в універмазі."
+      }
+    },
+    {
+      "id": "euro-noun",
+      "word": "euro",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "євро",
+      "ipa": "/ˈjʊə.rəʊ/",
+      "example": {
+        "en": "The ticket costs twenty euros.",
+        "uk": "Квиток коштує двадцять євро."
+      }
+    },
+    {
+      "id": "gram-noun",
+      "word": "gram",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "грам",
+      "ipa": "/ɡræm/",
+      "example": {
+        "en": "I need two hundred grams of cheese.",
+        "uk": "Мені потрібно двісті грамів сиру."
+      }
+    },
+    {
+      "id": "half-price-adj",
+      "word": "half-price",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "за пів ціни",
+      "ipa": "/ˌhɑːf ˈpraɪs/",
+      "example": {
+        "en": "I got this half-price jacket in the sale.",
+        "uk": "Я купила цю куртку на розпродажі за пів ціни."
+      }
+    },
+    {
+      "id": "kilo-noun",
+      "word": "kilo",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кілограм, кіло",
+      "ipa": "/ˈkiː.ləʊ/",
+      "example": {
+        "en": "Two kilos of apples, please.",
+        "uk": "Два кілограми яблук, будь ласка."
+      }
+    },
+    {
+      "id": "lend-verb",
+      "word": "lend",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "позичати (комусь)",
+      "ipa": "/lend/",
+      "example": {
+        "en": "Could you lend me some money?",
+        "uk": "Можеш позичити мені трохи грошей?"
+      }
+    },
+    {
+      "id": "litre-noun",
+      "word": "litre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "літр",
+      "ipa": "/ˈliː.tə/",
+      "example": {
+        "en": "We buy two litres of milk a week.",
+        "uk": "Ми купуємо два літри молока на тиждень."
+      }
+    },
+    {
+      "id": "mall-noun",
+      "word": "mall",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "торговельний центр",
+      "ipa": "/mɔːl/",
+      "example": {
+        "en": "They spent the whole day at the mall.",
+        "uk": "Вони провели цілий день у торговельному центрі."
+      }
+    },
+    {
+      "id": "market-noun",
+      "word": "market",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ринок",
+      "ipa": "/ˈmɑː.kɪt/",
+      "example": {
+        "en": "The vegetables at the market are fresh.",
+        "uk": "Овочі на ринку свіжі."
+      }
+    },
+    {
+      "id": "online-adj",
+      "word": "online",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "онлайновий",
+      "ipa": "/ˌɒnˈlaɪn/",
+      "example": {
+        "en": "This is my favourite online shop.",
+        "uk": "Це мій улюблений інтернет-магазин."
+      }
+    },
+    {
+      "id": "pack-noun",
+      "word": "pack",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пачка, упаковка",
+      "ipa": "/pæk/",
+      "example": {
+        "en": "I bought a pack of paper for the printer.",
+        "uk": "Я купив пачку паперу для принтера."
+      }
+    },
+    {
+      "id": "penny-noun",
+      "word": "penny",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пенні, пенс",
+      "ipa": "/ˈpen.i/",
+      "example": {
+        "en": "There are a hundred pennies in a pound.",
+        "uk": "В одному фунті сто пенсів."
+      }
+    },
+    {
+      "id": "perfume-noun",
+      "word": "perfume",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "парфуми",
+      "ipa": "/ˈpɜː.fjuːm/",
+      "example": {
+        "en": "He bought some perfume for his wife.",
+        "uk": "Він купив дружині парфуми."
+      }
+    },
+    {
+      "id": "pound-noun",
+      "word": "pound",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фунт",
+      "ipa": "/paʊnd/",
+      "example": {
+        "en": "This T-shirt costs fifteen pounds.",
+        "uk": "Ця футболка коштує п'ятнадцять фунтів."
+      }
+    },
+    {
+      "id": "product-noun",
+      "word": "product",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "товар, продукт",
+      "ipa": "/ˈprɒd.ʌkt/",
+      "example": {
+        "en": "All our products are made in Ukraine.",
+        "uk": "Усі наші товари виготовлено в Україні."
+      }
+    },
+    {
+      "id": "quality-noun",
+      "word": "quality",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "якість",
+      "ipa": "/ˈkwɒl.ə.ti/",
+      "example": {
+        "en": "The quality of these clothes is very good.",
+        "uk": "Якість цього одягу дуже хороша."
+      }
+    },
+    {
+      "id": "receipt-noun",
+      "word": "receipt",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чек, квитанція",
+      "ipa": "/rɪˈsiːt/",
+      "example": {
+        "en": "Keep the receipt for your new phone.",
+        "uk": "Збережіть чек на новий телефон."
+      }
+    },
+    {
+      "id": "shop-assistant-noun",
+      "word": "shop assistant",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "продавець, продавчиня",
+      "ipa": "/ˈʃɒp əˌsɪs.tənt/",
+      "example": {
+        "en": "Ask the shop assistant for help.",
+        "uk": "Попроси продавця допомогти."
+      }
+    },
+    {
+      "id": "wallet-noun",
+      "word": "wallet",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "гаманець",
+      "ipa": "/ˈwɒl.ɪt/",
+      "example": {
+        "en": "I left my wallet at home.",
+        "uk": "Я забув гаманець удома."
+      }
+    }
+  ]
+}
