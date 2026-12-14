@@ -54,6 +54,7 @@ Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/do
 | `npm run build`                       | Build all workspaces                                |
 | `npm run format`                      | Format all workspaces                               |
 | `npm run content:validate -w backend` | Validate lesson files                               |
+| `npm run words:import -w backend`     | Load the CEFR-J word list into the database         |
 
 ## Docs (Ukrainian)
 

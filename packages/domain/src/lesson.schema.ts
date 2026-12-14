@@ -10,7 +10,7 @@ export const WordId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
 export const Level = z.enum(['A1', 'A2', 'B1', 'B2'])
 export type Level = z.infer<typeof Level>
-const PartOfSpeech = z.enum([
+export const PartOfSpeech = z.enum([
   'noun',
   'verb',
   'adj',
@@ -19,8 +19,11 @@ const PartOfSpeech = z.enum([
   'prep',
   'conj',
   'det',
+  'num',
+  'interj',
   'phrase',
 ])
+export type PartOfSpeech = z.infer<typeof PartOfSpeech>
 
 const Example = z.strictObject({ en: NonEmpty, uk: NonEmpty })
 

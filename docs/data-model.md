@@ -46,14 +46,18 @@ erDiagram
 
 ## Запуск
 
-Інструмент міграцій обираємо разом з ORM, до того застосовуємо файл вручну:
+Інструмент міграцій обираємо разом з ORM, до того застосовуємо файли вручну. Нова база — усі файли по черзі, наявна — лише нові:
 
 ```bash
 createdb englishpath
-psql -d englishpath -v ON_ERROR_STOP=1 -1 -f backend/src/database/migrations/0001_initial_schema.sql
+for file in backend/src/database/migrations/*.sql; do
+  psql -d englishpath -v ON_ERROR_STOP=1 -1 -f "$file" || break
+done
 ```
 
-Перевірка обмежень — на окремій порожній базі з тими самими міграціями:
+Далі — `backend/.env` за зразком `backend/.env.example` та імпорт слів: `npm run words:import -w backend`. Його можна повторювати: слова, які вже є в базі, він не змінює.
+
+Перевірка обмежень — на окремій базі `englishpath_test`, де є лише міграції:
 
 ```bash
 psql -d englishpath_test -f backend/test/database/schema.test.sql

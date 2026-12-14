@@ -1,4 +1,4 @@
--- Needs a database with the migrations applied and no data. Rolls everything back.
+-- Needs a freshly migrated database. Rolls everything back.
 \set ON_ERROR_STOP on
 \set QUIET on
 \o /dev/null
@@ -29,8 +29,7 @@ BEGIN
   END IF;
 END $$;
 
-INSERT INTO levels (code, name, outcome) VALUES
-  ('A1', 'Початковий', '…'), ('A2', 'Базовий', '…');
+SELECT pg_temp.expect_equal('levels', (SELECT string_agg(code, ',' ORDER BY code) FROM levels), 'A1,A2,B1,B2');
 
 INSERT INTO units (level, number, title, grammar_topic) VALUES
   ('A1', 1, 'Привітання', 'am / is / are'),
@@ -136,7 +135,9 @@ INSERT INTO words (id, word, part_of_speech, translation) VALUES
   ('book-noun', 'book', 'noun', 'книга'),
   ('book-verb', 'book', 'verb', 'бронювати'),
   ('short-adj', 'short', 'adj', 'низький'),
-  ('short-adj-2', 'short', 'adj', 'короткий');
+  ('short-adj-2', 'short', 'adj', 'короткий'),
+  ('seven-num', 'seven', 'num', 'сім'),
+  ('hi-interj', 'hi', 'interj', 'привіт');
 
 \echo 'Course'
 

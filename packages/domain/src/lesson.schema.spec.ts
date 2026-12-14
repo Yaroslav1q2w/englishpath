@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { Lesson, lessonId } from './lesson.schema.js'
+import { Lesson, PartOfSpeech, lessonId } from './lesson.schema.js'
 
 const LESSON_PATH = join(
   import.meta.dirname,
@@ -116,6 +116,12 @@ describe('Lesson schema', () => {
     const messages = errorMessages(brokenLesson(breakIt))
 
     expect(messages.some((m) => m.includes(message))).toBe(true)
+  })
+})
+
+describe('PartOfSpeech', () => {
+  it.each(['num', 'interj'])('accepts "%s"', (partOfSpeech) => {
+    expect(PartOfSpeech.safeParse(partOfSpeech).success).toBe(true)
   })
 })
 

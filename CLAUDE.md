@@ -57,3 +57,4 @@ npm workspaces: один `npm install` і один `package-lock.json` у кор
 - `npm test -w backend`, `npm run test:e2e -w backend`
 - `npm run format` — відформатувати все
 - `npm run content:validate -w backend` — перевірити всі уроки в `content/`
+- `npm run words:import -w backend` — завантажити слова CEFR-J у базу (потрібен `backend/.env`)
