@@ -1,4 +1,4 @@
-import { type FormEvent, useEffect, useRef, useState } from 'react'
+import { type SubmitEvent, useEffect, useRef, useState } from 'react'
 import type { PublicTask, Word } from '@englishpath/domain'
 import { LoaderCircle } from 'lucide-react'
 import { Button } from '@/shared/ui/button'
@@ -56,7 +56,7 @@ export function TaskCard({
     }
   }, [isChecked, isAnsweredWithButtons, isComplete])
 
-  function handleSubmit(event: FormEvent) {
+  function handleSubmit(event: SubmitEvent) {
     event.preventDefault()
     if (isChecked) {
       onNext()
