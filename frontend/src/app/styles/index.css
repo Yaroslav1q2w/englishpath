@@ -60,6 +60,7 @@
   --font-sans: 'Inter Variable', system-ui, sans-serif;
   --font-heading: 'Geologica Variable', var(--font-sans);
   --animate-reveal-trail: reveal-trail 900ms ease-out both;
+  --animate-card-in: card-in 200ms ease-out both;
 
   /* Type scale: size / line height from docs/design.md */
   --text-sm: 0.875rem;
@@ -83,6 +84,13 @@
     }
     to {
       clip-path: inset(0 -100vw);
+    }
+  }
+
+  @keyframes card-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.75rem) scale(0.98);
     }
   }
 }

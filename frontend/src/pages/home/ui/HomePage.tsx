@@ -1,3 +1,7 @@
+import { ArrowRight } from 'lucide-react'
+import { Link } from 'react-router'
+import { paths } from '@/shared/config'
+import { Button } from '@/shared/ui/button'
 import { Container } from '@/shared/ui/container'
 import { HeroTrail } from './HeroTrail'
 import { LessonAnatomy } from './LessonAnatomy'
@@ -22,7 +26,15 @@ export function HomePage() {
               наступний.
             </p>
           </div>
-          <NextLesson />
+          <div className="grid gap-3">
+            <NextLesson />
+            <Button asChild variant="ghost">
+              <Link to={paths.words()}>
+                Або вчи слова за темами
+                <ArrowRight aria-hidden />
+              </Link>
+            </Button>
+          </div>
         </Container>
       </section>
       <Container className="grid gap-20 py-10 sm:py-16 lg:gap-32 lg:py-20">

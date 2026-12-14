@@ -10,6 +10,8 @@ const buttonVariants = cva(
       variant: {
         default:
           'bg-primary text-primary-foreground enabled:hover:bg-primary/90',
+        outline:
+          'border border-input bg-card text-foreground enabled:hover:bg-accent',
         ghost:
           'text-foreground underline-offset-4 enabled:hover:underline [a&]:hover:underline',
       },

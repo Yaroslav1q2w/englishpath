@@ -12,4 +12,10 @@ export const paths = {
     level ? `/course/${level.toLowerCase()}` : '/course',
   lesson: (lessonId: string, step?: string) =>
     step ? `/lessons/${lessonId}/${step}` : `/lessons/${lessonId}`,
+  words: (level?: string) =>
+    level ? `/words/${level.toLowerCase()}` : '/words',
+  topic: (level: string, topicId: string) =>
+    `/words/${level.toLowerCase()}/${topicId}`,
+  topicCards: (level: string, topicId: string) =>
+    `/words/${level.toLowerCase()}/${topicId}/cards`,
 }

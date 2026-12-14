@@ -1,0 +1,82 @@
+import { screen } from '@testing-library/react'
+import { HttpResponse, http } from 'msw'
+import { setupServer } from 'msw/node'
+import { renderRoutes } from '@/test/render-routes'
+import { foodTopic } from '@/test/topic.fixture'
+import { CardsPage } from './CardsPage'
+
+const server = setupServer(
+  http.get('*/api/topics/food', () => HttpResponse.json(foodTopic)),
+)
+
+const openCards = (level: string) =>
+  renderRoutes(
+    [{ path: '/words/:level/:topicId/cards', Component: CardsPage }],
+    `/words/${level}/food/cards`,
+  )
+
+const button = (name: string) => screen.findByRole('button', { name })
+
+beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
+afterAll(() => server.close())
+
+describe('CardsPage', () => {
+  it('hides the translation until asked', async () => {
+    const { user } = openCards('a2')
+
+    expect(await screen.findByText('garlic')).toBeVisible()
+    expect(screen.queryByText('часник')).not.toBeInTheDocument()
+    expect(screen.getByText('Згадай переклад')).toBeVisible()
+    await user.click(await button('Показати переклад'))
+
+    expect(screen.getByText('часник')).toBeVisible()
+    expect(screen.queryByText('Згадай переклад')).not.toBeInTheDocument()
+  })
+
+  it('leads back to the topic on the same level', async () => {
+    openCards('a2')
+
+    expect(
+      await screen.findByRole('link', { name: 'Вийти з карток' }),
+    ).toHaveAttribute('href', '/words/a2/food')
+  })
+
+  it('ends when every word is known', async () => {
+    const { user } = openCards('a1')
+
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+    expect(screen.getByText('1 з 2')).toBeVisible()
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+
+    expect(
+      await screen.findByRole('heading', { name: '2 слова пройдено' }),
+    ).toBeVisible()
+  })
+
+  it('brings a word back and lists it in the summary', async () => {
+    const { user } = openCards('a2')
+
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Повторити'))
+    expect(await button('Показати переклад')).toHaveFocus()
+    expect(screen.queryByText('часник')).not.toBeInTheDocument()
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+
+    expect(await screen.findByText('Варто повторити')).toBeVisible()
+    expect(screen.getByText('З першого разу — 0 з 1.')).toBeVisible()
+    expect(screen.getByText('garlic')).toBeVisible()
+  })
+
+  it('starts a new round from the summary', async () => {
+    const { user } = openCards('a2')
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+
+    await user.click(await button('Почати спочатку'))
+
+    expect(await button('Показати переклад')).toBeVisible()
+  })
+})

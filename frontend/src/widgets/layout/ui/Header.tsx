@@ -16,6 +16,9 @@ export function Header() {
           <NavLink to={paths.course()} className={linkClass}>
             Курс
           </NavLink>
+          <NavLink to={paths.words()} className={linkClass}>
+            Словник
+          </NavLink>
           <Link
             to={paths.homeSection('lesson')}
             className={cn(linkClass, 'max-sm:hidden')}

@@ -25,12 +25,36 @@ export const routes: RouteObject[] = [
             }),
           },
           {
+            path: '/words',
+            lazy: async () => ({
+              Component: (await import('@/pages/vocabulary')).VocabularyPage,
+            }),
+          },
+          {
+            path: '/words/:level',
+            lazy: async () => ({
+              Component: (await import('@/pages/vocabulary')).LevelPage,
+            }),
+          },
+          {
+            path: '/words/:level/:topicId',
+            lazy: async () => ({
+              Component: (await import('@/pages/word-topic')).TopicPage,
+            }),
+          },
+          {
             path: '*',
             lazy: async () => ({
               Component: (await import('@/pages/not-found')).NotFoundPage,
             }),
           },
         ],
+      },
+      {
+        path: '/words/:level/:topicId/cards',
+        lazy: async () => ({
+          Component: (await import('@/pages/word-topic')).CardsPage,
+        }),
       },
       {
         path: '/lessons/:lessonId/:step?',

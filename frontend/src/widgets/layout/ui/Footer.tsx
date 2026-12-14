@@ -6,6 +6,7 @@ import { Logo } from './Logo'
 
 const LEARNING_LINKS = [
   { title: 'Наступний урок', to: paths.home },
+  { title: 'Словник', to: paths.words() },
   { title: 'Як влаштований урок', to: paths.homeSection('lesson') },
   { title: 'Скільки це триває', to: paths.homeSection('pace') },
 ]

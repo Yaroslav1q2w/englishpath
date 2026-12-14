@@ -71,10 +71,10 @@ const result = lesson && lessonResult(lesson, session)            // обчис�
 ```
 src/
   app/        запуск: провайдери, маршрути, глобальні стилі
-  pages/      сторінки: lesson/, course-map/
+  pages/      сторінки: lesson/, course-map/, vocabulary/…
   widgets/    великі блоки, які є на кількох сторінках: layout/
   features/   дії користувача, які є на кількох сторінках: auth/
-  entities/   поняття продукту: course/, lesson/, lesson-progress/
+  entities/   поняття продукту: course/, lesson/, lesson-progress/, word-topic/
   shared/     без знання про продукт: ui/, api/, lib/, config/
 ```
 
