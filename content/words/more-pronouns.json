@@ -1,0 +1,177 @@
+{
+  "id": "more-pronouns",
+  "position": 37,
+  "names": {
+    "A1": "Складніші займенники"
+  },
+  "words": [
+    {
+      "id": "everybody-pron",
+      "word": "everybody",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усі",
+      "ipa": "/ˈev.riˌbɒd.i/",
+      "example": {
+        "en": "Hello, everybody!",
+        "uk": "Усім привіт!"
+      }
+    },
+    {
+      "id": "everyone-pron",
+      "word": "everyone",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усі",
+      "ipa": "/ˈev.ri.wʌn/",
+      "example": {
+        "en": "Everyone likes her.",
+        "uk": "Вона всім подобається."
+      }
+    },
+    {
+      "id": "everything-pron",
+      "word": "everything",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усе",
+      "ipa": "/ˈev.ri.θɪŋ/",
+      "example": {
+        "en": "Everything is OK.",
+        "uk": "Усе гаразд."
+      }
+    },
+    {
+      "id": "hers-pron",
+      "word": "hers",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "її (без іменника)",
+      "ipa": "/hɜːz/",
+      "example": {
+        "en": "The red car is hers.",
+        "uk": "Червона машина — її."
+      }
+    },
+    {
+      "id": "his-pron",
+      "word": "his",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "його (без іменника)",
+      "ipa": "/hɪz/",
+      "example": {
+        "en": "The blue bike is his.",
+        "uk": "Синій велосипед — його."
+      }
+    },
+    {
+      "id": "mine-pron",
+      "word": "mine",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "мій (без іменника)",
+      "ipa": "/maɪn/",
+      "example": {
+        "en": "This book is mine.",
+        "uk": "Ця книжка моя."
+      }
+    },
+    {
+      "id": "nothing-pron",
+      "word": "nothing",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "нічого, ніщо",
+      "ipa": "/ˈnʌθ.ɪŋ/",
+      "example": {
+        "en": "There is nothing in the box.",
+        "uk": "У коробці нічого немає."
+      }
+    },
+    {
+      "id": "other-det",
+      "word": "other",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "інший",
+      "ipa": "/ˈʌð.ə/",
+      "example": {
+        "en": "I have other plans.",
+        "uk": "У мене інші плани."
+      }
+    },
+    {
+      "id": "ours-pron",
+      "word": "ours",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "наш (без іменника)",
+      "ipa": "/aʊəz/",
+      "example": {
+        "en": "This table is ours.",
+        "uk": "Цей столик наш."
+      }
+    },
+    {
+      "id": "same-adj",
+      "word": "same",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "той самий, однаковий",
+      "ipa": "/seɪm/",
+      "example": {
+        "en": "We go to the same school.",
+        "uk": "Ми ходимо до тієї самої школи."
+      }
+    },
+    {
+      "id": "someone-pron",
+      "word": "someone",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "хтось",
+      "ipa": "/ˈsʌm.wʌn/",
+      "example": {
+        "en": "Someone is at the door.",
+        "uk": "Хтось стоїть біля дверей."
+      }
+    },
+    {
+      "id": "something-pron",
+      "word": "something",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "щось",
+      "ipa": "/ˈsʌm.θɪŋ/",
+      "example": {
+        "en": "I want something sweet.",
+        "uk": "Я хочу чогось солодкого."
+      }
+    },
+    {
+      "id": "theirs-pron",
+      "word": "theirs",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "їхній (без іменника)",
+      "ipa": "/ðeəz/",
+      "example": {
+        "en": "That house is theirs.",
+        "uk": "Той будинок їхній."
+      }
+    },
+    {
+      "id": "yours-pron",
+      "word": "yours",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "твій, ваш (без іменника)",
+      "ipa": "/jɔːz/",
+      "example": {
+        "en": "Is this phone yours?",
+        "uk": "Цей телефон твій?"
+      }
+    }
+  ]
+}
