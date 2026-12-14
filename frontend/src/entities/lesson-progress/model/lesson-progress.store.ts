@@ -1,3 +1,4 @@
+import type { BestPercentByLesson } from '@englishpath/domain'
 import { z } from 'zod'
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
@@ -36,8 +37,8 @@ export const useLessonProgressStore = create<LessonProgressState>()(
   ),
 )
 
-export function useBestPercent(lessonId: string): number | undefined {
-  return useLessonProgressStore((state) => state.bestPercentByLesson[lessonId])
+export function useBestPercents(): BestPercentByLesson {
+  return useLessonProgressStore((state) => state.bestPercentByLesson)
 }
 
 export function recordLessonResult(lessonId: string, percent: number): void {

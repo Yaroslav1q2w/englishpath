@@ -1,4 +1,4 @@
 export {
   recordLessonResult,
-  useBestPercent,
+  useBestPercents,
 } from './model/lesson-progress.store'

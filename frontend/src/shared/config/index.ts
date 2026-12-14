@@ -1,1 +1,1 @@
-export { paths } from './paths'
+export { HOME_SECTIONS, paths } from './paths'
