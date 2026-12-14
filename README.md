@@ -3,16 +3,16 @@
 A self-study platform for learning English in Ukrainian: a clear path from A1 to B2.
 Open a lesson, finish it in 45–60 minutes, know the topic is done and what comes next.
 
-> 🚧 Early development: the site, the course map and the lesson player work; a database and accounts are next.
+> 🚧 Early development: the site, the course map, the lesson player and the first vocabulary topic work; accounts are next.
 
 ## Tech stack
 
 | Part     | Technology                                             |
 | -------- | ------------------------------------------------------ |
 | Frontend | React 19, TypeScript (strict), Vite, React Router, TanStack Query, Zustand, Tailwind CSS, shadcn/ui |
-| Backend  | Node.js 24, NestJS 12, TypeScript (strict), Zod        |
+| Backend  | Node.js 24, NestJS 12, TypeScript (strict), Zod, PostgreSQL 18 |
 | Quality  | Vitest, Testing Library, MSW, Supertest, oxlint, Prettier, Steiger, GitHub Actions |
-| Planned  | PostgreSQL, ORM + migrations, Redis, Docker, S3, LLM API |
+| Planned  | ORM, Redis, Docker, S3, LLM API |
 
 ## Project structure
 
@@ -20,7 +20,7 @@ Open a lesson, finish it in 45–60 minutes, know the topic is done and what com
 frontend/          React SPA
 backend/           NestJS API and content scripts
 packages/domain/   Zod schemas and pure rules shared by both apps
-content/           lesson JSON files
+content/           lessons, word topics and the CEFR-J word list
 docs/              architecture, feature specs, technical decisions
 ```
 
@@ -35,13 +35,22 @@ docs/              architecture, feature specs, technical decisions
 
 ## Getting started
 
-Requirements: Node.js 24+.
+Requirements: Node.js 24+, PostgreSQL 18.
 
 ```bash
-npm install            # once, from the repository root
+npm install                            # from the repository root
+cp backend/.env.example backend/.env   # set DATABASE_URL if needed
 
-npm run dev            # site: http://localhost:5173, API: http://localhost:3000
+createdb englishpath
+for file in backend/src/database/migrations/*.sql; do
+  psql -d englishpath -v ON_ERROR_STOP=1 -1 -f "$file" || break
+done
+npm run words:import -w backend        # words and topics
+
+npm run dev                            # site: http://localhost:5173, API: http://localhost:3000
 ```
+
+The e2e tests need their own database: `createdb englishpath_test`. They erase it on every run.
 
 ## Commands
 
@@ -55,6 +64,10 @@ Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/do
 | `npm run format`                      | Format all workspaces                               |
 | `npm run content:validate -w backend` | Validate lessons and word topics                    |
 | `npm run words:import -w backend`     | Load words and topics into the database             |
+
+## Credits
+
+CEFR levels of the words: [CEFR-J Wordlist 1.5](http://www.cefr-j.org/download.html), compiled by Yukio Tono, Tokyo University of Foreign Studies.
 
 ## Docs (Ukrainian)
 
