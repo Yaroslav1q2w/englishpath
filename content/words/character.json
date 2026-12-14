@@ -1,0 +1,395 @@
+{
+  "id": "character",
+  "position": 18,
+  "names": {
+    "A1": "Яка це людина",
+    "A2": "Зовнішність і характер"
+  },
+  "lessonWords": {
+    "clever-adj": "A1",
+    "lazy-adj": "A1",
+    "rude-adj": "A1",
+    "shy-adj": "A1",
+    "confident-adj": "A2",
+    "friendly-adj": "A2",
+    "generous-adj": "A2",
+    "hard-working-adj": "A2",
+    "honest-adj": "A2",
+    "patient-adj": "A2",
+    "polite-adj": "A2"
+  },
+  "words": [
+    {
+      "id": "beautiful-adj",
+      "word": "beautiful",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гарний, красивий",
+      "ipa": "/ˈbjuː.tɪ.fəl/",
+      "example": {
+        "en": "She has a beautiful smile.",
+        "uk": "У неї гарна усмішка."
+      }
+    },
+    {
+      "id": "cute-adj",
+      "word": "cute",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "милий, чарівний",
+      "ipa": "/kjuːt/",
+      "example": {
+        "en": "Your little sister is so cute!",
+        "uk": "Твоя сестричка така мила!"
+      }
+    },
+    {
+      "id": "fat-adj",
+      "word": "fat",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "товстий, гладкий",
+      "ipa": "/fæt/",
+      "example": {
+        "en": "Our cat is fat and lazy.",
+        "uk": "Наш кіт товстий і лінивий."
+      }
+    },
+    {
+      "id": "haircut-noun",
+      "word": "haircut",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "стрижка",
+      "ipa": "/ˈheə.kʌt/",
+      "example": {
+        "en": "I like your new haircut.",
+        "uk": "Мені подобається твоя нова стрижка."
+      }
+    },
+    {
+      "id": "handsome-adj",
+      "word": "handsome",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "вродливий (про чоловіка)",
+      "ipa": "/ˈhæn.səm/",
+      "example": {
+        "en": "Her brother is tall and handsome.",
+        "uk": "Її брат високий і вродливий."
+      }
+    },
+    {
+      "id": "lovely-adj",
+      "word": "lovely",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чудовий, милий",
+      "ipa": "/ˈlʌv.li/",
+      "example": {
+        "en": "What a lovely day!",
+        "uk": "Який чудовий день!"
+      }
+    },
+    {
+      "id": "pretty-adj",
+      "word": "pretty",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гарненький, гарний",
+      "ipa": "/ˈprɪt.i/",
+      "example": {
+        "en": "Your daughter is very pretty.",
+        "uk": "У вас дуже гарна донька."
+      }
+    },
+    {
+      "id": "smart-adj",
+      "word": "smart",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "розумний, кмітливий",
+      "ipa": "/smɑːt/",
+      "example": {
+        "en": "Our dog is very smart.",
+        "uk": "Наш собака дуже розумний."
+      }
+    },
+    {
+      "id": "strong-adj",
+      "word": "strong",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сильний, міцний",
+      "ipa": "/strɒŋ/",
+      "example": {
+        "en": "My father is very strong.",
+        "uk": "Мій батько дуже сильний."
+      }
+    },
+    {
+      "id": "thin-adj",
+      "word": "thin",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "худий, тонкий",
+      "ipa": "/θɪn/",
+      "example": {
+        "en": "The dog is hungry and thin.",
+        "uk": "Собака голодний і худий."
+      }
+    },
+    {
+      "id": "ugly-adj",
+      "word": "ugly",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "потворний, негарний",
+      "ipa": "/ˈʌɡ.li/",
+      "example": {
+        "en": "This building is really ugly.",
+        "uk": "Ця будівля справді негарна."
+      }
+    },
+    {
+      "id": "young-adj",
+      "word": "young",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "молодий",
+      "ipa": "/jʌŋ/",
+      "example": {
+        "en": "My parents are young.",
+        "uk": "Мої батьки молоді."
+      }
+    },
+    {
+      "id": "attractive-adj",
+      "word": "attractive",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "привабливий",
+      "ipa": "/əˈtræk.tɪv/",
+      "example": {
+        "en": "He is an attractive man.",
+        "uk": "Він привабливий чоловік."
+      }
+    },
+    {
+      "id": "brave-adj",
+      "word": "brave",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "хоробрий, сміливий",
+      "ipa": "/breɪv/",
+      "example": {
+        "en": "It was brave of you to say that.",
+        "uk": "З твого боку було сміливо це сказати."
+      }
+    },
+    {
+      "id": "calm-adj",
+      "word": "calm",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "спокійний",
+      "ipa": "/kɑːm/",
+      "example": {
+        "en": "Stay calm and call the doctor.",
+        "uk": "Зберігай спокій і виклич лікаря."
+      }
+    },
+    {
+      "id": "creative-adj",
+      "word": "creative",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "творчий",
+      "ipa": "/kriˈeɪ.tɪv/",
+      "example": {
+        "en": "She is a creative person who loves art.",
+        "uk": "Вона творча людина, яка любить мистецтво."
+      }
+    },
+    {
+      "id": "dishonest-adj",
+      "word": "dishonest",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нечесний",
+      "ipa": "/dɪˈsɒn.ɪst/",
+      "example": {
+        "en": "It's dishonest to copy in a test.",
+        "uk": "Списувати на контрольній нечесно."
+      }
+    },
+    {
+      "id": "energetic-adj",
+      "word": "energetic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "енергійний",
+      "ipa": "/ˌen.əˈdʒet.ɪk/",
+      "example": {
+        "en": "My grandmother is very energetic.",
+        "uk": "Моя бабуся дуже енергійна."
+      }
+    },
+    {
+      "id": "gentle-adj",
+      "word": "gentle",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "лагідний, ніжний",
+      "ipa": "/ˈdʒen.təl/",
+      "example": {
+        "en": "He is very gentle with animals.",
+        "uk": "Він дуже лагідний із тваринами."
+      }
+    },
+    {
+      "id": "greedy-adj",
+      "word": "greedy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жадібний",
+      "ipa": "/ˈɡriː.di/",
+      "example": {
+        "en": "Don't be greedy! Leave some cake for me.",
+        "uk": "Не будь жадібним! Залиш мені торта."
+      }
+    },
+    {
+      "id": "helpful-adj",
+      "word": "helpful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "готовий допомогти",
+      "ipa": "/ˈhelp.fəl/",
+      "example": {
+        "en": "The staff were very helpful.",
+        "uk": "Працівники охоче нам допомагали."
+      }
+    },
+    {
+      "id": "impatient-adj",
+      "word": "impatient",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "нетерплячий",
+      "ipa": "/ɪmˈpeɪ.ʃənt/",
+      "example": {
+        "en": "Don't be so impatient!",
+        "uk": "Не будь таким нетерплячим!"
+      }
+    },
+    {
+      "id": "intelligent-adj",
+      "word": "intelligent",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "розумний",
+      "ipa": "/ɪnˈtel.ɪ.dʒənt/",
+      "example": {
+        "en": "She is the most intelligent person I know.",
+        "uk": "Вона найрозумніша людина з усіх, кого я знаю."
+      }
+    },
+    {
+      "id": "kind-adj",
+      "word": "kind",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "добрий",
+      "ipa": "/kaɪnd/",
+      "example": {
+        "en": "Our neighbours are kind people.",
+        "uk": "Наші сусіди — добрі люди."
+      }
+    },
+    {
+      "id": "lively-adj",
+      "word": "lively",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жвавий",
+      "ipa": "/ˈlaɪv.li/",
+      "example": {
+        "en": "They have three lively children.",
+        "uk": "У них троє жвавих дітей."
+      }
+    },
+    {
+      "id": "personality-noun",
+      "word": "personality",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "характер, особистість",
+      "ipa": "/ˌpɜː.sənˈæl.ə.ti/",
+      "example": {
+        "en": "She has a strong personality.",
+        "uk": "У неї сильний характер."
+      }
+    },
+    {
+      "id": "romantic-adj",
+      "word": "romantic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "романтичний",
+      "ipa": "/rəʊˈmæn.tɪk/",
+      "example": {
+        "en": "They had a romantic dinner by the sea.",
+        "uk": "Вони романтично повечеряли біля моря."
+      }
+    },
+    {
+      "id": "serious-adj",
+      "word": "serious",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "серйозний",
+      "ipa": "/ˈsɪə.ri.əs/",
+      "example": {
+        "en": "He looks serious, but he is very funny.",
+        "uk": "Він здається серйозним, але насправді дуже дотепний."
+      }
+    },
+    {
+      "id": "silly-adj",
+      "word": "silly",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дурненький, безглуздий",
+      "ipa": "/ˈsɪl.i/",
+      "example": {
+        "en": "That was a silly mistake.",
+        "uk": "Це була безглузда помилка."
+      }
+    },
+    {
+      "id": "talent-noun",
+      "word": "talent",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "талант",
+      "ipa": "/ˈtæl.ənt/",
+      "example": {
+        "en": "She has a talent for music.",
+        "uk": "У неї талант до музики."
+      }
+    },
+    {
+      "id": "wise-adj",
+      "word": "wise",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "мудрий",
+      "ipa": "/waɪz/",
+      "example": {
+        "en": "My grandfather is a wise man.",
+        "uk": "Мій дідусь — мудра людина."
+      }
+    }
+  ]
+}

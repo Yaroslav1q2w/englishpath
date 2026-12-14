@@ -41,8 +41,7 @@ FROM units, (VALUES
 ) AS lesson (number, title, content)
 WHERE units.level = 'A2';
 
-INSERT INTO topics (id, section, position) VALUES
-  ('food', 'topics', 1), ('shopping', 'topics', 2);
+INSERT INTO topics (id, position) VALUES ('food', 1), ('shopping', 2);
 
 INSERT INTO topic_levels (topic_id, level, name) VALUES
   ('food', 'A1', 'Їжа і напої'), ('food', 'A2', 'Готуємо і замовляємо');
@@ -129,10 +128,7 @@ SELECT pg_temp.expect_rejected(
   'words_level_fkey');
 
 SELECT pg_temp.expect_rejected(
-  $$INSERT INTO topics (id, section, position) VALUES ('often', 'adverbs', 1)$$,
-  'topics_section_check');
-SELECT pg_temp.expect_rejected(
-  $$INSERT INTO topics (id, section, position) VALUES ('often', 'basics', 0)$$,
+  $$INSERT INTO topics (id, position) VALUES ('often', 0)$$,
   'topics_position_check');
 SELECT pg_temp.expect_rejected(
   $$INSERT INTO topic_levels (topic_id, level, name) VALUES ('food', 'A1', 'Продукти')$$,

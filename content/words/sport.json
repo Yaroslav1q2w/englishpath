@@ -1,0 +1,406 @@
+{
+  "id": "sport",
+  "position": 32,
+  "names": {
+    "A1": "Спорт",
+    "A2": "Тренування і змагання"
+  },
+  "words": [
+    {
+      "id": "ball-noun",
+      "word": "ball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "м'яч",
+      "ipa": "/bɔːl/",
+      "example": {
+        "en": "The dog is playing with a ball.",
+        "uk": "Собака грається з м'ячем."
+      }
+    },
+    {
+      "id": "baseball-noun",
+      "word": "baseball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бейсбол",
+      "ipa": "/ˈbeɪs.bɔːl/",
+      "example": {
+        "en": "Baseball is popular in America.",
+        "uk": "Бейсбол популярний в Америці."
+      }
+    },
+    {
+      "id": "basketball-noun",
+      "word": "basketball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "баскетбол",
+      "ipa": "/ˈbɑː.skɪt.bɔːl/",
+      "example": {
+        "en": "We play basketball after school.",
+        "uk": "Після школи ми граємо в баскетбол."
+      }
+    },
+    {
+      "id": "exercise-verb",
+      "word": "exercise",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тренуватися, робити вправи",
+      "ipa": "/ˈek.sə.saɪz/",
+      "example": {
+        "en": "I exercise three times a week.",
+        "uk": "Я тренуюся тричі на тиждень."
+      }
+    },
+    {
+      "id": "fan-noun",
+      "word": "fan",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фанат, уболівальник",
+      "ipa": "/fæn/",
+      "example": {
+        "en": "My dad is a big football fan.",
+        "uk": "Мій тато — завзятий футбольний уболівальник."
+      }
+    },
+    {
+      "id": "football-noun",
+      "word": "football",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "футбол",
+      "ipa": "/ˈfʊt.bɔːl/",
+      "example": {
+        "en": "Do you play football?",
+        "uk": "Ти граєш у футбол?"
+      }
+    },
+    {
+      "id": "game-noun",
+      "word": "game",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гра",
+      "ipa": "/ɡeɪm/",
+      "example": {
+        "en": "Let's play a game.",
+        "uk": "Пограймо в гру."
+      }
+    },
+    {
+      "id": "goal-noun",
+      "word": "goal",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гол",
+      "ipa": "/ɡəʊl/",
+      "example": {
+        "en": "It's a goal!",
+        "uk": "Це гол!"
+      }
+    },
+    {
+      "id": "match-noun",
+      "word": "match",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "матч",
+      "ipa": "/mætʃ/",
+      "example": {
+        "en": "The match is on Saturday.",
+        "uk": "Матч у суботу."
+      }
+    },
+    {
+      "id": "player-noun",
+      "word": "player",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гравець, гравчиня",
+      "ipa": "/ˈpleɪ.ə/",
+      "example": {
+        "en": "He is the best player in our team.",
+        "uk": "Він найкращий гравець у нашій команді."
+      }
+    },
+    {
+      "id": "run-verb",
+      "word": "run",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "бігати, бігти",
+      "ipa": "/rʌn/",
+      "example": {
+        "en": "I run five kilometres every morning.",
+        "uk": "Щоранку я бігаю п'ять кілометрів."
+      }
+    },
+    {
+      "id": "sport-noun",
+      "word": "sport",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "спорт",
+      "ipa": "/spɔːt/",
+      "example": {
+        "en": "What sports do you like?",
+        "uk": "Які види спорту ти любиш?"
+      }
+    },
+    {
+      "id": "swim-verb",
+      "word": "swim",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "плавати",
+      "ipa": "/swɪm/",
+      "example": {
+        "en": "My grandmother swims every day.",
+        "uk": "Моя бабуся щодня плаває."
+      }
+    },
+    {
+      "id": "swimming-pool-noun",
+      "word": "swimming pool",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "басейн",
+      "ipa": "/ˈswɪm.ɪŋ ˌpuːl/",
+      "example": {
+        "en": "The hotel has a big swimming pool.",
+        "uk": "У готелі є великий басейн."
+      }
+    },
+    {
+      "id": "team-noun",
+      "word": "team",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "команда",
+      "ipa": "/tiːm/",
+      "example": {
+        "en": "Our team is very strong.",
+        "uk": "Наша команда дуже сильна."
+      }
+    },
+    {
+      "id": "tennis-noun",
+      "word": "tennis",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "теніс",
+      "ipa": "/ˈten.ɪs/",
+      "example": {
+        "en": "They play tennis on Sundays.",
+        "uk": "Щонеділі вони грають у теніс."
+      }
+    },
+    {
+      "id": "volleyball-noun",
+      "word": "volleyball",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "волейбол",
+      "ipa": "/ˈvɒl.i.bɔːl/",
+      "example": {
+        "en": "We play volleyball on the beach.",
+        "uk": "Ми граємо у волейбол на пляжі."
+      }
+    },
+    {
+      "id": "walk-noun",
+      "word": "walk",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прогулянка",
+      "ipa": "/wɔːk/",
+      "example": {
+        "en": "Let's go for a walk.",
+        "uk": "Ходімо на прогулянку."
+      }
+    },
+    {
+      "id": "win-verb",
+      "word": "win",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вигравати, перемагати",
+      "ipa": "/wɪn/",
+      "example": {
+        "en": "Our team often wins.",
+        "uk": "Наша команда часто перемагає."
+      }
+    },
+    {
+      "id": "badminton-noun",
+      "word": "badminton",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бадмінтон",
+      "ipa": "/ˈbæd.mɪn.tən/",
+      "example": {
+        "en": "We played badminton in the garden.",
+        "uk": "Ми грали в саду в бадмінтон."
+      }
+    },
+    {
+      "id": "climb-verb",
+      "word": "climb",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "підніматися, лазити",
+      "ipa": "/klaɪm/",
+      "example": {
+        "en": "My son likes climbing trees.",
+        "uk": "Мій син любить лазити по деревах."
+      }
+    },
+    {
+      "id": "competition-noun",
+      "word": "competition",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "змагання, конкурс",
+      "ipa": "/ˌkɒm.pəˈtɪʃ.ən/",
+      "example": {
+        "en": "She won a singing competition.",
+        "uk": "Вона виграла конкурс співу."
+      }
+    },
+    {
+      "id": "cycling-noun",
+      "word": "cycling",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "їзда на велосипеді",
+      "ipa": "/ˈsaɪ.klɪŋ/",
+      "example": {
+        "en": "Cycling is cheap and healthy.",
+        "uk": "Їздити на велосипеді дешево й корисно."
+      }
+    },
+    {
+      "id": "golf-noun",
+      "word": "golf",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "гольф",
+      "ipa": "/ɡɒlf/",
+      "example": {
+        "en": "He plays golf with his friends.",
+        "uk": "Він грає в гольф із друзями."
+      }
+    },
+    {
+      "id": "hiking-noun",
+      "word": "hiking",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "піші походи",
+      "ipa": "/ˈhaɪ.kɪŋ/",
+      "example": {
+        "en": "You need good boots for hiking.",
+        "uk": "Для походів потрібні хороші черевики."
+      }
+    },
+    {
+      "id": "hockey-noun",
+      "word": "hockey",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "хокей",
+      "ipa": "/ˈhɒk.i/",
+      "example": {
+        "en": "Hockey is a very fast game.",
+        "uk": "Хокей — дуже швидка гра."
+      }
+    },
+    {
+      "id": "lose-verb",
+      "word": "lose",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "програвати",
+      "ipa": "/luːz/",
+      "example": {
+        "en": "We lost the match two to one.",
+        "uk": "Ми програли матч два — один."
+      }
+    },
+    {
+      "id": "running-noun",
+      "word": "running",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "біг",
+      "ipa": "/ˈrʌn.ɪŋ/",
+      "example": {
+        "en": "Running helps me to relax.",
+        "uk": "Біг допомагає мені розслабитися."
+      }
+    },
+    {
+      "id": "skate-verb",
+      "word": "skate",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кататися на ковзанах",
+      "ipa": "/skeɪt/",
+      "example": {
+        "en": "We skated on the lake last winter.",
+        "uk": "Минулої зими ми каталися на ковзанах на озері."
+      }
+    },
+    {
+      "id": "ski-verb",
+      "word": "ski",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кататися на лижах",
+      "ipa": "/skiː/",
+      "example": {
+        "en": "I learned to ski when I was six.",
+        "uk": "Я навчився кататися на лижах у шість років."
+      }
+    },
+    {
+      "id": "surfing-noun",
+      "word": "surfing",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "серфінг",
+      "ipa": "/ˈsɜː.fɪŋ/",
+      "example": {
+        "en": "The waves are good for surfing today.",
+        "uk": "Сьогодні гарні хвилі для серфінгу."
+      }
+    },
+    {
+      "id": "table-tennis-noun",
+      "word": "table tennis",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "настільний теніс",
+      "ipa": "/ˈteɪ.bəl ˌten.ɪs/",
+      "example": {
+        "en": "There is a table tennis table at school.",
+        "uk": "У школі є стіл для настільного тенісу."
+      }
+    },
+    {
+      "id": "winner-noun",
+      "word": "winner",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "переможець, переможниця",
+      "ipa": "/ˈwɪn.ə/",
+      "example": {
+        "en": "The winner gets a gold medal.",
+        "uk": "Переможець отримує золоту медаль."
+      }
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "id": "numbers",
-  "section": "basics",
-  "position": 2,
+  "position": 5,
   "names": {
     "A1": "Числа",
     "A2": "Великі числа і частини"
@@ -404,6 +403,30 @@
       }
     },
     {
+      "id": "a-few-det",
+      "word": "a few",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "кілька",
+      "ipa": "/ə ˈfjuː/",
+      "example": {
+        "en": "I'll be back in a few minutes.",
+        "uk": "Я повернуся за кілька хвилин."
+      }
+    },
+    {
+      "id": "at-least-phrase",
+      "word": "at least",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "щонайменше, принаймні",
+      "ipa": "/ət ˈliːst/",
+      "example": {
+        "en": "She reads at least two books a month.",
+        "uk": "Вона читає щонайменше дві книжки на місяць."
+      }
+    },
+    {
       "id": "count-verb",
       "word": "count",
       "partOfSpeech": "verb",
@@ -437,6 +460,42 @@
       "example": {
         "en": "August is the eighth month.",
         "uk": "Серпень — восьмий місяць."
+      }
+    },
+    {
+      "id": "enough-det",
+      "word": "enough",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "достатньо",
+      "ipa": "/ɪˈnʌf/",
+      "example": {
+        "en": "We have enough food for everyone.",
+        "uk": "У нас достатньо їжі для всіх."
+      }
+    },
+    {
+      "id": "extra-adj",
+      "word": "extra",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "додатковий",
+      "ipa": "/ˈek.strə/",
+      "example": {
+        "en": "Do you need an extra blanket?",
+        "uk": "Тобі потрібна додаткова ковдра?"
+      }
+    },
+    {
+      "id": "few-det",
+      "word": "few",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "мало (того, що можна порахувати)",
+      "ipa": "/fjuː/",
+      "example": {
+        "en": "Few people know this place.",
+        "uk": "Мало людей знає це місце."
       }
     },
     {
@@ -476,6 +535,30 @@
       }
     },
     {
+      "id": "least-det",
+      "word": "least",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "найменше",
+      "ipa": "/liːst/",
+      "example": {
+        "en": "This car uses the least petrol.",
+        "uk": "Ця машина витрачає найменше бензину."
+      }
+    },
+    {
+      "id": "less-det",
+      "word": "less",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "менше",
+      "ipa": "/les/",
+      "example": {
+        "en": "You should eat less sugar.",
+        "uk": "Тобі варто їсти менше цукру."
+      }
+    },
+    {
       "id": "million-num",
       "word": "million",
       "partOfSpeech": "num",
@@ -497,6 +580,30 @@
       "example": {
         "en": "Her birthday is on the ninth of June.",
         "uk": "Її день народження — дев'ятого червня."
+      }
+    },
+    {
+      "id": "part-noun",
+      "word": "part",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "частина",
+      "ipa": "/pɑːt/",
+      "example": {
+        "en": "This is the best part of the film.",
+        "uk": "Це найкраща частина фільму."
+      }
+    },
+    {
+      "id": "plenty-noun",
+      "word": "plenty",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "удосталь, досить",
+      "ipa": "/ˈplen.ti/",
+      "example": {
+        "en": "We have plenty of time.",
+        "uk": "У нас удосталь часу."
       }
     },
     {
@@ -524,6 +631,18 @@
       }
     },
     {
+      "id": "several-det",
+      "word": "several",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "декілька",
+      "ipa": "/ˈsev.ər.əl/",
+      "example": {
+        "en": "I have read this book several times.",
+        "uk": "Я декілька разів читав цю книжку."
+      }
+    },
+    {
       "id": "thousand-num",
       "word": "thousand",
       "partOfSpeech": "num",
@@ -533,6 +652,30 @@
       "example": {
         "en": "Five thousand people live here.",
         "uk": "Тут живе п'ять тисяч людей."
+      }
+    },
+    {
+      "id": "too-many-det",
+      "word": "too many",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "забагато (того, що можна порахувати)",
+      "ipa": "/ˌtuː ˈmen.i/",
+      "example": {
+        "en": "There are too many cars in the city.",
+        "uk": "У місті забагато машин."
+      }
+    },
+    {
+      "id": "too-much-det",
+      "word": "too much",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "забагато (незлічуваного)",
+      "ipa": "/ˌtuː ˈmʌtʃ/",
+      "example": {
+        "en": "There is too much salt in the soup.",
+        "uk": "У супі забагато солі."
       }
     },
     {
@@ -557,6 +700,18 @@
       "example": {
         "en": "The concert is on the twentieth of July.",
         "uk": "Концерт — двадцятого липня."
+      }
+    },
+    {
+      "id": "whole-adj",
+      "word": "whole",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "весь, цілий",
+      "ipa": "/həʊl/",
+      "example": {
+        "en": "We spent the whole day at the beach.",
+        "uk": "Ми провели цілий день на пляжі."
       }
     }
   ]

@@ -1,0 +1,309 @@
+{
+  "id": "arts",
+  "position": 33,
+  "names": {
+    "A1": "Музика, кіно і книжки"
+  },
+  "words": [
+    {
+      "id": "art-noun",
+      "word": "art",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мистецтво",
+      "ipa": "/ɑːt/",
+      "example": {
+        "en": "She is interested in art.",
+        "uk": "Вона цікавиться мистецтвом."
+      }
+    },
+    {
+      "id": "band-noun",
+      "word": "band",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гурт, група",
+      "ipa": "/bænd/",
+      "example": {
+        "en": "My brother plays in a band.",
+        "uk": "Мій брат грає в гурті."
+      }
+    },
+    {
+      "id": "cartoon-noun",
+      "word": "cartoon",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мультфільм",
+      "ipa": "/kɑːˈtuːn/",
+      "example": {
+        "en": "The children are watching a cartoon.",
+        "uk": "Діти дивляться мультфільм."
+      }
+    },
+    {
+      "id": "cinema-noun",
+      "word": "cinema",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кінотеатр, кіно",
+      "ipa": "/ˈsɪn.ə.mə/",
+      "example": {
+        "en": "Let's go to the cinema tonight.",
+        "uk": "Ходімо сьогодні ввечері в кіно."
+      }
+    },
+    {
+      "id": "concert-noun",
+      "word": "concert",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "концерт",
+      "ipa": "/ˈkɒn.sət/",
+      "example": {
+        "en": "The concert starts at seven.",
+        "uk": "Концерт починається о сьомій."
+      }
+    },
+    {
+      "id": "dance-noun",
+      "word": "dance",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "танець",
+      "ipa": "/dɑːns/",
+      "example": {
+        "en": "This dance is very fast.",
+        "uk": "Цей танець дуже швидкий."
+      }
+    },
+    {
+      "id": "dance-verb",
+      "word": "dance",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "танцювати",
+      "ipa": "/dɑːns/",
+      "example": {
+        "en": "She dances very well.",
+        "uk": "Вона дуже добре танцює."
+      }
+    },
+    {
+      "id": "drum-noun",
+      "word": "drum",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "барабан",
+      "ipa": "/drʌm/",
+      "example": {
+        "en": "He plays the drums.",
+        "uk": "Він грає на барабанах."
+      }
+    },
+    {
+      "id": "festival-noun",
+      "word": "festival",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фестиваль",
+      "ipa": "/ˈfes.tɪ.vəl/",
+      "example": {
+        "en": "There is a music festival in our city.",
+        "uk": "У нашому місті проходить музичний фестиваль."
+      }
+    },
+    {
+      "id": "guitar-noun",
+      "word": "guitar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гітара",
+      "ipa": "/ɡɪˈtɑː/",
+      "example": {
+        "en": "Can you play the guitar?",
+        "uk": "Ти вмієш грати на гітарі?"
+      }
+    },
+    {
+      "id": "magazine-noun",
+      "word": "magazine",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "журнал",
+      "ipa": "/ˌmæɡ.əˈziːn/",
+      "example": {
+        "en": "She reads fashion magazines.",
+        "uk": "Вона читає журнали про моду."
+      }
+    },
+    {
+      "id": "movie-noun",
+      "word": "movie",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фільм (у США)",
+      "ipa": "/ˈmuː.vi/",
+      "example": {
+        "en": "This movie is very funny.",
+        "uk": "Цей фільм дуже смішний."
+      }
+    },
+    {
+      "id": "music-noun",
+      "word": "music",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "музика",
+      "ipa": "/ˈmjuː.zɪk/",
+      "example": {
+        "en": "I listen to music every day.",
+        "uk": "Я щодня слухаю музику."
+      }
+    },
+    {
+      "id": "news-noun",
+      "word": "news",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "новини",
+      "ipa": "/njuːz/",
+      "example": {
+        "en": "I watch the news in the evening.",
+        "uk": "Увечері я дивлюся новини."
+      }
+    },
+    {
+      "id": "newspaper-noun",
+      "word": "newspaper",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "газета",
+      "ipa": "/ˈnjuːzˌpeɪ.pə/",
+      "example": {
+        "en": "Grandma reads the newspaper every morning.",
+        "uk": "Бабуся щоранку читає газету."
+      }
+    },
+    {
+      "id": "opera-noun",
+      "word": "opera",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "опера",
+      "ipa": "/ˈɒp.ər.ə/",
+      "example": {
+        "en": "We are going to the opera tonight.",
+        "uk": "Сьогодні ввечері ми йдемо в оперу."
+      }
+    },
+    {
+      "id": "piano-noun",
+      "word": "piano",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "піаніно, фортепіано",
+      "ipa": "/piˈæn.əʊ/",
+      "example": {
+        "en": "She plays the piano.",
+        "uk": "Вона грає на піаніно."
+      }
+    },
+    {
+      "id": "programme-noun",
+      "word": "programme",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "програма, передача",
+      "ipa": "/ˈprəʊ.ɡræm/",
+      "example": {
+        "en": "I like programmes about nature.",
+        "uk": "Я люблю передачі про природу."
+      }
+    },
+    {
+      "id": "radio-noun",
+      "word": "radio",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "радіо",
+      "ipa": "/ˈreɪ.di.əʊ/",
+      "example": {
+        "en": "We listen to the radio in the car.",
+        "uk": "У машині ми слухаємо радіо."
+      }
+    },
+    {
+      "id": "sing-verb",
+      "word": "sing",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "співати",
+      "ipa": "/sɪŋ/",
+      "example": {
+        "en": "My sister sings very well.",
+        "uk": "Моя сестра дуже добре співає."
+      }
+    },
+    {
+      "id": "song-noun",
+      "word": "song",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пісня",
+      "ipa": "/sɒŋ/",
+      "example": {
+        "en": "I love this song!",
+        "uk": "Обожнюю цю пісню!"
+      }
+    },
+    {
+      "id": "stage-noun",
+      "word": "stage",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сцена",
+      "ipa": "/steɪdʒ/",
+      "example": {
+        "en": "The singer is on the stage.",
+        "uk": "Співачка на сцені."
+      }
+    },
+    {
+      "id": "story-noun",
+      "word": "story",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "історія, оповідання",
+      "ipa": "/ˈstɔː.ri/",
+      "example": {
+        "en": "Tell me a story, please.",
+        "uk": "Розкажи мені, будь ласка, історію."
+      }
+    },
+    {
+      "id": "television-noun",
+      "word": "television",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "телебачення, телевізор",
+      "ipa": "/ˈtel.ɪ.vɪʒ.ən/",
+      "example": {
+        "en": "I don't watch television.",
+        "uk": "Я не дивлюся телевізор."
+      }
+    },
+    {
+      "id": "theatre-noun",
+      "word": "theatre",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "театр",
+      "ipa": "/ˈθɪə.tə/",
+      "example": {
+        "en": "The theatre is in the city centre.",
+        "uk": "Театр у центрі міста."
+      }
+    }
+  ]
+}

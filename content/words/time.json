@@ -1,9 +1,8 @@
 {
   "id": "time",
-  "section": "basics",
-  "position": 7,
+  "position": 11,
   "names": {
-    "A1": "Дні, місяці й час",
+    "A1": "Дні й час",
     "A2": "Раніше чи пізніше"
   },
   "lessonWords": {
@@ -72,18 +71,6 @@
       }
     },
     {
-      "id": "april-noun",
-      "word": "April",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "квітень",
-      "ipa": "/ˈeɪ.prəl/",
-      "example": {
-        "en": "The trees are green in April.",
-        "uk": "У квітні дерева зелені."
-      }
-    },
-    {
       "id": "at-prep-2",
       "word": "at",
       "partOfSpeech": "prep",
@@ -93,18 +80,6 @@
       "example": {
         "en": "The lesson starts at five.",
         "uk": "Урок починається о п'ятій."
-      }
-    },
-    {
-      "id": "august-noun",
-      "word": "August",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "серпень",
-      "ipa": "/ˈɔː.ɡəst/",
-      "example": {
-        "en": "August is hot and dry.",
-        "uk": "Серпень спекотний і сухий."
       }
     },
     {
@@ -120,18 +95,6 @@
       }
     },
     {
-      "id": "date-noun",
-      "word": "date",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "дата, число",
-      "ipa": "/deɪt/",
-      "example": {
-        "en": "What's the date today?",
-        "uk": "Яке сьогодні число?"
-      }
-    },
-    {
       "id": "day-noun",
       "word": "day",
       "partOfSpeech": "noun",
@@ -144,18 +107,6 @@
       }
     },
     {
-      "id": "december-noun",
-      "word": "December",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "грудень",
-      "ipa": "/dɪˈsem.bə/",
-      "example": {
-        "en": "Christmas is in December.",
-        "uk": "Різдво — у грудні."
-      }
-    },
-    {
       "id": "evening-noun",
       "word": "evening",
       "partOfSpeech": "noun",
@@ -165,18 +116,6 @@
       "example": {
         "en": "We watch TV in the evening.",
         "uk": "Увечері ми дивимося телевізор."
-      }
-    },
-    {
-      "id": "february-noun",
-      "word": "February",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лютий",
-      "ipa": "/ˈfeb.ru.ər.i/",
-      "example": {
-        "en": "February is a short month.",
-        "uk": "Лютий — короткий місяць."
       }
     },
     {
@@ -228,42 +167,6 @@
       }
     },
     {
-      "id": "january-noun",
-      "word": "January",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "січень",
-      "ipa": "/ˈdʒæn.ju.ə.ri/",
-      "example": {
-        "en": "January is the first month of the year.",
-        "uk": "Січень — перший місяць року."
-      }
-    },
-    {
-      "id": "july-noun",
-      "word": "July",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "липень",
-      "ipa": "/dʒʊˈlaɪ/",
-      "example": {
-        "en": "We go to the sea in July.",
-        "uk": "У липні ми їздимо на море."
-      }
-    },
-    {
-      "id": "june-noun",
-      "word": "June",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "червень",
-      "ipa": "/dʒuːn/",
-      "example": {
-        "en": "The school year ends in June.",
-        "uk": "Навчальний рік закінчується в червні."
-      }
-    },
-    {
       "id": "late-adv",
       "word": "late",
       "partOfSpeech": "adv",
@@ -285,30 +188,6 @@
       "example": {
         "en": "I can call you later.",
         "uk": "Я можу подзвонити тобі пізніше."
-      }
-    },
-    {
-      "id": "march-noun",
-      "word": "March",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "березень",
-      "ipa": "/mɑːtʃ/",
-      "example": {
-        "en": "It often rains in March.",
-        "uk": "У березні часто йде дощ."
-      }
-    },
-    {
-      "id": "may-noun",
-      "word": "May",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "травень",
-      "ipa": "/meɪ/",
-      "example": {
-        "en": "The garden is beautiful in May.",
-        "uk": "У травні сад чудовий."
       }
     },
     {
@@ -348,18 +227,6 @@
       }
     },
     {
-      "id": "month-noun",
-      "word": "month",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "місяць",
-      "ipa": "/mʌnθ/",
-      "example": {
-        "en": "We visit my parents every month.",
-        "uk": "Ми щомісяця відвідуємо моїх батьків."
-      }
-    },
-    {
       "id": "morning-noun",
       "word": "morning",
       "partOfSpeech": "noun",
@@ -384,18 +251,6 @@
       }
     },
     {
-      "id": "november-noun",
-      "word": "November",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "листопад",
-      "ipa": "/nəʊˈvem.bə/",
-      "example": {
-        "en": "It is dark and rainy in November.",
-        "uk": "У листопаді темно й дощить."
-      }
-    },
-    {
       "id": "now-adv",
       "word": "now",
       "partOfSpeech": "adv",
@@ -417,18 +272,6 @@
       "example": {
         "en": "It's three o'clock.",
         "uk": "Зараз третя година."
-      }
-    },
-    {
-      "id": "october-noun",
-      "word": "October",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "жовтень",
-      "ipa": "/ɒkˈtəʊ.bə/",
-      "example": {
-        "en": "The leaves are yellow in October.",
-        "uk": "У жовтні листя жовте."
       }
     },
     {
@@ -477,18 +320,6 @@
       "example": {
         "en": "On Saturday we clean the flat.",
         "uk": "У суботу ми прибираємо квартиру."
-      }
-    },
-    {
-      "id": "september-noun",
-      "word": "September",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "вересень",
-      "ipa": "/sepˈtem.bə/",
-      "example": {
-        "en": "School starts in September.",
-        "uk": "Школа починається у вересні."
       }
     },
     {
@@ -633,18 +464,6 @@
       "example": {
         "en": "There are seven days in one week.",
         "uk": "В одному тижні сім днів."
-      }
-    },
-    {
-      "id": "year-noun",
-      "word": "year",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "рік",
-      "ipa": "/jɪə/",
-      "example": {
-        "en": "Happy New Year!",
-        "uk": "З Новим роком!"
       }
     },
     {

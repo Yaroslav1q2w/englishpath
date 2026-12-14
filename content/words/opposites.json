@@ -1,0 +1,369 @@
+{
+  "id": "opposites",
+  "position": 19,
+  "names": {
+    "A1": "Протилежності"
+  },
+  "words": [
+    {
+      "id": "bad-adj",
+      "word": "bad",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "поганий",
+      "ipa": "/bæd/",
+      "example": {
+        "en": "He is in a bad mood today.",
+        "uk": "Він сьогодні в поганому настрої."
+      }
+    },
+    {
+      "id": "big-adj",
+      "word": "big",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "великий",
+      "ipa": "/bɪɡ/",
+      "example": {
+        "en": "They have a big kitchen.",
+        "uk": "У них велика кухня."
+      }
+    },
+    {
+      "id": "clean-adj",
+      "word": "clean",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "чистий",
+      "ipa": "/kliːn/",
+      "example": {
+        "en": "The floor is clean now.",
+        "uk": "Тепер підлога чиста."
+      }
+    },
+    {
+      "id": "closed-adj",
+      "word": "closed",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "зачинений",
+      "ipa": "/kləʊzd/",
+      "example": {
+        "en": "The shop is closed on Sundays.",
+        "uk": "У неділю крамниця зачинена."
+      }
+    },
+    {
+      "id": "cold-adj",
+      "word": "cold",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "холодний",
+      "ipa": "/kəʊld/",
+      "example": {
+        "en": "January is a cold month.",
+        "uk": "Січень — холодний місяць."
+      }
+    },
+    {
+      "id": "cool-adj",
+      "word": "cool",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "прохолодний",
+      "ipa": "/kuːl/",
+      "example": {
+        "en": "The evenings are cool in September.",
+        "uk": "У вересні вечори прохолодні."
+      }
+    },
+    {
+      "id": "correct-adj",
+      "word": "correct",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "правильний",
+      "ipa": "/kəˈrekt/",
+      "example": {
+        "en": "Choose the correct word.",
+        "uk": "Вибери правильне слово."
+      }
+    },
+    {
+      "id": "different-adj",
+      "word": "different",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "інший, різний",
+      "ipa": "/ˈdɪf.ər.ənt/",
+      "example": {
+        "en": "Do you have this bag in a different colour?",
+        "uk": "У вас є ця сумка іншого кольору?"
+      }
+    },
+    {
+      "id": "difficult-adj",
+      "word": "difficult",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "складний, важкий",
+      "ipa": "/ˈdɪf.ɪ.kəlt/",
+      "example": {
+        "en": "This exercise is difficult.",
+        "uk": "Ця вправа складна."
+      }
+    },
+    {
+      "id": "dirty-adj",
+      "word": "dirty",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "брудний",
+      "ipa": "/ˈdɜː.ti/",
+      "example": {
+        "en": "The windows are dirty.",
+        "uk": "Вікна брудні."
+      }
+    },
+    {
+      "id": "dry-adj",
+      "word": "dry",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "сухий",
+      "ipa": "/draɪ/",
+      "example": {
+        "en": "The summer here is hot and dry.",
+        "uk": "Літо тут спекотне й сухе."
+      }
+    },
+    {
+      "id": "easy-adj",
+      "word": "easy",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "легкий, простий",
+      "ipa": "/ˈiː.zi/",
+      "example": {
+        "en": "The test is easy.",
+        "uk": "Тест легкий."
+      }
+    },
+    {
+      "id": "expensive-adj",
+      "word": "expensive",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "дорогий",
+      "ipa": "/ɪkˈspen.sɪv/",
+      "example": {
+        "en": "That watch is too expensive.",
+        "uk": "Той годинник задорогий."
+      }
+    },
+    {
+      "id": "fast-adj",
+      "word": "fast",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "швидкий",
+      "ipa": "/fɑːst/",
+      "example": {
+        "en": "This train is very fast.",
+        "uk": "Цей потяг дуже швидкий."
+      }
+    },
+    {
+      "id": "free-adj",
+      "word": "free",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "безкоштовний",
+      "ipa": "/friː/",
+      "example": {
+        "en": "The coffee here is free.",
+        "uk": "Кава тут безкоштовна."
+      }
+    },
+    {
+      "id": "good-adj",
+      "word": "good",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "хороший, добрий",
+      "ipa": "/ɡʊd/",
+      "example": {
+        "en": "He is a good friend.",
+        "uk": "Він хороший друг."
+      }
+    },
+    {
+      "id": "hot-adj",
+      "word": "hot",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "спекотний, гарячий",
+      "ipa": "/hɒt/",
+      "example": {
+        "en": "It's very hot in July.",
+        "uk": "У липні дуже спекотно."
+      }
+    },
+    {
+      "id": "important-adj",
+      "word": "important",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "важливий",
+      "ipa": "/ɪmˈpɔː.tənt/",
+      "example": {
+        "en": "My family is very important to me.",
+        "uk": "Моя сім'я дуже важлива для мене."
+      }
+    },
+    {
+      "id": "large-adj",
+      "word": "large",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "великий",
+      "ipa": "/lɑːdʒ/",
+      "example": {
+        "en": "Do you have this shirt in a large size?",
+        "uk": "У вас є ця сорочка великого розміру?"
+      }
+    },
+    {
+      "id": "long-adj",
+      "word": "long",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "довгий",
+      "ipa": "/lɒŋ/",
+      "example": {
+        "en": "These trousers are too long.",
+        "uk": "Ці штани задовгі."
+      }
+    },
+    {
+      "id": "new-adj",
+      "word": "new",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "новий",
+      "ipa": "/njuː/",
+      "example": {
+        "en": "I want a new phone.",
+        "uk": "Я хочу новий телефон."
+      }
+    },
+    {
+      "id": "old-adj",
+      "word": "old",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "старий",
+      "ipa": "/əʊld/",
+      "example": {
+        "en": "Our dog is very old.",
+        "uk": "Наш собака дуже старий."
+      }
+    },
+    {
+      "id": "open-adj",
+      "word": "open",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "відчинений, відкритий",
+      "ipa": "/ˈəʊ.pən/",
+      "example": {
+        "en": "The supermarket is open all night.",
+        "uk": "Супермаркет працює цілу ніч."
+      }
+    },
+    {
+      "id": "poor-adj",
+      "word": "poor",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "бідний",
+      "ipa": "/pɔː/",
+      "example": {
+        "en": "They are poor but happy.",
+        "uk": "Вони бідні, але щасливі."
+      }
+    },
+    {
+      "id": "quiet-adj",
+      "word": "quiet",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "тихий",
+      "ipa": "/ˈkwaɪ.ət/",
+      "example": {
+        "en": "We live in a quiet street.",
+        "uk": "Ми живемо на тихій вулиці."
+      }
+    },
+    {
+      "id": "rich-adj",
+      "word": "rich",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "багатий",
+      "ipa": "/rɪtʃ/",
+      "example": {
+        "en": "She is rich and famous.",
+        "uk": "Вона багата й відома."
+      }
+    },
+    {
+      "id": "slow-adj",
+      "word": "slow",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "повільний",
+      "ipa": "/sləʊ/",
+      "example": {
+        "en": "The old bus is slow.",
+        "uk": "Старий автобус повільний."
+      }
+    },
+    {
+      "id": "small-adj",
+      "word": "small",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "маленький",
+      "ipa": "/smɔːl/",
+      "example": {
+        "en": "This house is too small for us.",
+        "uk": "Цей будинок для нас замалий."
+      }
+    },
+    {
+      "id": "warm-adj",
+      "word": "warm",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "теплий",
+      "ipa": "/wɔːm/",
+      "example": {
+        "en": "It's warm in here.",
+        "uk": "Тут тепло."
+      }
+    },
+    {
+      "id": "wrong-adj",
+      "word": "wrong",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "неправильний",
+      "ipa": "/rɒŋ/",
+      "example": {
+        "en": "This answer is wrong.",
+        "uk": "Ця відповідь неправильна."
+      }
+    }
+  ]
+}

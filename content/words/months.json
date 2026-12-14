@@ -1,0 +1,237 @@
+{
+  "id": "months",
+  "position": 12,
+  "names": {
+    "A1": "Місяці й пори року"
+  },
+  "words": [
+    {
+      "id": "april-noun",
+      "word": "April",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квітень",
+      "ipa": "/ˈeɪ.prəl/",
+      "example": {
+        "en": "The trees are green in April.",
+        "uk": "У квітні дерева зелені."
+      }
+    },
+    {
+      "id": "august-noun",
+      "word": "August",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "серпень",
+      "ipa": "/ˈɔː.ɡəst/",
+      "example": {
+        "en": "August is hot and dry.",
+        "uk": "Серпень спекотний і сухий."
+      }
+    },
+    {
+      "id": "autumn-noun",
+      "word": "autumn",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "осінь",
+      "ipa": "/ˈɔː.təm/",
+      "example": {
+        "en": "Autumn in Kyiv is beautiful.",
+        "uk": "Осінь у Києві чудова."
+      }
+    },
+    {
+      "id": "date-noun",
+      "word": "date",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дата, число",
+      "ipa": "/deɪt/",
+      "example": {
+        "en": "What's the date today?",
+        "uk": "Яке сьогодні число?"
+      }
+    },
+    {
+      "id": "december-noun",
+      "word": "December",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "грудень",
+      "ipa": "/dɪˈsem.bə/",
+      "example": {
+        "en": "Christmas is in December.",
+        "uk": "Різдво — у грудні."
+      }
+    },
+    {
+      "id": "february-noun",
+      "word": "February",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лютий",
+      "ipa": "/ˈfeb.ru.ər.i/",
+      "example": {
+        "en": "February is a short month.",
+        "uk": "Лютий — короткий місяць."
+      }
+    },
+    {
+      "id": "january-noun",
+      "word": "January",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "січень",
+      "ipa": "/ˈdʒæn.ju.ə.ri/",
+      "example": {
+        "en": "January is the first month of the year.",
+        "uk": "Січень — перший місяць року."
+      }
+    },
+    {
+      "id": "july-noun",
+      "word": "July",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "липень",
+      "ipa": "/dʒʊˈlaɪ/",
+      "example": {
+        "en": "We go to the sea in July.",
+        "uk": "У липні ми їздимо на море."
+      }
+    },
+    {
+      "id": "june-noun",
+      "word": "June",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "червень",
+      "ipa": "/dʒuːn/",
+      "example": {
+        "en": "The school year ends in June.",
+        "uk": "Навчальний рік закінчується в червні."
+      }
+    },
+    {
+      "id": "march-noun",
+      "word": "March",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "березень",
+      "ipa": "/mɑːtʃ/",
+      "example": {
+        "en": "It often rains in March.",
+        "uk": "У березні часто йде дощ."
+      }
+    },
+    {
+      "id": "may-noun",
+      "word": "May",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "травень",
+      "ipa": "/meɪ/",
+      "example": {
+        "en": "The garden is beautiful in May.",
+        "uk": "У травні сад чудовий."
+      }
+    },
+    {
+      "id": "month-noun",
+      "word": "month",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місяць",
+      "ipa": "/mʌnθ/",
+      "example": {
+        "en": "We visit my parents every month.",
+        "uk": "Ми щомісяця відвідуємо моїх батьків."
+      }
+    },
+    {
+      "id": "november-noun",
+      "word": "November",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "листопад",
+      "ipa": "/nəʊˈvem.bə/",
+      "example": {
+        "en": "It is dark and rainy in November.",
+        "uk": "У листопаді темно й дощить."
+      }
+    },
+    {
+      "id": "october-noun",
+      "word": "October",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "жовтень",
+      "ipa": "/ɒkˈtəʊ.bə/",
+      "example": {
+        "en": "The leaves are yellow in October.",
+        "uk": "У жовтні листя жовте."
+      }
+    },
+    {
+      "id": "september-noun",
+      "word": "September",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вересень",
+      "ipa": "/sepˈtem.bə/",
+      "example": {
+        "en": "School starts in September.",
+        "uk": "Школа починається у вересні."
+      }
+    },
+    {
+      "id": "spring-noun",
+      "word": "spring",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "весна",
+      "ipa": "/sprɪŋ/",
+      "example": {
+        "en": "My favourite season is spring.",
+        "uk": "Моя улюблена пора року — весна."
+      }
+    },
+    {
+      "id": "summer-noun",
+      "word": "summer",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "літо",
+      "ipa": "/ˈsʌm.ə/",
+      "example": {
+        "en": "We go to the sea in summer.",
+        "uk": "Улітку ми їздимо на море."
+      }
+    },
+    {
+      "id": "winter-noun",
+      "word": "winter",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "зима",
+      "ipa": "/ˈwɪn.tə/",
+      "example": {
+        "en": "Winter in Canada is very cold.",
+        "uk": "Зима в Канаді дуже холодна."
+      }
+    },
+    {
+      "id": "year-noun",
+      "word": "year",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рік",
+      "ipa": "/jɪə/",
+      "example": {
+        "en": "Happy New Year!",
+        "uk": "З Новим роком!"
+      }
+    }
+  ]
+}

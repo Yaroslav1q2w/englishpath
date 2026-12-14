@@ -46,9 +46,9 @@ export function TopicRow({ topic, level, number }: TopicRowProps) {
         {status === 'passed' ? <Check className="size-5" /> : number}
       </span>
       <div className="grid flex-1 gap-x-6 gap-y-1 sm:grid-cols-[1fr_5rem_8rem] sm:items-center">
-        <h3 className="heading text-xl underline-offset-4 group-hover:underline">
+        <h2 className="heading text-xl underline-offset-4 group-hover:underline">
           {topic.name}
-        </h3>
+        </h2>
         <div className="flex gap-x-4 sm:contents">
           <p className="text-muted-foreground">
             {plural(total, 'слово', 'слова', 'слів')}

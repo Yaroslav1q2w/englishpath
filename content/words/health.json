@@ -1,7 +1,6 @@
 {
   "id": "health",
-  "section": "topics",
-  "position": 5,
+  "position": 17,
   "names": {
     "A1": "Тіло і здоров’я",
     "A2": "Самопочуття і лікування"
@@ -92,18 +91,6 @@
       }
     },
     {
-      "id": "doctor-noun",
-      "word": "doctor",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лікар, лікарка",
-      "ipa": "/ˈdɒk.tə/",
-      "example": {
-        "en": "I need to see a doctor.",
-        "uk": "Мені треба до лікаря."
-      }
-    },
-    {
       "id": "ear-noun",
       "word": "ear",
       "partOfSpeech": "noun",
@@ -113,18 +100,6 @@
       "example": {
         "en": "Rabbits have long ears.",
         "uk": "У кроликів довгі вуха."
-      }
-    },
-    {
-      "id": "exercise-verb",
-      "word": "exercise",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "тренуватися, робити вправи",
-      "ipa": "/ˈek.sə.saɪz/",
-      "example": {
-        "en": "I exercise three times a week.",
-        "uk": "Я тренуюся тричі на тиждень."
       }
     },
     {
@@ -152,18 +127,6 @@
       }
     },
     {
-      "id": "fat-adj",
-      "word": "fat",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "товстий, гладкий",
-      "ipa": "/fæt/",
-      "example": {
-        "en": "Our cat is fat and lazy.",
-        "uk": "Наш кіт товстий і лінивий."
-      }
-    },
-    {
       "id": "fever-noun",
       "word": "fever",
       "partOfSpeech": "noun",
@@ -185,18 +148,6 @@
       "example": {
         "en": "Her hair is long and dark.",
         "uk": "У неї довге темне волосся."
-      }
-    },
-    {
-      "id": "haircut-noun",
-      "word": "haircut",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "стрижка",
-      "ipa": "/ˈheə.kʌt/",
-      "example": {
-        "en": "I like your new haircut.",
-        "uk": "Мені подобається твоя нова стрижка."
       }
     },
     {
@@ -368,18 +319,6 @@
       }
     },
     {
-      "id": "nurse-noun",
-      "word": "nurse",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "медсестра, медбрат",
-      "ipa": "/nɜːs/",
-      "example": {
-        "en": "The nurse is very kind.",
-        "uk": "Медсестра дуже добра."
-      }
-    },
-    {
       "id": "shoulder-noun",
       "word": "shoulder",
       "partOfSpeech": "noun",
@@ -413,30 +352,6 @@
       "example": {
         "en": "I sleep eight hours a night.",
         "uk": "Я сплю вісім годин на добу."
-      }
-    },
-    {
-      "id": "strong-adj",
-      "word": "strong",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "сильний, міцний",
-      "ipa": "/strɒŋ/",
-      "example": {
-        "en": "My father is very strong.",
-        "uk": "Мій батько дуже сильний."
-      }
-    },
-    {
-      "id": "thin-adj",
-      "word": "thin",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "худий, тонкий",
-      "ipa": "/θɪn/",
-      "example": {
-        "en": "The dog is hungry and thin.",
-        "uk": "Собака голодний і худий."
       }
     },
     {

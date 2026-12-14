@@ -18,7 +18,6 @@ const FIND_SUMMARIES = `
   )
   SELECT
     topics.id,
-    topics.section,
     json_agg(
       json_build_object('level', level, 'name', name, 'wordIds', word_ids)
       ORDER BY level
@@ -26,7 +25,7 @@ const FIND_SUMMARIES = `
   FROM topics
   JOIN level_words ON level_words.topic_id = topics.id
   GROUP BY topics.id
-  ORDER BY topics.section = 'basics', topics.position, topics.id
+  ORDER BY topics.position, topics.id
 `
 
 const FIND_TOPIC = `

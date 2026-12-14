@@ -6,13 +6,9 @@ export const TopicWord = Word.omit({ audio: true, image: true }).extend({
 })
 export type TopicWord = z.infer<typeof TopicWord>
 
-export const TopicSection = z.enum(['topics', 'basics'])
-export type TopicSection = z.infer<typeof TopicSection>
-
 export const WordTopic = z
   .strictObject({
     id: WordId,
-    section: TopicSection,
     position: z.int().positive(),
     names: z.partialRecord(Level, z.string().min(1)),
     words: z

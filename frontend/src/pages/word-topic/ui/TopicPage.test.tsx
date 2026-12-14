@@ -48,6 +48,18 @@ describe('TopicPage', () => {
     )
   })
 
+  it('has no level switch when the topic has one level', async () => {
+    server.use(
+      http.get('*/api/topics/food', () =>
+        HttpResponse.json({ ...foodTopic, levels: [foodTopic.levels[0]] }),
+      ),
+    )
+    openTopic('/words/a1/food')
+
+    expect(await screen.findByText('apple')).toBeVisible()
+    expect(screen.queryByRole('navigation', { name: 'Рівні теми' })).toBeNull()
+  })
+
   it('shows how many words of the level are known', async () => {
     useWordProgressStore.setState({
       knownWordIds: ['apple-noun', 'garlic-noun'],

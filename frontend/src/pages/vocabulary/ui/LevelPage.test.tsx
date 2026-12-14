@@ -15,8 +15,15 @@ const server = setupServer(
 const openLevel = (path: string) =>
   renderRoutes([{ path: '/words/:level', Component: LevelPage }], path)
 
-const section = async (name: string) =>
-  within(await screen.findByRole('region', { name }))
+async function topicRows() {
+  const list = await screen.findByRole('list', { name: /^Теми/ })
+  return within(list)
+    .getAllByRole('link')
+    .map((link) => [
+      link.textContent?.match(/^\d+/)?.[0],
+      link.getAttribute('href'),
+    ])
+}
 
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
 beforeEach(() => useWordProgressStore.setState({ knownWordIds: [] }))
@@ -24,18 +31,20 @@ afterEach(() => server.resetHandlers())
 afterAll(() => server.close())
 
 describe('LevelPage', () => {
-  it('puts every topic into its section', async () => {
+  it('lists all the topics of the level in order', async () => {
     openLevel('/words/a1')
 
-    const topics = await section('Теми')
-    expect(
-      topics.getAllByRole('link').map((link) => link.getAttribute('href')),
-    ).toEqual(['/words/a1/home', '/words/a1/food'])
-    const basics = await section('Основа мови')
-    expect(basics.getByRole('link', { name: /Числа/ })).toHaveAttribute(
-      'href',
-      '/words/a1/numbers',
-    )
+    expect(await topicRows()).toEqual([
+      ['1', '/words/a1/home'],
+      ['2', '/words/a1/food'],
+      ['3', '/words/a1/numbers'],
+    ])
+  })
+
+  it('numbers the topics from one on every level', async () => {
+    openLevel('/words/a2')
+
+    expect(await topicRows()).toEqual([['1', '/words/a2/food']])
   })
 
   it('names the topics as on their level', async () => {
@@ -73,13 +82,6 @@ describe('LevelPage', () => {
 
     expect(await screen.findByText('Пройдено 1 з 3 тем')).toBeVisible()
     expect(screen.getByText('2 з 6 слів')).toBeVisible()
-  })
-
-  it('skips a section without topics on the level', async () => {
-    openLevel('/words/a2')
-
-    expect(await screen.findByRole('region', { name: 'Теми' })).toBeVisible()
-    expect(screen.queryByRole('region', { name: 'Основа мови' })).toBeNull()
   })
 
   it('says that the words of the level are not ready', async () => {

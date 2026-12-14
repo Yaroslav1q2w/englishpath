@@ -1,0 +1,129 @@
+{
+  "id": "greetings",
+  "position": 1,
+  "names": {
+    "A1": "Привітання й ввічливість"
+  },
+  "words": [
+    {
+      "id": "excuse-me-phrase",
+      "word": "excuse me",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "перепрошую, вибачте",
+      "ipa": "/ɪkˈskjuːz ˌmiː/",
+      "example": {
+        "en": "Excuse me, where is the bank?",
+        "uk": "Перепрошую, де тут банк?"
+      }
+    },
+    {
+      "id": "introduce-verb",
+      "word": "introduce",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знайомити, представляти",
+      "ipa": "/ˌɪn.trəˈdjuːs/",
+      "example": {
+        "en": "Let me introduce my sister.",
+        "uk": "Дозвольте представити мою сестру."
+      }
+    },
+    {
+      "id": "last-name-noun",
+      "word": "last name",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прізвище",
+      "ipa": "/ˈlɑːst ˌneɪm/",
+      "example": {
+        "en": "What's your last name?",
+        "uk": "Яке твоє прізвище?"
+      }
+    },
+    {
+      "id": "meet-verb",
+      "word": "meet",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "зустрічатися, знайомитися",
+      "ipa": "/miːt/",
+      "example": {
+        "en": "I meet my friends on Saturdays.",
+        "uk": "Щосуботи я зустрічаюся з друзями."
+      }
+    },
+    {
+      "id": "name-noun",
+      "word": "name",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ім'я, назва",
+      "ipa": "/neɪm/",
+      "example": {
+        "en": "My name is Olena.",
+        "uk": "Мене звати Олена."
+      }
+    },
+    {
+      "id": "no-adv",
+      "word": "no",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ні",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "No, thank you.",
+        "uk": "Ні, дякую."
+      }
+    },
+    {
+      "id": "ok-adj",
+      "word": "OK",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гаразд, нормально",
+      "ipa": "/ˌəʊˈkeɪ/",
+      "example": {
+        "en": "Is everything OK?",
+        "uk": "Усе гаразд?"
+      }
+    },
+    {
+      "id": "please-adv",
+      "word": "please",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "будь ласка",
+      "ipa": "/pliːz/",
+      "example": {
+        "en": "Can you open the door, please?",
+        "uk": "Можеш відчинити двері, будь ласка?"
+      }
+    },
+    {
+      "id": "sorry-adj",
+      "word": "sorry",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "якому шкода",
+      "ipa": "/ˈsɒr.i/",
+      "example": {
+        "en": "I'm sorry I'm late.",
+        "uk": "Перепрошую за запізнення."
+      }
+    },
+    {
+      "id": "yes-adv",
+      "word": "yes",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "так",
+      "ipa": "/jes/",
+      "example": {
+        "en": "Yes, I am ready.",
+        "uk": "Так, я готовий."
+      }
+    }
+  ]
+}

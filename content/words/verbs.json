@@ -1,0 +1,153 @@
+{
+  "id": "verbs",
+  "position": 4,
+  "names": {
+    "A1": "Головні дієслова"
+  },
+  "words": [
+    {
+      "id": "come-verb",
+      "word": "come",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "приходити, приїжджати",
+      "ipa": "/kʌm/",
+      "example": {
+        "en": "Can you come at five?",
+        "uk": "Можеш прийти о п'ятій?"
+      }
+    },
+    {
+      "id": "finish-verb",
+      "word": "finish",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "закінчувати",
+      "ipa": "/ˈfɪn.ɪʃ/",
+      "example": {
+        "en": "Our lessons finish at two.",
+        "uk": "Наші уроки закінчуються о другій."
+      }
+    },
+    {
+      "id": "get-verb",
+      "word": "get",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "отримувати, діставати",
+      "ipa": "/ɡet/",
+      "example": {
+        "en": "Where can I get a map?",
+        "uk": "Де можна взяти карту?"
+      }
+    },
+    {
+      "id": "give-verb",
+      "word": "give",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "давати",
+      "ipa": "/ɡɪv/",
+      "example": {
+        "en": "Can you give me a bag, please?",
+        "uk": "Дайте мені, будь ласка, пакет."
+      }
+    },
+    {
+      "id": "go-verb",
+      "word": "go",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "іти, їхати",
+      "ipa": "/ɡəʊ/",
+      "example": {
+        "en": "Let's go to the beach!",
+        "uk": "Ходімо на пляж!"
+      }
+    },
+    {
+      "id": "know-verb",
+      "word": "know",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знати",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "I know the answer!",
+        "uk": "Я знаю відповідь!"
+      }
+    },
+    {
+      "id": "make-verb",
+      "word": "make",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "робити, виготовляти",
+      "ipa": "/meɪk/",
+      "example": {
+        "en": "They make furniture.",
+        "uk": "Вони виготовляють меблі."
+      }
+    },
+    {
+      "id": "need-verb",
+      "word": "need",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "потребувати",
+      "ipa": "/niːd/",
+      "example": {
+        "en": "We need some bread and milk.",
+        "uk": "Нам потрібні хліб і молоко."
+      }
+    },
+    {
+      "id": "start-verb",
+      "word": "start",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "починати, починатися",
+      "ipa": "/stɑːt/",
+      "example": {
+        "en": "I start work at nine.",
+        "uk": "Я починаю працювати о дев'ятій."
+      }
+    },
+    {
+      "id": "take-verb",
+      "word": "take",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "брати",
+      "ipa": "/teɪk/",
+      "example": {
+        "en": "I'll take this one, please.",
+        "uk": "Я візьму ось цей."
+      }
+    },
+    {
+      "id": "think-verb",
+      "word": "think",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "думати",
+      "ipa": "/θɪŋk/",
+      "example": {
+        "en": "Think before you answer.",
+        "uk": "Подумай, перш ніж відповідати."
+      }
+    },
+    {
+      "id": "want-verb",
+      "word": "want",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "хотіти",
+      "ipa": "/wɒnt/",
+      "example": {
+        "en": "What do you want to buy?",
+        "uk": "Що ти хочеш купити?"
+      }
+    }
+  ]
+}

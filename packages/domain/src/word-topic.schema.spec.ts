@@ -12,7 +12,6 @@ const garlic = {
 
 const food = {
   id: 'food',
-  section: 'topics',
   position: 3,
   names: { A2: 'Готуємо і замовляємо' },
   words: [garlic],
@@ -25,14 +24,6 @@ function isValid(words: object[]): boolean {
 describe('WordTopic', () => {
   it('accepts a topic with complete words', () => {
     expect(isValid([garlic])).toBe(true)
-  })
-
-  it.each(['topics', 'basics'])('accepts the section "%s"', (section) => {
-    expect(WordTopic.safeParse({ ...food, section }).success).toBe(true)
-  })
-
-  it.each([undefined, 'adverbs'])('rejects the section "%s"', (section) => {
-    expect(WordTopic.safeParse({ ...food, section }).success).toBe(false)
   })
 
   it.each([

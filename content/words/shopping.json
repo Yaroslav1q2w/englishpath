@@ -1,7 +1,6 @@
 {
   "id": "shopping",
-  "section": "topics",
-  "position": 8,
+  "position": 24,
   "names": {
     "A1": "У магазині",
     "A2": "Гроші й покупки"
@@ -80,18 +79,6 @@
       }
     },
     {
-      "id": "closed-adj",
-      "word": "closed",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "зачинений",
-      "ipa": "/kləʊzd/",
-      "example": {
-        "en": "The shop is closed on Sundays.",
-        "uk": "У неділю крамниця зачинена."
-      }
-    },
-    {
       "id": "credit-card-noun",
       "word": "credit card",
       "partOfSpeech": "noun",
@@ -104,18 +91,6 @@
       }
     },
     {
-      "id": "different-adj",
-      "word": "different",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "інший, різний",
-      "ipa": "/ˈdɪf.ər.ənt/",
-      "example": {
-        "en": "Do you have this bag in a different colour?",
-        "uk": "У вас є ця сумка іншого кольору?"
-      }
-    },
-    {
       "id": "dollar-noun",
       "word": "dollar",
       "partOfSpeech": "noun",
@@ -125,66 +100,6 @@
       "example": {
         "en": "This book is five dollars.",
         "uk": "Ця книжка коштує п'ять доларів."
-      }
-    },
-    {
-      "id": "expensive-adj",
-      "word": "expensive",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "дорогий",
-      "ipa": "/ɪkˈspen.sɪv/",
-      "example": {
-        "en": "That watch is too expensive.",
-        "uk": "Той годинник задорогий."
-      }
-    },
-    {
-      "id": "free-adj",
-      "word": "free",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "безкоштовний",
-      "ipa": "/friː/",
-      "example": {
-        "en": "The coffee here is free.",
-        "uk": "Кава тут безкоштовна."
-      }
-    },
-    {
-      "id": "get-verb",
-      "word": "get",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "отримувати, діставати",
-      "ipa": "/ɡet/",
-      "example": {
-        "en": "Where can I get a map?",
-        "uk": "Де можна взяти карту?"
-      }
-    },
-    {
-      "id": "give-verb",
-      "word": "give",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "давати",
-      "ipa": "/ɡɪv/",
-      "example": {
-        "en": "Can you give me a bag, please?",
-        "uk": "Дайте мені, будь ласка, пакет."
-      }
-    },
-    {
-      "id": "large-adj",
-      "word": "large",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "великий",
-      "ipa": "/lɑːdʒ/",
-      "example": {
-        "en": "Do you have this shirt in a large size?",
-        "uk": "У вас є ця сорочка великого розміру?"
       }
     },
     {
@@ -212,42 +127,6 @@
       }
     },
     {
-      "id": "need-verb",
-      "word": "need",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "потребувати",
-      "ipa": "/niːd/",
-      "example": {
-        "en": "We need some bread and milk.",
-        "uk": "Нам потрібні хліб і молоко."
-      }
-    },
-    {
-      "id": "new-adj",
-      "word": "new",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "новий",
-      "ipa": "/njuː/",
-      "example": {
-        "en": "I want a new phone.",
-        "uk": "Я хочу новий телефон."
-      }
-    },
-    {
-      "id": "open-adj",
-      "word": "open",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "відчинений, відкритий",
-      "ipa": "/ˈəʊ.pən/",
-      "example": {
-        "en": "The supermarket is open all night.",
-        "uk": "Супермаркет працює цілу ніч."
-      }
-    },
-    {
       "id": "pay-verb",
       "word": "pay",
       "partOfSpeech": "verb",
@@ -260,18 +139,6 @@
       }
     },
     {
-      "id": "poor-adj",
-      "word": "poor",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "бідний",
-      "ipa": "/pɔː/",
-      "example": {
-        "en": "They are poor but happy.",
-        "uk": "Вони бідні, але щасливі."
-      }
-    },
-    {
       "id": "price-noun",
       "word": "price",
       "partOfSpeech": "noun",
@@ -281,18 +148,6 @@
       "example": {
         "en": "What is the price of this lamp?",
         "uk": "Яка ціна цієї лампи?"
-      }
-    },
-    {
-      "id": "rich-adj",
-      "word": "rich",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "багатий",
-      "ipa": "/rɪtʃ/",
-      "example": {
-        "en": "She is rich and famous.",
-        "uk": "Вона багата й відома."
       }
     },
     {
@@ -404,18 +259,6 @@
       }
     },
     {
-      "id": "take-verb",
-      "word": "take",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "брати",
-      "ipa": "/teɪk/",
-      "example": {
-        "en": "I'll take this one, please.",
-        "uk": "Я візьму ось цей."
-      }
-    },
-    {
       "id": "thing-noun",
       "word": "thing",
       "partOfSpeech": "noun",
@@ -425,18 +268,6 @@
       "example": {
         "en": "I have a lot of things to buy.",
         "uk": "Мені треба купити багато речей."
-      }
-    },
-    {
-      "id": "want-verb",
-      "word": "want",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "хотіти",
-      "ipa": "/wɒnt/",
-      "example": {
-        "en": "What do you want to buy?",
-        "uk": "Що ти хочеш купити?"
       }
     },
     {

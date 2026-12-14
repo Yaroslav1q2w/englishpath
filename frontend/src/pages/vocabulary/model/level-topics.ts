@@ -1,7 +1,6 @@
 import {
   type KnownWords,
   type Level,
-  type TopicSection,
   type TopicSummary,
   countKnown,
   topicStatus,
@@ -9,7 +8,6 @@ import {
 
 export interface LevelTopic {
   id: string
-  section: TopicSection
   name: string
   wordIds: string[]
 }
@@ -25,10 +23,10 @@ export function topicsOfLevel(
   topics: readonly TopicSummary[],
   level: Level,
 ): LevelTopic[] {
-  return topics.flatMap(({ id, section, levels }) => {
+  return topics.flatMap(({ id, levels }) => {
     const current = levels.find((item) => item.level === level)
     if (!current) return []
-    return [{ id, section, name: current.name, wordIds: current.wordIds }]
+    return [{ id, name: current.name, wordIds: current.wordIds }]
   })
 }
 

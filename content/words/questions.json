@@ -1,9 +1,8 @@
 {
   "id": "questions",
-  "section": "basics",
-  "position": 3,
+  "position": 7,
   "names": {
-    "A1": "Як запитати",
+    "A1": "Питальні слова",
     "A2": "Запитуємо докладніше"
   },
   "words": [
@@ -17,18 +16,6 @@
       "example": {
         "en": "What else do you need?",
         "uk": "Що ще тобі потрібно?"
-      }
-    },
-    {
-      "id": "excuse-me-phrase",
-      "word": "excuse me",
-      "partOfSpeech": "phrase",
-      "level": "A1",
-      "translation": "перепрошую, вибачте",
-      "ipa": "/ɪkˈskjuːz ˌmiː/",
-      "example": {
-        "en": "Excuse me, where is the bank?",
-        "uk": "Перепрошую, де тут банк?"
       }
     },
     {
@@ -80,18 +67,6 @@
       }
     },
     {
-      "id": "no-adv",
-      "word": "no",
-      "partOfSpeech": "adv",
-      "level": "A1",
-      "translation": "ні",
-      "ipa": "/nəʊ/",
-      "example": {
-        "en": "No, thank you.",
-        "uk": "Ні, дякую."
-      }
-    },
-    {
       "id": "not-adv",
       "word": "not",
       "partOfSpeech": "adv",
@@ -101,18 +76,6 @@
       "example": {
         "en": "I am not hungry.",
         "uk": "Я не голодний."
-      }
-    },
-    {
-      "id": "please-adv",
-      "word": "please",
-      "partOfSpeech": "adv",
-      "level": "A1",
-      "translation": "будь ласка",
-      "ipa": "/pliːz/",
-      "example": {
-        "en": "Can you open the door, please?",
-        "uk": "Можеш відчинити двері, будь ласка?"
       }
     },
     {
@@ -209,18 +172,6 @@
       "example": {
         "en": "Why are you sad?",
         "uk": "Чому ти сумний?"
-      }
-    },
-    {
-      "id": "yes-adv",
-      "word": "yes",
-      "partOfSpeech": "adv",
-      "level": "A1",
-      "translation": "так",
-      "ipa": "/jes/",
-      "example": {
-        "en": "Yes, I am ready.",
-        "uk": "Так, я готовий."
       }
     },
     {

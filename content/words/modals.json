@@ -1,10 +1,9 @@
 {
   "id": "modals",
-  "section": "basics",
-  "position": 4,
+  "position": 13,
   "names": {
-    "A1": "Можу і мушу",
-    "A2": "Можливо і варто"
+    "A1": "Модальні дієслова",
+    "A2": "Поради й імовірність"
   },
   "words": [
     {
@@ -113,18 +112,6 @@
       "example": {
         "en": "I must go now.",
         "uk": "Я вже мушу йти."
-      }
-    },
-    {
-      "id": "ok-adj",
-      "word": "OK",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "гаразд, нормально",
-      "ipa": "/ˌəʊˈkeɪ/",
-      "example": {
-        "en": "Is everything OK?",
-        "uk": "Усе гаразд?"
       }
     },
     {

@@ -1,36 +1,11 @@
 {
   "id": "nature",
-  "section": "topics",
-  "position": 6,
+  "position": 22,
   "names": {
-    "A1": "Погода і тварини",
+    "A1": "Погода і природа",
     "A2": "Природа і довкілля"
   },
   "words": [
-    {
-      "id": "animal-noun",
-      "word": "animal",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "тварина",
-      "ipa": "/ˈæn.ɪ.məl/",
-      "example": {
-        "en": "What is your favourite animal?",
-        "uk": "Яка твоя улюблена тварина?"
-      }
-    },
-    {
-      "id": "autumn-noun",
-      "word": "autumn",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "осінь",
-      "ipa": "/ˈɔː.təm/",
-      "example": {
-        "en": "Autumn in Kyiv is beautiful.",
-        "uk": "Осінь у Києві чудова."
-      }
-    },
     {
       "id": "beach-noun",
       "word": "beach",
@@ -41,78 +16,6 @@
       "example": {
         "en": "The children are playing on the beach.",
         "uk": "Діти граються на пляжі."
-      }
-    },
-    {
-      "id": "bear-noun",
-      "word": "bear",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "ведмідь",
-      "ipa": "/beə/",
-      "example": {
-        "en": "Bears sleep in winter.",
-        "uk": "Узимку ведмеді сплять."
-      }
-    },
-    {
-      "id": "bee-noun",
-      "word": "bee",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "бджола",
-      "ipa": "/biː/",
-      "example": {
-        "en": "Bees make honey.",
-        "uk": "Бджоли роблять мед."
-      }
-    },
-    {
-      "id": "bird-noun",
-      "word": "bird",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "птах, пташка",
-      "ipa": "/bɜːd/",
-      "example": {
-        "en": "There are many birds in the park.",
-        "uk": "У парку багато птахів."
-      }
-    },
-    {
-      "id": "bright-adj",
-      "word": "bright",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "яскравий",
-      "ipa": "/braɪt/",
-      "example": {
-        "en": "The sky is bright and clear.",
-        "uk": "Небо яскраве й чисте."
-      }
-    },
-    {
-      "id": "butterfly-noun",
-      "word": "butterfly",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "метелик",
-      "ipa": "/ˈbʌt.ə.flaɪ/",
-      "example": {
-        "en": "Look at that yellow butterfly!",
-        "uk": "Поглянь на того жовтого метелика!"
-      }
-    },
-    {
-      "id": "cat-noun",
-      "word": "cat",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "кіт, кішка",
-      "ipa": "/kæt/",
-      "example": {
-        "en": "My cat likes milk.",
-        "uk": "Мій кіт любить молоко."
       }
     },
     {
@@ -137,78 +40,6 @@
       "example": {
         "en": "It's cloudy today.",
         "uk": "Сьогодні хмарно."
-      }
-    },
-    {
-      "id": "cold-adj",
-      "word": "cold",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "холодний",
-      "ipa": "/kəʊld/",
-      "example": {
-        "en": "January is a cold month.",
-        "uk": "Січень — холодний місяць."
-      }
-    },
-    {
-      "id": "cool-adj",
-      "word": "cool",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "прохолодний",
-      "ipa": "/kuːl/",
-      "example": {
-        "en": "The evenings are cool in September.",
-        "uk": "У вересні вечори прохолодні."
-      }
-    },
-    {
-      "id": "cow-noun",
-      "word": "cow",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "корова",
-      "ipa": "/kaʊ/",
-      "example": {
-        "en": "Cows eat grass.",
-        "uk": "Корови їдять траву."
-      }
-    },
-    {
-      "id": "dark-adj",
-      "word": "dark",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "темний",
-      "ipa": "/dɑːk/",
-      "example": {
-        "en": "In winter it is dark at five.",
-        "uk": "Узимку о п'ятій уже темно."
-      }
-    },
-    {
-      "id": "dog-noun",
-      "word": "dog",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "собака, пес",
-      "ipa": "/dɒɡ/",
-      "example": {
-        "en": "I walk my dog every morning.",
-        "uk": "Я щоранку вигулюю собаку."
-      }
-    },
-    {
-      "id": "dry-adj",
-      "word": "dry",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "сухий",
-      "ipa": "/draɪ/",
-      "example": {
-        "en": "The summer here is hot and dry.",
-        "uk": "Літо тут спекотне й сухе."
       }
     },
     {
@@ -260,18 +91,6 @@
       }
     },
     {
-      "id": "frog-noun",
-      "word": "frog",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "жаба",
-      "ipa": "/frɒɡ/",
-      "example": {
-        "en": "There is a frog near the river.",
-        "uk": "Біля річки сидить жаба."
-      }
-    },
-    {
       "id": "grass-noun",
       "word": "grass",
       "partOfSpeech": "noun",
@@ -320,30 +139,6 @@
       }
     },
     {
-      "id": "horse-noun",
-      "word": "horse",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "кінь",
-      "ipa": "/hɔːs/",
-      "example": {
-        "en": "She can ride a horse.",
-        "uk": "Вона вміє їздити на коні."
-      }
-    },
-    {
-      "id": "hot-adj",
-      "word": "hot",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "спекотний, гарячий",
-      "ipa": "/hɒt/",
-      "example": {
-        "en": "It's very hot in July.",
-        "uk": "У липні дуже спекотно."
-      }
-    },
-    {
       "id": "island-noun",
       "word": "island",
       "partOfSpeech": "noun",
@@ -368,30 +163,6 @@
       }
     },
     {
-      "id": "lion-noun",
-      "word": "lion",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лев",
-      "ipa": "/ˈlaɪ.ən/",
-      "example": {
-        "en": "The lion is sleeping under a tree.",
-        "uk": "Лев спить під деревом."
-      }
-    },
-    {
-      "id": "monkey-noun",
-      "word": "monkey",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "мавпа",
-      "ipa": "/ˈmʌŋ.ki/",
-      "example": {
-        "en": "Monkeys love bananas.",
-        "uk": "Мавпи люблять банани."
-      }
-    },
-    {
       "id": "moon-noun",
       "word": "moon",
       "partOfSpeech": "noun",
@@ -413,42 +184,6 @@
       "example": {
         "en": "There is snow in the mountains.",
         "uk": "У горах лежить сніг."
-      }
-    },
-    {
-      "id": "mouse-noun",
-      "word": "mouse",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "миша",
-      "ipa": "/maʊs/",
-      "example": {
-        "en": "There is a mouse in the kitchen!",
-        "uk": "На кухні миша!"
-      }
-    },
-    {
-      "id": "pig-noun",
-      "word": "pig",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "свиня",
-      "ipa": "/pɪɡ/",
-      "example": {
-        "en": "The farmer has twelve pigs.",
-        "uk": "У фермера дванадцять свиней."
-      }
-    },
-    {
-      "id": "rabbit-noun",
-      "word": "rabbit",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "кролик",
-      "ipa": "/ˈræb.ɪt/",
-      "example": {
-        "en": "My daughter has a white rabbit.",
-        "uk": "У моєї доньки є білий кролик."
       }
     },
     {
@@ -524,18 +259,6 @@
       }
     },
     {
-      "id": "sheep-noun",
-      "word": "sheep",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "вівця",
-      "ipa": "/ʃiːp/",
-      "example": {
-        "en": "There are a lot of sheep on the hill.",
-        "uk": "На пагорбі багато овець."
-      }
-    },
-    {
       "id": "sky-noun",
       "word": "sky",
       "partOfSpeech": "noun",
@@ -545,18 +268,6 @@
       "example": {
         "en": "The sky is blue today.",
         "uk": "Сьогодні небо блакитне."
-      }
-    },
-    {
-      "id": "snake-noun",
-      "word": "snake",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "змія",
-      "ipa": "/sneɪk/",
-      "example": {
-        "en": "I'm afraid of snakes.",
-        "uk": "Я боюся змій."
       }
     },
     {
@@ -584,18 +295,6 @@
       }
     },
     {
-      "id": "spring-noun",
-      "word": "spring",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "весна",
-      "ipa": "/sprɪŋ/",
-      "example": {
-        "en": "My favourite season is spring.",
-        "uk": "Моя улюблена пора року — весна."
-      }
-    },
-    {
       "id": "star-noun",
       "word": "star",
       "partOfSpeech": "noun",
@@ -617,18 +316,6 @@
       "example": {
         "en": "The bridge is made of stone.",
         "uk": "Міст збудовано з каменю."
-      }
-    },
-    {
-      "id": "summer-noun",
-      "word": "summer",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "літо",
-      "ipa": "/ˈsʌm.ə/",
-      "example": {
-        "en": "We go to the sea in summer.",
-        "uk": "Улітку ми їздимо на море."
       }
     },
     {
@@ -668,18 +355,6 @@
       }
     },
     {
-      "id": "tiger-noun",
-      "word": "tiger",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "тигр",
-      "ipa": "/ˈtaɪ.ɡə/",
-      "example": {
-        "en": "Tigers can swim very well.",
-        "uk": "Тигри дуже добре плавають."
-      }
-    },
-    {
       "id": "tree-noun",
       "word": "tree",
       "partOfSpeech": "noun",
@@ -689,18 +364,6 @@
       "example": {
         "en": "There is an old tree near our house.",
         "uk": "Біля нашого будинку росте старе дерево."
-      }
-    },
-    {
-      "id": "warm-adj",
-      "word": "warm",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "теплий",
-      "ipa": "/wɔːm/",
-      "example": {
-        "en": "It's warm in here.",
-        "uk": "Тут тепло."
       }
     },
     {
@@ -725,30 +388,6 @@
       "example": {
         "en": "The wind is strong today.",
         "uk": "Сьогодні сильний вітер."
-      }
-    },
-    {
-      "id": "winter-noun",
-      "word": "winter",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "зима",
-      "ipa": "/ˈwɪn.tə/",
-      "example": {
-        "en": "Winter in Canada is very cold.",
-        "uk": "Зима в Канаді дуже холодна."
-      }
-    },
-    {
-      "id": "zoo-noun",
-      "word": "zoo",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "зоопарк",
-      "ipa": "/zuː/",
-      "example": {
-        "en": "You can see tigers at the zoo.",
-        "uk": "У зоопарку можна побачити тигрів."
       }
     },
     {

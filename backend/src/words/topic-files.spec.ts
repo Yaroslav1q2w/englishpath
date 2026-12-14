@@ -7,7 +7,6 @@ import { addLessonWords, checkTopicWords, readTopics } from './topic-files.js'
 function topic(id: string, ...wordIds: string[]): WordTopic {
   return {
     id,
-    section: 'topics',
     position: 1,
     names: { A1: id },
     words: wordIds.map((wordId) => ({

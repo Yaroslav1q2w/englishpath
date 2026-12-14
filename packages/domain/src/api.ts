@@ -9,7 +9,7 @@ import {
   WordId,
 } from './lesson.schema.js'
 import { Answer } from './task.js'
-import { TopicSection, TopicWord } from './word-topic.schema.js'
+import { TopicWord } from './word-topic.schema.js'
 
 // Any string: an unknown lesson is 404, not a validation error.
 export const LessonIdParam = z.string().max(50)
@@ -100,7 +100,6 @@ export const TopicIdParam = z.string().max(50)
 
 export const TopicSummary = z.object({
   id: WordId,
-  section: TopicSection,
   levels: z.array(
     z.object({
       level: Level,

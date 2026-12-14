@@ -1,48 +1,11 @@
 {
   "id": "clothes",
-  "section": "topics",
-  "position": 4,
+  "position": 16,
   "names": {
-    "A1": "Одяг і кольори",
+    "A1": "Одяг і взуття",
     "A2": "Мода і стиль"
   },
   "words": [
-    {
-      "id": "black-adj",
-      "word": "black",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "чорний",
-      "ipa": "/blæk/",
-      "example": {
-        "en": "He has a black jacket.",
-        "uk": "У нього чорна куртка."
-      }
-    },
-    {
-      "id": "blue-adj",
-      "word": "blue",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "синій, блакитний",
-      "ipa": "/bluː/",
-      "example": {
-        "en": "I like your blue shirt.",
-        "uk": "Мені подобається твоя синя сорочка."
-      }
-    },
-    {
-      "id": "brown-adj",
-      "word": "brown",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "коричневий",
-      "ipa": "/braʊn/",
-      "example": {
-        "en": "Her brown bag is on the chair.",
-        "uk": "Її коричнева сумка на стільці."
-      }
-    },
     {
       "id": "button-noun",
       "word": "button",
@@ -92,18 +55,6 @@
       }
     },
     {
-      "id": "colour-noun",
-      "word": "colour",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "колір",
-      "ipa": "/ˈkʌl.ə/",
-      "example": {
-        "en": "What colour is your dress?",
-        "uk": "Якого кольору твоя сукня?"
-      }
-    },
-    {
       "id": "dress-noun",
       "word": "dress",
       "partOfSpeech": "noun",
@@ -125,30 +76,6 @@
       "example": {
         "en": "I can't read without my glasses.",
         "uk": "Я не можу читати без окулярів."
-      }
-    },
-    {
-      "id": "green-adj",
-      "word": "green",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "зелений",
-      "ipa": "/ɡriːn/",
-      "example": {
-        "en": "My green sweater is very warm.",
-        "uk": "Мій зелений светр дуже теплий."
-      }
-    },
-    {
-      "id": "grey-adj",
-      "word": "grey",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "сірий",
-      "ipa": "/ɡreɪ/",
-      "example": {
-        "en": "He wears a grey suit to work.",
-        "uk": "На роботу він одягає сірий костюм."
       }
     },
     {
@@ -200,30 +127,6 @@
       }
     },
     {
-      "id": "long-adj",
-      "word": "long",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "довгий",
-      "ipa": "/lɒŋ/",
-      "example": {
-        "en": "These trousers are too long.",
-        "uk": "Ці штани задовгі."
-      }
-    },
-    {
-      "id": "orange-adj",
-      "word": "orange",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "помаранчевий, оранжевий",
-      "ipa": "/ˈɒr.ɪndʒ/",
-      "example": {
-        "en": "Do you like orange T-shirts?",
-        "uk": "Тобі подобаються помаранчеві футболки?"
-      }
-    },
-    {
       "id": "pair-noun",
       "word": "pair",
       "partOfSpeech": "noun",
@@ -248,18 +151,6 @@
       }
     },
     {
-      "id": "pink-adj",
-      "word": "pink",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "рожевий",
-      "ipa": "/pɪŋk/",
-      "example": {
-        "en": "My daughter loves her pink dress.",
-        "uk": "Моя донька обожнює свою рожеву сукню."
-      }
-    },
-    {
       "id": "pocket-noun",
       "word": "pocket",
       "partOfSpeech": "noun",
@@ -281,18 +172,6 @@
       "example": {
         "en": "Put on your hat and gloves.",
         "uk": "Одягни шапку й рукавички."
-      }
-    },
-    {
-      "id": "red-adj",
-      "word": "red",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "червоний",
-      "ipa": "/red/",
-      "example": {
-        "en": "She has a red bag.",
-        "uk": "У неї червона сумка."
       }
     },
     {
@@ -392,18 +271,6 @@
       }
     },
     {
-      "id": "umbrella-noun",
-      "word": "umbrella",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "парасолька",
-      "ipa": "/ʌmˈbrel.ə/",
-      "example": {
-        "en": "Take an umbrella. It's raining.",
-        "uk": "Візьми парасольку. Іде дощ."
-      }
-    },
-    {
       "id": "watch-noun",
       "word": "watch",
       "partOfSpeech": "noun",
@@ -425,30 +292,6 @@
       "example": {
         "en": "She often wears skirts.",
         "uk": "Вона часто носить спідниці."
-      }
-    },
-    {
-      "id": "white-adj",
-      "word": "white",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "білий",
-      "ipa": "/waɪt/",
-      "example": {
-        "en": "I have a white coat.",
-        "uk": "У мене біле пальто."
-      }
-    },
-    {
-      "id": "yellow-adj",
-      "word": "yellow",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "жовтий",
-      "ipa": "/ˈjel.əʊ/",
-      "example": {
-        "en": "Your yellow umbrella is beautiful.",
-        "uk": "Твоя жовта парасолька дуже гарна."
       }
     },
     {

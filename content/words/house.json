@@ -1,0 +1,442 @@
+{
+  "id": "house",
+  "position": 9,
+  "names": {
+    "A1": "Будинок і квартира",
+    "A2": "Переїзд і ремонт"
+  },
+  "words": [
+    {
+      "id": "bath-noun",
+      "word": "bath",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ванна",
+      "ipa": "/bɑːθ/",
+      "example": {
+        "en": "I have a hot bath before bed.",
+        "uk": "Перед сном я приймаю гарячу ванну."
+      }
+    },
+    {
+      "id": "bathroom-noun",
+      "word": "bathroom",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ванна кімната",
+      "ipa": "/ˈbɑːθ.ruːm/",
+      "example": {
+        "en": "Our bathroom is very small.",
+        "uk": "Наша ванна кімната дуже маленька."
+      }
+    },
+    {
+      "id": "bedroom-noun",
+      "word": "bedroom",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "спальня",
+      "ipa": "/ˈbed.ruːm/",
+      "example": {
+        "en": "Our flat has two bedrooms.",
+        "uk": "У нашій квартирі дві спальні."
+      }
+    },
+    {
+      "id": "dining-room-noun",
+      "word": "dining room",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "їдальня (кімната)",
+      "ipa": "/ˈdaɪ.nɪŋ ˌruːm/",
+      "example": {
+        "en": "We have dinner in the dining room.",
+        "uk": "Ми вечеряємо в їдальні."
+      }
+    },
+    {
+      "id": "door-noun",
+      "word": "door",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "двері",
+      "ipa": "/dɔː/",
+      "example": {
+        "en": "Open the door, please.",
+        "uk": "Відчини, будь ласка, двері."
+      }
+    },
+    {
+      "id": "flat-noun",
+      "word": "flat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квартира",
+      "ipa": "/flæt/",
+      "example": {
+        "en": "They live in a small flat.",
+        "uk": "Вони живуть у маленькій квартирі."
+      }
+    },
+    {
+      "id": "floor-noun",
+      "word": "floor",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "підлога",
+      "ipa": "/flɔː/",
+      "example": {
+        "en": "The cat is sleeping on the floor.",
+        "uk": "Кіт спить на підлозі."
+      }
+    },
+    {
+      "id": "garden-noun",
+      "word": "garden",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сад",
+      "ipa": "/ˈɡɑː.dən/",
+      "example": {
+        "en": "There are roses in our garden.",
+        "uk": "У нашому саду ростуть троянди."
+      }
+    },
+    {
+      "id": "hall-noun",
+      "word": "hall",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "коридор, передпокій",
+      "ipa": "/hɔːl/",
+      "example": {
+        "en": "Your coat is in the hall.",
+        "uk": "Твоє пальто в коридорі."
+      }
+    },
+    {
+      "id": "home-noun",
+      "word": "home",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дім, домівка",
+      "ipa": "/həʊm/",
+      "example": {
+        "en": "Their home is near the sea.",
+        "uk": "Їхній дім біля моря."
+      }
+    },
+    {
+      "id": "house-noun",
+      "word": "house",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "будинок",
+      "ipa": "/haʊs/",
+      "example": {
+        "en": "We live in an old house.",
+        "uk": "Ми живемо в старому будинку."
+      }
+    },
+    {
+      "id": "kitchen-noun",
+      "word": "kitchen",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кухня",
+      "ipa": "/ˈkɪtʃ.ɪn/",
+      "example": {
+        "en": "Dad is in the kitchen.",
+        "uk": "Тато на кухні."
+      }
+    },
+    {
+      "id": "live-verb",
+      "word": "live",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "жити",
+      "ipa": "/lɪv/",
+      "example": {
+        "en": "I live with my family.",
+        "uk": "Я живу з родиною."
+      }
+    },
+    {
+      "id": "living-room-noun",
+      "word": "living room",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вітальня",
+      "ipa": "/ˈlɪv.ɪŋ ˌruːm/",
+      "example": {
+        "en": "The sofa is in the living room.",
+        "uk": "Диван стоїть у вітальні."
+      }
+    },
+    {
+      "id": "room-noun",
+      "word": "room",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кімната",
+      "ipa": "/ruːm/",
+      "example": {
+        "en": "My room is small but nice.",
+        "uk": "Моя кімната маленька, але гарна."
+      }
+    },
+    {
+      "id": "shower-noun",
+      "word": "shower",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "душ",
+      "ipa": "/ˈʃaʊ.ə/",
+      "example": {
+        "en": "I have a shower every morning.",
+        "uk": "Я щоранку приймаю душ."
+      }
+    },
+    {
+      "id": "toilet-noun",
+      "word": "toilet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "туалет",
+      "ipa": "/ˈtɔɪ.lət/",
+      "example": {
+        "en": "Excuse me, where is the toilet?",
+        "uk": "Перепрошую, де туалет?"
+      }
+    },
+    {
+      "id": "wall-noun",
+      "word": "wall",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "стіна",
+      "ipa": "/wɔːl/",
+      "example": {
+        "en": "The walls in my room are white.",
+        "uk": "Стіни в моїй кімнаті білі."
+      }
+    },
+    {
+      "id": "window-noun",
+      "word": "window",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вікно",
+      "ipa": "/ˈwɪn.dəʊ/",
+      "example": {
+        "en": "I can see the park from my window.",
+        "uk": "Зі свого вікна я бачу парк."
+      }
+    },
+    {
+      "id": "yard-noun",
+      "word": "yard",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "подвір'я",
+      "ipa": "/jɑːd/",
+      "example": {
+        "en": "The children are playing in the yard.",
+        "uk": "Діти граються на подвір'ї."
+      }
+    },
+    {
+      "id": "apartment-noun",
+      "word": "apartment",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "квартира (у США)",
+      "ipa": "/əˈpɑːt.mənt/",
+      "example": {
+        "en": "They bought an apartment in New York.",
+        "uk": "Вони купили квартиру в Нью-Йорку."
+      }
+    },
+    {
+      "id": "balcony-noun",
+      "word": "balcony",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "балкон",
+      "ipa": "/ˈbæl.kə.ni/",
+      "example": {
+        "en": "We had breakfast on the balcony.",
+        "uk": "Ми снідали на балконі."
+      }
+    },
+    {
+      "id": "comfortable-adj",
+      "word": "comfortable",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "зручний",
+      "ipa": "/ˈkʌm.fə.tə.bəl/",
+      "example": {
+        "en": "This bed is very comfortable.",
+        "uk": "Це ліжко дуже зручне."
+      }
+    },
+    {
+      "id": "empty-adj",
+      "word": "empty",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "порожній",
+      "ipa": "/ˈemp.ti/",
+      "example": {
+        "en": "The fridge is empty.",
+        "uk": "Холодильник порожній."
+      }
+    },
+    {
+      "id": "fence-noun",
+      "word": "fence",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "паркан",
+      "ipa": "/fens/",
+      "example": {
+        "en": "My father painted the fence green.",
+        "uk": "Мій батько пофарбував паркан у зелений колір."
+      }
+    },
+    {
+      "id": "garage-noun",
+      "word": "garage",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "гараж",
+      "ipa": "/ˈɡær.ɑːʒ/",
+      "example": {
+        "en": "The car is in the garage.",
+        "uk": "Машина в гаражі."
+      }
+    },
+    {
+      "id": "gate-noun",
+      "word": "gate",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ворота, хвіртка",
+      "ipa": "/ɡeɪt/",
+      "example": {
+        "en": "Don't forget to close the gate.",
+        "uk": "Не забудь зачинити ворота."
+      }
+    },
+    {
+      "id": "heating-noun",
+      "word": "heating",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "опалення",
+      "ipa": "/ˈhiː.tɪŋ/",
+      "example": {
+        "en": "The heating doesn't work.",
+        "uk": "Опалення не працює."
+      }
+    },
+    {
+      "id": "lock-noun",
+      "word": "lock",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "замок (у дверях)",
+      "ipa": "/lɒk/",
+      "example": {
+        "en": "We changed the lock on the front door.",
+        "uk": "Ми поміняли замок у вхідних дверях."
+      }
+    },
+    {
+      "id": "move-verb",
+      "word": "move",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "переїжджати",
+      "ipa": "/muːv/",
+      "example": {
+        "en": "We moved to a new flat last month.",
+        "uk": "Минулого місяця ми переїхали в нову квартиру."
+      }
+    },
+    {
+      "id": "rent-verb",
+      "word": "rent",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "орендувати, винаймати",
+      "ipa": "/rent/",
+      "example": {
+        "en": "They rent a house near the lake.",
+        "uk": "Вони орендують будинок біля озера."
+      }
+    },
+    {
+      "id": "repair-verb",
+      "word": "repair",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "ремонтувати, лагодити",
+      "ipa": "/rɪˈpeə/",
+      "example": {
+        "en": "My uncle can repair anything.",
+        "uk": "Мій дядько може полагодити що завгодно."
+      }
+    },
+    {
+      "id": "roof-noun",
+      "word": "roof",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дах",
+      "ipa": "/ruːf/",
+      "example": {
+        "en": "There is a cat on the roof.",
+        "uk": "На даху сидить кіт."
+      }
+    },
+    {
+      "id": "shut-verb",
+      "word": "shut",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "зачиняти, закривати",
+      "ipa": "/ʃʌt/",
+      "example": {
+        "en": "Please shut the door quietly.",
+        "uk": "Зачиняй, будь ласка, двері тихо."
+      }
+    },
+    {
+      "id": "stair-noun",
+      "word": "stairs",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "сходи",
+      "ipa": "/steəz/",
+      "example": {
+        "en": "Don't run down the stairs.",
+        "uk": "Не бігай сходами."
+      }
+    },
+    {
+      "id": "wooden-adj",
+      "word": "wooden",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дерев'яний",
+      "ipa": "/ˈwʊd.ən/",
+      "example": {
+        "en": "They have a big wooden table.",
+        "uk": "У них великий дерев'яний стіл."
+      }
+    }
+  ]
+}

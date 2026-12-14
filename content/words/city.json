@@ -1,7 +1,6 @@
 {
   "id": "city",
-  "section": "topics",
-  "position": 7,
+  "position": 23,
   "names": {
     "A1": "Моє місто",
     "A2": "Життя в місті"
@@ -173,18 +172,6 @@
       "example": {
         "en": "This is my favourite place in the city.",
         "uk": "Це моє улюблене місце в місті."
-      }
-    },
-    {
-      "id": "quiet-adj",
-      "word": "quiet",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "тихий",
-      "ipa": "/ˈkwaɪ.ət/",
-      "example": {
-        "en": "We live in a quiet street.",
-        "uk": "Ми живемо на тихій вулиці."
       }
     },
     {

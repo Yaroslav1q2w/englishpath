@@ -1,12 +1,23 @@
 {
   "id": "work",
-  "section": "topics",
-  "position": 11,
+  "position": 29,
   "names": {
-    "A1": "Робота і техніка",
+    "A1": "Професії й робота",
     "A2": "Професії й кар’єра"
   },
   "words": [
+    {
+      "id": "actor-noun",
+      "word": "actor",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "актор",
+      "ipa": "/ˈæk.tə/",
+      "example": {
+        "en": "My favourite actor is in this film.",
+        "uk": "У цьому фільмі грає мій улюблений актор."
+      }
+    },
     {
       "id": "business-noun",
       "word": "business",
@@ -17,18 +28,6 @@
       "example": {
         "en": "She has her own business.",
         "uk": "У неї власний бізнес."
-      }
-    },
-    {
-      "id": "computer-noun",
-      "word": "computer",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "комп'ютер",
-      "ipa": "/kəmˈpjuː.tə/",
-      "example": {
-        "en": "I work on a computer all day.",
-        "uk": "Я цілий день працюю за комп'ютером."
       }
     },
     {
@@ -56,15 +55,15 @@
       }
     },
     {
-      "id": "email-noun",
-      "word": "email",
+      "id": "doctor-noun",
+      "word": "doctor",
       "partOfSpeech": "noun",
       "level": "A1",
-      "translation": "електронний лист",
-      "ipa": "/ˈiː.meɪl/",
+      "translation": "лікар, лікарка",
+      "ipa": "/ˈdɒk.tə/",
       "example": {
-        "en": "I write many emails at work.",
-        "uk": "На роботі я пишу багато електронних листів."
+        "en": "I need to see a doctor.",
+        "uk": "Мені треба до лікаря."
       }
     },
     {
@@ -128,30 +127,6 @@
       }
     },
     {
-      "id": "information-noun",
-      "word": "information",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "інформація",
-      "ipa": "/ˌɪn.fəˈmeɪ.ʃən/",
-      "example": {
-        "en": "I need more information.",
-        "uk": "Мені потрібно більше інформації."
-      }
-    },
-    {
-      "id": "internet-noun",
-      "word": "internet",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "інтернет",
-      "ipa": "/ˈɪn.tə.net/",
-      "example": {
-        "en": "Is there internet in the office?",
-        "uk": "В офісі є інтернет?"
-      }
-    },
-    {
       "id": "interview-noun",
       "word": "interview",
       "partOfSpeech": "noun",
@@ -188,18 +163,6 @@
       }
     },
     {
-      "id": "letter-noun",
-      "word": "letter",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лист",
-      "ipa": "/ˈlet.ə/",
-      "example": {
-        "en": "There is a letter for you.",
-        "uk": "Для тебе є лист."
-      }
-    },
-    {
       "id": "list-noun",
       "word": "list",
       "partOfSpeech": "noun",
@@ -209,30 +172,6 @@
       "example": {
         "en": "Your name is on the list.",
         "uk": "Твоє ім'я є у списку."
-      }
-    },
-    {
-      "id": "machine-noun",
-      "word": "machine",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "машина, апарат",
-      "ipa": "/məˈʃiːn/",
-      "example": {
-        "en": "This machine makes coffee.",
-        "uk": "Цей апарат готує каву."
-      }
-    },
-    {
-      "id": "make-verb",
-      "word": "make",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "робити, виготовляти",
-      "ipa": "/meɪk/",
-      "example": {
-        "en": "They make furniture.",
-        "uk": "Вони виготовляють меблі."
       }
     },
     {
@@ -248,27 +187,27 @@
       }
     },
     {
-      "id": "message-noun",
-      "word": "message",
+      "id": "musician-noun",
+      "word": "musician",
       "partOfSpeech": "noun",
       "level": "A1",
-      "translation": "повідомлення",
-      "ipa": "/ˈmes.ɪdʒ/",
+      "translation": "музикант, музикантка",
+      "ipa": "/mjuːˈzɪʃ.ən/",
       "example": {
-        "en": "I have a message from my boss.",
-        "uk": "У мене повідомлення від начальника."
+        "en": "My cousin is a musician.",
+        "uk": "Мій двоюрідний брат — музикант."
       }
     },
     {
-      "id": "mobile-phone-noun",
-      "word": "mobile phone",
+      "id": "nurse-noun",
+      "word": "nurse",
       "partOfSpeech": "noun",
       "level": "A1",
-      "translation": "мобільний телефон",
-      "ipa": "/ˌməʊ.baɪl ˈfəʊn/",
+      "translation": "медсестра, медбрат",
+      "ipa": "/nɜːs/",
       "example": {
-        "en": "My mobile phone is in my bag.",
-        "uk": "Мій мобільний телефон у сумці."
+        "en": "The nurse is very kind.",
+        "uk": "Медсестра дуже добра."
       }
     },
     {
@@ -293,18 +232,6 @@
       "example": {
         "en": "Who is the owner of this café?",
         "uk": "Хто власник цього кафе?"
-      }
-    },
-    {
-      "id": "phone-noun",
-      "word": "phone",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "телефон",
-      "ipa": "/fəʊn/",
-      "example": {
-        "en": "The phone is ringing.",
-        "uk": "Телефон дзвонить."
       }
     },
     {
@@ -368,15 +295,15 @@
       }
     },
     {
-      "id": "start-verb",
-      "word": "start",
-      "partOfSpeech": "verb",
+      "id": "singer-noun",
+      "word": "singer",
+      "partOfSpeech": "noun",
       "level": "A1",
-      "translation": "починати, починатися",
-      "ipa": "/stɑːt/",
+      "translation": "співак, співачка",
+      "ipa": "/ˈsɪŋ.ə/",
       "example": {
-        "en": "I start work at nine.",
-        "uk": "Я починаю працювати о дев'ятій."
+        "en": "Who is your favourite singer?",
+        "uk": "Хто твій улюблений співак?"
       }
     },
     {
@@ -392,15 +319,15 @@
       }
     },
     {
-      "id": "technology-noun",
-      "word": "technology",
+      "id": "waiter-noun",
+      "word": "waiter",
       "partOfSpeech": "noun",
       "level": "A1",
-      "translation": "технологія, техніка",
-      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "translation": "офіціант",
+      "ipa": "/ˈweɪ.tə/",
       "example": {
-        "en": "I'm interested in technology.",
-        "uk": "Я цікавлюся технологіями."
+        "en": "The waiter is very friendly.",
+        "uk": "Офіціант дуже привітний."
       }
     },
     {

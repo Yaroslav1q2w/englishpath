@@ -3,7 +3,7 @@
 A self-study platform for learning English in Ukrainian: a clear path from A1 to B2.
 Open a lesson, finish it in 45–60 minutes, know the topic is done and what comes next.
 
-> 🚧 Early development: the site, the course map, the lesson player and the vocabulary (23 topics, 1,500+ A1–A2 words) work; accounts are next.
+> 🚧 Early development: the site, the course map, the lesson player and the vocabulary (36 topics, 1,500+ A1–A2 words) work; accounts are next.
 
 ## Tech stack
 

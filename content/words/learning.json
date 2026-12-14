@@ -1,0 +1,297 @@
+{
+  "id": "learning",
+  "position": 28,
+  "names": {
+    "A1": "Вчимо мову"
+  },
+  "words": [
+    {
+      "id": "answer-noun",
+      "word": "answer",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відповідь",
+      "ipa": "/ˈɑːn.sə/",
+      "example": {
+        "en": "This answer is correct.",
+        "uk": "Ця відповідь правильна."
+      }
+    },
+    {
+      "id": "answer-verb",
+      "word": "answer",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "відповідати",
+      "ipa": "/ˈɑːn.sə/",
+      "example": {
+        "en": "Answer the question, please.",
+        "uk": "Дай, будь ласка, відповідь на запитання."
+      }
+    },
+    {
+      "id": "ask-verb",
+      "word": "ask",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "запитувати, просити",
+      "ipa": "/ɑːsk/",
+      "example": {
+        "en": "Can I ask a question?",
+        "uk": "Можна запитати?"
+      }
+    },
+    {
+      "id": "example-noun",
+      "word": "example",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "приклад",
+      "ipa": "/ɪɡˈzɑːm.pəl/",
+      "example": {
+        "en": "Can you give me an example?",
+        "uk": "Можеш навести приклад?"
+      }
+    },
+    {
+      "id": "find-verb",
+      "word": "find",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "знаходити",
+      "ipa": "/faɪnd/",
+      "example": {
+        "en": "Find the verbs in this text.",
+        "uk": "Знайди в цьому тексті дієслова."
+      }
+    },
+    {
+      "id": "forget-verb",
+      "word": "forget",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "забувати",
+      "ipa": "/fəˈɡet/",
+      "example": {
+        "en": "I always forget this word.",
+        "uk": "Я завжди забуваю це слово."
+      }
+    },
+    {
+      "id": "grammar-noun",
+      "word": "grammar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "граматика",
+      "ipa": "/ˈɡræm.ə/",
+      "example": {
+        "en": "English grammar is interesting.",
+        "uk": "Англійська граматика цікава."
+      }
+    },
+    {
+      "id": "group-noun",
+      "word": "group",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "група",
+      "ipa": "/ɡruːp/",
+      "example": {
+        "en": "We work in small groups.",
+        "uk": "Ми працюємо в маленьких групах."
+      }
+    },
+    {
+      "id": "language-noun",
+      "word": "language",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мова",
+      "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+      "example": {
+        "en": "She speaks four languages.",
+        "uk": "Вона розмовляє чотирма мовами."
+      }
+    },
+    {
+      "id": "learn-verb",
+      "word": "learn",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вчити, вчитися",
+      "ipa": "/lɜːn/",
+      "example": {
+        "en": "I learn ten new words every day.",
+        "uk": "Щодня я вчу десять нових слів."
+      }
+    },
+    {
+      "id": "listen-verb",
+      "word": "listen",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "слухати",
+      "ipa": "/ˈlɪs.ən/",
+      "example": {
+        "en": "Listen and repeat.",
+        "uk": "Слухай і повторюй."
+      }
+    },
+    {
+      "id": "mean-verb",
+      "word": "mean",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "означати",
+      "ipa": "/miːn/",
+      "example": {
+        "en": "What does this word mean?",
+        "uk": "Що означає це слово?"
+      }
+    },
+    {
+      "id": "practise-verb",
+      "word": "practise",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "тренуватися, практикувати",
+      "ipa": "/ˈpræk.tɪs/",
+      "example": {
+        "en": "I practise my English every day.",
+        "uk": "Я щодня практикую англійську."
+      }
+    },
+    {
+      "id": "question-noun",
+      "word": "question",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "запитання, питання",
+      "ipa": "/ˈkwes.tʃən/",
+      "example": {
+        "en": "That's a good question.",
+        "uk": "Це гарне запитання."
+      }
+    },
+    {
+      "id": "read-verb",
+      "word": "read",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "читати",
+      "ipa": "/riːd/",
+      "example": {
+        "en": "I read before bed.",
+        "uk": "Я читаю перед сном."
+      }
+    },
+    {
+      "id": "remember-verb",
+      "word": "remember",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "пам'ятати, пригадувати",
+      "ipa": "/rɪˈmem.bə/",
+      "example": {
+        "en": "Do you remember this rule?",
+        "uk": "Ти пам'ятаєш це правило?"
+      }
+    },
+    {
+      "id": "repeat-verb",
+      "word": "repeat",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "повторювати",
+      "ipa": "/rɪˈpiːt/",
+      "example": {
+        "en": "Can you repeat that, please?",
+        "uk": "Повторіть, будь ласка."
+      }
+    },
+    {
+      "id": "rule-noun",
+      "word": "rule",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "правило",
+      "ipa": "/ruːl/",
+      "example": {
+        "en": "This rule is very important.",
+        "uk": "Це правило дуже важливе."
+      }
+    },
+    {
+      "id": "sentence-noun",
+      "word": "sentence",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "речення",
+      "ipa": "/ˈsen.təns/",
+      "example": {
+        "en": "Write three sentences about your family.",
+        "uk": "Напиши три речення про свою сім'ю."
+      }
+    },
+    {
+      "id": "speak-verb",
+      "word": "speak",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "говорити, розмовляти",
+      "ipa": "/spiːk/",
+      "example": {
+        "en": "Do you speak English?",
+        "uk": "Ти розмовляєш англійською?"
+      }
+    },
+    {
+      "id": "study-verb",
+      "word": "study",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вчитися, вивчати",
+      "ipa": "/ˈstʌd.i/",
+      "example": {
+        "en": "They study at the same school.",
+        "uk": "Вони вчаться в одній школі."
+      }
+    },
+    {
+      "id": "teach-verb",
+      "word": "teach",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "викладати, навчати",
+      "ipa": "/tiːtʃ/",
+      "example": {
+        "en": "He teaches English to children.",
+        "uk": "Він навчає дітей англійської."
+      }
+    },
+    {
+      "id": "word-noun",
+      "word": "word",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "слово",
+      "ipa": "/wɜːd/",
+      "example": {
+        "en": "How do you spell this word?",
+        "uk": "Як пишеться це слово?"
+      }
+    },
+    {
+      "id": "write-verb",
+      "word": "write",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "писати",
+      "ipa": "/raɪt/",
+      "example": {
+        "en": "Write your name here.",
+        "uk": "Напиши тут своє ім'я."
+      }
+    }
+  ]
+}

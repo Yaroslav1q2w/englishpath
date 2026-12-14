@@ -1,0 +1,658 @@
+{
+  "id": "pronouns",
+  "position": 2,
+  "names": {
+    "A1": "Займенники",
+    "A2": "Хтось, ніхто і сам"
+  },
+  "words": [
+    {
+      "id": "anybody-pron",
+      "word": "anybody",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "хто-небудь, хтось (у запитаннях)",
+      "ipa": "/ˈen.iˌbɒd.i/",
+      "example": {
+        "en": "Does anybody know the answer?",
+        "uk": "Хтось знає відповідь?"
+      }
+    },
+    {
+      "id": "anyone-pron",
+      "word": "anyone",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "хто-небудь, хтось (у запитаннях)",
+      "ipa": "/ˈen.i.wʌn/",
+      "example": {
+        "en": "Is anyone at home?",
+        "uk": "Є хтось удома?"
+      }
+    },
+    {
+      "id": "anything-pron",
+      "word": "anything",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "що-небудь, щось (у запитаннях)",
+      "ipa": "/ˈen.i.θɪŋ/",
+      "example": {
+        "en": "Do you need anything?",
+        "uk": "Тобі щось потрібно?"
+      }
+    },
+    {
+      "id": "each-other-pron",
+      "word": "each other",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "одне одного",
+      "ipa": "/ˌiːtʃ ˈʌð.ə/",
+      "example": {
+        "en": "They love each other.",
+        "uk": "Вони кохають одне одного."
+      }
+    },
+    {
+      "id": "everybody-pron",
+      "word": "everybody",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усі",
+      "ipa": "/ˈev.riˌbɒd.i/",
+      "example": {
+        "en": "Hello, everybody!",
+        "uk": "Усім привіт!"
+      }
+    },
+    {
+      "id": "everyone-pron",
+      "word": "everyone",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усі",
+      "ipa": "/ˈev.ri.wʌn/",
+      "example": {
+        "en": "Everyone likes her.",
+        "uk": "Вона всім подобається."
+      }
+    },
+    {
+      "id": "everything-pron",
+      "word": "everything",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "усе",
+      "ipa": "/ˈev.ri.θɪŋ/",
+      "example": {
+        "en": "Everything is OK.",
+        "uk": "Усе гаразд."
+      }
+    },
+    {
+      "id": "he-pron",
+      "word": "he",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "він",
+      "ipa": "/hiː/",
+      "example": {
+        "en": "He is a doctor.",
+        "uk": "Він лікар."
+      }
+    },
+    {
+      "id": "her-det",
+      "word": "her",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "її (чий?)",
+      "ipa": "/hɜː/",
+      "example": {
+        "en": "Her name is Olena.",
+        "uk": "Її звати Олена."
+      }
+    },
+    {
+      "id": "her-pron",
+      "word": "her",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "її, їй",
+      "ipa": "/hɜː/",
+      "example": {
+        "en": "Call her tomorrow.",
+        "uk": "Подзвони їй завтра."
+      }
+    },
+    {
+      "id": "hers-pron",
+      "word": "hers",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "її (без іменника)",
+      "ipa": "/hɜːz/",
+      "example": {
+        "en": "The red car is hers.",
+        "uk": "Червона машина — її."
+      }
+    },
+    {
+      "id": "him-pron",
+      "word": "him",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "його, йому",
+      "ipa": "/hɪm/",
+      "example": {
+        "en": "I know him well.",
+        "uk": "Я добре його знаю."
+      }
+    },
+    {
+      "id": "his-det",
+      "word": "his",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "його (чий?)",
+      "ipa": "/hɪz/",
+      "example": {
+        "en": "His car is new.",
+        "uk": "Його машина нова."
+      }
+    },
+    {
+      "id": "his-pron",
+      "word": "his",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "його (без іменника)",
+      "ipa": "/hɪz/",
+      "example": {
+        "en": "The blue bike is his.",
+        "uk": "Синій велосипед — його."
+      }
+    },
+    {
+      "id": "i-pron",
+      "word": "I",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "я",
+      "ipa": "/aɪ/",
+      "example": {
+        "en": "I am from Ukraine.",
+        "uk": "Я з України."
+      }
+    },
+    {
+      "id": "it-pron",
+      "word": "it",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "воно; він, вона (про предмет або тварину)",
+      "ipa": "/ɪt/",
+      "example": {
+        "en": "I like this song. It is great.",
+        "uk": "Мені подобається ця пісня. Вона чудова."
+      }
+    },
+    {
+      "id": "its-det",
+      "word": "its",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "його, її (про предмет або тварину)",
+      "ipa": "/ɪts/",
+      "example": {
+        "en": "I like this town and its old streets.",
+        "uk": "Мені подобається це місто і його старі вулиці."
+      }
+    },
+    {
+      "id": "me-pron",
+      "word": "me",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "мене, мені",
+      "ipa": "/miː/",
+      "example": {
+        "en": "Can you help me?",
+        "uk": "Можеш мені допомогти?"
+      }
+    },
+    {
+      "id": "mine-pron",
+      "word": "mine",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "мій (без іменника)",
+      "ipa": "/maɪn/",
+      "example": {
+        "en": "This book is mine.",
+        "uk": "Ця книжка моя."
+      }
+    },
+    {
+      "id": "my-det",
+      "word": "my",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "мій, моя, моє, мої",
+      "ipa": "/maɪ/",
+      "example": {
+        "en": "This is my sister.",
+        "uk": "Це моя сестра."
+      }
+    },
+    {
+      "id": "nothing-pron",
+      "word": "nothing",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "нічого, ніщо",
+      "ipa": "/ˈnʌθ.ɪŋ/",
+      "example": {
+        "en": "There is nothing in the box.",
+        "uk": "У коробці нічого немає."
+      }
+    },
+    {
+      "id": "other-det",
+      "word": "other",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "інший",
+      "ipa": "/ˈʌð.ə/",
+      "example": {
+        "en": "I have other plans.",
+        "uk": "У мене інші плани."
+      }
+    },
+    {
+      "id": "our-det",
+      "word": "our",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "наш, наша, наше, наші",
+      "ipa": "/aʊə/",
+      "example": {
+        "en": "Our house is small.",
+        "uk": "Наш будинок маленький."
+      }
+    },
+    {
+      "id": "ours-pron",
+      "word": "ours",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "наш (без іменника)",
+      "ipa": "/aʊəz/",
+      "example": {
+        "en": "This table is ours.",
+        "uk": "Цей столик наш."
+      }
+    },
+    {
+      "id": "own-adj",
+      "word": "own",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "власний",
+      "ipa": "/əʊn/",
+      "example": {
+        "en": "She has her own room.",
+        "uk": "У неї є власна кімната."
+      }
+    },
+    {
+      "id": "same-adj",
+      "word": "same",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "той самий, однаковий",
+      "ipa": "/seɪm/",
+      "example": {
+        "en": "We go to the same school.",
+        "uk": "Ми ходимо до тієї самої школи."
+      }
+    },
+    {
+      "id": "she-pron",
+      "word": "she",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "вона",
+      "ipa": "/ʃiː/",
+      "example": {
+        "en": "She lives in Kyiv.",
+        "uk": "Вона живе в Києві."
+      }
+    },
+    {
+      "id": "someone-pron",
+      "word": "someone",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "хтось",
+      "ipa": "/ˈsʌm.wʌn/",
+      "example": {
+        "en": "Someone is at the door.",
+        "uk": "Хтось стоїть біля дверей."
+      }
+    },
+    {
+      "id": "something-pron",
+      "word": "something",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "щось",
+      "ipa": "/ˈsʌm.θɪŋ/",
+      "example": {
+        "en": "I want something sweet.",
+        "uk": "Я хочу чогось солодкого."
+      }
+    },
+    {
+      "id": "that-det",
+      "word": "that",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "той, та, те",
+      "ipa": "/ðæt/",
+      "example": {
+        "en": "Who is that man?",
+        "uk": "Хто той чоловік?"
+      }
+    },
+    {
+      "id": "their-det",
+      "word": "their",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "їхній, їхня, їхнє, їхні",
+      "ipa": "/ðeə/",
+      "example": {
+        "en": "Their children go to school.",
+        "uk": "Їхні діти ходять до школи."
+      }
+    },
+    {
+      "id": "theirs-pron",
+      "word": "theirs",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "їхній (без іменника)",
+      "ipa": "/ðeəz/",
+      "example": {
+        "en": "That house is theirs.",
+        "uk": "Той будинок їхній."
+      }
+    },
+    {
+      "id": "them-pron",
+      "word": "them",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "їх, їм",
+      "ipa": "/ðem/",
+      "example": {
+        "en": "I often see them in the park.",
+        "uk": "Я часто бачу їх у парку."
+      }
+    },
+    {
+      "id": "these-det",
+      "word": "these",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "ці",
+      "ipa": "/ðiːz/",
+      "example": {
+        "en": "These apples are sweet.",
+        "uk": "Ці яблука солодкі."
+      }
+    },
+    {
+      "id": "they-pron",
+      "word": "they",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "вони",
+      "ipa": "/ðeɪ/",
+      "example": {
+        "en": "They are students.",
+        "uk": "Вони студенти."
+      }
+    },
+    {
+      "id": "this-det",
+      "word": "this",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "цей, ця, це",
+      "ipa": "/ðɪs/",
+      "example": {
+        "en": "I like this photo.",
+        "uk": "Мені подобається це фото."
+      }
+    },
+    {
+      "id": "those-det",
+      "word": "those",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "ті",
+      "ipa": "/ðəʊz/",
+      "example": {
+        "en": "Those shoes are very expensive.",
+        "uk": "Ті туфлі дуже дорогі."
+      }
+    },
+    {
+      "id": "us-pron",
+      "word": "us",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "нас, нам",
+      "ipa": "/ʌs/",
+      "example": {
+        "en": "Our friends often visit us.",
+        "uk": "Друзі часто приходять до нас у гості."
+      }
+    },
+    {
+      "id": "we-pron",
+      "word": "we",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "ми",
+      "ipa": "/wiː/",
+      "example": {
+        "en": "We are at home.",
+        "uk": "Ми вдома."
+      }
+    },
+    {
+      "id": "you-pron",
+      "word": "you",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "ти, ви",
+      "ipa": "/juː/",
+      "example": {
+        "en": "You are my best friend.",
+        "uk": "Ти мій найкращий друг."
+      }
+    },
+    {
+      "id": "your-det",
+      "word": "your",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "твій, ваш",
+      "ipa": "/jɔː/",
+      "example": {
+        "en": "Is this your bag?",
+        "uk": "Це твоя сумка?"
+      }
+    },
+    {
+      "id": "yours-pron",
+      "word": "yours",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "твій, ваш (без іменника)",
+      "ipa": "/jɔːz/",
+      "example": {
+        "en": "Is this phone yours?",
+        "uk": "Цей телефон твій?"
+      }
+    },
+    {
+      "id": "herself-pron",
+      "word": "herself",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; сама (про неї)",
+      "ipa": "/hɜːˈself/",
+      "example": {
+        "en": "She bought herself a new coat.",
+        "uk": "Вона купила собі нове пальто."
+      }
+    },
+    {
+      "id": "himself-pron",
+      "word": "himself",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; сам (про нього)",
+      "ipa": "/hɪmˈself/",
+      "example": {
+        "en": "He did the homework himself.",
+        "uk": "Він зробив домашнє завдання сам."
+      }
+    },
+    {
+      "id": "itself-pron",
+      "word": "itself",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; сам (про предмет або тварину)",
+      "ipa": "/ɪtˈself/",
+      "example": {
+        "en": "The door opened by itself.",
+        "uk": "Двері відчинилися самі."
+      }
+    },
+    {
+      "id": "myself-pron",
+      "word": "myself",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; сам (про мене)",
+      "ipa": "/maɪˈself/",
+      "example": {
+        "en": "I made this cake myself.",
+        "uk": "Я сам спік цей торт."
+      }
+    },
+    {
+      "id": "no-one-pron",
+      "word": "no one",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "ніхто",
+      "ipa": "/ˈnəʊ.wʌn/",
+      "example": {
+        "en": "No one was at home.",
+        "uk": "Удома нікого не було."
+      }
+    },
+    {
+      "id": "nobody-pron",
+      "word": "nobody",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "ніхто",
+      "ipa": "/ˈnəʊ.bə.di/",
+      "example": {
+        "en": "Nobody knows his name.",
+        "uk": "Ніхто не знає, як його звати."
+      }
+    },
+    {
+      "id": "one-pron",
+      "word": "one",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "той (замість іменника)",
+      "ipa": "/wʌn/",
+      "example": {
+        "en": "I don't like this hat. Show me that one.",
+        "uk": "Цей капелюх мені не подобається. Покажіть мені той."
+      }
+    },
+    {
+      "id": "others-pron",
+      "word": "others",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "інші",
+      "ipa": "/ˈʌð.əz/",
+      "example": {
+        "en": "Some people like tea, others like coffee.",
+        "uk": "Одні люблять чай, інші — каву."
+      }
+    },
+    {
+      "id": "ourselves-pron",
+      "word": "ourselves",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; самі (про нас)",
+      "ipa": "/ˌaʊəˈselvz/",
+      "example": {
+        "en": "We painted the house ourselves.",
+        "uk": "Ми самі пофарбували будинок."
+      }
+    },
+    {
+      "id": "somebody-pron",
+      "word": "somebody",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "хтось",
+      "ipa": "/ˈsʌm.bə.di/",
+      "example": {
+        "en": "Somebody took my umbrella.",
+        "uk": "Хтось узяв мою парасольку."
+      }
+    },
+    {
+      "id": "themselves-pron",
+      "word": "themselves",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; самі (про них)",
+      "ipa": "/ðəmˈselvz/",
+      "example": {
+        "en": "The children cooked dinner themselves.",
+        "uk": "Діти самі приготували вечерю."
+      }
+    },
+    {
+      "id": "yourself-pron",
+      "word": "yourself",
+      "partOfSpeech": "pron",
+      "level": "A2",
+      "translation": "себе; сам (про тебе)",
+      "ipa": "/jɔːˈself/",
+      "example": {
+        "en": "Look at yourself in the mirror.",
+        "uk": "Подивися на себе в дзеркало."
+      }
+    }
+  ]
+}

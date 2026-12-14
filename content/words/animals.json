@@ -1,0 +1,249 @@
+{
+  "id": "animals",
+  "position": 21,
+  "names": {
+    "A1": "Тварини"
+  },
+  "words": [
+    {
+      "id": "animal-noun",
+      "word": "animal",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тварина",
+      "ipa": "/ˈæn.ɪ.məl/",
+      "example": {
+        "en": "What is your favourite animal?",
+        "uk": "Яка твоя улюблена тварина?"
+      }
+    },
+    {
+      "id": "bear-noun",
+      "word": "bear",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ведмідь",
+      "ipa": "/beə/",
+      "example": {
+        "en": "Bears sleep in winter.",
+        "uk": "Узимку ведмеді сплять."
+      }
+    },
+    {
+      "id": "bee-noun",
+      "word": "bee",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бджола",
+      "ipa": "/biː/",
+      "example": {
+        "en": "Bees make honey.",
+        "uk": "Бджоли роблять мед."
+      }
+    },
+    {
+      "id": "bird-noun",
+      "word": "bird",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "птах, пташка",
+      "ipa": "/bɜːd/",
+      "example": {
+        "en": "There are many birds in the park.",
+        "uk": "У парку багато птахів."
+      }
+    },
+    {
+      "id": "butterfly-noun",
+      "word": "butterfly",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "метелик",
+      "ipa": "/ˈbʌt.ə.flaɪ/",
+      "example": {
+        "en": "Look at that yellow butterfly!",
+        "uk": "Поглянь на того жовтого метелика!"
+      }
+    },
+    {
+      "id": "cat-noun",
+      "word": "cat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кіт, кішка",
+      "ipa": "/kæt/",
+      "example": {
+        "en": "My cat likes milk.",
+        "uk": "Мій кіт любить молоко."
+      }
+    },
+    {
+      "id": "cow-noun",
+      "word": "cow",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "корова",
+      "ipa": "/kaʊ/",
+      "example": {
+        "en": "Cows eat grass.",
+        "uk": "Корови їдять траву."
+      }
+    },
+    {
+      "id": "dog-noun",
+      "word": "dog",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "собака, пес",
+      "ipa": "/dɒɡ/",
+      "example": {
+        "en": "I walk my dog every morning.",
+        "uk": "Я щоранку вигулюю собаку."
+      }
+    },
+    {
+      "id": "frog-noun",
+      "word": "frog",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "жаба",
+      "ipa": "/frɒɡ/",
+      "example": {
+        "en": "There is a frog near the river.",
+        "uk": "Біля річки сидить жаба."
+      }
+    },
+    {
+      "id": "horse-noun",
+      "word": "horse",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кінь",
+      "ipa": "/hɔːs/",
+      "example": {
+        "en": "She can ride a horse.",
+        "uk": "Вона вміє їздити на коні."
+      }
+    },
+    {
+      "id": "lion-noun",
+      "word": "lion",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лев",
+      "ipa": "/ˈlaɪ.ən/",
+      "example": {
+        "en": "The lion is sleeping under a tree.",
+        "uk": "Лев спить під деревом."
+      }
+    },
+    {
+      "id": "monkey-noun",
+      "word": "monkey",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мавпа",
+      "ipa": "/ˈmʌŋ.ki/",
+      "example": {
+        "en": "Monkeys love bananas.",
+        "uk": "Мавпи люблять банани."
+      }
+    },
+    {
+      "id": "mouse-noun",
+      "word": "mouse",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "миша",
+      "ipa": "/maʊs/",
+      "example": {
+        "en": "There is a mouse in the kitchen!",
+        "uk": "На кухні миша!"
+      }
+    },
+    {
+      "id": "pet-noun",
+      "word": "pet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "домашній улюбленець",
+      "ipa": "/pet/",
+      "example": {
+        "en": "Do you have any pets?",
+        "uk": "У тебе є домашні улюбленці?"
+      }
+    },
+    {
+      "id": "pig-noun",
+      "word": "pig",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "свиня",
+      "ipa": "/pɪɡ/",
+      "example": {
+        "en": "The farmer has twelve pigs.",
+        "uk": "У фермера дванадцять свиней."
+      }
+    },
+    {
+      "id": "rabbit-noun",
+      "word": "rabbit",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кролик",
+      "ipa": "/ˈræb.ɪt/",
+      "example": {
+        "en": "My daughter has a white rabbit.",
+        "uk": "У моєї доньки є білий кролик."
+      }
+    },
+    {
+      "id": "sheep-noun",
+      "word": "sheep",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вівця",
+      "ipa": "/ʃiːp/",
+      "example": {
+        "en": "There are a lot of sheep on the hill.",
+        "uk": "На пагорбі багато овець."
+      }
+    },
+    {
+      "id": "snake-noun",
+      "word": "snake",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "змія",
+      "ipa": "/sneɪk/",
+      "example": {
+        "en": "I'm afraid of snakes.",
+        "uk": "Я боюся змій."
+      }
+    },
+    {
+      "id": "tiger-noun",
+      "word": "tiger",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тигр",
+      "ipa": "/ˈtaɪ.ɡə/",
+      "example": {
+        "en": "Tigers can swim very well.",
+        "uk": "Тигри дуже добре плавають."
+      }
+    },
+    {
+      "id": "zoo-noun",
+      "word": "zoo",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "зоопарк",
+      "ipa": "/zuː/",
+      "example": {
+        "en": "You can see tigers at the zoo.",
+        "uk": "У зоопарку можна побачити тигрів."
+      }
+    }
+  ]
+}

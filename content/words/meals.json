@@ -1,0 +1,829 @@
+{
+  "id": "meals",
+  "position": 15,
+  "names": {
+    "A1": "Страви й напої",
+    "A2": "Готуємо і замовляємо"
+  },
+  "lessonWords": {
+    "cook-verb": "A1"
+  },
+  "words": [
+    {
+      "id": "bar-noun",
+      "word": "bar",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бар",
+      "ipa": "/bɑː/",
+      "example": {
+        "en": "There is a small bar near the hotel.",
+        "uk": "Біля готелю є маленький бар."
+      }
+    },
+    {
+      "id": "biscuit-noun",
+      "word": "biscuit",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "печиво",
+      "ipa": "/ˈbɪs.kɪt/",
+      "example": {
+        "en": "Would you like a biscuit with your tea?",
+        "uk": "Хочеш печива до чаю?"
+      }
+    },
+    {
+      "id": "bottle-noun",
+      "word": "bottle",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пляшка",
+      "ipa": "/ˈbɒt.əl/",
+      "example": {
+        "en": "I need a bottle of water.",
+        "uk": "Мені потрібна пляшка води."
+      }
+    },
+    {
+      "id": "bowl-noun",
+      "word": "bowl",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "миска",
+      "ipa": "/bəʊl/",
+      "example": {
+        "en": "There is a bowl of soup on the table.",
+        "uk": "На столі стоїть миска супу."
+      }
+    },
+    {
+      "id": "breakfast-noun",
+      "word": "breakfast",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сніданок",
+      "ipa": "/ˈbrek.fəst/",
+      "example": {
+        "en": "I have breakfast at eight.",
+        "uk": "Я снідаю о восьмій."
+      }
+    },
+    {
+      "id": "burger-noun",
+      "word": "burger",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бургер",
+      "ipa": "/ˈbɜː.ɡə/",
+      "example": {
+        "en": "He wants a burger and chips.",
+        "uk": "Він хоче бургер і картоплю фрі."
+      }
+    },
+    {
+      "id": "cafe-noun",
+      "word": "café",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кафе",
+      "ipa": "/ˈkæf.eɪ/",
+      "example": {
+        "en": "Let's meet at the café.",
+        "uk": "Зустріньмося в кафе."
+      }
+    },
+    {
+      "id": "cake-noun",
+      "word": "cake",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "торт, тістечко",
+      "ipa": "/keɪk/",
+      "example": {
+        "en": "This cake is for your birthday.",
+        "uk": "Цей торт — на твій день народження."
+      }
+    },
+    {
+      "id": "candy-noun",
+      "word": "candy",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "цукерки (у США)",
+      "ipa": "/ˈkæn.di/",
+      "example": {
+        "en": "The children want some candy.",
+        "uk": "Діти хочуть цукерок."
+      }
+    },
+    {
+      "id": "chocolate-noun",
+      "word": "chocolate",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шоколад",
+      "ipa": "/ˈtʃɒk.lət/",
+      "example": {
+        "en": "My sister loves chocolate.",
+        "uk": "Моя сестра обожнює шоколад."
+      }
+    },
+    {
+      "id": "coffee-noun",
+      "word": "coffee",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кава",
+      "ipa": "/ˈkɒf.i/",
+      "example": {
+        "en": "I drink coffee without sugar.",
+        "uk": "Я п'ю каву без цукру."
+      }
+    },
+    {
+      "id": "cookie-noun",
+      "word": "cookie",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "печиво (у США)",
+      "ipa": "/ˈkʊk.i/",
+      "example": {
+        "en": "These cookies are very good.",
+        "uk": "Це печиво дуже смачне."
+      }
+    },
+    {
+      "id": "cup-noun",
+      "word": "cup",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "чашка",
+      "ipa": "/kʌp/",
+      "example": {
+        "en": "A cup of coffee, please.",
+        "uk": "Чашку кави, будь ласка."
+      }
+    },
+    {
+      "id": "delicious-adj",
+      "word": "delicious",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "дуже смачний",
+      "ipa": "/dɪˈlɪʃ.əs/",
+      "example": {
+        "en": "This soup is delicious!",
+        "uk": "Цей суп дуже смачний!"
+      }
+    },
+    {
+      "id": "dinner-noun",
+      "word": "dinner",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вечеря",
+      "ipa": "/ˈdɪn.ə/",
+      "example": {
+        "en": "What's for dinner?",
+        "uk": "Що на вечерю?"
+      }
+    },
+    {
+      "id": "dish-noun",
+      "word": "dish",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "страва",
+      "ipa": "/dɪʃ/",
+      "example": {
+        "en": "Borscht is my favourite dish.",
+        "uk": "Борщ — моя улюблена страва."
+      }
+    },
+    {
+      "id": "drink-noun",
+      "word": "drink",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "напій",
+      "ipa": "/drɪŋk/",
+      "example": {
+        "en": "Would you like a cold drink?",
+        "uk": "Хочете холодний напій?"
+      }
+    },
+    {
+      "id": "drink-verb",
+      "word": "drink",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "пити",
+      "ipa": "/drɪŋk/",
+      "example": {
+        "en": "I drink a lot of water.",
+        "uk": "Я п'ю багато води."
+      }
+    },
+    {
+      "id": "eat-verb",
+      "word": "eat",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "їсти",
+      "ipa": "/iːt/",
+      "example": {
+        "en": "We eat at home in the evening.",
+        "uk": "Увечері ми їмо вдома."
+      }
+    },
+    {
+      "id": "glass-noun",
+      "word": "glass",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "склянка",
+      "ipa": "/ɡlɑːs/",
+      "example": {
+        "en": "There is a glass on the table.",
+        "uk": "На столі стоїть склянка."
+      }
+    },
+    {
+      "id": "hamburger-noun",
+      "word": "hamburger",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "гамбургер",
+      "ipa": "/ˈhæmˌbɜː.ɡə/",
+      "example": {
+        "en": "A hamburger and a juice, please.",
+        "uk": "Гамбургер і сік, будь ласка."
+      }
+    },
+    {
+      "id": "hungry-adj",
+      "word": "hungry",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "голодний",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "example": {
+        "en": "The children are hungry.",
+        "uk": "Діти голодні."
+      }
+    },
+    {
+      "id": "ice-noun",
+      "word": "ice",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лід",
+      "ipa": "/aɪs/",
+      "example": {
+        "en": "No ice, please.",
+        "uk": "Без льоду, будь ласка."
+      }
+    },
+    {
+      "id": "ice-cream-noun",
+      "word": "ice cream",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "морозиво",
+      "ipa": "/ˌaɪs ˈkriːm/",
+      "example": {
+        "en": "I like chocolate ice cream.",
+        "uk": "Я люблю шоколадне морозиво."
+      }
+    },
+    {
+      "id": "juice-noun",
+      "word": "juice",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сік",
+      "ipa": "/dʒuːs/",
+      "example": {
+        "en": "There is orange juice in the fridge.",
+        "uk": "У холодильнику є апельсиновий сік."
+      }
+    },
+    {
+      "id": "knife-noun",
+      "word": "knife",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ніж",
+      "ipa": "/naɪf/",
+      "example": {
+        "en": "Be careful with the knife.",
+        "uk": "Обережно з ножем."
+      }
+    },
+    {
+      "id": "lunch-noun",
+      "word": "lunch",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "обід",
+      "ipa": "/lʌntʃ/",
+      "example": {
+        "en": "We have lunch at one o'clock.",
+        "uk": "Ми обідаємо о першій."
+      }
+    },
+    {
+      "id": "meal-noun",
+      "word": "meal",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "прийом їжі",
+      "ipa": "/miːl/",
+      "example": {
+        "en": "Breakfast is my favourite meal.",
+        "uk": "Сніданок — мій улюблений прийом їжі."
+      }
+    },
+    {
+      "id": "pizza-noun",
+      "word": "pizza",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "піца",
+      "ipa": "/ˈpiːt.sə/",
+      "example": {
+        "en": "We have pizza on Saturdays.",
+        "uk": "Щосуботи ми їмо піцу."
+      }
+    },
+    {
+      "id": "restaurant-noun",
+      "word": "restaurant",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ресторан",
+      "ipa": "/ˈres.tər.ɒnt/",
+      "example": {
+        "en": "There is an Italian restaurant in our street.",
+        "uk": "На нашій вулиці є італійський ресторан."
+      }
+    },
+    {
+      "id": "salad-noun",
+      "word": "salad",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "салат",
+      "ipa": "/ˈsæl.əd/",
+      "example": {
+        "en": "She has a salad for lunch.",
+        "uk": "На обід вона їсть салат."
+      }
+    },
+    {
+      "id": "sandwich-noun",
+      "word": "sandwich",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "сендвіч, бутерброд",
+      "ipa": "/ˈsæn.wɪdʒ/",
+      "example": {
+        "en": "He takes a sandwich to work.",
+        "uk": "Він бере на роботу бутерброд."
+      }
+    },
+    {
+      "id": "smell-noun",
+      "word": "smell",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "запах",
+      "ipa": "/smel/",
+      "example": {
+        "en": "I love the smell of coffee.",
+        "uk": "Я люблю запах кави."
+      }
+    },
+    {
+      "id": "soup-noun",
+      "word": "soup",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "суп",
+      "ipa": "/suːp/",
+      "example": {
+        "en": "The soup is very hot.",
+        "uk": "Суп дуже гарячий."
+      }
+    },
+    {
+      "id": "sweet-adj",
+      "word": "sweet",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "солодкий",
+      "ipa": "/swiːt/",
+      "example": {
+        "en": "This tea is very sweet.",
+        "uk": "Цей чай дуже солодкий."
+      }
+    },
+    {
+      "id": "tea-noun",
+      "word": "tea",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "чай",
+      "ipa": "/tiː/",
+      "example": {
+        "en": "Would you like some tea?",
+        "uk": "Хочеш чаю?"
+      }
+    },
+    {
+      "id": "water-noun",
+      "word": "water",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вода",
+      "ipa": "/ˈwɔː.tə/",
+      "example": {
+        "en": "Can I have some water?",
+        "uk": "Можна мені води?"
+      }
+    },
+    {
+      "id": "bake-verb",
+      "word": "bake",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пекти",
+      "ipa": "/beɪk/",
+      "example": {
+        "en": "My mum bakes bread at the weekend.",
+        "uk": "Моя мама пече хліб на вихідних."
+      }
+    },
+    {
+      "id": "beer-noun",
+      "word": "beer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пиво",
+      "ipa": "/bɪə/",
+      "example": {
+        "en": "He doesn't drink beer.",
+        "uk": "Він не п'є пива."
+      }
+    },
+    {
+      "id": "bill-noun",
+      "word": "bill",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рахунок",
+      "ipa": "/bɪl/",
+      "example": {
+        "en": "Could we have the bill, please?",
+        "uk": "Можна нам рахунок, будь ласка?"
+      }
+    },
+    {
+      "id": "boil-verb",
+      "word": "boil",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "варити, кип'ятити",
+      "ipa": "/bɔɪl/",
+      "example": {
+        "en": "Boil the eggs for eight minutes.",
+        "uk": "Вари яйця вісім хвилин."
+      }
+    },
+    {
+      "id": "cafeteria-noun",
+      "word": "cafeteria",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "їдальня",
+      "ipa": "/ˌkæf.əˈtɪə.ri.ə/",
+      "example": {
+        "en": "Students have lunch in the cafeteria.",
+        "uk": "Студенти обідають у їдальні."
+      }
+    },
+    {
+      "id": "champagne-noun",
+      "word": "champagne",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шампанське",
+      "ipa": "/ʃæmˈpeɪn/",
+      "example": {
+        "en": "We opened a bottle of champagne.",
+        "uk": "Ми відкрили пляшку шампанського."
+      }
+    },
+    {
+      "id": "chef-noun",
+      "word": "chef",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шеф-кухар, кухар",
+      "ipa": "/ʃef/",
+      "example": {
+        "en": "He works as a chef in a hotel.",
+        "uk": "Він працює кухарем у готелі."
+      }
+    },
+    {
+      "id": "cola-noun",
+      "word": "cola",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "кола",
+      "ipa": "/ˈkəʊ.lə/",
+      "example": {
+        "en": "Two colas and a water, please.",
+        "uk": "Дві коли й воду, будь ласка."
+      }
+    },
+    {
+      "id": "curry-noun",
+      "word": "curry",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "карі (страва)",
+      "ipa": "/ˈkʌr.i/",
+      "example": {
+        "en": "We had chicken curry last night.",
+        "uk": "Учора ввечері ми їли карі з куркою."
+      }
+    },
+    {
+      "id": "dessert-noun",
+      "word": "dessert",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "десерт",
+      "ipa": "/dɪˈzɜːt/",
+      "example": {
+        "en": "What would you like for dessert?",
+        "uk": "Що бажаєте на десерт?"
+      }
+    },
+    {
+      "id": "diet-noun",
+      "word": "diet",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "раціон, дієта",
+      "ipa": "/ˈdaɪ.ət/",
+      "example": {
+        "en": "Fruit is part of a healthy diet.",
+        "uk": "Фрукти — частина здорового раціону."
+      }
+    },
+    {
+      "id": "fast-food-noun",
+      "word": "fast food",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фастфуд",
+      "ipa": "/ˌfɑːst ˈfuːd/",
+      "example": {
+        "en": "I try not to eat fast food.",
+        "uk": "Я намагаюся не їсти фастфуду."
+      }
+    },
+    {
+      "id": "fork-noun",
+      "word": "fork",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "виделка",
+      "ipa": "/fɔːk/",
+      "example": {
+        "en": "Could I have a clean fork, please?",
+        "uk": "Можна мені чисту виделку, будь ласка?"
+      }
+    },
+    {
+      "id": "lemonade-noun",
+      "word": "lemonade",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "лимонад",
+      "ipa": "/ˌlem.əˈneɪd/",
+      "example": {
+        "en": "We made lemonade at home.",
+        "uk": "Ми зробили лимонад удома."
+      }
+    },
+    {
+      "id": "lunchtime-noun",
+      "word": "lunchtime",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "обідній час",
+      "ipa": "/ˈlʌntʃ.taɪm/",
+      "example": {
+        "en": "The café is full at lunchtime.",
+        "uk": "В обідній час у кафе людно."
+      }
+    },
+    {
+      "id": "menu-noun",
+      "word": "menu",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "меню",
+      "ipa": "/ˈmen.juː/",
+      "example": {
+        "en": "Could we see the menu, please?",
+        "uk": "Можна нам меню, будь ласка?"
+      }
+    },
+    {
+      "id": "mineral-water-noun",
+      "word": "mineral water",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "мінеральна вода",
+      "ipa": "/ˈmɪn.ər.əl ˌwɔː.tə/",
+      "example": {
+        "en": "A bottle of mineral water, please.",
+        "uk": "Пляшку мінеральної води, будь ласка."
+      }
+    },
+    {
+      "id": "omelette-noun",
+      "word": "omelette",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "омлет",
+      "ipa": "/ˈɒm.lət/",
+      "example": {
+        "en": "We had an omelette for breakfast.",
+        "uk": "На сніданок ми їли омлет."
+      }
+    },
+    {
+      "id": "order-verb",
+      "word": "order",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "замовляти",
+      "ipa": "/ˈɔː.də/",
+      "example": {
+        "en": "Are you ready to order?",
+        "uk": "Ви готові замовляти?"
+      }
+    },
+    {
+      "id": "plate-noun",
+      "word": "plate",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "тарілка",
+      "ipa": "/pleɪt/",
+      "example": {
+        "en": "Put the plates on the table.",
+        "uk": "Постав тарілки на стіл."
+      }
+    },
+    {
+      "id": "sauce-noun",
+      "word": "sauce",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "соус",
+      "ipa": "/sɔːs/",
+      "example": {
+        "en": "Would you like some tomato sauce?",
+        "uk": "Хочеш томатного соусу?"
+      }
+    },
+    {
+      "id": "slice-noun",
+      "word": "slice",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шматок, скибка",
+      "ipa": "/slaɪs/",
+      "example": {
+        "en": "Can I have another slice of pizza?",
+        "uk": "Можна мені ще один шматок піци?"
+      }
+    },
+    {
+      "id": "snack-noun",
+      "word": "snack",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "перекус",
+      "ipa": "/snæk/",
+      "example": {
+        "en": "An apple is a healthy snack.",
+        "uk": "Яблуко — корисний перекус."
+      }
+    },
+    {
+      "id": "soda-noun",
+      "word": "soda",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "газований напій",
+      "ipa": "/ˈsəʊ.də/",
+      "example": {
+        "en": "She drinks soda instead of water.",
+        "uk": "Вона п'є газовані напої замість води."
+      }
+    },
+    {
+      "id": "soft-drink-noun",
+      "word": "soft drink",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "безалкогольний напій",
+      "ipa": "/ˌsɒft ˈdrɪŋk/",
+      "example": {
+        "en": "Soft drinks are free for children.",
+        "uk": "Безалкогольні напої для дітей безкоштовні."
+      }
+    },
+    {
+      "id": "spoon-noun",
+      "word": "spoon",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ложка",
+      "ipa": "/spuːn/",
+      "example": {
+        "en": "You need a spoon for the soup.",
+        "uk": "Для супу потрібна ложка."
+      }
+    },
+    {
+      "id": "steak-noun",
+      "word": "steak",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стейк",
+      "ipa": "/steɪk/",
+      "example": {
+        "en": "How would you like your steak?",
+        "uk": "Як вам приготувати стейк?"
+      }
+    },
+    {
+      "id": "supper-noun",
+      "word": "supper",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "легка вечеря",
+      "ipa": "/ˈsʌp.ə/",
+      "example": {
+        "en": "We had supper and went to bed.",
+        "uk": "Ми повечеряли й лягли спати."
+      }
+    },
+    {
+      "id": "thirsty-adj",
+      "word": "thirsty",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "спраглий, який хоче пити",
+      "ipa": "/ˈθɜː.sti/",
+      "example": {
+        "en": "I was thirsty after the walk.",
+        "uk": "Після прогулянки мені хотілося пити."
+      }
+    },
+    {
+      "id": "toast-noun",
+      "word": "toast",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "тост, підсмажений хліб",
+      "ipa": "/təʊst/",
+      "example": {
+        "en": "I usually have toast with jam.",
+        "uk": "Я зазвичай їм тост із варенням."
+      }
+    },
+    {
+      "id": "wine-noun",
+      "word": "wine",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вино",
+      "ipa": "/waɪn/",
+      "example": {
+        "en": "They make wine in this region.",
+        "uk": "У цьому регіоні роблять вино."
+      }
+    }
+  ]
+}

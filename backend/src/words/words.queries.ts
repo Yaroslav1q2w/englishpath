@@ -12,14 +12,16 @@ const INSERT_DRAFTS = `
   ON CONFLICT DO NOTHING
 `
 
-const SAVE_TOPIC = `
-  INSERT INTO topics (id, section, position) VALUES ($1, $2, $3)
-  ON CONFLICT (id) DO UPDATE SET
-    section = excluded.section,
-    position = excluded.position
-`
+const CLEAR_NAMES = 'DELETE FROM topic_levels'
 
-const CLEAR_NAMES = 'DELETE FROM topic_levels WHERE topic_id = $1'
+const CLEAR_WORDS = 'DELETE FROM word_topics'
+
+const DELETE_OLD_TOPICS = 'DELETE FROM topics WHERE id <> ALL($1::text[])'
+
+const SAVE_TOPIC = `
+  INSERT INTO topics (id, position) VALUES ($1, $2)
+  ON CONFLICT (id) DO UPDATE SET position = excluded.position
+`
 
 const SAVE_NAMES = `
   INSERT INTO topic_levels (topic_id, level, name)
@@ -47,8 +49,6 @@ const PUBLISH_WORDS = `
     is_published = true
 `
 
-const CLEAR_TOPIC = 'DELETE FROM word_topics WHERE topic_id = $1'
-
 const FILL_TOPIC = `
   INSERT INTO word_topics (topic_id, word_id)
   SELECT $1, unnest($2::text[])
@@ -62,14 +62,25 @@ export async function insertDrafts(
   return rowCount ?? 0
 }
 
-export async function publishTopic(
+export async function publishTopics(
   db: ClientBase,
-  { id, section, position, names, words }: WordTopic,
+  topics: WordTopic[],
 ): Promise<void> {
-  await db.query(SAVE_TOPIC, [id, section, position])
-  await db.query(CLEAR_NAMES, [id])
+  // Names and words move between topics, so the old ones go before any new one.
+  await db.query(CLEAR_NAMES)
+  await db.query(CLEAR_WORDS)
+  await db.query(DELETE_OLD_TOPICS, [topics.map(({ id }) => id)])
+  for (const topic of topics) {
+    await publishTopic(db, topic)
+  }
+}
+
+async function publishTopic(
+  db: ClientBase,
+  { id, position, names, words }: WordTopic,
+): Promise<void> {
+  await db.query(SAVE_TOPIC, [id, position])
   await db.query(SAVE_NAMES, [id, JSON.stringify(names)])
   await db.query(PUBLISH_WORDS, [JSON.stringify(words)])
-  await db.query(CLEAR_TOPIC, [id])
   await db.query(FILL_TOPIC, [id, words.map((word) => word.id)])
 }

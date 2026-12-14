@@ -8,7 +8,6 @@ describe('topicsOfLevel', () => {
     expect(topicsOfLevel([foodSummary], 'A2')).toEqual([
       {
         id: 'food',
-        section: 'topics',
         name: 'Готуємо і замовляємо',
         wordIds: ['garlic-noun'],
       },

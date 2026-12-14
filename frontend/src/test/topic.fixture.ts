@@ -37,13 +37,11 @@ export const foodTopic: PublicTopic = {
 
 export const homeSummary: TopicSummary = {
   id: 'home',
-  section: 'topics',
   levels: [{ level: 'A1', name: 'Мій дім', wordIds: ['bed-noun'] }],
 }
 
 export const foodSummary: TopicSummary = {
   id: 'food',
-  section: 'topics',
   levels: [
     {
       level: 'A1',
@@ -56,7 +54,6 @@ export const foodSummary: TopicSummary = {
 
 export const numbersSummary: TopicSummary = {
   id: 'numbers',
-  section: 'basics',
   levels: [
     {
       level: 'A1',

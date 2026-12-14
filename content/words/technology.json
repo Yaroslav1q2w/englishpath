@@ -1,0 +1,153 @@
+{
+  "id": "technology",
+  "position": 30,
+  "names": {
+    "A1": "Телефон і комп’ютер"
+  },
+  "words": [
+    {
+      "id": "camera-noun",
+      "word": "camera",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фотоапарат, камера",
+      "ipa": "/ˈkæm.rə/",
+      "example": {
+        "en": "I take my camera everywhere.",
+        "uk": "Я всюди беру із собою фотоапарат."
+      }
+    },
+    {
+      "id": "computer-noun",
+      "word": "computer",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "комп'ютер",
+      "ipa": "/kəmˈpjuː.tə/",
+      "example": {
+        "en": "I work on a computer all day.",
+        "uk": "Я цілий день працюю за комп'ютером."
+      }
+    },
+    {
+      "id": "email-noun",
+      "word": "email",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "електронний лист",
+      "ipa": "/ˈiː.meɪl/",
+      "example": {
+        "en": "I write many emails at work.",
+        "uk": "На роботі я пишу багато електронних листів."
+      }
+    },
+    {
+      "id": "information-noun",
+      "word": "information",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "інформація",
+      "ipa": "/ˌɪn.fəˈmeɪ.ʃən/",
+      "example": {
+        "en": "I need more information.",
+        "uk": "Мені потрібно більше інформації."
+      }
+    },
+    {
+      "id": "internet-noun",
+      "word": "internet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "інтернет",
+      "ipa": "/ˈɪn.tə.net/",
+      "example": {
+        "en": "Is there internet in the office?",
+        "uk": "В офісі є інтернет?"
+      }
+    },
+    {
+      "id": "letter-noun",
+      "word": "letter",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лист",
+      "ipa": "/ˈlet.ə/",
+      "example": {
+        "en": "There is a letter for you.",
+        "uk": "Для тебе є лист."
+      }
+    },
+    {
+      "id": "machine-noun",
+      "word": "machine",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "машина, апарат",
+      "ipa": "/məˈʃiːn/",
+      "example": {
+        "en": "This machine makes coffee.",
+        "uk": "Цей апарат готує каву."
+      }
+    },
+    {
+      "id": "message-noun",
+      "word": "message",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "повідомлення",
+      "ipa": "/ˈmes.ɪdʒ/",
+      "example": {
+        "en": "I have a message from my boss.",
+        "uk": "У мене повідомлення від начальника."
+      }
+    },
+    {
+      "id": "mobile-phone-noun",
+      "word": "mobile phone",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мобільний телефон",
+      "ipa": "/ˌməʊ.baɪl ˈfəʊn/",
+      "example": {
+        "en": "My mobile phone is in my bag.",
+        "uk": "Мій мобільний телефон у сумці."
+      }
+    },
+    {
+      "id": "phone-noun",
+      "word": "phone",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "телефон",
+      "ipa": "/fəʊn/",
+      "example": {
+        "en": "The phone is ringing.",
+        "uk": "Телефон дзвонить."
+      }
+    },
+    {
+      "id": "technology-noun",
+      "word": "technology",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "технологія, техніка",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "example": {
+        "en": "I'm interested in technology.",
+        "uk": "Я цікавлюся технологіями."
+      }
+    },
+    {
+      "id": "video-noun",
+      "word": "video",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "відео",
+      "ipa": "/ˈvɪd.i.əʊ/",
+      "example": {
+        "en": "I watch videos in English.",
+        "uk": "Я дивлюся відео англійською."
+      }
+    }
+  ]
+}

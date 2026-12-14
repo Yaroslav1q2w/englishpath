@@ -1,0 +1,711 @@
+{
+  "id": "adverbs",
+  "position": 31,
+  "names": {
+    "A1": "Скільки і як часто",
+    "A2": "Як часто і наскільки"
+  },
+  "lessonWords": {
+    "usually-adv": "A1",
+    "sometimes-adv": "A1",
+    "never-adv": "A1"
+  },
+  "words": [
+    {
+      "id": "a-little-det",
+      "word": "a little",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "трохи (незлічуваного)",
+      "ipa": "/ə ˈlɪt.əl/",
+      "example": {
+        "en": "There is a little milk in the fridge.",
+        "uk": "У холодильнику є трохи молока."
+      }
+    },
+    {
+      "id": "a-lot-adv",
+      "word": "a lot",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "багато, дуже (з дієсловом)",
+      "ipa": "/ə ˈlɒt/",
+      "example": {
+        "en": "He reads a lot.",
+        "uk": "Він багато читає."
+      }
+    },
+    {
+      "id": "a-lot-of-det",
+      "word": "a lot of",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (будь-чого)",
+      "ipa": "/ə ˈlɒt əv/",
+      "example": {
+        "en": "She has a lot of books.",
+        "uk": "У неї багато книжок."
+      }
+    },
+    {
+      "id": "again-adv",
+      "word": "again",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "знову, ще раз",
+      "ipa": "/əˈɡen/",
+      "example": {
+        "en": "Say it again, please.",
+        "uk": "Скажи це ще раз, будь ласка."
+      }
+    },
+    {
+      "id": "all-det",
+      "word": "all",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "усі, весь",
+      "ipa": "/ɔːl/",
+      "example": {
+        "en": "All my friends live here.",
+        "uk": "Усі мої друзі живуть тут."
+      }
+    },
+    {
+      "id": "almost-adv",
+      "word": "almost",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "майже",
+      "ipa": "/ˈɔːl.məʊst/",
+      "example": {
+        "en": "It's almost seven.",
+        "uk": "Уже майже сьома."
+      }
+    },
+    {
+      "id": "always-adv",
+      "word": "always",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "завжди",
+      "ipa": "/ˈɔːl.weɪz/",
+      "example": {
+        "en": "I always have breakfast at home.",
+        "uk": "Я завжди снідаю вдома."
+      }
+    },
+    {
+      "id": "another-det",
+      "word": "another",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "ще один",
+      "ipa": "/əˈnʌð.ə/",
+      "example": {
+        "en": "Can I have another cup of tea?",
+        "uk": "Можна мені ще одну чашку чаю?"
+      }
+    },
+    {
+      "id": "any-det",
+      "word": "any",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "якийсь (у запитаннях і запереченнях)",
+      "ipa": "/ˈen.i/",
+      "example": {
+        "en": "Do you have any questions?",
+        "uk": "У тебе є якісь запитання?"
+      }
+    },
+    {
+      "id": "both-det",
+      "word": "both",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "обидва, обоє",
+      "ipa": "/bəʊθ/",
+      "example": {
+        "en": "Both sisters are doctors.",
+        "uk": "Обидві сестри — лікарки."
+      }
+    },
+    {
+      "id": "each-det",
+      "word": "each",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "кожний (окремо)",
+      "ipa": "/iːtʃ/",
+      "example": {
+        "en": "Each student has a book.",
+        "uk": "У кожного учня є книжка."
+      }
+    },
+    {
+      "id": "every-det",
+      "word": "every",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "кожний",
+      "ipa": "/ˈev.ri/",
+      "example": {
+        "en": "Every child likes games.",
+        "uk": "Кожна дитина любить ігри."
+      }
+    },
+    {
+      "id": "every-day-adv",
+      "word": "every day",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "щодня",
+      "ipa": "/ˌev.ri ˈdeɪ/",
+      "example": {
+        "en": "I read every day.",
+        "uk": "Я читаю щодня."
+      }
+    },
+    {
+      "id": "just-adv",
+      "word": "just",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "просто, лише",
+      "ipa": "/dʒʌst/",
+      "example": {
+        "en": "I'm just tired.",
+        "uk": "Я просто втомився."
+      }
+    },
+    {
+      "id": "many-det",
+      "word": "many",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (того, що можна порахувати)",
+      "ipa": "/ˈmen.i/",
+      "example": {
+        "en": "Do you have many friends?",
+        "uk": "У тебе багато друзів?"
+      }
+    },
+    {
+      "id": "more-det",
+      "word": "more",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "більше",
+      "ipa": "/mɔː/",
+      "example": {
+        "en": "I need more time.",
+        "uk": "Мені потрібно більше часу."
+      }
+    },
+    {
+      "id": "most-det",
+      "word": "most",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "більшість",
+      "ipa": "/məʊst/",
+      "example": {
+        "en": "Most people like music.",
+        "uk": "Більшість людей любить музику."
+      }
+    },
+    {
+      "id": "much-adv",
+      "word": "much",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "набагато",
+      "ipa": "/mʌtʃ/",
+      "example": {
+        "en": "My new phone is much better.",
+        "uk": "Мій новий телефон набагато кращий."
+      }
+    },
+    {
+      "id": "much-det",
+      "word": "much",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (незлічуваного)",
+      "ipa": "/mʌtʃ/",
+      "example": {
+        "en": "We don't have much time.",
+        "uk": "У нас небагато часу."
+      }
+    },
+    {
+      "id": "no-det",
+      "word": "no",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "жодний, ніякий",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "There are no buses today.",
+        "uk": "Сьогодні немає жодних автобусів."
+      }
+    },
+    {
+      "id": "often-adv",
+      "word": "often",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "часто",
+      "ipa": "/ˈɒf.ən/",
+      "example": {
+        "en": "We often eat fish.",
+        "uk": "Ми часто їмо рибу."
+      }
+    },
+    {
+      "id": "once-adv",
+      "word": "once",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "один раз",
+      "ipa": "/wʌns/",
+      "example": {
+        "en": "I go to the market once a week.",
+        "uk": "Я ходжу на ринок один раз на тиждень."
+      }
+    },
+    {
+      "id": "only-adv",
+      "word": "only",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "тільки, лише",
+      "ipa": "/ˈəʊn.li/",
+      "example": {
+        "en": "I have only one sister.",
+        "uk": "У мене тільки одна сестра."
+      }
+    },
+    {
+      "id": "piece-noun",
+      "word": "piece",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шматок",
+      "ipa": "/piːs/",
+      "example": {
+        "en": "I'd like a piece of cake, please.",
+        "uk": "Мені, будь ласка, шматок торта."
+      }
+    },
+    {
+      "id": "really-adv",
+      "word": "really",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "справді, дуже",
+      "ipa": "/ˈrɪə.li/",
+      "example": {
+        "en": "I really like this song.",
+        "uk": "Мені справді подобається ця пісня."
+      }
+    },
+    {
+      "id": "some-det",
+      "word": "some",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "трохи, кілька",
+      "ipa": "/sʌm/",
+      "example": {
+        "en": "I need some sugar.",
+        "uk": "Мені потрібно трохи цукру."
+      }
+    },
+    {
+      "id": "too-adv",
+      "word": "too",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "занадто, надто",
+      "ipa": "/tuː/",
+      "example": {
+        "en": "This bag is too heavy.",
+        "uk": "Ця сумка занадто важка."
+      }
+    },
+    {
+      "id": "very-adv",
+      "word": "very",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "дуже",
+      "ipa": "/ˈver.i/",
+      "example": {
+        "en": "The soup is very hot.",
+        "uk": "Суп дуже гарячий."
+      }
+    },
+    {
+      "id": "well-adv",
+      "word": "well",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "добре",
+      "ipa": "/wel/",
+      "example": {
+        "en": "She sings very well.",
+        "uk": "Вона дуже добре співає."
+      }
+    },
+    {
+      "id": "a-bit-adv",
+      "word": "a bit",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "трішки",
+      "ipa": "/ə ˈbɪt/",
+      "example": {
+        "en": "I'm a bit tired.",
+        "uk": "Я трішки втомився."
+      }
+    },
+    {
+      "id": "all-the-time-phrase",
+      "word": "all the time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "весь час, постійно",
+      "ipa": "/ˌɔːl ðə ˈtaɪm/",
+      "example": {
+        "en": "He talks about football all the time.",
+        "uk": "Він весь час говорить про футбол."
+      }
+    },
+    {
+      "id": "at-all-phrase",
+      "word": "at all",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "зовсім, узагалі (не)",
+      "ipa": "/ət ˈɔːl/",
+      "example": {
+        "en": "I don't like this idea at all.",
+        "uk": "Мені зовсім не подобається ця ідея."
+      }
+    },
+    {
+      "id": "better-adv",
+      "word": "better",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "краще",
+      "ipa": "/ˈbet.ə/",
+      "example": {
+        "en": "He cooks better than me.",
+        "uk": "Він готує краще за мене."
+      }
+    },
+    {
+      "id": "daily-adv",
+      "word": "daily",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "щодня, щоденно",
+      "ipa": "/ˈdeɪ.li/",
+      "example": {
+        "en": "The museum is open daily.",
+        "uk": "Музей працює щодня."
+      }
+    },
+    {
+      "id": "enough-adv",
+      "word": "enough",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "достатньо, досить",
+      "ipa": "/ɪˈnʌf/",
+      "example": {
+        "en": "He is old enough to live alone.",
+        "uk": "Він достатньо дорослий, щоб жити самостійно."
+      }
+    },
+    {
+      "id": "especially-adv",
+      "word": "especially",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "особливо",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "example": {
+        "en": "I love fruit, especially apples.",
+        "uk": "Я люблю фрукти, особливо яблука."
+      }
+    },
+    {
+      "id": "even-adv",
+      "word": "even",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "навіть",
+      "ipa": "/ˈiː.vən/",
+      "example": {
+        "en": "Even children know this song.",
+        "uk": "Навіть діти знають цю пісню."
+      }
+    },
+    {
+      "id": "ever-adv",
+      "word": "ever",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "коли-небудь",
+      "ipa": "/ˈev.ə/",
+      "example": {
+        "en": "Have you ever been to London?",
+        "uk": "Ти коли-небудь був у Лондоні?"
+      }
+    },
+    {
+      "id": "exactly-adv",
+      "word": "exactly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "саме, точно",
+      "ipa": "/ɪɡˈzækt.li/",
+      "example": {
+        "en": "This is exactly what I need.",
+        "uk": "Це саме те, що мені потрібно."
+      }
+    },
+    {
+      "id": "extremely-adv",
+      "word": "extremely",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "надзвичайно",
+      "ipa": "/ɪkˈstriːm.li/",
+      "example": {
+        "en": "The test was extremely difficult.",
+        "uk": "Тест був надзвичайно складний."
+      }
+    },
+    {
+      "id": "from-time-to-time-phrase",
+      "word": "from time to time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "час від часу",
+      "ipa": "/frəm ˌtaɪm tə ˈtaɪm/",
+      "example": {
+        "en": "We meet from time to time.",
+        "uk": "Ми зустрічаємося час від часу."
+      }
+    },
+    {
+      "id": "hardly-adv",
+      "word": "hardly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "ледве, майже не",
+      "ipa": "/ˈhɑːd.li/",
+      "example": {
+        "en": "I can hardly hear you.",
+        "uk": "Я тебе ледве чую."
+      }
+    },
+    {
+      "id": "hardly-ever-adv",
+      "word": "hardly ever",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "майже ніколи",
+      "ipa": "/ˌhɑːd.li ˈev.ə/",
+      "example": {
+        "en": "He hardly ever eats meat.",
+        "uk": "Він майже ніколи не їсть м'яса."
+      }
+    },
+    {
+      "id": "more-adv",
+      "word": "more",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "більш (у порівняннях)",
+      "ipa": "/mɔː/",
+      "example": {
+        "en": "This exercise is more difficult.",
+        "uk": "Ця вправа складніша."
+      }
+    },
+    {
+      "id": "most-adv",
+      "word": "most",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "найбільш (у порівняннях)",
+      "ipa": "/məʊst/",
+      "example": {
+        "en": "This is the most interesting book here.",
+        "uk": "Це найцікавіша книжка тут."
+      }
+    },
+    {
+      "id": "mostly-adv",
+      "word": "mostly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "переважно, здебільшого",
+      "ipa": "/ˈməʊst.li/",
+      "example": {
+        "en": "I mostly work from home.",
+        "uk": "Я переважно працюю з дому."
+      }
+    },
+    {
+      "id": "nearly-adv",
+      "word": "nearly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "майже, мало не",
+      "ipa": "/ˈnɪə.li/",
+      "example": {
+        "en": "I nearly missed the bus.",
+        "uk": "Я мало не запізнився на автобус."
+      }
+    },
+    {
+      "id": "pretty-adv",
+      "word": "pretty",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "доволі (розмовне)",
+      "ipa": "/ˈprɪt.i/",
+      "example": {
+        "en": "It's pretty cold today.",
+        "uk": "Сьогодні доволі холодно."
+      }
+    },
+    {
+      "id": "quite-adv",
+      "word": "quite",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "досить, доволі",
+      "ipa": "/kwaɪt/",
+      "example": {
+        "en": "The film was quite good.",
+        "uk": "Фільм був досить добрий."
+      }
+    },
+    {
+      "id": "rarely-adv",
+      "word": "rarely",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "рідко",
+      "ipa": "/ˈreə.li/",
+      "example": {
+        "en": "We rarely go to restaurants.",
+        "uk": "Ми рідко ходимо в ресторани."
+      }
+    },
+    {
+      "id": "rather-adv",
+      "word": "rather",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "доволі, дещо",
+      "ipa": "/ˈrɑː.ðə/",
+      "example": {
+        "en": "The room was rather dark.",
+        "uk": "Кімната була дещо темна."
+      }
+    },
+    {
+      "id": "regularly-adv",
+      "word": "regularly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "регулярно",
+      "ipa": "/ˈreɡ.jə.lə.li/",
+      "example": {
+        "en": "She regularly visits the dentist.",
+        "uk": "Вона регулярно ходить до стоматолога."
+      }
+    },
+    {
+      "id": "so-adv",
+      "word": "so",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "такий, так (дуже)",
+      "ipa": "/səʊ/",
+      "example": {
+        "en": "You are so kind!",
+        "uk": "Ти такий добрий!"
+      }
+    },
+    {
+      "id": "such-det",
+      "word": "such",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "такий (перед іменником)",
+      "ipa": "/sʌtʃ/",
+      "example": {
+        "en": "It was such a beautiful day!",
+        "uk": "Це був такий чудовий день!"
+      }
+    },
+    {
+      "id": "three-times-phrase",
+      "word": "three times",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "тричі, три рази",
+      "ipa": "/ˌθriː ˈtaɪmz/",
+      "example": {
+        "en": "She has seen this film three times.",
+        "uk": "Вона бачила цей фільм тричі."
+      }
+    },
+    {
+      "id": "twice-adv",
+      "word": "twice",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "двічі",
+      "ipa": "/twaɪs/",
+      "example": {
+        "en": "I brush my teeth twice a day.",
+        "uk": "Я чищу зуби двічі на день."
+      }
+    },
+    {
+      "id": "usual-adj",
+      "word": "usual",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "звичний, звичайний",
+      "ipa": "/ˈjuː.ʒu.əl/",
+      "example": {
+        "en": "We met at the usual time.",
+        "uk": "Ми зустрілися у звичний час."
+      }
+    },
+    {
+      "id": "weekly-adv",
+      "word": "weekly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "щотижня",
+      "ipa": "/ˈwiː.kli/",
+      "example": {
+        "en": "Our team meets weekly.",
+        "uk": "Наша команда збирається щотижня."
+      }
+    }
+  ]
+}

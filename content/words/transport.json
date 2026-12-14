@@ -1,0 +1,273 @@
+{
+  "id": "transport",
+  "position": 25,
+  "names": {
+    "A1": "Транспорт"
+  },
+  "words": [
+    {
+      "id": "airport-noun",
+      "word": "airport",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "аеропорт",
+      "ipa": "/ˈeə.pɔːt/",
+      "example": {
+        "en": "The airport is far from the city.",
+        "uk": "Аеропорт далеко від міста."
+      }
+    },
+    {
+      "id": "bicycle-noun",
+      "word": "bicycle",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "велосипед",
+      "ipa": "/ˈbaɪ.sɪ.kəl/",
+      "example": {
+        "en": "She goes to school by bicycle.",
+        "uk": "Вона їздить до школи велосипедом."
+      }
+    },
+    {
+      "id": "bike-noun",
+      "word": "bike",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "велосипед (розмовне)",
+      "ipa": "/baɪk/",
+      "example": {
+        "en": "My bike is old but good.",
+        "uk": "Мій велосипед старий, але хороший."
+      }
+    },
+    {
+      "id": "boat-noun",
+      "word": "boat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "човен",
+      "ipa": "/bəʊt/",
+      "example": {
+        "en": "There are three boats on the river.",
+        "uk": "На річці три човни."
+      }
+    },
+    {
+      "id": "bus-noun",
+      "word": "bus",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автобус",
+      "ipa": "/bʌs/",
+      "example": {
+        "en": "I go to work by bus.",
+        "uk": "Я їжджу на роботу автобусом."
+      }
+    },
+    {
+      "id": "car-noun",
+      "word": "car",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автомобіль, машина",
+      "ipa": "/kɑː/",
+      "example": {
+        "en": "Their car is very fast.",
+        "uk": "Їхня машина дуже швидка."
+      }
+    },
+    {
+      "id": "coach-noun",
+      "word": "coach",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "автобус (міжміський)",
+      "ipa": "/kəʊtʃ/",
+      "example": {
+        "en": "The coach to London leaves at nine.",
+        "uk": "Автобус до Лондона відправляється о дев'ятій."
+      }
+    },
+    {
+      "id": "drive-verb",
+      "word": "drive",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "їздити за кермом, водити",
+      "ipa": "/draɪv/",
+      "example": {
+        "en": "My mum drives to work.",
+        "uk": "Моя мама їздить на роботу машиною."
+      }
+    },
+    {
+      "id": "driver-noun",
+      "word": "driver",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "водій, водійка",
+      "ipa": "/ˈdraɪ.və/",
+      "example": {
+        "en": "He is a good driver.",
+        "uk": "Він хороший водій."
+      }
+    },
+    {
+      "id": "fly-verb",
+      "word": "fly",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "літати, летіти",
+      "ipa": "/flaɪ/",
+      "example": {
+        "en": "We fly to Spain every summer.",
+        "uk": "Щоліта ми літаємо до Іспанії."
+      }
+    },
+    {
+      "id": "jet-noun",
+      "word": "jet",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "реактивний літак",
+      "ipa": "/dʒet/",
+      "example": {
+        "en": "Jets fly very fast.",
+        "uk": "Реактивні літаки літають дуже швидко."
+      }
+    },
+    {
+      "id": "plane-noun",
+      "word": "plane",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "літак",
+      "ipa": "/pleɪn/",
+      "example": {
+        "en": "The plane is two hours late.",
+        "uk": "Літак запізнюється на дві години."
+      }
+    },
+    {
+      "id": "ride-verb",
+      "word": "ride",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "їздити (на велосипеді, коні)",
+      "ipa": "/raɪd/",
+      "example": {
+        "en": "I can ride a bike.",
+        "uk": "Я вмію їздити на велосипеді."
+      }
+    },
+    {
+      "id": "seat-noun",
+      "word": "seat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місце, сидіння",
+      "ipa": "/siːt/",
+      "example": {
+        "en": "Is this seat free?",
+        "uk": "Це місце вільне?"
+      }
+    },
+    {
+      "id": "ship-noun",
+      "word": "ship",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "корабель",
+      "ipa": "/ʃɪp/",
+      "example": {
+        "en": "The ship goes to Greece.",
+        "uk": "Корабель пливе до Греції."
+      }
+    },
+    {
+      "id": "station-noun",
+      "word": "station",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вокзал, станція",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "example": {
+        "en": "Where is the train station?",
+        "uk": "Де залізничний вокзал?"
+      }
+    },
+    {
+      "id": "subway-noun",
+      "word": "subway",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "метро (у США)",
+      "ipa": "/ˈsʌb.weɪ/",
+      "example": {
+        "en": "I take the subway to work.",
+        "uk": "Я їжджу на роботу на метро."
+      }
+    },
+    {
+      "id": "taxi-noun",
+      "word": "taxi",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "таксі",
+      "ipa": "/ˈtæk.si/",
+      "example": {
+        "en": "Let's take a taxi.",
+        "uk": "Візьмімо таксі."
+      }
+    },
+    {
+      "id": "ticket-noun",
+      "word": "ticket",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квиток",
+      "ipa": "/ˈtɪk.ɪt/",
+      "example": {
+        "en": "Two tickets to Kyiv, please.",
+        "uk": "Два квитки до Києва, будь ласка."
+      }
+    },
+    {
+      "id": "train-noun",
+      "word": "train",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "потяг",
+      "ipa": "/treɪn/",
+      "example": {
+        "en": "I like travelling by train.",
+        "uk": "Я люблю подорожувати потягом."
+      }
+    },
+    {
+      "id": "truck-noun",
+      "word": "truck",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вантажівка",
+      "ipa": "/trʌk/",
+      "example": {
+        "en": "He drives a big truck.",
+        "uk": "Він водить велику вантажівку."
+      }
+    },
+    {
+      "id": "wheel-noun",
+      "word": "wheel",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "колесо",
+      "ipa": "/wiːl/",
+      "example": {
+        "en": "A bike has two wheels.",
+        "uk": "Велосипед має два колеса."
+      }
+    }
+  ]
+}

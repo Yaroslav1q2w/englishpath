@@ -6,7 +6,7 @@ import request from 'supertest'
 import type { App } from 'supertest/types.js'
 import { AppModule } from '../src/app.module.js'
 import { configureApp } from '../src/configure-app.js'
-import { insertDrafts, publishTopic } from '../src/words/words.queries.js'
+import { insertDrafts, publishTopics } from '../src/words/words.queries.js'
 import { openFreshDatabase } from './database/test-database.js'
 import { word } from './database/words.fixture.js'
 
@@ -16,25 +16,25 @@ describe('Topics API (e2e)', () => {
 
   beforeAll(async () => {
     db = await openFreshDatabase()
-    await publishTopic(db, {
-      id: 'food',
-      section: 'topics',
-      position: 2,
-      names: { A1: 'Їжа і напої', A2: 'Готуємо і замовляємо' },
-      words: [
-        word('pear', 'A2'),
-        word('tea', 'A1'),
-        word('pâté', 'A2'),
-        word('garlic', 'A2'),
-      ],
-    })
-    await publishTopic(db, {
-      id: 'place',
-      section: 'basics',
-      position: 1,
-      names: { A1: 'Де і куди' },
-      words: [word('abroad', 'A1')],
-    })
+    await publishTopics(db, [
+      {
+        id: 'food',
+        position: 2,
+        names: { A1: 'Їжа і напої', A2: 'Готуємо і замовляємо' },
+        words: [
+          word('pear', 'A2'),
+          word('tea', 'A1'),
+          word('pâté', 'A2'),
+          word('garlic', 'A2'),
+        ],
+      },
+      {
+        id: 'place',
+        position: 1,
+        names: { A1: 'Де і куди' },
+        words: [word('abroad', 'A1')],
+      },
+    ])
     await insertDrafts(db, [
       { id: 'onion-noun', word: 'onion', partOfSpeech: 'noun', level: 'A2' },
     ])
@@ -58,13 +58,18 @@ describe('Topics API (e2e)', () => {
   const get = (path: string) => request(app.getHttpServer()).get(path)
 
   describe('GET /api/topics', () => {
-    it('lists the topics before the basics with the names of every level', async () => {
+    it('lists the topics by position with the names of every level', async () => {
       const response = await get('/api/topics').expect(200)
 
       expect(TopicSummary.array().parse(response.body)).toEqual([
         {
+          id: 'place',
+          levels: [
+            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
+          ],
+        },
+        {
           id: 'food',
-          section: 'topics',
           levels: [
             { level: 'A1', name: 'Їжа і напої', wordIds: ['tea-noun'] },
             {
@@ -72,13 +77,6 @@ describe('Topics API (e2e)', () => {
               name: 'Готуємо і замовляємо',
               wordIds: ['garlic-noun', 'pate-noun', 'pear-noun'],
             },
-          ],
-        },
-        {
-          id: 'place',
-          section: 'basics',
-          levels: [
-            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
           ],
         },
       ])
