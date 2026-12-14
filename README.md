@@ -3,7 +3,7 @@
 A self-study platform for learning English in Ukrainian: a clear path from A1 to B2.
 Open a lesson, finish it in 45–60 minutes, know the topic is done and what comes next.
 
-> 🚧 Early development: the lesson player works, accounts and saved progress are next.
+> 🚧 Early development: the site, the course map and the lesson player work; a database and accounts are next.
 
 ## Tech stack
 
@@ -26,12 +26,12 @@ docs/              architecture, feature specs, technical decisions
 
 ## Roadmap
 
-- **v0.1** — lesson player with a NestJS API: words, grammar, reading, exercises checked on the server, 80% pass rule
-- **v0.2** — PostgreSQL: accounts, saved progress, course map
+- **v0.1** — site with a course map and a lesson player on a NestJS API: words, grammar, reading, exercises checked on the server, lessons unlock at 80%
+- **v0.2** — PostgreSQL: accounts, saved progress, study schedule and the "Today" screen, vocabulary and grammar reference
 - **v0.3** — spaced repetition, audio (TTS) and background jobs, email reminders
 - **v0.4** — Docker, CI/CD, cloud deploy with a custom domain, S3 for media
 - **v0.5** — AI: translation checking with explanations in Ukrainian, lesson generation pipeline
-- **v1.0** — public beta: onboarding, "Today" screen, PWA
+- **v1.0** — public beta: onboarding, PWA
 
 ## Getting started
 

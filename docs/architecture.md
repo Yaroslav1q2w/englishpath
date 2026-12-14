@@ -41,7 +41,7 @@ docs/              архітектура, специфікації, рішен�
 | --- | --- |
 | Схеми контенту | `Lesson`, `Word`, `Exercise` |
 | Завдання й відповіді | `Task`, `Answer`, `lessonTasks` |
-| Правила продукту — чисті функції | `checkAnswer`, `calculateScore`, `PASS_PERCENT = 80` |
+| Правила продукту — чисті функції | `checkAnswer`, `calculateScore`, `lessonStatus`, `nextLesson`, `PASS_PERCENT = 80` |
 | Контракти API | `PublicLesson`, `CheckAnswerRequest`, з v0.2 — `LoginRequest` |
 
 Єдина залежність пакета — Zod. React, Nest, запитів до бази й мережі тут немає.

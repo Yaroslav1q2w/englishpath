@@ -22,7 +22,7 @@
 - `frontend/src/` — FSD: `app/`, `pages/`, `widgets/`, `features/`, `entities/`, `shared/`. Шар створюємо, коли в ньому з'являється код. Імпорти через `@/`.
 - `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `content/`, далі `lessons/`, `auth/`…). У модулі: controller → service; з появою бази — repository.
 - `backend/src/**/*.spec.ts` — unit-тести поруч із кодом; `backend/test/*.e2e-spec.ts` — e2e-тести через HTTP.
-- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
+- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `course-progress.ts` (які уроки відкрито), `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
 - `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`).
 
 ## NestJS 12: на що зважати

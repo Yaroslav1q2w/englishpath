@@ -72,9 +72,9 @@ const result = lesson && lessonResult(lesson, session)            // обчис�
 src/
   app/        запуск: провайдери, маршрути, глобальні стилі
   pages/      сторінки: lesson/, course-map/
-  widgets/    великі блоки, які є на кількох сторінках
+  widgets/    великі блоки, які є на кількох сторінках: layout/
   features/   дії користувача, які є на кількох сторінках: auth/
-  entities/   поняття продукту: lesson/, lesson-progress/
+  entities/   поняття продукту: course/, lesson/, lesson-progress/
   shared/     без знання про продукт: ui/, api/, lib/, config/
 ```
 
@@ -210,7 +210,7 @@ React Hook Form — для форм із кількома полями й від
 
 ## Тести
 
-Файли `*.test.ts(x)` лежать поруч із кодом. API підмінює MSW.
+Файли `*.test.ts(x)` лежать поруч із кодом. API підмінює MSW. Спільне для тестів — у `src/test`: `renderRoutes` і приклад курсу.
 
 | Що | Як |
 | --- | --- |
