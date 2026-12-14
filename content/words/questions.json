@@ -1,0 +1,323 @@
+{
+  "id": "questions",
+  "section": "basics",
+  "position": 3,
+  "names": {
+    "A1": "Як запитати",
+    "A2": "Запитуємо докладніше"
+  },
+  "words": [
+    {
+      "id": "else-adv",
+      "word": "else",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ще, інший",
+      "ipa": "/els/",
+      "example": {
+        "en": "What else do you need?",
+        "uk": "Що ще тобі потрібно?"
+      }
+    },
+    {
+      "id": "excuse-me-phrase",
+      "word": "excuse me",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "перепрошую, вибачте",
+      "ipa": "/ɪkˈskjuːz ˌmiː/",
+      "example": {
+        "en": "Excuse me, where is the bank?",
+        "uk": "Перепрошую, де тут банк?"
+      }
+    },
+    {
+      "id": "how-adv",
+      "word": "how",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "як",
+      "ipa": "/haʊ/",
+      "example": {
+        "en": "How do you spell your name?",
+        "uk": "Як пишеться твоє ім'я?"
+      }
+    },
+    {
+      "id": "how-many-phrase",
+      "word": "how many",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "скільки (про те, що можна порахувати)",
+      "ipa": "/ˌhaʊ ˈmen.i/",
+      "example": {
+        "en": "How many children do you have?",
+        "uk": "Скільки у вас дітей?"
+      }
+    },
+    {
+      "id": "how-much-phrase",
+      "word": "how much",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "скільки (про незлічуване або ціну)",
+      "ipa": "/ˌhaʊ ˈmʌtʃ/",
+      "example": {
+        "en": "How much is this T-shirt?",
+        "uk": "Скільки коштує ця футболка?"
+      }
+    },
+    {
+      "id": "how-old-phrase",
+      "word": "how old",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "скільки років",
+      "ipa": "/ˌhaʊ ˈəʊld/",
+      "example": {
+        "en": "How old is your brother?",
+        "uk": "Скільки років твоєму братові?"
+      }
+    },
+    {
+      "id": "no-adv",
+      "word": "no",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ні",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "No, thank you.",
+        "uk": "Ні, дякую."
+      }
+    },
+    {
+      "id": "not-adv",
+      "word": "not",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "не",
+      "ipa": "/nɒt/",
+      "example": {
+        "en": "I am not hungry.",
+        "uk": "Я не голодний."
+      }
+    },
+    {
+      "id": "please-adv",
+      "word": "please",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "будь ласка",
+      "ipa": "/pliːz/",
+      "example": {
+        "en": "Can you open the door, please?",
+        "uk": "Можеш відчинити двері, будь ласка?"
+      }
+    },
+    {
+      "id": "what-pron",
+      "word": "what",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "що",
+      "ipa": "/wɒt/",
+      "example": {
+        "en": "What is this?",
+        "uk": "Що це?"
+      }
+    },
+    {
+      "id": "what-time-phrase",
+      "word": "what time",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "котра година; о котрій",
+      "ipa": "/ˌwɒt ˈtaɪm/",
+      "example": {
+        "en": "What time does the film start?",
+        "uk": "О котрій починається фільм?"
+      }
+    },
+    {
+      "id": "when-adv",
+      "word": "when",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "коли",
+      "ipa": "/wen/",
+      "example": {
+        "en": "When is your birthday?",
+        "uk": "Коли в тебе день народження?"
+      }
+    },
+    {
+      "id": "where-adv",
+      "word": "where",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "де; куди",
+      "ipa": "/weə/",
+      "example": {
+        "en": "Where do you live?",
+        "uk": "Де ти живеш?"
+      }
+    },
+    {
+      "id": "which-det",
+      "word": "which",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "який, котрий",
+      "ipa": "/wɪtʃ/",
+      "example": {
+        "en": "Which bus goes to the centre?",
+        "uk": "Який автобус їде до центру?"
+      }
+    },
+    {
+      "id": "who-pron",
+      "word": "who",
+      "partOfSpeech": "pron",
+      "level": "A1",
+      "translation": "хто",
+      "ipa": "/huː/",
+      "example": {
+        "en": "Who is that woman?",
+        "uk": "Хто та жінка?"
+      }
+    },
+    {
+      "id": "whose-det",
+      "word": "whose",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "чий",
+      "ipa": "/huːz/",
+      "example": {
+        "en": "Whose keys are these?",
+        "uk": "Чиї це ключі?"
+      }
+    },
+    {
+      "id": "why-adv",
+      "word": "why",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "чому",
+      "ipa": "/waɪ/",
+      "example": {
+        "en": "Why are you sad?",
+        "uk": "Чому ти сумний?"
+      }
+    },
+    {
+      "id": "yes-adv",
+      "word": "yes",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "так",
+      "ipa": "/jes/",
+      "example": {
+        "en": "Yes, I am ready.",
+        "uk": "Так, я готовий."
+      }
+    },
+    {
+      "id": "how-about-phrase",
+      "word": "how about",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "як щодо",
+      "ipa": "/ˌhaʊ əˈbaʊt/",
+      "example": {
+        "en": "How about a walk in the park?",
+        "uk": "Як щодо прогулянки в парку?"
+      }
+    },
+    {
+      "id": "how-far-phrase",
+      "word": "how far",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "як далеко",
+      "ipa": "/ˌhaʊ ˈfɑː/",
+      "example": {
+        "en": "How far is the station from here?",
+        "uk": "Як далеко звідси до станції?"
+      }
+    },
+    {
+      "id": "how-long-phrase",
+      "word": "how long",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "як довго, скільки часу",
+      "ipa": "/ˌhaʊ ˈlɒŋ/",
+      "example": {
+        "en": "How long is the film?",
+        "uk": "Скільки часу триває фільм?"
+      }
+    },
+    {
+      "id": "how-often-phrase",
+      "word": "how often",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "як часто",
+      "ipa": "/ˌhaʊ ˈɒf.ən/",
+      "example": {
+        "en": "How often do you go to the cinema?",
+        "uk": "Як часто ти ходиш у кіно?"
+      }
+    },
+    {
+      "id": "how-tall-phrase",
+      "word": "how tall",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "якого зросту; якої висоти",
+      "ipa": "/ˌhaʊ ˈtɔːl/",
+      "example": {
+        "en": "How tall is your brother?",
+        "uk": "Якого зросту твій брат?"
+      }
+    },
+    {
+      "id": "of-course-phrase",
+      "word": "of course",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "звісно, звичайно",
+      "ipa": "/əv ˈkɔːs/",
+      "example": {
+        "en": "Of course you can stay here!",
+        "uk": "Звісно, ти можеш залишитися тут!"
+      }
+    },
+    {
+      "id": "what-kind-of-phrase",
+      "word": "what kind of",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "який (якого виду)",
+      "ipa": "/ˌwɒt ˈkaɪnd əv/",
+      "example": {
+        "en": "What kind of music do you like?",
+        "uk": "Яка музика тобі подобається?"
+      }
+    },
+    {
+      "id": "why-not-phrase",
+      "word": "why not",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "чому б не; чому ні",
+      "ipa": "/ˌwaɪ ˈnɒt/",
+      "example": {
+        "en": "Why not go by train?",
+        "uk": "Чому б не поїхати потягом?"
+      }
+    }
+  ]
+}

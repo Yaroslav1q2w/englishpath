@@ -1,0 +1,347 @@
+{
+  "id": "quantity",
+  "section": "basics",
+  "position": 5,
+  "names": {
+    "A1": "Скільки",
+    "A2": "Більше чи менше"
+  },
+  "words": [
+    {
+      "id": "a-little-det",
+      "word": "a little",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "трохи (незлічуваного)",
+      "ipa": "/ə ˈlɪt.əl/",
+      "example": {
+        "en": "There is a little milk in the fridge.",
+        "uk": "У холодильнику є трохи молока."
+      }
+    },
+    {
+      "id": "a-lot-of-det",
+      "word": "a lot of",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (будь-чого)",
+      "ipa": "/ə ˈlɒt əv/",
+      "example": {
+        "en": "She has a lot of books.",
+        "uk": "У неї багато книжок."
+      }
+    },
+    {
+      "id": "all-det",
+      "word": "all",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "усі, весь",
+      "ipa": "/ɔːl/",
+      "example": {
+        "en": "All my friends live here.",
+        "uk": "Усі мої друзі живуть тут."
+      }
+    },
+    {
+      "id": "another-det",
+      "word": "another",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "ще один",
+      "ipa": "/əˈnʌð.ə/",
+      "example": {
+        "en": "Can I have another cup of tea?",
+        "uk": "Можна мені ще одну чашку чаю?"
+      }
+    },
+    {
+      "id": "any-det",
+      "word": "any",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "якийсь (у запитаннях і запереченнях)",
+      "ipa": "/ˈen.i/",
+      "example": {
+        "en": "Do you have any questions?",
+        "uk": "У тебе є якісь запитання?"
+      }
+    },
+    {
+      "id": "both-det",
+      "word": "both",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "обидва, обоє",
+      "ipa": "/bəʊθ/",
+      "example": {
+        "en": "Both sisters are doctors.",
+        "uk": "Обидві сестри — лікарки."
+      }
+    },
+    {
+      "id": "each-det",
+      "word": "each",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "кожний (окремо)",
+      "ipa": "/iːtʃ/",
+      "example": {
+        "en": "Each student has a book.",
+        "uk": "У кожного учня є книжка."
+      }
+    },
+    {
+      "id": "every-det",
+      "word": "every",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "кожний",
+      "ipa": "/ˈev.ri/",
+      "example": {
+        "en": "Every child likes games.",
+        "uk": "Кожна дитина любить ігри."
+      }
+    },
+    {
+      "id": "many-det",
+      "word": "many",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (того, що можна порахувати)",
+      "ipa": "/ˈmen.i/",
+      "example": {
+        "en": "Do you have many friends?",
+        "uk": "У тебе багато друзів?"
+      }
+    },
+    {
+      "id": "more-det",
+      "word": "more",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "більше",
+      "ipa": "/mɔː/",
+      "example": {
+        "en": "I need more time.",
+        "uk": "Мені потрібно більше часу."
+      }
+    },
+    {
+      "id": "most-det",
+      "word": "most",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "більшість",
+      "ipa": "/məʊst/",
+      "example": {
+        "en": "Most people like music.",
+        "uk": "Більшість людей любить музику."
+      }
+    },
+    {
+      "id": "much-det",
+      "word": "much",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "багато (незлічуваного)",
+      "ipa": "/mʌtʃ/",
+      "example": {
+        "en": "We don't have much time.",
+        "uk": "У нас небагато часу."
+      }
+    },
+    {
+      "id": "no-det",
+      "word": "no",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "жодний, ніякий",
+      "ipa": "/nəʊ/",
+      "example": {
+        "en": "There are no buses today.",
+        "uk": "Сьогодні немає жодних автобусів."
+      }
+    },
+    {
+      "id": "piece-noun",
+      "word": "piece",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "шматок",
+      "ipa": "/piːs/",
+      "example": {
+        "en": "I'd like a piece of cake, please.",
+        "uk": "Мені, будь ласка, шматок торта."
+      }
+    },
+    {
+      "id": "some-det",
+      "word": "some",
+      "partOfSpeech": "det",
+      "level": "A1",
+      "translation": "трохи, кілька",
+      "ipa": "/sʌm/",
+      "example": {
+        "en": "I need some sugar.",
+        "uk": "Мені потрібно трохи цукру."
+      }
+    },
+    {
+      "id": "a-few-det",
+      "word": "a few",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "кілька",
+      "ipa": "/ə ˈfjuː/",
+      "example": {
+        "en": "I'll be back in a few minutes.",
+        "uk": "Я повернуся за кілька хвилин."
+      }
+    },
+    {
+      "id": "at-least-phrase",
+      "word": "at least",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "щонайменше, принаймні",
+      "ipa": "/ət ˈliːst/",
+      "example": {
+        "en": "She reads at least two books a month.",
+        "uk": "Вона читає щонайменше дві книжки на місяць."
+      }
+    },
+    {
+      "id": "enough-det",
+      "word": "enough",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "достатньо",
+      "ipa": "/ɪˈnʌf/",
+      "example": {
+        "en": "We have enough food for everyone.",
+        "uk": "У нас достатньо їжі для всіх."
+      }
+    },
+    {
+      "id": "extra-adj",
+      "word": "extra",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "додатковий",
+      "ipa": "/ˈek.strə/",
+      "example": {
+        "en": "Do you need an extra blanket?",
+        "uk": "Тобі потрібна додаткова ковдра?"
+      }
+    },
+    {
+      "id": "few-det",
+      "word": "few",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "мало (того, що можна порахувати)",
+      "ipa": "/fjuː/",
+      "example": {
+        "en": "Few people know this place.",
+        "uk": "Мало людей знає це місце."
+      }
+    },
+    {
+      "id": "least-det",
+      "word": "least",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "найменше",
+      "ipa": "/liːst/",
+      "example": {
+        "en": "This car uses the least petrol.",
+        "uk": "Ця машина витрачає найменше бензину."
+      }
+    },
+    {
+      "id": "less-det",
+      "word": "less",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "менше",
+      "ipa": "/les/",
+      "example": {
+        "en": "You should eat less sugar.",
+        "uk": "Тобі варто їсти менше цукру."
+      }
+    },
+    {
+      "id": "part-noun",
+      "word": "part",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "частина",
+      "ipa": "/pɑːt/",
+      "example": {
+        "en": "This is the best part of the film.",
+        "uk": "Це найкраща частина фільму."
+      }
+    },
+    {
+      "id": "plenty-noun",
+      "word": "plenty",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "удосталь, досить",
+      "ipa": "/ˈplen.ti/",
+      "example": {
+        "en": "We have plenty of time.",
+        "uk": "У нас удосталь часу."
+      }
+    },
+    {
+      "id": "several-det",
+      "word": "several",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "декілька",
+      "ipa": "/ˈsev.ər.əl/",
+      "example": {
+        "en": "I have read this book several times.",
+        "uk": "Я декілька разів читав цю книжку."
+      }
+    },
+    {
+      "id": "too-many-det",
+      "word": "too many",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "забагато (того, що можна порахувати)",
+      "ipa": "/ˌtuː ˈmen.i/",
+      "example": {
+        "en": "There are too many cars in the city.",
+        "uk": "У місті забагато машин."
+      }
+    },
+    {
+      "id": "too-much-det",
+      "word": "too much",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "забагато (незлічуваного)",
+      "ipa": "/ˌtuː ˈmʌtʃ/",
+      "example": {
+        "en": "There is too much salt in the soup.",
+        "uk": "У супі забагато солі."
+      }
+    },
+    {
+      "id": "whole-adj",
+      "word": "whole",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "весь, цілий",
+      "ipa": "/həʊl/",
+      "example": {
+        "en": "We spent the whole day at the beach.",
+        "uk": "Ми провели цілий день на пляжі."
+      }
+    }
+  ]
+}

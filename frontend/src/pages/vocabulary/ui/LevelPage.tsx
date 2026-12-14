@@ -7,7 +7,6 @@ import { Button } from '@/shared/ui/button'
 import { Container } from '@/shared/ui/container'
 import { Message } from '@/shared/ui/message'
 import { Skeleton } from '@/shared/ui/skeleton'
-import { PLANNED_TOPICS } from '../config/planned-topics'
 import { TOPIC_SECTIONS } from '../config/topic-sections'
 import {
   type LevelTopic,
@@ -33,9 +32,6 @@ export function LevelPage() {
           const topics = topicsOfLevel(allTopics, level)
           if (topics.length === 0) return <LevelNotReady level={level} />
 
-          const planned = PLANNED_TOPICS.filter(
-            ({ id }) => !allTopics.some((topic) => topic.id === id),
-          )
           return (
             <>
               <LevelHeader level={level} topics={topics} />
@@ -45,9 +41,6 @@ export function LevelPage() {
                   section={section}
                   level={level}
                   topics={topics.filter((item) => item.section === section.id)}
-                  planned={planned.filter(
-                    (item) => item.section === section.id,
-                  )}
                 />
               ))}
             </>

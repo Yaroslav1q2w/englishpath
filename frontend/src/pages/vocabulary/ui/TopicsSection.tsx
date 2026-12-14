@@ -1,5 +1,4 @@
 import type { Level } from '@englishpath/domain'
-import type { PlannedTopic } from '../config/planned-topics'
 import type { SectionInfo } from '../config/topic-sections'
 import type { LevelTopic } from '../model/level-topics'
 import { TopicRow } from './TopicRow'
@@ -8,16 +7,10 @@ interface TopicsSectionProps {
   section: SectionInfo
   level: Level
   topics: LevelTopic[]
-  planned: PlannedTopic[]
 }
 
-export function TopicsSection({
-  section,
-  level,
-  topics,
-  planned,
-}: TopicsSectionProps) {
-  if (topics.length === 0 && planned.length === 0) return null
+export function TopicsSection({ section, level, topics }: TopicsSectionProps) {
+  if (topics.length === 0) return null
 
   const titleId = `section-${section.id}`
   return (
@@ -31,33 +24,13 @@ export function TopicsSection({
         </h2>
         <p className="text-muted-foreground">{section.text}</p>
       </div>
-      <div className="grid gap-8">
-        {topics.length > 0 && (
-          <ol className="border-b">
-            {topics.map((topic, index) => (
-              <li key={topic.id}>
-                <TopicRow topic={topic} level={level} number={index + 1} />
-              </li>
-            ))}
-          </ol>
-        )}
-        {planned.length > 0 && <PlannedTopics topics={planned} />}
-      </div>
-    </section>
-  )
-}
-
-function PlannedTopics({ topics }: { topics: PlannedTopic[] }) {
-  return (
-    <div className="grid gap-4 rounded-2xl border-2 border-dashed p-6">
-      <h3 className="text-sm font-medium text-sage-strong">Далі готуємо</h3>
-      <ul className="flex flex-wrap gap-x-6 gap-y-3">
-        {topics.map(({ id, name }) => (
-          <li key={id} className="heading text-xl text-muted-foreground">
-            {name}
+      <ol className="border-b">
+        {topics.map((topic, index) => (
+          <li key={topic.id}>
+            <TopicRow topic={topic} level={level} number={index + 1} />
           </li>
         ))}
-      </ul>
-    </div>
+      </ol>
+    </section>
   )
 }

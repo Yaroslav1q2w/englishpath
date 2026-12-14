@@ -1,11 +1,6 @@
 import { Injectable, Logger, type OnModuleInit } from '@nestjs/common'
 import type { Lesson, Word } from '@englishpath/domain'
-import {
-  CONTENT_DIR,
-  checkWordReferences,
-  findLessonFiles,
-  validateFile,
-} from '../content/lesson-files.js'
+import { CONTENT_DIR, loadLessons } from '../content/lesson-files.js'
 
 // Async, so a database can replace the files without changing the callers.
 @Injectable()
@@ -19,22 +14,11 @@ export class LessonsRepository implements OnModuleInit {
   }
 
   async load(contentDir: string): Promise<void> {
-    const loaded: Lesson[] = []
-    for (const file of await findLessonFiles(contentDir)) {
-      const result = await validateFile(file)
-      if (!result.ok) {
-        throw new Error(`Invalid lesson ${file}:\n${result.errors.join('\n')}`)
-      }
-      loaded.push(result.lesson)
-    }
-    const errors = checkWordReferences(loaded)
-    if (errors.length > 0) {
-      throw new Error(`Invalid lessons:\n${errors.join('\n')}`)
-    }
+    const lessons = await loadLessons(contentDir)
 
     this.lessons.clear()
     this.words.clear()
-    for (const lesson of loaded) {
+    for (const lesson of lessons) {
       this.lessons.set(lesson.id, lesson)
       for (const word of lesson.newWords) {
         this.words.set(word.id, word)

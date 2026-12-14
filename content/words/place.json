@@ -1,0 +1,707 @@
+{
+  "id": "place",
+  "section": "basics",
+  "position": 6,
+  "names": {
+    "A1": "Де і куди",
+    "A2": "Напрямки й відстань"
+  },
+  "words": [
+    {
+      "id": "above-prep",
+      "word": "above",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "над, вище",
+      "ipa": "/əˈbʌv/",
+      "example": {
+        "en": "The clock is above the door.",
+        "uk": "Годинник висить над дверима."
+      }
+    },
+    {
+      "id": "around-prep",
+      "word": "around",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "навколо",
+      "ipa": "/əˈraʊnd/",
+      "example": {
+        "en": "There are trees around the house.",
+        "uk": "Навколо будинку ростуть дерева."
+      }
+    },
+    {
+      "id": "at-prep",
+      "word": "at",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "на, у, біля (у певному місці)",
+      "ipa": "/æt/",
+      "example": {
+        "en": "I am at the bus stop.",
+        "uk": "Я на автобусній зупинці."
+      }
+    },
+    {
+      "id": "away-adv",
+      "word": "away",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "геть",
+      "ipa": "/əˈweɪ/",
+      "example": {
+        "en": "Go away!",
+        "uk": "Іди геть!"
+      }
+    },
+    {
+      "id": "back-adv",
+      "word": "back",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "назад",
+      "ipa": "/bæk/",
+      "example": {
+        "en": "Put the book back on the shelf.",
+        "uk": "Постав книжку назад на полицю."
+      }
+    },
+    {
+      "id": "behind-prep",
+      "word": "behind",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "за, позаду",
+      "ipa": "/bɪˈhaɪnd/",
+      "example": {
+        "en": "The garden is behind the house.",
+        "uk": "Сад за будинком."
+      }
+    },
+    {
+      "id": "below-prep",
+      "word": "below",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "під, нижче",
+      "ipa": "/bɪˈləʊ/",
+      "example": {
+        "en": "Write your name below the picture.",
+        "uk": "Напиши своє ім'я під малюнком."
+      }
+    },
+    {
+      "id": "beside-prep",
+      "word": "beside",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "поряд із, біля",
+      "ipa": "/bɪˈsaɪd/",
+      "example": {
+        "en": "She is sitting beside her mother.",
+        "uk": "Вона сидить поряд із мамою."
+      }
+    },
+    {
+      "id": "between-prep",
+      "word": "between",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "між",
+      "ipa": "/bɪˈtwiːn/",
+      "example": {
+        "en": "The bank is between the café and the shop.",
+        "uk": "Банк між кав'ярнею та магазином."
+      }
+    },
+    {
+      "id": "bottom-noun",
+      "word": "bottom",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "низ, нижня частина",
+      "ipa": "/ˈbɒt.əm/",
+      "example": {
+        "en": "The answer is at the bottom of the page.",
+        "uk": "Відповідь унизу сторінки."
+      }
+    },
+    {
+      "id": "down-adv",
+      "word": "down",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "униз, вниз",
+      "ipa": "/daʊn/",
+      "example": {
+        "en": "Don't look down!",
+        "uk": "Не дивися вниз!"
+      }
+    },
+    {
+      "id": "end-noun",
+      "word": "end",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "кінець",
+      "ipa": "/end/",
+      "example": {
+        "en": "The bathroom is at the end of the hall.",
+        "uk": "Ванна кімната в кінці коридору."
+      }
+    },
+    {
+      "id": "everywhere-adv",
+      "word": "everywhere",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "скрізь, усюди",
+      "ipa": "/ˈev.ri.weə/",
+      "example": {
+        "en": "There is snow everywhere.",
+        "uk": "Скрізь лежить сніг."
+      }
+    },
+    {
+      "id": "from-prep",
+      "word": "from",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "з, від (звідки?)",
+      "ipa": "/frɒm/",
+      "example": {
+        "en": "She is from Italy.",
+        "uk": "Вона з Італії."
+      }
+    },
+    {
+      "id": "here-adv",
+      "word": "here",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "тут; сюди",
+      "ipa": "/hɪə/",
+      "example": {
+        "en": "I live here.",
+        "uk": "Я живу тут."
+      }
+    },
+    {
+      "id": "in-prep",
+      "word": "in",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "у, в (усередині)",
+      "ipa": "/ɪn/",
+      "example": {
+        "en": "The milk is in the fridge.",
+        "uk": "Молоко в холодильнику."
+      }
+    },
+    {
+      "id": "in-front-of-prep",
+      "word": "in front of",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "перед",
+      "ipa": "/ɪn ˈfrʌnt əv/",
+      "example": {
+        "en": "There is a car in front of the house.",
+        "uk": "Перед будинком стоїть машина."
+      }
+    },
+    {
+      "id": "inside-prep",
+      "word": "inside",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "усередині",
+      "ipa": "/ɪnˈsaɪd/",
+      "example": {
+        "en": "There is a letter inside the box.",
+        "uk": "Усередині коробки лежить лист."
+      }
+    },
+    {
+      "id": "into-prep",
+      "word": "into",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "у, всередину",
+      "ipa": "/ˈɪn.tuː/",
+      "example": {
+        "en": "Put the books into the bag.",
+        "uk": "Поклади книжки в сумку."
+      }
+    },
+    {
+      "id": "left-adj",
+      "word": "left",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "лівий",
+      "ipa": "/left/",
+      "example": {
+        "en": "He writes with his left hand.",
+        "uk": "Він пише лівою рукою."
+      }
+    },
+    {
+      "id": "left-adv",
+      "word": "left",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ліворуч, наліво",
+      "ipa": "/left/",
+      "example": {
+        "en": "Turn left at the bank.",
+        "uk": "Біля банку поверни ліворуч."
+      }
+    },
+    {
+      "id": "near-prep",
+      "word": "near",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "біля, недалеко від",
+      "ipa": "/nɪə/",
+      "example": {
+        "en": "We live near the park.",
+        "uk": "Ми живемо біля парку."
+      }
+    },
+    {
+      "id": "next-to-prep",
+      "word": "next to",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "поруч із",
+      "ipa": "/ˈnekst tə/",
+      "example": {
+        "en": "Sit next to me.",
+        "uk": "Сідай поруч зі мною."
+      }
+    },
+    {
+      "id": "on-prep",
+      "word": "on",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "на (поверхні)",
+      "ipa": "/ɒn/",
+      "example": {
+        "en": "Your phone is on the table.",
+        "uk": "Твій телефон на столі."
+      }
+    },
+    {
+      "id": "out-adv",
+      "word": "out",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "надвір, назовні",
+      "ipa": "/aʊt/",
+      "example": {
+        "en": "The dog wants to go out.",
+        "uk": "Собака хоче надвір."
+      }
+    },
+    {
+      "id": "outside-adv",
+      "word": "outside",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "надворі, зовні",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "example": {
+        "en": "It is cold outside.",
+        "uk": "Надворі холодно."
+      }
+    },
+    {
+      "id": "over-prep",
+      "word": "over",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "над; через",
+      "ipa": "/ˈəʊ.və/",
+      "example": {
+        "en": "The plane is flying over the sea.",
+        "uk": "Літак летить над морем."
+      }
+    },
+    {
+      "id": "right-adj",
+      "word": "right",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "правий",
+      "ipa": "/raɪt/",
+      "example": {
+        "en": "The bank is on the right side of the street.",
+        "uk": "Банк на правому боці вулиці."
+      }
+    },
+    {
+      "id": "right-adv",
+      "word": "right",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "праворуч, направо",
+      "ipa": "/raɪt/",
+      "example": {
+        "en": "Turn right at the corner.",
+        "uk": "На розі поверни праворуч."
+      }
+    },
+    {
+      "id": "side-noun",
+      "word": "side",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "бік, сторона",
+      "ipa": "/saɪd/",
+      "example": {
+        "en": "The shop is on the other side of the street.",
+        "uk": "Магазин на іншому боці вулиці."
+      }
+    },
+    {
+      "id": "straight-adv",
+      "word": "straight",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "прямо",
+      "ipa": "/streɪt/",
+      "example": {
+        "en": "Go straight and then turn left.",
+        "uk": "Іди прямо, а потім поверни ліворуч."
+      }
+    },
+    {
+      "id": "there-adv",
+      "word": "there",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "там; туди",
+      "ipa": "/ðeə/",
+      "example": {
+        "en": "Who is there?",
+        "uk": "Хто там?"
+      }
+    },
+    {
+      "id": "through-prep",
+      "word": "through",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "крізь, через",
+      "ipa": "/θruː/",
+      "example": {
+        "en": "We walk to school through the park.",
+        "uk": "Ми ходимо до школи через парк."
+      }
+    },
+    {
+      "id": "to-prep",
+      "word": "to",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "до, в, на (куди?)",
+      "ipa": "/tuː/",
+      "example": {
+        "en": "We go to school by bus.",
+        "uk": "Ми їздимо до школи автобусом."
+      }
+    },
+    {
+      "id": "top-noun",
+      "word": "top",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "верх, верхня частина",
+      "ipa": "/tɒp/",
+      "example": {
+        "en": "Write your name at the top of the page.",
+        "uk": "Напиши своє ім'я вгорі сторінки."
+      }
+    },
+    {
+      "id": "under-prep",
+      "word": "under",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "під",
+      "ipa": "/ˈʌn.də/",
+      "example": {
+        "en": "The cat is under the bed.",
+        "uk": "Кіт під ліжком."
+      }
+    },
+    {
+      "id": "up-prep",
+      "word": "up",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "угору, вгору",
+      "ipa": "/ʌp/",
+      "example": {
+        "en": "We are walking up the hill.",
+        "uk": "Ми йдемо вгору схилом."
+      }
+    },
+    {
+      "id": "abroad-adv",
+      "word": "abroad",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "за кордоном; за кордон",
+      "ipa": "/əˈbrɔːd/",
+      "example": {
+        "en": "They live abroad.",
+        "uk": "Вони живуть за кордоном."
+      }
+    },
+    {
+      "id": "across-prep",
+      "word": "across",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "через (на інший бік)",
+      "ipa": "/əˈkrɒs/",
+      "example": {
+        "en": "They swam across the river.",
+        "uk": "Вони перепливли через річку."
+      }
+    },
+    {
+      "id": "ahead-adv",
+      "word": "ahead",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "попереду",
+      "ipa": "/əˈhed/",
+      "example": {
+        "en": "There is a café ahead.",
+        "uk": "Попереду є кав'ярня."
+      }
+    },
+    {
+      "id": "along-prep",
+      "word": "along",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "уздовж, по",
+      "ipa": "/əˈlɒŋ/",
+      "example": {
+        "en": "We walked along the beach.",
+        "uk": "Ми гуляли вздовж пляжу."
+      }
+    },
+    {
+      "id": "among-prep",
+      "word": "among",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "серед",
+      "ipa": "/əˈmʌŋ/",
+      "example": {
+        "en": "The house stands among tall trees.",
+        "uk": "Будинок стоїть серед високих дерев."
+      }
+    },
+    {
+      "id": "anywhere-adv",
+      "word": "anywhere",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "будь-де; ніде (у запереченнях)",
+      "ipa": "/ˈen.i.weə/",
+      "example": {
+        "en": "I can't find my glasses anywhere.",
+        "uk": "Я ніде не можу знайти свої окуляри."
+      }
+    },
+    {
+      "id": "direction-noun",
+      "word": "direction",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "напрямок",
+      "ipa": "/daɪˈrek.ʃən/",
+      "example": {
+        "en": "You are going in the wrong direction.",
+        "uk": "Ви йдете в неправильному напрямку."
+      }
+    },
+    {
+      "id": "downstairs-adv",
+      "word": "downstairs",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "унизу; вниз (на поверх нижче)",
+      "ipa": "/ˌdaʊnˈsteəz/",
+      "example": {
+        "en": "I can hear music downstairs.",
+        "uk": "Я чую музику внизу."
+      }
+    },
+    {
+      "id": "east-noun",
+      "word": "east",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "схід",
+      "ipa": "/iːst/",
+      "example": {
+        "en": "Kharkiv is in the east of Ukraine.",
+        "uk": "Харків — на сході України."
+      }
+    },
+    {
+      "id": "far-adv",
+      "word": "far",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "далеко",
+      "ipa": "/fɑː/",
+      "example": {
+        "en": "We don't live far from the centre.",
+        "uk": "Ми живемо недалеко від центру."
+      }
+    },
+    {
+      "id": "forward-adv",
+      "word": "forward",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "уперед",
+      "ipa": "/ˈfɔː.wəd/",
+      "example": {
+        "en": "Take one step forward.",
+        "uk": "Зроби крок уперед."
+      }
+    },
+    {
+      "id": "front-noun",
+      "word": "front",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "передня частина",
+      "ipa": "/frʌnt/",
+      "example": {
+        "en": "I like to sit at the front of the bus.",
+        "uk": "Я люблю сидіти в передній частині автобуса."
+      }
+    },
+    {
+      "id": "middle-noun",
+      "word": "middle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "середина",
+      "ipa": "/ˈmɪd.əl/",
+      "example": {
+        "en": "There is a table in the middle of the room.",
+        "uk": "Посередині кімнати стоїть стіл."
+      }
+    },
+    {
+      "id": "north-noun",
+      "word": "north",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "північ (сторона світу)",
+      "ipa": "/nɔːθ/",
+      "example": {
+        "en": "Chernihiv is in the north of Ukraine.",
+        "uk": "Чернігів — на півночі України."
+      }
+    },
+    {
+      "id": "opposite-prep",
+      "word": "opposite",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "навпроти",
+      "ipa": "/ˈɒp.ə.zɪt/",
+      "example": {
+        "en": "The bank is opposite the museum.",
+        "uk": "Банк навпроти музею."
+      }
+    },
+    {
+      "id": "out-of-prep",
+      "word": "out of",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "із, зсередини",
+      "ipa": "/ˈaʊt əv/",
+      "example": {
+        "en": "She took the keys out of her bag.",
+        "uk": "Вона дістала ключі із сумки."
+      }
+    },
+    {
+      "id": "somewhere-adv",
+      "word": "somewhere",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "десь; кудись",
+      "ipa": "/ˈsʌm.weə/",
+      "example": {
+        "en": "My keys are somewhere in this room.",
+        "uk": "Мої ключі десь у цій кімнаті."
+      }
+    },
+    {
+      "id": "south-noun",
+      "word": "south",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "південь",
+      "ipa": "/saʊθ/",
+      "example": {
+        "en": "Odesa is in the south of Ukraine.",
+        "uk": "Одеса — на півдні України."
+      }
+    },
+    {
+      "id": "towards-prep",
+      "word": "towards",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "до, у напрямку",
+      "ipa": "/təˈwɔːdz/",
+      "example": {
+        "en": "A dog was running towards us.",
+        "uk": "До нас біг собака."
+      }
+    },
+    {
+      "id": "upstairs-adv",
+      "word": "upstairs",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "нагорі; нагору (на поверх вище)",
+      "ipa": "/ʌpˈsteəz/",
+      "example": {
+        "en": "The bedrooms are upstairs.",
+        "uk": "Спальні нагорі."
+      }
+    },
+    {
+      "id": "west-noun",
+      "word": "west",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "захід",
+      "ipa": "/west/",
+      "example": {
+        "en": "Lviv is in the west of Ukraine.",
+        "uk": "Львів — на заході України."
+      }
+    }
+  ]
+}

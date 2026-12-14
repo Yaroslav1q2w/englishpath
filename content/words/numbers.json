@@ -1,0 +1,563 @@
+{
+  "id": "numbers",
+  "section": "basics",
+  "position": 2,
+  "names": {
+    "A1": "Числа",
+    "A2": "Великі числа і частини"
+  },
+  "words": [
+    {
+      "id": "eight-num",
+      "word": "eight",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "вісім",
+      "ipa": "/eɪt/",
+      "example": {
+        "en": "I sleep eight hours a night.",
+        "uk": "Я сплю вісім годин на ніч."
+      }
+    },
+    {
+      "id": "eighteen-num",
+      "word": "eighteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "вісімнадцять",
+      "ipa": "/ˌeɪˈtiːn/",
+      "example": {
+        "en": "The room has eighteen chairs.",
+        "uk": "У кімнаті вісімнадцять стільців."
+      }
+    },
+    {
+      "id": "eighty-num",
+      "word": "eighty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "вісімдесят",
+      "ipa": "/ˈeɪ.ti/",
+      "example": {
+        "en": "This book has eighty pages.",
+        "uk": "У цій книжці вісімдесят сторінок."
+      }
+    },
+    {
+      "id": "eleven-num",
+      "word": "eleven",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "одинадцять",
+      "ipa": "/ɪˈlev.ən/",
+      "example": {
+        "en": "A football team has eleven players.",
+        "uk": "У футбольній команді одинадцять гравців."
+      }
+    },
+    {
+      "id": "fifteen-num",
+      "word": "fifteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "п'ятнадцять",
+      "ipa": "/ˌfɪfˈtiːn/",
+      "example": {
+        "en": "The lesson starts in fifteen minutes.",
+        "uk": "Урок починається за п'ятнадцять хвилин."
+      }
+    },
+    {
+      "id": "fifty-num",
+      "word": "fifty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "п'ятдесят",
+      "ipa": "/ˈfɪf.ti/",
+      "example": {
+        "en": "My mum is fifty.",
+        "uk": "Моїй мамі п'ятдесят."
+      }
+    },
+    {
+      "id": "first-adj",
+      "word": "first",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "перший",
+      "ipa": "/fɜːst/",
+      "example": {
+        "en": "This is my first lesson.",
+        "uk": "Це мій перший урок."
+      }
+    },
+    {
+      "id": "five-num",
+      "word": "five",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "п'ять",
+      "ipa": "/faɪv/",
+      "example": {
+        "en": "The shop closes in five minutes.",
+        "uk": "Магазин зачиняється за п'ять хвилин."
+      }
+    },
+    {
+      "id": "forty-num",
+      "word": "forty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "сорок",
+      "ipa": "/ˈfɔː.ti/",
+      "example": {
+        "en": "The ticket costs forty euros.",
+        "uk": "Квиток коштує сорок євро."
+      }
+    },
+    {
+      "id": "four-num",
+      "word": "four",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "чотири",
+      "ipa": "/fɔː/",
+      "example": {
+        "en": "A dog has four legs.",
+        "uk": "У собаки чотири лапи."
+      }
+    },
+    {
+      "id": "fourteen-num",
+      "word": "fourteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "чотирнадцять",
+      "ipa": "/ˌfɔːˈtiːn/",
+      "example": {
+        "en": "There are fourteen students in the class.",
+        "uk": "У класі чотирнадцять учнів."
+      }
+    },
+    {
+      "id": "hundred-num",
+      "word": "hundred",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "сто, сотня",
+      "ipa": "/ˈhʌn.drəd/",
+      "example": {
+        "en": "This house is a hundred years old.",
+        "uk": "Цьому будинку сто років."
+      }
+    },
+    {
+      "id": "nine-num",
+      "word": "nine",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "дев'ять",
+      "ipa": "/naɪn/",
+      "example": {
+        "en": "My son is nine.",
+        "uk": "Моєму синові дев'ять років."
+      }
+    },
+    {
+      "id": "nineteen-num",
+      "word": "nineteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "дев'ятнадцять",
+      "ipa": "/ˌnaɪnˈtiːn/",
+      "example": {
+        "en": "It is nineteen degrees today.",
+        "uk": "Сьогодні дев'ятнадцять градусів."
+      }
+    },
+    {
+      "id": "ninety-num",
+      "word": "ninety",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "дев'яносто",
+      "ipa": "/ˈnaɪn.ti/",
+      "example": {
+        "en": "The film is ninety minutes long.",
+        "uk": "Фільм триває дев'яносто хвилин."
+      }
+    },
+    {
+      "id": "number-noun",
+      "word": "number",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "номер, число",
+      "ipa": "/ˈnʌm.bə/",
+      "example": {
+        "en": "What is your phone number?",
+        "uk": "Який у тебе номер телефону?"
+      }
+    },
+    {
+      "id": "one-num",
+      "word": "one",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "один",
+      "ipa": "/wʌn/",
+      "example": {
+        "en": "I have one brother.",
+        "uk": "У мене один брат."
+      }
+    },
+    {
+      "id": "second-adj",
+      "word": "second",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "другий",
+      "ipa": "/ˈsek.ənd/",
+      "example": {
+        "en": "This is my second cup of coffee.",
+        "uk": "Це моя друга чашка кави."
+      }
+    },
+    {
+      "id": "seven-num",
+      "word": "seven",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "сім",
+      "ipa": "/ˈsev.ən/",
+      "example": {
+        "en": "There are seven days in a week.",
+        "uk": "У тижні сім днів."
+      }
+    },
+    {
+      "id": "seventeen-num",
+      "word": "seventeen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "сімнадцять",
+      "ipa": "/ˌsev.ənˈtiːn/",
+      "example": {
+        "en": "He is seventeen years old.",
+        "uk": "Йому сімнадцять років."
+      }
+    },
+    {
+      "id": "seventy-num",
+      "word": "seventy",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "сімдесят",
+      "ipa": "/ˈsev.ən.ti/",
+      "example": {
+        "en": "My grandfather is seventy.",
+        "uk": "Моєму дідусеві сімдесят."
+      }
+    },
+    {
+      "id": "six-num",
+      "word": "six",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "шість",
+      "ipa": "/sɪks/",
+      "example": {
+        "en": "She has six cups.",
+        "uk": "У неї шість чашок."
+      }
+    },
+    {
+      "id": "sixteen-num",
+      "word": "sixteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "шістнадцять",
+      "ipa": "/ˌsɪkˈstiːn/",
+      "example": {
+        "en": "We need sixteen plates for the party.",
+        "uk": "Для вечірки нам потрібно шістнадцять тарілок."
+      }
+    },
+    {
+      "id": "sixty-num",
+      "word": "sixty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "шістдесят",
+      "ipa": "/ˈsɪk.sti/",
+      "example": {
+        "en": "There are sixty minutes in an hour.",
+        "uk": "У годині шістдесят хвилин."
+      }
+    },
+    {
+      "id": "ten-num",
+      "word": "ten",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "десять",
+      "ipa": "/ten/",
+      "example": {
+        "en": "Count to ten.",
+        "uk": "Порахуй до десяти."
+      }
+    },
+    {
+      "id": "third-adj",
+      "word": "third",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "третій",
+      "ipa": "/θɜːd/",
+      "example": {
+        "en": "March is the third month of the year.",
+        "uk": "Березень — третій місяць року."
+      }
+    },
+    {
+      "id": "thirteen-num",
+      "word": "thirteen",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "тринадцять",
+      "ipa": "/ˌθɜːˈtiːn/",
+      "example": {
+        "en": "Her daughter is thirteen.",
+        "uk": "Її доньці тринадцять."
+      }
+    },
+    {
+      "id": "thirty-num",
+      "word": "thirty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "тридцять",
+      "ipa": "/ˈθɜː.ti/",
+      "example": {
+        "en": "April has thirty days.",
+        "uk": "У квітні тридцять днів."
+      }
+    },
+    {
+      "id": "three-num",
+      "word": "three",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "три",
+      "ipa": "/θriː/",
+      "example": {
+        "en": "There are three rooms in the flat.",
+        "uk": "У квартирі три кімнати."
+      }
+    },
+    {
+      "id": "twelve-num",
+      "word": "twelve",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "дванадцять",
+      "ipa": "/twelv/",
+      "example": {
+        "en": "There are twelve months in a year.",
+        "uk": "У році дванадцять місяців."
+      }
+    },
+    {
+      "id": "twenty-num",
+      "word": "twenty",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "двадцять",
+      "ipa": "/ˈtwen.ti/",
+      "example": {
+        "en": "I learn twenty new words a week.",
+        "uk": "Я вчу двадцять нових слів на тиждень."
+      }
+    },
+    {
+      "id": "two-num",
+      "word": "two",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "два",
+      "ipa": "/tuː/",
+      "example": {
+        "en": "We have two cats.",
+        "uk": "У нас два коти."
+      }
+    },
+    {
+      "id": "zero-num",
+      "word": "zero",
+      "partOfSpeech": "num",
+      "level": "A1",
+      "translation": "нуль",
+      "ipa": "/ˈzɪə.rəʊ/",
+      "example": {
+        "en": "It is zero degrees outside.",
+        "uk": "Надворі нуль градусів."
+      }
+    },
+    {
+      "id": "count-verb",
+      "word": "count",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "рахувати, лічити",
+      "ipa": "/kaʊnt/",
+      "example": {
+        "en": "My daughter can count to a hundred.",
+        "uk": "Моя донька вміє рахувати до ста."
+      }
+    },
+    {
+      "id": "double-adj",
+      "word": "double",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "подвійний",
+      "ipa": "/ˈdʌb.əl/",
+      "example": {
+        "en": "I'd like a double coffee, please.",
+        "uk": "Мені, будь ласка, подвійну каву."
+      }
+    },
+    {
+      "id": "eighth-adj",
+      "word": "eighth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "восьмий",
+      "ipa": "/eɪtθ/",
+      "example": {
+        "en": "August is the eighth month.",
+        "uk": "Серпень — восьмий місяць."
+      }
+    },
+    {
+      "id": "fifth-adj",
+      "word": "fifth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "п'ятий",
+      "ipa": "/fɪfθ/",
+      "example": {
+        "en": "This is our fifth day in Italy.",
+        "uk": "Це наш п'ятий день в Італії."
+      }
+    },
+    {
+      "id": "fourth-adj",
+      "word": "fourth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "четвертий",
+      "ipa": "/fɔːθ/",
+      "example": {
+        "en": "Today is the fourth of May.",
+        "uk": "Сьогодні четверте травня."
+      }
+    },
+    {
+      "id": "half-noun",
+      "word": "half",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "половина",
+      "ipa": "/hɑːf/",
+      "example": {
+        "en": "Half of the class is ill today.",
+        "uk": "Половина класу сьогодні хворіє."
+      }
+    },
+    {
+      "id": "million-num",
+      "word": "million",
+      "partOfSpeech": "num",
+      "level": "A2",
+      "translation": "мільйон",
+      "ipa": "/ˈmɪl.jən/",
+      "example": {
+        "en": "The house costs a million dollars.",
+        "uk": "Будинок коштує мільйон доларів."
+      }
+    },
+    {
+      "id": "ninth-adj",
+      "word": "ninth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дев'ятий",
+      "ipa": "/naɪnθ/",
+      "example": {
+        "en": "Her birthday is on the ninth of June.",
+        "uk": "Її день народження — дев'ятого червня."
+      }
+    },
+    {
+      "id": "plus-prep",
+      "word": "plus",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "плюс",
+      "ipa": "/plʌs/",
+      "example": {
+        "en": "Two plus three is five.",
+        "uk": "Два плюс три — п'ять."
+      }
+    },
+    {
+      "id": "quarter-noun",
+      "word": "quarter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чверть",
+      "ipa": "/ˈkwɔː.tə/",
+      "example": {
+        "en": "A quarter of the students come by bus.",
+        "uk": "Чверть учнів приїжджає автобусом."
+      }
+    },
+    {
+      "id": "thousand-num",
+      "word": "thousand",
+      "partOfSpeech": "num",
+      "level": "A2",
+      "translation": "тисяча",
+      "ipa": "/ˈθaʊ.zənd/",
+      "example": {
+        "en": "Five thousand people live here.",
+        "uk": "Тут живе п'ять тисяч людей."
+      }
+    },
+    {
+      "id": "twelfth-adj",
+      "word": "twelfth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дванадцятий",
+      "ipa": "/twelfθ/",
+      "example": {
+        "en": "This is the twelfth lesson.",
+        "uk": "Це дванадцятий урок."
+      }
+    },
+    {
+      "id": "twentieth-adj",
+      "word": "twentieth",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "двадцятий",
+      "ipa": "/ˈtwen.ti.əθ/",
+      "example": {
+        "en": "The concert is on the twentieth of July.",
+        "uk": "Концерт — двадцятого липня."
+      }
+    }
+  ]
+}

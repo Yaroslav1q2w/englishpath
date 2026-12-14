@@ -1,8 +1,8 @@
 import { mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import type { WordTopic } from '@englishpath/domain'
-import { findRepeatedWords, readTopics } from './topic-files.js'
+import type { Word, WordTopic } from '@englishpath/domain'
+import { addLessonWords, checkTopicWords, readTopics } from './topic-files.js'
 
 function topic(id: string, ...wordIds: string[]): WordTopic {
   return {
@@ -67,22 +67,81 @@ describe('readTopics', () => {
   })
 })
 
-describe('findRepeatedWords', () => {
+describe('checkTopicWords', () => {
+  const withLessonWord = (id: string, wordId: string): WordTopic => ({
+    ...topic(id, `${id}-noun`),
+    lessonWords: { [wordId]: 'A1' },
+  })
+
   it('accepts words described once', () => {
     expect(
-      findRepeatedWords([topic('food', 'a'), topic('home', 'b')], ['c']),
+      checkTopicWords([topic('food', 'a'), topic('home', 'b')], ['c']),
     ).toEqual([])
   })
 
   it('reports a word described in two topics', () => {
     expect(
-      findRepeatedWords([topic('food', 'a'), topic('home', 'a')], []),
+      checkTopicWords([topic('food', 'a'), topic('home', 'a')], []),
     ).toEqual([expect.stringContaining('"a"')])
   })
 
   it('reports a word already described in a lesson', () => {
-    expect(findRepeatedWords([topic('food', 'a')], ['a'])).toEqual([
+    expect(checkTopicWords([topic('food', 'a')], ['a'])).toEqual([
       expect.stringContaining('"a"'),
+    ])
+  })
+
+  it('accepts a word taken from a lesson', () => {
+    expect(checkTopicWords([withLessonWord('food', 'cook')], ['cook'])).toEqual(
+      [],
+    )
+  })
+
+  it('reports a lesson word that no lesson has', () => {
+    expect(checkTopicWords([withLessonWord('food', 'cook')], [])).toEqual([
+      'topic "food": no lesson has the word "cook"',
+    ])
+  })
+
+  it('reports a lesson word taken by two topics', () => {
+    expect(
+      checkTopicWords(
+        [withLessonWord('food', 'cook'), withLessonWord('home', 'cook')],
+        ['cook'],
+      ),
+    ).toEqual(['topic "home": word "cook" is already in topic "food"'])
+  })
+})
+
+describe('addLessonWords', () => {
+  it('describes the word as the lesson does, with the level of the topic', () => {
+    const cook: Word = {
+      id: 'cook-verb',
+      word: 'cook',
+      partOfSpeech: 'verb',
+      translation: 'готувати',
+      ipa: '/kʊk/',
+      example: { en: 'I cook.', uk: 'Я готую.' },
+      audio: 'cook.mp3',
+    }
+    const food: WordTopic = {
+      ...topic('food', 'tea'),
+      lessonWords: { 'cook-verb': 'A2' },
+    }
+
+    const { words } = addLessonWords(food, [cook])
+
+    expect(words).toEqual([
+      ...food.words,
+      {
+        id: 'cook-verb',
+        word: 'cook',
+        partOfSpeech: 'verb',
+        level: 'A2',
+        translation: 'готувати',
+        ipa: '/kʊk/',
+        example: { en: 'I cook.', uk: 'Я готую.' },
+      },
     ])
   })
 })

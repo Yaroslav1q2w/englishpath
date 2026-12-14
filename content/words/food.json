@@ -6,6 +6,9 @@
     "A1": "Їжа і напої",
     "A2": "Готуємо і замовляємо"
   },
+  "lessonWords": {
+    "cook-verb": "A1"
+  },
   "words": [
     {
       "id": "apple-noun",

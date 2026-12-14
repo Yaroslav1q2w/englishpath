@@ -22,13 +22,16 @@ export const WordTopic = z
         (words) => new Set(words.map(({ id }) => id)).size === words.length,
         'word ids must be unique',
       ),
+    lessonWords: z.record(WordId, Level).optional(),
   })
   .refine(
-    ({ names, words }) =>
-      Level.options.every(
-        (level) =>
-          level in names === words.some((word) => word.level === level),
-      ),
+    ({ names, words, lessonWords = {} }) => {
+      const used = new Set([
+        ...words.map(({ level }) => level),
+        ...Object.values(lessonWords),
+      ])
+      return Level.options.every((level) => level in names === used.has(level))
+    },
     { path: ['names'], error: 'must match the levels of the words' },
   )
 export type WordTopic = z.infer<typeof WordTopic>

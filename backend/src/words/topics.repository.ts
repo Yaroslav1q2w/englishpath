@@ -26,7 +26,7 @@ const FIND_SUMMARIES = `
   FROM topics
   JOIN level_words ON level_words.topic_id = topics.id
   GROUP BY topics.id
-  ORDER BY topics.position, topics.id
+  ORDER BY topics.section = 'basics', topics.position, topics.id
 `
 
 const FIND_TOPIC = `

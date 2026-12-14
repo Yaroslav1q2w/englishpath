@@ -43,6 +43,18 @@ describe('WordTopic', () => {
     expect(WordTopic.safeParse({ ...food, names }).success).toBe(false)
   })
 
+  it('takes words from the lessons and names their levels too', () => {
+    const withLessonWords = (names: object) =>
+      WordTopic.safeParse({
+        ...food,
+        names,
+        lessonWords: { 'cook-verb': 'A1' },
+      }).success
+
+    expect(withLessonWords({ A1: 'Їжа', A2: 'Готуємо' })).toBe(true)
+    expect(withLessonWords({ A2: 'Готуємо' })).toBe(false)
+  })
+
   it('requires a level for every word', () => {
     expect(isValid([{ ...garlic, level: undefined }])).toBe(false)
   })

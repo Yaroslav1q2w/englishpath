@@ -58,17 +58,10 @@ describe('Topics API (e2e)', () => {
   const get = (path: string) => request(app.getHttpServer()).get(path)
 
   describe('GET /api/topics', () => {
-    it('lists the topics in their order with the names of every level', async () => {
+    it('lists the topics before the basics with the names of every level', async () => {
       const response = await get('/api/topics').expect(200)
 
       expect(TopicSummary.array().parse(response.body)).toEqual([
-        {
-          id: 'place',
-          section: 'basics',
-          levels: [
-            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
-          ],
-        },
         {
           id: 'food',
           section: 'topics',
@@ -79,6 +72,13 @@ describe('Topics API (e2e)', () => {
               name: 'Готуємо і замовляємо',
               wordIds: ['garlic-noun', 'pate-noun', 'pear-noun'],
             },
+          ],
+        },
+        {
+          id: 'place',
+          section: 'basics',
+          levels: [
+            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
           ],
         },
       ])

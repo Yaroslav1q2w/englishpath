@@ -1,0 +1,915 @@
+{
+  "id": "time",
+  "section": "basics",
+  "position": 7,
+  "names": {
+    "A1": "Дні, місяці й час",
+    "A2": "Раніше чи пізніше"
+  },
+  "lessonWords": {
+    "early-adv": "A1",
+    "weekend-noun": "A1"
+  },
+  "words": [
+    {
+      "id": "am-adv",
+      "word": "a.m.",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ранку, ночі (час до полудня)",
+      "ipa": "/ˌeɪˈem/",
+      "example": {
+        "en": "The bank opens at 9 a.m.",
+        "uk": "Банк відчиняється о дев'ятій ранку."
+      }
+    },
+    {
+      "id": "after-prep",
+      "word": "after",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "після",
+      "ipa": "/ˈɑːf.tə/",
+      "example": {
+        "en": "I go home after work.",
+        "uk": "Після роботи я йду додому."
+      }
+    },
+    {
+      "id": "afternoon-noun",
+      "word": "afternoon",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "друга половина дня",
+      "ipa": "/ˌɑːf.təˈnuːn/",
+      "example": {
+        "en": "She works in the afternoon.",
+        "uk": "Вона працює в другій половині дня."
+      }
+    },
+    {
+      "id": "ago-adv",
+      "word": "ago",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "тому (скільки часу минуло)",
+      "ipa": "/əˈɡəʊ/",
+      "example": {
+        "en": "We came here two years ago.",
+        "uk": "Ми приїхали сюди два роки тому."
+      }
+    },
+    {
+      "id": "already-adv",
+      "word": "already",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "уже, вже",
+      "ipa": "/ɔːlˈred.i/",
+      "example": {
+        "en": "It's already ten o'clock.",
+        "uk": "Уже десята година."
+      }
+    },
+    {
+      "id": "april-noun",
+      "word": "April",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "квітень",
+      "ipa": "/ˈeɪ.prəl/",
+      "example": {
+        "en": "The trees are green in April.",
+        "uk": "У квітні дерева зелені."
+      }
+    },
+    {
+      "id": "at-prep-2",
+      "word": "at",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "о, об (котрій годині)",
+      "ipa": "/æt/",
+      "example": {
+        "en": "The lesson starts at five.",
+        "uk": "Урок починається о п'ятій."
+      }
+    },
+    {
+      "id": "august-noun",
+      "word": "August",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "серпень",
+      "ipa": "/ˈɔː.ɡəst/",
+      "example": {
+        "en": "August is hot and dry.",
+        "uk": "Серпень спекотний і сухий."
+      }
+    },
+    {
+      "id": "before-prep",
+      "word": "before",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "перед, до",
+      "ipa": "/bɪˈfɔː/",
+      "example": {
+        "en": "Wash your hands before dinner.",
+        "uk": "Помий руки перед вечерею."
+      }
+    },
+    {
+      "id": "date-noun",
+      "word": "date",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "дата, число",
+      "ipa": "/deɪt/",
+      "example": {
+        "en": "What's the date today?",
+        "uk": "Яке сьогодні число?"
+      }
+    },
+    {
+      "id": "day-noun",
+      "word": "day",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "день",
+      "ipa": "/deɪ/",
+      "example": {
+        "en": "It's a beautiful day.",
+        "uk": "Сьогодні чудовий день."
+      }
+    },
+    {
+      "id": "december-noun",
+      "word": "December",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "грудень",
+      "ipa": "/dɪˈsem.bə/",
+      "example": {
+        "en": "Christmas is in December.",
+        "uk": "Різдво — у грудні."
+      }
+    },
+    {
+      "id": "evening-noun",
+      "word": "evening",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вечір",
+      "ipa": "/ˈiːv.nɪŋ/",
+      "example": {
+        "en": "We watch TV in the evening.",
+        "uk": "Увечері ми дивимося телевізор."
+      }
+    },
+    {
+      "id": "february-noun",
+      "word": "February",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "лютий",
+      "ipa": "/ˈfeb.ru.ər.i/",
+      "example": {
+        "en": "February is a short month.",
+        "uk": "Лютий — короткий місяць."
+      }
+    },
+    {
+      "id": "friday-noun",
+      "word": "Friday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "п'ятниця",
+      "ipa": "/ˈfraɪ.deɪ/",
+      "example": {
+        "en": "I finish work early on Friday.",
+        "uk": "У п'ятницю я рано закінчую роботу."
+      }
+    },
+    {
+      "id": "future-noun",
+      "word": "future",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "майбутнє",
+      "ipa": "/ˈfjuː.tʃə/",
+      "example": {
+        "en": "What are your plans for the future?",
+        "uk": "Які в тебе плани на майбутнє?"
+      }
+    },
+    {
+      "id": "hour-noun",
+      "word": "hour",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "година (60 хвилин)",
+      "ipa": "/aʊə/",
+      "example": {
+        "en": "The lesson is one hour long.",
+        "uk": "Урок триває одну годину."
+      }
+    },
+    {
+      "id": "in-prep-2",
+      "word": "in",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "у, в (місяць, рік, пору року)",
+      "ipa": "/ɪn/",
+      "example": {
+        "en": "My birthday is in May.",
+        "uk": "Мій день народження в травні."
+      }
+    },
+    {
+      "id": "january-noun",
+      "word": "January",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "січень",
+      "ipa": "/ˈdʒæn.ju.ə.ri/",
+      "example": {
+        "en": "January is the first month of the year.",
+        "uk": "Січень — перший місяць року."
+      }
+    },
+    {
+      "id": "july-noun",
+      "word": "July",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "липень",
+      "ipa": "/dʒʊˈlaɪ/",
+      "example": {
+        "en": "We go to the sea in July.",
+        "uk": "У липні ми їздимо на море."
+      }
+    },
+    {
+      "id": "june-noun",
+      "word": "June",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "червень",
+      "ipa": "/dʒuːn/",
+      "example": {
+        "en": "The school year ends in June.",
+        "uk": "Навчальний рік закінчується в червні."
+      }
+    },
+    {
+      "id": "late-adv",
+      "word": "late",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "пізно",
+      "ipa": "/leɪt/",
+      "example": {
+        "en": "He goes to bed late.",
+        "uk": "Він пізно лягає спати."
+      }
+    },
+    {
+      "id": "later-adv",
+      "word": "later",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "пізніше",
+      "ipa": "/ˈleɪ.tə/",
+      "example": {
+        "en": "I can call you later.",
+        "uk": "Я можу подзвонити тобі пізніше."
+      }
+    },
+    {
+      "id": "march-noun",
+      "word": "March",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "березень",
+      "ipa": "/mɑːtʃ/",
+      "example": {
+        "en": "It often rains in March.",
+        "uk": "У березні часто йде дощ."
+      }
+    },
+    {
+      "id": "may-noun",
+      "word": "May",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "травень",
+      "ipa": "/meɪ/",
+      "example": {
+        "en": "The garden is beautiful in May.",
+        "uk": "У травні сад чудовий."
+      }
+    },
+    {
+      "id": "minute-noun",
+      "word": "minute",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "хвилина",
+      "ipa": "/ˈmɪn.ɪt/",
+      "example": {
+        "en": "The bus comes in ten minutes.",
+        "uk": "Автобус приїде за десять хвилин."
+      }
+    },
+    {
+      "id": "moment-noun",
+      "word": "moment",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "мить, хвилинка",
+      "ipa": "/ˈməʊ.mənt/",
+      "example": {
+        "en": "One moment, please.",
+        "uk": "Одну хвилинку, будь ласка."
+      }
+    },
+    {
+      "id": "monday-noun",
+      "word": "Monday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "понеділок",
+      "ipa": "/ˈmʌn.deɪ/",
+      "example": {
+        "en": "The week starts on Monday.",
+        "uk": "Тиждень починається в понеділок."
+      }
+    },
+    {
+      "id": "month-noun",
+      "word": "month",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "місяць",
+      "ipa": "/mʌnθ/",
+      "example": {
+        "en": "We visit my parents every month.",
+        "uk": "Ми щомісяця відвідуємо моїх батьків."
+      }
+    },
+    {
+      "id": "morning-noun",
+      "word": "morning",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ранок",
+      "ipa": "/ˈmɔː.nɪŋ/",
+      "example": {
+        "en": "I drink coffee in the morning.",
+        "uk": "Уранці я п'ю каву."
+      }
+    },
+    {
+      "id": "night-noun",
+      "word": "night",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "ніч",
+      "ipa": "/naɪt/",
+      "example": {
+        "en": "The city is quiet at night.",
+        "uk": "Уночі в місті тихо."
+      }
+    },
+    {
+      "id": "november-noun",
+      "word": "November",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "листопад",
+      "ipa": "/nəʊˈvem.bə/",
+      "example": {
+        "en": "It is dark and rainy in November.",
+        "uk": "У листопаді темно й дощить."
+      }
+    },
+    {
+      "id": "now-adv",
+      "word": "now",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "зараз, тепер",
+      "ipa": "/naʊ/",
+      "example": {
+        "en": "I'm at work now.",
+        "uk": "Я зараз на роботі."
+      }
+    },
+    {
+      "id": "oclock-adv",
+      "word": "o'clock",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "година (рівно)",
+      "ipa": "/əˈklɒk/",
+      "example": {
+        "en": "It's three o'clock.",
+        "uk": "Зараз третя година."
+      }
+    },
+    {
+      "id": "october-noun",
+      "word": "October",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "жовтень",
+      "ipa": "/ɒkˈtəʊ.bə/",
+      "example": {
+        "en": "The leaves are yellow in October.",
+        "uk": "У жовтні листя жовте."
+      }
+    },
+    {
+      "id": "on-prep-2",
+      "word": "on",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "у, в (який день)",
+      "ipa": "/ɒn/",
+      "example": {
+        "en": "The party is on Saturday.",
+        "uk": "Вечірка в суботу."
+      }
+    },
+    {
+      "id": "pm-adv",
+      "word": "p.m.",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "дня, вечора (час після полудня)",
+      "ipa": "/ˌpiːˈem/",
+      "example": {
+        "en": "The film starts at 7 p.m.",
+        "uk": "Фільм починається о сьомій вечора."
+      }
+    },
+    {
+      "id": "past-prep",
+      "word": "past",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "на, по (хвилини після години)",
+      "ipa": "/pɑːst/",
+      "example": {
+        "en": "It's ten past six.",
+        "uk": "Зараз десять хвилин на сьому."
+      }
+    },
+    {
+      "id": "saturday-noun",
+      "word": "Saturday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "субота",
+      "ipa": "/ˈsæt.ə.deɪ/",
+      "example": {
+        "en": "On Saturday we clean the flat.",
+        "uk": "У суботу ми прибираємо квартиру."
+      }
+    },
+    {
+      "id": "september-noun",
+      "word": "September",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вересень",
+      "ipa": "/sepˈtem.bə/",
+      "example": {
+        "en": "School starts in September.",
+        "uk": "Школа починається у вересні."
+      }
+    },
+    {
+      "id": "soon-adv",
+      "word": "soon",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "скоро, незабаром",
+      "ipa": "/suːn/",
+      "example": {
+        "en": "Winter is coming soon.",
+        "uk": "Скоро зима."
+      }
+    },
+    {
+      "id": "sunday-noun",
+      "word": "Sunday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "неділя",
+      "ipa": "/ˈsʌn.deɪ/",
+      "example": {
+        "en": "They visit their grandma on Sunday.",
+        "uk": "У неділю вони відвідують бабусю."
+      }
+    },
+    {
+      "id": "then-adv",
+      "word": "then",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "потім; тоді",
+      "ipa": "/ðen/",
+      "example": {
+        "en": "We have dinner and then watch a film.",
+        "uk": "Ми вечеряємо, а потім дивимося фільм."
+      }
+    },
+    {
+      "id": "thursday-noun",
+      "word": "Thursday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "четвер",
+      "ipa": "/ˈθɜːz.deɪ/",
+      "example": {
+        "en": "My sister arrives on Thursday.",
+        "uk": "Моя сестра приїжджає в четвер."
+      }
+    },
+    {
+      "id": "time-noun",
+      "word": "time",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "час",
+      "ipa": "/taɪm/",
+      "example": {
+        "en": "I don't have time today.",
+        "uk": "Сьогодні я не маю часу."
+      }
+    },
+    {
+      "id": "today-adv",
+      "word": "today",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "сьогодні",
+      "ipa": "/təˈdeɪ/",
+      "example": {
+        "en": "I don't work today.",
+        "uk": "Сьогодні я не працюю."
+      }
+    },
+    {
+      "id": "tomorrow-adv",
+      "word": "tomorrow",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "завтра",
+      "ipa": "/təˈmɒr.əʊ/",
+      "example": {
+        "en": "See you tomorrow!",
+        "uk": "До завтра!"
+      }
+    },
+    {
+      "id": "tonight-adv",
+      "word": "tonight",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "сьогодні ввечері",
+      "ipa": "/təˈnaɪt/",
+      "example": {
+        "en": "What are you doing tonight?",
+        "uk": "Що ти робиш сьогодні ввечері?"
+      }
+    },
+    {
+      "id": "tuesday-noun",
+      "word": "Tuesday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "вівторок",
+      "ipa": "/ˈtʃuːz.deɪ/",
+      "example": {
+        "en": "We have English on Tuesday.",
+        "uk": "У вівторок у нас англійська."
+      }
+    },
+    {
+      "id": "until-prep",
+      "word": "until",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "до (якого часу?)",
+      "ipa": "/ənˈtɪl/",
+      "example": {
+        "en": "The shop is open until nine.",
+        "uk": "Магазин працює до дев'ятої."
+      }
+    },
+    {
+      "id": "wednesday-noun",
+      "word": "Wednesday",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "середа",
+      "ipa": "/ˈwenz.deɪ/",
+      "example": {
+        "en": "The museum is closed on Wednesday.",
+        "uk": "У середу музей зачинений."
+      }
+    },
+    {
+      "id": "week-noun",
+      "word": "week",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "тиждень",
+      "ipa": "/wiːk/",
+      "example": {
+        "en": "There are seven days in one week.",
+        "uk": "В одному тижні сім днів."
+      }
+    },
+    {
+      "id": "year-noun",
+      "word": "year",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "рік",
+      "ipa": "/jɪə/",
+      "example": {
+        "en": "Happy New Year!",
+        "uk": "З Новим роком!"
+      }
+    },
+    {
+      "id": "yesterday-adv",
+      "word": "yesterday",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "учора, вчора",
+      "ipa": "/ˈjes.tə.deɪ/",
+      "example": {
+        "en": "It was cold yesterday.",
+        "uk": "Учора було холодно."
+      }
+    },
+    {
+      "id": "yet-adv",
+      "word": "yet",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "ще (не); вже (у запитаннях)",
+      "ipa": "/jet/",
+      "example": {
+        "en": "Dinner isn't ready yet.",
+        "uk": "Вечеря ще не готова."
+      }
+    },
+    {
+      "id": "anymore-adv",
+      "word": "anymore",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "більше (не)",
+      "ipa": "/ˌen.iˈmɔː/",
+      "example": {
+        "en": "He doesn't live here anymore.",
+        "uk": "Він тут більше не живе."
+      }
+    },
+    {
+      "id": "beginning-noun",
+      "word": "beginning",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "початок",
+      "ipa": "/bɪˈɡɪn.ɪŋ/",
+      "example": {
+        "en": "The beginning of the film was boring.",
+        "uk": "Початок фільму був нудний."
+      }
+    },
+    {
+      "id": "calendar-noun",
+      "word": "calendar",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "календар",
+      "ipa": "/ˈkæl.ən.də/",
+      "example": {
+        "en": "I write all my plans in the calendar.",
+        "uk": "Я записую всі плани в календар."
+      }
+    },
+    {
+      "id": "century-noun",
+      "word": "century",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "століття",
+      "ipa": "/ˈsen.tʃər.i/",
+      "example": {
+        "en": "They built this church in the last century.",
+        "uk": "Цю церкву збудували в минулому столітті."
+      }
+    },
+    {
+      "id": "during-prep",
+      "word": "during",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "під час, протягом",
+      "ipa": "/ˈdʒʊə.rɪŋ/",
+      "example": {
+        "en": "Don't use your phone during the lesson.",
+        "uk": "Не користуйся телефоном під час уроку."
+      }
+    },
+    {
+      "id": "finally-adv",
+      "word": "finally",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "нарешті",
+      "ipa": "/ˈfaɪ.nəl.i/",
+      "example": {
+        "en": "We finally found the hotel.",
+        "uk": "Ми нарешті знайшли готель."
+      }
+    },
+    {
+      "id": "for-prep-2",
+      "word": "for",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "протягом (скільки часу?)",
+      "ipa": "/fɔː/",
+      "example": {
+        "en": "We waited for two hours.",
+        "uk": "Ми чекали дві години."
+      }
+    },
+    {
+      "id": "forever-adv",
+      "word": "forever",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "назавжди",
+      "ipa": "/fəˈre.və/",
+      "example": {
+        "en": "I want to stay here forever.",
+        "uk": "Я хочу залишитися тут назавжди."
+      }
+    },
+    {
+      "id": "just-adv-2",
+      "word": "just",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "щойно",
+      "ipa": "/dʒʌst/",
+      "example": {
+        "en": "I have just finished my homework.",
+        "uk": "Я щойно закінчив домашнє завдання."
+      }
+    },
+    {
+      "id": "last-det",
+      "word": "last",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "минулий",
+      "ipa": "/lɑːst/",
+      "example": {
+        "en": "We moved here last year.",
+        "uk": "Ми переїхали сюди минулого року."
+      }
+    },
+    {
+      "id": "midnight-noun",
+      "word": "midnight",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "північ (12-та година ночі)",
+      "ipa": "/ˈmɪd.naɪt/",
+      "example": {
+        "en": "The last bus leaves at midnight.",
+        "uk": "Останній автобус відправляється опівночі."
+      }
+    },
+    {
+      "id": "next-det",
+      "word": "next",
+      "partOfSpeech": "det",
+      "level": "A2",
+      "translation": "наступний",
+      "ipa": "/nekst/",
+      "example": {
+        "en": "The next train is at six.",
+        "uk": "Наступний потяг о шостій."
+      }
+    },
+    {
+      "id": "noon-noun",
+      "word": "noon",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "полудень",
+      "ipa": "/nuːn/",
+      "example": {
+        "en": "We have lunch at noon.",
+        "uk": "Ми обідаємо опівдні."
+      }
+    },
+    {
+      "id": "nowadays-adv",
+      "word": "nowadays",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "у наш час",
+      "ipa": "/ˈnaʊ.ə.deɪz/",
+      "example": {
+        "en": "Nowadays everyone has a mobile phone.",
+        "uk": "У наш час у всіх є мобільний телефон."
+      }
+    },
+    {
+      "id": "on-time-phrase",
+      "word": "on time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "вчасно",
+      "ipa": "/ˌɒn ˈtaɪm/",
+      "example": {
+        "en": "The train arrived on time.",
+        "uk": "Потяг прибув вчасно."
+      }
+    },
+    {
+      "id": "recently-adv",
+      "word": "recently",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "нещодавно, останнім часом",
+      "ipa": "/ˈriː.sənt.li/",
+      "example": {
+        "en": "We recently bought a new sofa.",
+        "uk": "Ми нещодавно купили новий диван."
+      }
+    },
+    {
+      "id": "second-noun",
+      "word": "second",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "секунда",
+      "ipa": "/ˈsek.ənd/",
+      "example": {
+        "en": "There are sixty seconds in a minute.",
+        "uk": "У хвилині шістдесят секунд."
+      }
+    },
+    {
+      "id": "since-prep",
+      "word": "since",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "з, відтоді як (з якого часу?)",
+      "ipa": "/sɪns/",
+      "example": {
+        "en": "I have lived here since May.",
+        "uk": "Я живу тут із травня."
+      }
+    },
+    {
+      "id": "still-adv",
+      "word": "still",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "досі, все ще",
+      "ipa": "/stɪl/",
+      "example": {
+        "en": "She is still asleep.",
+        "uk": "Вона досі спить."
+      }
+    },
+    {
+      "id": "weekday-noun",
+      "word": "weekday",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "будній день",
+      "ipa": "/ˈwiːk.deɪ/",
+      "example": {
+        "en": "The library is open on weekdays.",
+        "uk": "Бібліотека працює в будні."
+      }
+    }
+  ]
+}

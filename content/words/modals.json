@@ -1,0 +1,323 @@
+{
+  "id": "modals",
+  "section": "basics",
+  "position": 4,
+  "names": {
+    "A1": "Можу і мушу",
+    "A2": "Можливо і варто"
+  },
+  "words": [
+    {
+      "id": "can-verb",
+      "word": "can",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "могти, вміти",
+      "ipa": "/kæn/",
+      "example": {
+        "en": "I can swim.",
+        "uk": "Я вмію плавати."
+      }
+    },
+    {
+      "id": "cant-verb",
+      "word": "can't",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "не могти, не вміти",
+      "ipa": "/kɑːnt/",
+      "example": {
+        "en": "I can't find my keys.",
+        "uk": "Я не можу знайти ключі."
+      }
+    },
+    {
+      "id": "could-verb",
+      "word": "could",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "міг би (ввічливе прохання)",
+      "ipa": "/kʊd/",
+      "example": {
+        "en": "Could you help me, please?",
+        "uk": "Чи не могли б ви мені допомогти?"
+      }
+    },
+    {
+      "id": "have-to-verb",
+      "word": "have to",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "мусити, доводитися (через обставини)",
+      "ipa": "/ˈhæf tə/",
+      "example": {
+        "en": "We have to wait for the bus.",
+        "uk": "Нам доводиться чекати на автобус."
+      }
+    },
+    {
+      "id": "let-verb",
+      "word": "let",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "дозволяти",
+      "ipa": "/let/",
+      "example": {
+        "en": "Let me help you.",
+        "uk": "Дозволь тобі допомогти."
+      }
+    },
+    {
+      "id": "lets-phrase",
+      "word": "let's",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "давай, давайте (щось зробимо)",
+      "ipa": "/lets/",
+      "example": {
+        "en": "Let's go to the cinema!",
+        "uk": "Давай підемо в кіно!"
+      }
+    },
+    {
+      "id": "may-verb",
+      "word": "may",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "могти (дозвіл), можна",
+      "ipa": "/meɪ/",
+      "example": {
+        "en": "May I come in?",
+        "uk": "Можна ввійти?"
+      }
+    },
+    {
+      "id": "maybe-adv",
+      "word": "maybe",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "може, можливо",
+      "ipa": "/ˈmeɪ.bi/",
+      "example": {
+        "en": "Maybe he is at work.",
+        "uk": "Може, він на роботі."
+      }
+    },
+    {
+      "id": "must-verb",
+      "word": "must",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "мусити",
+      "ipa": "/mʌst/",
+      "example": {
+        "en": "I must go now.",
+        "uk": "Я вже мушу йти."
+      }
+    },
+    {
+      "id": "ok-adj",
+      "word": "OK",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гаразд, нормально",
+      "ipa": "/ˌəʊˈkeɪ/",
+      "example": {
+        "en": "Is everything OK?",
+        "uk": "Усе гаразд?"
+      }
+    },
+    {
+      "id": "sure-adj",
+      "word": "sure",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "упевнений (у чомусь)",
+      "ipa": "/ʃɔː/",
+      "example": {
+        "en": "Are you sure?",
+        "uk": "Ти впевнений?"
+      }
+    },
+    {
+      "id": "will-verb",
+      "word": "will",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "буду, будеш, буде (майбутній час)",
+      "ipa": "/wɪl/",
+      "example": {
+        "en": "I will call you tomorrow.",
+        "uk": "Я подзвоню тобі завтра."
+      }
+    },
+    {
+      "id": "would-like-verb",
+      "word": "would like",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "хотів би (ввічливо)",
+      "ipa": "/wʊd ˈlaɪk/",
+      "example": {
+        "en": "I would like a cup of tea.",
+        "uk": "Я хотів би чашку чаю."
+      }
+    },
+    {
+      "id": "allow-verb",
+      "word": "allow",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "дозволяти, пускати",
+      "ipa": "/əˈlaʊ/",
+      "example": {
+        "en": "My parents don't allow me to eat in bed.",
+        "uk": "Батьки не дозволяють мені їсти в ліжку."
+      }
+    },
+    {
+      "id": "be-able-to-verb",
+      "word": "be able to",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "могти, бути в змозі",
+      "ipa": "/bi ˈeɪ.bəl tə/",
+      "example": {
+        "en": "I will be able to help you tomorrow.",
+        "uk": "Завтра я зможу тобі допомогти."
+      }
+    },
+    {
+      "id": "be-going-to-verb",
+      "word": "be going to",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "збиратися (щось зробити)",
+      "ipa": "/bi ˈɡəʊ.ɪŋ tə/",
+      "example": {
+        "en": "We are going to buy a new car.",
+        "uk": "Ми збираємося купити нову машину."
+      }
+    },
+    {
+      "id": "certainly-adv",
+      "word": "certainly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "звичайно, безперечно",
+      "ipa": "/ˈsɜː.tən.li/",
+      "example": {
+        "en": "She will certainly come.",
+        "uk": "Вона, безперечно, прийде."
+      }
+    },
+    {
+      "id": "impossible-adj",
+      "word": "impossible",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "неможливий",
+      "ipa": "/ɪmˈpɒs.ə.bəl/",
+      "example": {
+        "en": "It's impossible to sleep here!",
+        "uk": "Тут неможливо спати!"
+      }
+    },
+    {
+      "id": "might-verb",
+      "word": "might",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "можливо, може (менш певно)",
+      "ipa": "/maɪt/",
+      "example": {
+        "en": "It might rain this evening.",
+        "uk": "Увечері, можливо, піде дощ."
+      }
+    },
+    {
+      "id": "necessary-adj",
+      "word": "necessary",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "необхідний, обов'язковий",
+      "ipa": "/ˈnes.ə.ser.i/",
+      "example": {
+        "en": "Is it necessary to book a table?",
+        "uk": "Чи обов'язково бронювати столик?"
+      }
+    },
+    {
+      "id": "perhaps-adv",
+      "word": "perhaps",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "можливо",
+      "ipa": "/pəˈhæps/",
+      "example": {
+        "en": "Perhaps she is busy.",
+        "uk": "Можливо, вона зайнята."
+      }
+    },
+    {
+      "id": "possible-adj",
+      "word": "possible",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "можливий",
+      "ipa": "/ˈpɒs.ə.bəl/",
+      "example": {
+        "en": "Is it possible to pay by card?",
+        "uk": "Чи можна заплатити карткою?"
+      }
+    },
+    {
+      "id": "probably-adv",
+      "word": "probably",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "мабуть, імовірно",
+      "ipa": "/ˈprɒb.ə.bli/",
+      "example": {
+        "en": "He is probably at home.",
+        "uk": "Він, мабуть, удома."
+      }
+    },
+    {
+      "id": "shall-verb",
+      "word": "shall",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "може, давай (пропозиція)",
+      "ipa": "/ʃæl/",
+      "example": {
+        "en": "Shall we have lunch together?",
+        "uk": "Може, пообідаємо разом?"
+      }
+    },
+    {
+      "id": "should-verb",
+      "word": "should",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "варто, слід",
+      "ipa": "/ʃʊd/",
+      "example": {
+        "en": "You should drink more water.",
+        "uk": "Тобі варто пити більше води."
+      }
+    },
+    {
+      "id": "would-verb",
+      "word": "would",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "б, би",
+      "ipa": "/wʊd/",
+      "example": {
+        "en": "I would buy this house.",
+        "uk": "Я б купив цей будинок."
+      }
+    }
+  ]
+}

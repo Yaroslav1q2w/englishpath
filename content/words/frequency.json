@@ -1,0 +1,220 @@
+{
+  "id": "frequency",
+  "section": "basics",
+  "position": 8,
+  "names": {
+    "A1": "Як часто",
+    "A2": "Щодня чи зрідка"
+  },
+  "lessonWords": {
+    "usually-adv": "A1",
+    "sometimes-adv": "A1",
+    "never-adv": "A1"
+  },
+  "words": [
+    {
+      "id": "again-adv",
+      "word": "again",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "знову, ще раз",
+      "ipa": "/əˈɡen/",
+      "example": {
+        "en": "Say it again, please.",
+        "uk": "Скажи це ще раз, будь ласка."
+      }
+    },
+    {
+      "id": "always-adv",
+      "word": "always",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "завжди",
+      "ipa": "/ˈɔːl.weɪz/",
+      "example": {
+        "en": "I always have breakfast at home.",
+        "uk": "Я завжди снідаю вдома."
+      }
+    },
+    {
+      "id": "every-day-adv",
+      "word": "every day",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "щодня",
+      "ipa": "/ˌev.ri ˈdeɪ/",
+      "example": {
+        "en": "I read every day.",
+        "uk": "Я читаю щодня."
+      }
+    },
+    {
+      "id": "often-adv",
+      "word": "often",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "часто",
+      "ipa": "/ˈɒf.ən/",
+      "example": {
+        "en": "We often eat fish.",
+        "uk": "Ми часто їмо рибу."
+      }
+    },
+    {
+      "id": "once-adv",
+      "word": "once",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "один раз",
+      "ipa": "/wʌns/",
+      "example": {
+        "en": "I go to the market once a week.",
+        "uk": "Я ходжу на ринок один раз на тиждень."
+      }
+    },
+    {
+      "id": "all-the-time-phrase",
+      "word": "all the time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "весь час, постійно",
+      "ipa": "/ˌɔːl ðə ˈtaɪm/",
+      "example": {
+        "en": "He talks about football all the time.",
+        "uk": "Він весь час говорить про футбол."
+      }
+    },
+    {
+      "id": "daily-adv",
+      "word": "daily",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "щодня, щоденно",
+      "ipa": "/ˈdeɪ.li/",
+      "example": {
+        "en": "The museum is open daily.",
+        "uk": "Музей працює щодня."
+      }
+    },
+    {
+      "id": "ever-adv",
+      "word": "ever",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "коли-небудь",
+      "ipa": "/ˈev.ə/",
+      "example": {
+        "en": "Have you ever been to London?",
+        "uk": "Ти коли-небудь був у Лондоні?"
+      }
+    },
+    {
+      "id": "from-time-to-time-phrase",
+      "word": "from time to time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "час від часу",
+      "ipa": "/frəm ˌtaɪm tə ˈtaɪm/",
+      "example": {
+        "en": "We meet from time to time.",
+        "uk": "Ми зустрічаємося час від часу."
+      }
+    },
+    {
+      "id": "hardly-ever-adv",
+      "word": "hardly ever",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "майже ніколи",
+      "ipa": "/ˌhɑːd.li ˈev.ə/",
+      "example": {
+        "en": "He hardly ever eats meat.",
+        "uk": "Він майже ніколи не їсть м'яса."
+      }
+    },
+    {
+      "id": "mostly-adv",
+      "word": "mostly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "переважно, здебільшого",
+      "ipa": "/ˈməʊst.li/",
+      "example": {
+        "en": "I mostly work from home.",
+        "uk": "Я переважно працюю з дому."
+      }
+    },
+    {
+      "id": "rarely-adv",
+      "word": "rarely",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "рідко",
+      "ipa": "/ˈreə.li/",
+      "example": {
+        "en": "We rarely go to restaurants.",
+        "uk": "Ми рідко ходимо в ресторани."
+      }
+    },
+    {
+      "id": "regularly-adv",
+      "word": "regularly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "регулярно",
+      "ipa": "/ˈreɡ.jə.lə.li/",
+      "example": {
+        "en": "She regularly visits the dentist.",
+        "uk": "Вона регулярно ходить до стоматолога."
+      }
+    },
+    {
+      "id": "three-times-phrase",
+      "word": "three times",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "тричі, три рази",
+      "ipa": "/ˌθriː ˈtaɪmz/",
+      "example": {
+        "en": "She has seen this film three times.",
+        "uk": "Вона бачила цей фільм тричі."
+      }
+    },
+    {
+      "id": "twice-adv",
+      "word": "twice",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "двічі",
+      "ipa": "/twaɪs/",
+      "example": {
+        "en": "I brush my teeth twice a day.",
+        "uk": "Я чищу зуби двічі на день."
+      }
+    },
+    {
+      "id": "usual-adj",
+      "word": "usual",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "звичний, звичайний",
+      "ipa": "/ˈjuː.ʒu.əl/",
+      "example": {
+        "en": "We met at the usual time.",
+        "uk": "Ми зустрілися у звичний час."
+      }
+    },
+    {
+      "id": "weekly-adv",
+      "word": "weekly",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "щотижня",
+      "ipa": "/ˈwiː.kli/",
+      "example": {
+        "en": "Our team meets weekly.",
+        "uk": "Наша команда збирається щотижня."
+      }
+    }
+  ]
+}

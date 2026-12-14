@@ -6,7 +6,7 @@ import {
   findLessonFiles,
   validateFile,
 } from './lesson-files.js'
-import { findRepeatedWords, readTopics } from '../words/topic-files.js'
+import { checkTopicWords, readTopics } from '../words/topic-files.js'
 
 async function main(): Promise<number> {
   const files = await findLessonFiles(CONTENT_DIR)
@@ -39,7 +39,7 @@ async function main(): Promise<number> {
   const crossErrors = [
     ...checkWordReferences(lessons),
     ...topicErrors,
-    ...findRepeatedWords(topics, lessonWordIds),
+    ...checkTopicWords(topics, lessonWordIds),
   ]
   for (const error of crossErrors) {
     console.error(`✗ ${error}`)

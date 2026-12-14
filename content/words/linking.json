@@ -1,0 +1,455 @@
+{
+  "id": "linking",
+  "section": "basics",
+  "position": 10,
+  "names": {
+    "A1": "Як з’єднати думки",
+    "A2": "Хоча, тому, замість"
+  },
+  "words": [
+    {
+      "id": "about-prep",
+      "word": "about",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "про",
+      "ipa": "/əˈbaʊt/",
+      "example": {
+        "en": "This book is about animals.",
+        "uk": "Ця книжка про тварин."
+      }
+    },
+    {
+      "id": "also-adv",
+      "word": "also",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "також",
+      "ipa": "/ˈɔːl.səʊ/",
+      "example": {
+        "en": "She speaks English and also French.",
+        "uk": "Вона говорить англійською, а також французькою."
+      }
+    },
+    {
+      "id": "and-conj",
+      "word": "and",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "і, й, та",
+      "ipa": "/ænd/",
+      "example": {
+        "en": "My mum and dad are at home.",
+        "uk": "Мої мама й тато вдома."
+      }
+    },
+    {
+      "id": "as-prep",
+      "word": "as",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "як (у ролі кого?)",
+      "ipa": "/æz/",
+      "example": {
+        "en": "She works as a nurse.",
+        "uk": "Вона працює медсестрою."
+      }
+    },
+    {
+      "id": "because-conj",
+      "word": "because",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "тому що, бо",
+      "ipa": "/bɪˈkɒz/",
+      "example": {
+        "en": "I am happy because it is Friday.",
+        "uk": "Я щасливий, бо сьогодні п'ятниця."
+      }
+    },
+    {
+      "id": "but-conj",
+      "word": "but",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "але",
+      "ipa": "/bʌt/",
+      "example": {
+        "en": "The flat is small but nice.",
+        "uk": "Квартира маленька, але гарна."
+      }
+    },
+    {
+      "id": "by-prep",
+      "word": "by",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "на чому, чим (про транспорт)",
+      "ipa": "/baɪ/",
+      "example": {
+        "en": "I go to work by bus.",
+        "uk": "Я їжджу на роботу автобусом."
+      }
+    },
+    {
+      "id": "for-prep",
+      "word": "for",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "для",
+      "ipa": "/fɔː/",
+      "example": {
+        "en": "This present is for you.",
+        "uk": "Цей подарунок для тебе."
+      }
+    },
+    {
+      "id": "if-conj",
+      "word": "if",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "якщо",
+      "ipa": "/ɪf/",
+      "example": {
+        "en": "Call me if you need help.",
+        "uk": "Подзвони мені, якщо потрібна допомога."
+      }
+    },
+    {
+      "id": "like-prep",
+      "word": "like",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "як, схожий на",
+      "ipa": "/laɪk/",
+      "example": {
+        "en": "He is tall like his father.",
+        "uk": "Він високий, як батько."
+      }
+    },
+    {
+      "id": "of-prep",
+      "word": "of",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "(належність: кого? чого?)",
+      "ipa": "/ɒv/",
+      "example": {
+        "en": "Kyiv is the capital of Ukraine.",
+        "uk": "Київ — столиця України."
+      }
+    },
+    {
+      "id": "or-conj",
+      "word": "or",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "або, чи",
+      "ipa": "/ɔː/",
+      "example": {
+        "en": "Tea or coffee?",
+        "uk": "Чай чи кава?"
+      }
+    },
+    {
+      "id": "so-conj",
+      "word": "so",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "тому, отже",
+      "ipa": "/səʊ/",
+      "example": {
+        "en": "It is cold, so I need a coat.",
+        "uk": "Холодно, тому мені потрібне пальто."
+      }
+    },
+    {
+      "id": "than-conj",
+      "word": "than",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "ніж, за",
+      "ipa": "/ðæn/",
+      "example": {
+        "en": "My sister is older than me.",
+        "uk": "Моя сестра старша за мене."
+      }
+    },
+    {
+      "id": "that-conj",
+      "word": "that",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "що",
+      "ipa": "/ðæt/",
+      "example": {
+        "en": "I think that he is right.",
+        "uk": "Я думаю, що він має рацію."
+      }
+    },
+    {
+      "id": "together-adv",
+      "word": "together",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "разом",
+      "ipa": "/təˈɡeð.ə/",
+      "example": {
+        "en": "We have dinner together.",
+        "uk": "Ми вечеряємо разом."
+      }
+    },
+    {
+      "id": "too-adv-2",
+      "word": "too",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "теж (у кінці речення)",
+      "ipa": "/tuː/",
+      "example": {
+        "en": "I like this song too.",
+        "uk": "Мені теж подобається ця пісня."
+      }
+    },
+    {
+      "id": "when-conj",
+      "word": "when",
+      "partOfSpeech": "conj",
+      "level": "A1",
+      "translation": "коли (під час того, як)",
+      "ipa": "/wen/",
+      "example": {
+        "en": "I listen to music when I cook.",
+        "uk": "Я слухаю музику, коли готую."
+      }
+    },
+    {
+      "id": "with-prep",
+      "word": "with",
+      "partOfSpeech": "prep",
+      "level": "A1",
+      "translation": "з, разом із",
+      "ipa": "/wɪð/",
+      "example": {
+        "en": "I live with my parents.",
+        "uk": "Я живу з батьками."
+      }
+    },
+    {
+      "id": "actually-adv",
+      "word": "actually",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "насправді",
+      "ipa": "/ˈæk.tʃu.ə.li/",
+      "example": {
+        "en": "Actually, I don't like coffee.",
+        "uk": "Насправді я не люблю каву."
+      }
+    },
+    {
+      "id": "against-prep",
+      "word": "against",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "проти",
+      "ipa": "/əˈɡenst/",
+      "example": {
+        "en": "We are playing against a strong team.",
+        "uk": "Ми граємо проти сильної команди."
+      }
+    },
+    {
+      "id": "although-conj",
+      "word": "although",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "хоча",
+      "ipa": "/ɔːlˈðəʊ/",
+      "example": {
+        "en": "Although it was late, we went for a walk.",
+        "uk": "Хоча було пізно, ми пішли гуляти."
+      }
+    },
+    {
+      "id": "anyway-adv",
+      "word": "anyway",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "усе одно",
+      "ipa": "/ˈen.i.weɪ/",
+      "example": {
+        "en": "It was raining, but we went out anyway.",
+        "uk": "Ішов дощ, але ми все одно вийшли."
+      }
+    },
+    {
+      "id": "as-conj",
+      "word": "as",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "оскільки",
+      "ipa": "/æz/",
+      "example": {
+        "en": "As it was raining, we stayed at home.",
+        "uk": "Оскільки йшов дощ, ми залишилися вдома."
+      }
+    },
+    {
+      "id": "before-conj",
+      "word": "before",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "перш ніж",
+      "ipa": "/bɪˈfɔː/",
+      "example": {
+        "en": "Close the window before you leave.",
+        "uk": "Зачини вікно, перш ніж піти."
+      }
+    },
+    {
+      "id": "besides-adv",
+      "word": "besides",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "крім того",
+      "ipa": "/bɪˈsaɪdz/",
+      "example": {
+        "en": "I'm tired. Besides, it's late.",
+        "uk": "Я втомився. Крім того, вже пізно."
+      }
+    },
+    {
+      "id": "either-conj",
+      "word": "either",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "або ... (або)",
+      "ipa": "/ˈaɪ.ðə/",
+      "example": {
+        "en": "We can go either today or tomorrow.",
+        "uk": "Ми можемо поїхати або сьогодні, або завтра."
+      }
+    },
+    {
+      "id": "except-prep",
+      "word": "except",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "крім, окрім",
+      "ipa": "/ɪkˈsept/",
+      "example": {
+        "en": "The shop is open every day except Sunday.",
+        "uk": "Магазин працює щодня, крім неділі."
+      }
+    },
+    {
+      "id": "for-example-phrase",
+      "word": "for example",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "наприклад",
+      "ipa": "/fər ɪɡˈzɑːm.pəl/",
+      "example": {
+        "en": "I like sports, for example tennis and swimming.",
+        "uk": "Я люблю спорт, наприклад теніс і плавання."
+      }
+    },
+    {
+      "id": "however-adv",
+      "word": "however",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "однак, проте",
+      "ipa": "/ˌhaʊˈev.ə/",
+      "example": {
+        "en": "The hotel was cheap. However, it was clean.",
+        "uk": "Готель був дешевий. Однак у ньому було чисто."
+      }
+    },
+    {
+      "id": "instead-adv",
+      "word": "instead",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "натомість, замість цього",
+      "ipa": "/ɪnˈsted/",
+      "example": {
+        "en": "There was no tea, so I drank coffee instead.",
+        "uk": "Чаю не було, тож натомість я випив кави."
+      }
+    },
+    {
+      "id": "luckily-adv",
+      "word": "luckily",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "на щастя",
+      "ipa": "/ˈlʌk.əl.i/",
+      "example": {
+        "en": "Luckily, the shop was still open.",
+        "uk": "На щастя, магазин ще працював."
+      }
+    },
+    {
+      "id": "therefore-adv",
+      "word": "therefore",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "тому, отже (офіційне)",
+      "ipa": "/ˈðeə.fɔː/",
+      "example": {
+        "en": "He was ill and therefore stayed at home.",
+        "uk": "Він хворів і тому залишився вдома."
+      }
+    },
+    {
+      "id": "though-conj",
+      "word": "though",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "хоча (розмовне)",
+      "ipa": "/ðəʊ/",
+      "example": {
+        "en": "I like him, though he talks a lot.",
+        "uk": "Він мені подобається, хоча багато говорить."
+      }
+    },
+    {
+      "id": "unfortunately-adv",
+      "word": "unfortunately",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "на жаль",
+      "ipa": "/ʌnˈfɔː.tʃən.ət.li/",
+      "example": {
+        "en": "Unfortunately, the museum is closed today.",
+        "uk": "На жаль, музей сьогодні зачинений."
+      }
+    },
+    {
+      "id": "while-conj",
+      "word": "while",
+      "partOfSpeech": "conj",
+      "level": "A2",
+      "translation": "поки, у той час як",
+      "ipa": "/waɪl/",
+      "example": {
+        "en": "I read while the children sleep.",
+        "uk": "Я читаю, поки діти сплять."
+      }
+    },
+    {
+      "id": "without-prep",
+      "word": "without",
+      "partOfSpeech": "prep",
+      "level": "A2",
+      "translation": "без",
+      "ipa": "/wɪˈðaʊt/",
+      "example": {
+        "en": "I drink tea without sugar.",
+        "uk": "Я п'ю чай без цукру."
+      }
+    }
+  ]
+}

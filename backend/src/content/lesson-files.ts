@@ -59,6 +59,22 @@ export async function validateFile(path: string): Promise<FileResult> {
   return { ok: true, lesson: file.data }
 }
 
+export async function loadLessons(contentDir: string): Promise<Lesson[]> {
+  const lessons: Lesson[] = []
+  for (const file of await findLessonFiles(contentDir)) {
+    const result = await validateFile(file)
+    if (!result.ok) {
+      throw new Error(`Invalid lesson ${file}:\n${result.errors.join('\n')}`)
+    }
+    lessons.push(result.lesson)
+  }
+  const errors = checkWordReferences(lessons)
+  if (errors.length > 0) {
+    throw new Error(`Invalid lessons:\n${errors.join('\n')}`)
+  }
+  return lessons
+}
+
 export function checkWordReferences(lessons: Lesson[]): string[] {
   const errors: string[] = []
   const introducedIn = new Map<string, string>()

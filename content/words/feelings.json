@@ -6,6 +6,19 @@
     "A1": "Почуття і враження",
     "A2": "Характер і настрій"
   },
+  "lessonWords": {
+    "clever-adj": "A1",
+    "lazy-adj": "A1",
+    "rude-adj": "A1",
+    "shy-adj": "A1",
+    "confident-adj": "A2",
+    "friendly-adj": "A2",
+    "generous-adj": "A2",
+    "hard-working-adj": "A2",
+    "honest-adj": "A2",
+    "patient-adj": "A2",
+    "polite-adj": "A2"
+  },
   "words": [
     {
       "id": "afraid-adj",

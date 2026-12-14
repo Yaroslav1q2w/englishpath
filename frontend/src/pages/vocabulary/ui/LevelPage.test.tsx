@@ -75,14 +75,11 @@ describe('LevelPage', () => {
     expect(screen.getByText('2 з 6 слів')).toBeVisible()
   })
 
-  it('announces the planned topics, except the published ones', async () => {
-    openLevel('/words/a1')
+  it('skips a section without topics on the level', async () => {
+    openLevel('/words/a2')
 
-    const topics = await section('Теми')
-    expect(topics.queryByText('Далі готуємо')).not.toBeInTheDocument()
-    const basics = await section('Основа мови')
-    expect(basics.getByText('Як часто')).toBeVisible()
-    expect(basics.getAllByText('Числа')).toHaveLength(1)
+    expect(await screen.findByRole('region', { name: 'Теми' })).toBeVisible()
+    expect(screen.queryByRole('region', { name: 'Основа мови' })).toBeNull()
   })
 
   it('says that the words of the level are not ready', async () => {
