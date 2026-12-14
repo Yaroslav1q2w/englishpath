@@ -3,8 +3,12 @@ import {
   PASS_PERCENT,
   type PublicLesson,
   type PublicTask,
+  nextLesson,
 } from '@englishpath/domain'
+import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
+import { lessonQueries } from '@/entities/lesson'
+import { useBestPercents } from '@/entities/lesson-progress'
 import { paths } from '@/shared/config'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
@@ -25,6 +29,9 @@ export function SummaryStep({ lesson, onRestart }: SummaryStepProps) {
   // Fixed at the start: the list must not shrink while the user corrects mistakes.
   const [retryTasks, setRetryTasks] = useState<PublicTask[] | null>(null)
   const { score, mistakes } = lessonResult(lesson, session)
+  const { data: lessons = [] } = useQuery(lessonQueries.list())
+  const next = nextLesson(lessons, useBestPercents())
+  const hasNext = score.passed && next !== undefined && next.id !== lesson.id
 
   if (retryTasks) {
     return (
@@ -50,13 +57,13 @@ export function SummaryStep({ lesson, onRestart }: SummaryStepProps) {
       Попрацювати над помилками
     </Button>
   )
-  const listLink = (
+  const courseLink = (
     <Button
       asChild
       className="w-full"
-      variant={score.passed ? 'default' : 'ghost'}
+      variant={score.passed && !hasNext ? 'default' : 'ghost'}
     >
-      <Link to={paths.home}>До списку уроків</Link>
+      <Link to={paths.course(lesson.level)}>До карти курсу</Link>
     </Button>
   )
 
@@ -105,13 +112,20 @@ export function SummaryStep({ lesson, onRestart }: SummaryStepProps) {
       <div className="mt-auto grid gap-2">
         {score.passed ? (
           <>
-            {listLink}
+            {hasNext && (
+              <Button asChild className="w-full">
+                <Link to={paths.lesson(next.id)}>
+                  Наступний урок: {next.title}
+                </Link>
+              </Button>
+            )}
+            {courseLink}
             {retryButton}
           </>
         ) : (
           <>
             {retryButton}
-            {listLink}
+            {courseLink}
           </>
         )}
         <Button variant="ghost" onClick={onRestart}>

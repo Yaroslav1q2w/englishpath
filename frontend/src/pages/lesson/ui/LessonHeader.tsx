@@ -27,7 +27,7 @@ export function LessonHeader({
   return (
     <header className="grid grid-cols-[auto_1fr] items-center gap-x-2 py-3">
       <Link
-        to={paths.home}
+        to={paths.course(lesson.level)}
         aria-label="Вийти з уроку"
         className="-ml-3 grid size-11 shrink-0 place-items-center rounded-lg hover:bg-accent"
       >

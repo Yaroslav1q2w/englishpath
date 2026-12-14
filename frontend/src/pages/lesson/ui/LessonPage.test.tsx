@@ -1,10 +1,11 @@
 import { CheckAnswerRequest } from '@englishpath/domain'
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { render, screen, waitFor, within } from '@testing-library/react'
-import userEvent from '@testing-library/user-event'
+import { screen, waitFor, within } from '@testing-library/react'
 import { HttpResponse, http } from 'msw'
 import { setupServer } from 'msw/node'
-import { RouterProvider, createMemoryRouter } from 'react-router'
+import { recordLessonResult } from '@/entities/lesson-progress'
+import { useLessonProgressStore } from '@/entities/lesson-progress/model/lesson-progress.store'
+import { courseFixture, secondLesson } from '@/test/course.fixture'
+import { renderRoutes } from '@/test/render-routes'
 import { correctAnswers, lessonFixture } from '../lesson.fixture'
 import {
   type LessonSession,
@@ -14,9 +15,10 @@ import {
 import { LessonPage } from './LessonPage'
 
 const server = setupServer(
+  http.get('*/api/lessons', () => HttpResponse.json(courseFixture)),
   http.get('*/api/lessons/:lessonId', ({ params }) =>
-    params.lessonId === lessonFixture.id
-      ? HttpResponse.json(lessonFixture)
+    courseFixture.some(({ id }) => id === params.lessonId)
+      ? HttpResponse.json({ ...lessonFixture, id: params.lessonId })
       : HttpResponse.json({ errorCode: 'LESSON_NOT_FOUND' }, { status: 404 }),
   ),
   http.post('*/api/lessons/:lessonId/answers', async ({ request }) => {
@@ -34,23 +36,10 @@ const READY_FOR_READING: LessonSession = {
 }
 
 function openLesson(path = `/lessons/${lessonFixture.id}`) {
-  const router = createMemoryRouter(
-    [
-      { path: '/', element: <p>Список уроків</p> },
-      { path: '/lessons/:lessonId/:step?', Component: LessonPage },
-    ],
-    { initialEntries: [path] },
+  return renderRoutes(
+    [{ path: '/lessons/:lessonId/:step?', Component: LessonPage }],
+    path,
   )
-  render(
-    <QueryClientProvider
-      client={
-        new QueryClient({ defaultOptions: { queries: { retry: false } } })
-      }
-    >
-      <RouterProvider router={router} />
-    </QueryClientProvider>,
-  )
-  return { router, user: userEvent.setup() }
 }
 
 function startFrom(session: LessonSession) {
@@ -60,7 +49,10 @@ function startFrom(session: LessonSession) {
 const button = (name: string) => screen.findByRole('button', { name })
 
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
-beforeEach(() => useLessonSessionStore.setState({ sessions: {} }))
+beforeEach(() => {
+  useLessonSessionStore.setState({ sessions: {} })
+  useLessonProgressStore.setState({ bestPercentByLesson: {} })
+})
 afterEach(() => server.resetHandlers())
 afterAll(() => server.close())
 
@@ -102,6 +94,11 @@ describe('LessonPage', () => {
     await user.click(await button('До підсумку'))
 
     expect(await screen.findByText('Урок пройдено')).toBeVisible()
+    expect(
+      screen.getByRole('link', {
+        name: `Наступний урок: ${secondLesson.title}`,
+      }),
+    ).toHaveAttribute('href', `/lessons/${secondLesson.id}`)
     expect(screen.getByText('100%')).toBeVisible()
     expect(router.state.location.pathname).toBe(
       `/lessons/${lessonFixture.id}/summary`,
@@ -205,6 +202,33 @@ describe('LessonPage', () => {
 
     expect(await button('Почати')).toBeVisible()
     expect(getSession(lessonFixture.id).results).toEqual({})
+  })
+
+  it('does not open a locked lesson by its address', async () => {
+    openLesson(`/lessons/${secondLesson.id}`)
+
+    expect(await screen.findByText('Цей урок ще закрито')).toBeVisible()
+    expect(
+      screen.getByRole('link', { name: `Відкрити «${lessonFixture.title}»` }),
+    ).toHaveAttribute('href', `/lessons/${lessonFixture.id}`)
+  })
+
+  it('opens a lesson when the previous one is passed', async () => {
+    recordLessonResult(lessonFixture.id, 80)
+
+    openLesson(`/lessons/${secondLesson.id}`)
+
+    expect(await button('Почати')).toBeVisible()
+  })
+
+  it('opens the lesson even if the course list fails', async () => {
+    server.use(
+      http.get('*/api/lessons', () => new HttpResponse(null, { status: 503 })),
+    )
+
+    openLesson()
+
+    expect(await button('Почати')).toBeVisible()
   })
 
   it('says that there is no such lesson', async () => {
