@@ -8,8 +8,13 @@ describe('SpeakButton', () => {
   })
 
   it('reads the word with a British voice', async () => {
-    const speak = vi.fn<(utterance: { text: string; lang: string }) => void>()
-    vi.stubGlobal('speechSynthesis', { speak, cancel: vi.fn() })
+    const speak = vi.fn<(utterance: SpeechSynthesisUtterance) => void>()
+    const british = { name: 'Google UK English Female', lang: 'en-GB' }
+    vi.stubGlobal('speechSynthesis', {
+      speak,
+      cancel: vi.fn(),
+      getVoices: () => [{ name: 'Eddy', lang: 'en-GB' }, british],
+    })
     vi.stubGlobal(
       'SpeechSynthesisUtterance',
       class {
@@ -29,6 +34,7 @@ describe('SpeakButton', () => {
     expect(speak.mock.lastCall?.[0]).toMatchObject({
       text: 'garlic',
       lang: 'en-GB',
+      voice: british,
     })
   })
 
