@@ -1,7 +1,4 @@
 -- Needs a freshly migrated database. Rolls everything back.
-\set ON_ERROR_STOP on
-\set QUIET on
-\o /dev/null
 BEGIN;
 
 CREATE FUNCTION pg_temp.expect_rejected(statement text, expected_constraint text)
@@ -44,7 +41,8 @@ FROM units, (VALUES
 ) AS lesson (number, title, content)
 WHERE units.level = 'A2';
 
-INSERT INTO topics (id, name) VALUES ('food', 'Їжа'), ('shopping', 'Покупки');
+INSERT INTO topics (id, name, section) VALUES
+  ('food', 'Їжа', 'topics'), ('shopping', 'Покупки', 'topics');
 
 INSERT INTO words (id, word, part_of_speech, level, translation, ipa, example_en, example_uk, is_published) VALUES
   ('cook-verb', 'cook', 'verb', 'A1', 'готувати', '/kʊk/', 'I cook.', 'Я готую.', true),
@@ -77,8 +75,6 @@ FROM users, (VALUES
   ('garlic-noun', 3, DATE '2026-12-14'), ('flour-noun', 1, DATE '2026-12-14')
 ) AS entry (word_id, correct_days, last_correct_on)
 WHERE users.email = 'ann@example.com';
-
-\echo 'Product questions'
 
 SELECT pg_temp.expect_equal('known words in "Food, A2"', (
   SELECT count(*) FILTER (WHERE word_progress.correct_days >= 3) || '/' || count(*)
@@ -113,8 +109,6 @@ SELECT pg_temp.expect_equal('next lesson after a passed one', (
   LIMIT 1
 ), 'Зовнішність');
 
-\echo 'Words'
-
 SELECT pg_temp.expect_rejected(
   $$UPDATE words SET is_published = true WHERE id = 'onion-noun'$$,
   'words_published_complete');
@@ -131,6 +125,10 @@ SELECT pg_temp.expect_rejected(
   $$INSERT INTO words (id, word, part_of_speech, level) VALUES ('salt-noun', 'salt', 'noun', 'C1')$$,
   'words_level_fkey');
 
+SELECT pg_temp.expect_rejected(
+  $$INSERT INTO topics (id, name, section) VALUES ('often', 'Як часто', 'adverbs')$$,
+  'topics_section_check');
+
 INSERT INTO words (id, word, part_of_speech, translation) VALUES
   ('book-noun', 'book', 'noun', 'книга'),
   ('book-verb', 'book', 'verb', 'бронювати'),
@@ -138,8 +136,6 @@ INSERT INTO words (id, word, part_of_speech, translation) VALUES
   ('short-adj-2', 'short', 'adj', 'короткий'),
   ('seven-num', 'seven', 'num', 'сім'),
   ('hi-interj', 'hi', 'interj', 'привіт');
-
-\echo 'Course'
 
 SELECT pg_temp.expect_rejected(
   $$INSERT INTO lessons (unit_id, number, title, grammar_topic)
@@ -155,8 +151,6 @@ SELECT pg_temp.expect_rejected(
 SELECT pg_temp.expect_rejected(
   $$DELETE FROM words WHERE id = 'cook-verb'$$,
   'lesson_words_word_id_fkey');
-
-\echo 'Users and progress'
 
 SELECT pg_temp.expect_rejected(
   $$INSERT INTO users (email, password_hash) VALUES ('Ann@Example.com', 'hash')$$,
@@ -183,4 +177,3 @@ SELECT pg_temp.expect_equal('progress left after deleting the user', (
 ), '0');
 
 ROLLBACK;
-\echo 'Schema is correct.'

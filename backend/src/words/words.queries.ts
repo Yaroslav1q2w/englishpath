@@ -13,8 +13,10 @@ const INSERT_DRAFTS = `
 `
 
 const SAVE_TOPIC = `
-  INSERT INTO topics (id, name) VALUES ($1, $2)
-  ON CONFLICT (id) DO UPDATE SET name = excluded.name
+  INSERT INTO topics (id, name, section) VALUES ($1, $2, $3)
+  ON CONFLICT (id) DO UPDATE SET
+    name = excluded.name,
+    section = excluded.section
 `
 
 const PUBLISH_WORDS = `
@@ -55,9 +57,9 @@ export async function insertDrafts(
 
 export async function publishTopic(
   db: ClientBase,
-  { id, name, words }: WordTopic,
+  { id, name, section, words }: WordTopic,
 ): Promise<void> {
-  await db.query(SAVE_TOPIC, [id, name])
+  await db.query(SAVE_TOPIC, [id, name, section])
   await db.query(PUBLISH_WORDS, [JSON.stringify(words)])
   await db.query(CLEAR_TOPIC, [id])
   await db.query(FILL_TOPIC, [id, words.map((word) => word.id)])

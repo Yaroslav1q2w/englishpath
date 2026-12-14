@@ -1,13 +1,18 @@
 import { z } from 'zod'
 import { Level, Word, WordId } from './lesson.schema.js'
 
-const TopicWord = Word.omit({ audio: true, image: true }).extend({
+export const TopicWord = Word.omit({ audio: true, image: true }).extend({
   level: Level,
 })
+export type TopicWord = z.infer<typeof TopicWord>
+
+export const TopicSection = z.enum(['topics', 'basics'])
+export type TopicSection = z.infer<typeof TopicSection>
 
 export const WordTopic = z.strictObject({
   id: WordId,
   name: z.string().min(1),
+  section: TopicSection,
   words: z
     .array(TopicWord)
     .min(1)

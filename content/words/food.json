@@ -1,6 +1,7 @@
 {
   "id": "food",
   "name": "Їжа",
+  "section": "topics",
   "words": [
     {
       "id": "apple-noun",

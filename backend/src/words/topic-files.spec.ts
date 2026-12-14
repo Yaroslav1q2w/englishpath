@@ -8,6 +8,7 @@ function topic(id: string, ...wordIds: string[]): WordTopic {
   return {
     id,
     name: id,
+    section: 'topics',
     words: wordIds.map((wordId) => ({
       id: wordId,
       word: wordId,

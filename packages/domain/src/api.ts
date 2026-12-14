@@ -9,6 +9,7 @@ import {
   WordId,
 } from './lesson.schema.js'
 import { Answer } from './task.js'
+import { TopicSection, TopicWord } from './word-topic.schema.js'
 
 // Any string: an unknown lesson is 404, not a validation error.
 export const LessonIdParam = z.string().max(50)
@@ -94,8 +95,33 @@ export const CheckAnswerResult = z.object({
 })
 export type CheckAnswerResult = z.infer<typeof CheckAnswerResult>
 
+// Any string: an unknown topic is 404, not a validation error.
+export const TopicIdParam = z.string().max(50)
+
+export const TopicSummary = z.object({
+  id: WordId,
+  name: z.string(),
+  section: TopicSection,
+  levels: z.array(
+    z.object({
+      level: Level,
+      wordCount: z.int(),
+      examples: z.array(z.string()),
+    }),
+  ),
+})
+export type TopicSummary = z.infer<typeof TopicSummary>
+
+export const PublicTopic = z.object({
+  id: WordId,
+  name: z.string(),
+  words: z.array(TopicWord),
+})
+export type PublicTopic = z.infer<typeof PublicTopic>
+
 export const ERROR_CODES = {
   lessonNotFound: 'LESSON_NOT_FOUND',
   taskNotFound: 'TASK_NOT_FOUND',
   answerTypeMismatch: 'ANSWER_TYPE_MISMATCH',
+  topicNotFound: 'TOPIC_NOT_FOUND',
 } as const
