@@ -9,6 +9,7 @@ export const LessonId = z.string().regex(/^(a1|a2|b1|b2)-u\d{2}-l\d{2}$/)
 export const WordId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
 export const Level = z.enum(['A1', 'A2', 'B1', 'B2'])
+export type Level = z.infer<typeof Level>
 const PartOfSpeech = z.enum([
   'noun',
   'verb',
