@@ -1,7 +1,11 @@
 {
   "id": "free-time",
-  "name": "Вільний час",
   "section": "topics",
+  "position": 12,
+  "names": {
+    "A1": "Хобі і спорт",
+    "A2": "Розваги й захоплення"
+  },
   "words": [
     {
       "id": "activity-noun",

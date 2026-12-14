@@ -1,7 +1,11 @@
 {
   "id": "work",
-  "name": "Робота",
   "section": "topics",
+  "position": 11,
+  "names": {
+    "A1": "Робота і техніка",
+    "A2": "Професії й кар’єра"
+  },
   "words": [
     {
       "id": "business-noun",

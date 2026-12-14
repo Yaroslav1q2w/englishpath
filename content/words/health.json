@@ -1,7 +1,11 @@
 {
   "id": "health",
-  "name": "Здоров’я",
   "section": "topics",
+  "position": 5,
+  "names": {
+    "A1": "Тіло і здоров’я",
+    "A2": "Самопочуття і лікування"
+  },
   "words": [
     {
       "id": "arm-noun",

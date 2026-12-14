@@ -1,8 +1,8 @@
 import type { Level } from '@englishpath/domain'
 import { Link, useParams } from 'react-router'
 import { LevelTabs, UnknownLevel, parseLevel } from '@/entities/course'
+import { useKnownWords } from '@/entities/word-progress'
 import { paths } from '@/shared/config'
-import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import { Container } from '@/shared/ui/container'
 import { Message } from '@/shared/ui/message'
@@ -11,9 +11,10 @@ import { PLANNED_TOPICS } from '../config/planned-topics'
 import { TOPIC_SECTIONS } from '../config/topic-sections'
 import {
   type LevelTopic,
-  countWords,
+  levelProgress,
   topicsOfLevel,
 } from '../model/level-topics'
+import { LevelStats } from './LevelStats'
 import { TopicsLoader } from './TopicsLoader'
 import { TopicsSection } from './TopicsSection'
 
@@ -64,15 +65,14 @@ function LevelHeader({
   level: Level
   topics: LevelTopic[]
 }) {
+  const progress = levelProgress(topics, useKnownWords())
+
   return (
-    <header className="grid gap-3">
+    <header className="grid max-w-md gap-4">
       <h1 className="heading text-4xl sm:text-6xl">
         Слова <span className="text-sage-strong">{level}</span>
       </h1>
-      <p className="text-lg text-muted-foreground">
-        {plural(topics.length, 'тема', 'теми', 'тем')},{' '}
-        {plural(countWords(topics), 'слово', 'слова', 'слів')}
-      </p>
+      <LevelStats progress={progress} />
     </header>
   )
 }
@@ -81,7 +81,7 @@ function LevelNotReady({ level }: { level: Level }) {
   return (
     <Message
       title={`Слова ${level} ще готуємо`}
-      text="Теми будуть ті самі, а слова — складніші."
+      text="Теми будуть схожі, а слова — складніші."
       action={
         <Button asChild>
           <Link to={paths.words()}>Усі рівні</Link>
@@ -96,9 +96,10 @@ function LevelSkeleton() {
     <div role="status" className="grid gap-10 lg:gap-14">
       <span className="sr-only">Завантаження тем…</span>
       <Skeleton className="h-28 max-w-md rounded-2xl" />
-      <div className="grid gap-4 sm:grid-cols-2 lg:ml-72">
-        <Skeleton className="h-56 rounded-2xl" />
-        <Skeleton className="h-56 rounded-2xl" />
+      <div className="grid gap-4 lg:ml-72">
+        <Skeleton className="h-16" />
+        <Skeleton className="h-16" />
+        <Skeleton className="h-16" />
       </div>
     </div>
   )

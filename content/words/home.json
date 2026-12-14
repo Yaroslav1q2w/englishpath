@@ -1,7 +1,11 @@
 {
   "id": "home",
-  "name": "Дім",
   "section": "topics",
+  "position": 2,
+  "names": {
+    "A1": "Мій дім",
+    "A2": "Меблі й побут"
+  },
   "words": [
     {
       "id": "bath-noun",

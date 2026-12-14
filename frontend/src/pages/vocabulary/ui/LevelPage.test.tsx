@@ -1,13 +1,14 @@
 import { screen, within } from '@testing-library/react'
 import { HttpResponse, http } from 'msw'
 import { setupServer } from 'msw/node'
+import { useWordProgressStore } from '@/entities/word-progress/model/word-progress.store'
 import { renderRoutes } from '@/test/render-routes'
-import { foodSummary, numbersSummary } from '@/test/topic.fixture'
+import { foodSummary, homeSummary, numbersSummary } from '@/test/topic.fixture'
 import { LevelPage } from './LevelPage'
 
 const server = setupServer(
   http.get('*/api/topics', () =>
-    HttpResponse.json([foodSummary, numbersSummary]),
+    HttpResponse.json([homeSummary, foodSummary, numbersSummary]),
   ),
 )
 
@@ -18,6 +19,7 @@ const section = async (name: string) =>
   within(await screen.findByRole('region', { name }))
 
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
+beforeEach(() => useWordProgressStore.setState({ knownWordIds: [] }))
 afterEach(() => server.resetHandlers())
 afterAll(() => server.close())
 
@@ -26,37 +28,51 @@ describe('LevelPage', () => {
     openLevel('/words/a1')
 
     const topics = await section('Теми')
-    expect(topics.getByRole('link', { name: /^Їжа/ })).toHaveAttribute(
-      'href',
-      '/words/a1/food',
-    )
+    expect(
+      topics.getAllByRole('link').map((link) => link.getAttribute('href')),
+    ).toEqual(['/words/a1/home', '/words/a1/food'])
     const basics = await section('Основа мови')
-    expect(basics.getByRole('link', { name: /^Числа/ })).toHaveAttribute(
+    expect(basics.getByRole('link', { name: /Числа/ })).toHaveAttribute(
       'href',
       '/words/a1/numbers',
     )
   })
 
-  it('shows only the words of the level', async () => {
-    openLevel('/words/a2')
-
-    const food = await screen.findByRole('link', { name: /^Їжа/ })
-    expect(food).toHaveTextContent('garlic')
-    expect(food).toHaveTextContent('1 слово')
-    expect(screen.queryByText('apple')).not.toBeInTheDocument()
-    expect(screen.queryByRole('link', { name: /^Числа/ })).toBeNull()
-  })
-
-  it('switches to another level', async () => {
+  it('names the topics as on their level', async () => {
     const { user, router } = openLevel('/words/a2')
+
+    expect(
+      await screen.findByRole('link', { name: /Готуємо і замовляємо/ }),
+    ).toHaveTextContent('1 слово')
+    expect(screen.queryByRole('link', { name: /Числа/ })).toBeNull()
 
     await user.click(screen.getByRole('link', { name: 'A1, Початковий' }))
 
     expect(router.state.location.pathname).toBe('/words/a1')
-    expect(await screen.findByText('apple')).toBeVisible()
+    expect(
+      await screen.findByRole('link', { name: /Їжа і напої/ }),
+    ).toHaveTextContent('2 слова')
     expect(
       screen.getByRole('link', { name: 'A1, Початковий' }),
     ).toHaveAttribute('aria-current', 'page')
+  })
+
+  it('tells which topics are passed, started and new', async () => {
+    useWordProgressStore.setState({ knownWordIds: ['bed-noun', 'apple-noun'] })
+    openLevel('/words/a1')
+
+    const topic = (name: RegExp) => screen.findByRole('link', { name })
+    expect(await topic(/Мій дім/)).toHaveTextContent('Пройдено')
+    expect(await topic(/Їжа і напої/)).toHaveTextContent('1 з 2')
+    expect(await topic(/Числа/)).toHaveTextContent('Не почато')
+  })
+
+  it('shows the progress of the level once it is started', async () => {
+    useWordProgressStore.setState({ knownWordIds: ['bed-noun', 'apple-noun'] })
+    openLevel('/words/a1')
+
+    expect(await screen.findByText('Пройдено 1 з 3 тем')).toBeVisible()
+    expect(screen.getByText('2 з 6 слів')).toBeVisible()
   })
 
   it('announces the planned topics, except the published ones', async () => {
@@ -101,6 +117,6 @@ describe('LevelPage', () => {
       await screen.findByRole('button', { name: 'Спробувати ще раз' }),
     )
 
-    expect(await screen.findByRole('link', { name: /^Їжа/ })).toBeVisible()
+    expect(await screen.findByRole('link', { name: /Їжа/ })).toBeVisible()
   })
 })

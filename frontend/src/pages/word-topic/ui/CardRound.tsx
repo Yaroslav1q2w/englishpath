@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react'
-import type { Level, PublicTopic } from '@englishpath/domain'
+import type { TopicLevel } from '@englishpath/domain'
 import { X } from 'lucide-react'
 import { Link } from 'react-router'
+import { recordWordAnswer } from '@/entities/word-progress'
 import { paths } from '@/shared/config'
 import { Button } from '@/shared/ui/button'
 import { Progress } from '@/shared/ui/progress'
@@ -11,23 +12,29 @@ import { RoundSummary } from './RoundSummary'
 import { WordCard } from './WordCard'
 
 interface CardRoundProps {
-  topic: PublicTopic
-  level: Level
+  topicId: string
+  level: TopicLevel
   deck: CardDeck
   onNextRound: () => void
 }
 
-export function CardRound({ topic, level, deck, onNextRound }: CardRoundProps) {
+export function CardRound({
+  topicId,
+  level,
+  deck,
+  onNextRound,
+}: CardRoundProps) {
   const [round, setRound] = useState(() => startRound(roundWords(deck)))
   const [isRevealed, setIsRevealed] = useState(false)
   const mainButtonRef = useRef<HTMLButtonElement>(null)
 
   const total = roundWords(deck).length
   const known = total - round.queue.length
-  const topicPath = paths.topic(level, topic.id)
+  const topicPath = paths.topic(level.level, topicId)
 
-  function showNext(update: typeof markKnown) {
-    setRound(update)
+  function answer(isKnown: boolean) {
+    recordWordAnswer(round.queue[0].id, isKnown)
+    setRound(isKnown ? markKnown : repeatLater)
     setIsRevealed(false)
     mainButtonRef.current?.focus()
   }
@@ -53,6 +60,7 @@ export function CardRound({ topic, level, deck, onNextRound }: CardRoundProps) {
           <RoundSummary
             total={total}
             repeated={round.repeated}
+            level={level}
             left={wordsLeft(deck)}
             topicPath={topicPath}
             onNextRound={onNextRound}
@@ -60,7 +68,7 @@ export function CardRound({ topic, level, deck, onNextRound }: CardRoundProps) {
         ) : (
           <>
             <h1 className="sr-only">
-              Картки: {topic.name}, {level}
+              Картки: {level.name}, {level.level}
             </h1>
             <WordCard
               word={round.queue[0]}
@@ -72,7 +80,7 @@ export function CardRound({ topic, level, deck, onNextRound }: CardRoundProps) {
                 <Button
                   variant="outline"
                   className="flex-1"
-                  onClick={() => showNext(repeatLater)}
+                  onClick={() => answer(false)}
                 >
                   Повторити
                 </Button>
@@ -81,7 +89,7 @@ export function CardRound({ topic, level, deck, onNextRound }: CardRoundProps) {
                 ref={mainButtonRef}
                 className="flex-1"
                 onClick={() =>
-                  isRevealed ? showNext(markKnown) : setIsRevealed(true)
+                  isRevealed ? answer(true) : setIsRevealed(true)
                 }
               >
                 {isRevealed ? 'Знаю' : 'Показати переклад'}

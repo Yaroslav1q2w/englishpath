@@ -16,6 +16,18 @@ describe('card deck', () => {
     expect(roundWords(dealFirstRound(words))).toHaveLength(ROUND_SIZE)
   })
 
+  it('deals the unknown words first', () => {
+    const known = words.slice(0, 11)
+    const [first, second] = words.slice(11)
+
+    const round = roundWords(
+      dealFirstRound(words, new Set(known.map(({ id }) => id))),
+    )
+
+    expect(new Set(round.slice(0, 2))).toEqual(new Set([first, second]))
+    expect(round).toHaveLength(ROUND_SIZE)
+  })
+
   it('does not repeat words until the deck is over', () => {
     const first = dealFirstRound(words)
     const second = dealNextRound(first)

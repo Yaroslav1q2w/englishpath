@@ -7,8 +7,9 @@ import { findRepeatedWords, readTopics } from './topic-files.js'
 function topic(id: string, ...wordIds: string[]): WordTopic {
   return {
     id,
-    name: id,
     section: 'topics',
+    position: 1,
+    names: { A1: id },
     words: wordIds.map((wordId) => ({
       id: wordId,
       word: wordId,
@@ -47,7 +48,7 @@ describe('readTopics', () => {
 
     const { errors } = await readTopics(dir)
 
-    expect(errors).toContainEqual(expect.stringMatching(/^food\.json: name: /))
+    expect(errors).toContainEqual(expect.stringMatching(/^food\.json: names: /))
   })
 
   it('reports a topic whose id does not match its file name', async () => {

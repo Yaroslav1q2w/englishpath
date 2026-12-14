@@ -13,10 +13,17 @@ const INSERT_DRAFTS = `
 `
 
 const SAVE_TOPIC = `
-  INSERT INTO topics (id, name, section) VALUES ($1, $2, $3)
+  INSERT INTO topics (id, section, position) VALUES ($1, $2, $3)
   ON CONFLICT (id) DO UPDATE SET
-    name = excluded.name,
-    section = excluded.section
+    section = excluded.section,
+    position = excluded.position
+`
+
+const CLEAR_NAMES = 'DELETE FROM topic_levels WHERE topic_id = $1'
+
+const SAVE_NAMES = `
+  INSERT INTO topic_levels (topic_id, level, name)
+  SELECT $1, key, value FROM jsonb_each_text($2)
 `
 
 const PUBLISH_WORDS = `
@@ -57,9 +64,11 @@ export async function insertDrafts(
 
 export async function publishTopic(
   db: ClientBase,
-  { id, name, section, words }: WordTopic,
+  { id, section, position, names, words }: WordTopic,
 ): Promise<void> {
-  await db.query(SAVE_TOPIC, [id, name, section])
+  await db.query(SAVE_TOPIC, [id, section, position])
+  await db.query(CLEAR_NAMES, [id])
+  await db.query(SAVE_NAMES, [id, JSON.stringify(names)])
   await db.query(PUBLISH_WORDS, [JSON.stringify(words)])
   await db.query(CLEAR_TOPIC, [id])
   await db.query(FILL_TOPIC, [id, words.map((word) => word.id)])

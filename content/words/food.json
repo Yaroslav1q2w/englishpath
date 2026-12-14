@@ -1,7 +1,11 @@
 {
   "id": "food",
-  "name": "Їжа",
   "section": "topics",
+  "position": 3,
+  "names": {
+    "A1": "Їжа і напої",
+    "A2": "Готуємо і замовляємо"
+  },
   "words": [
     {
       "id": "apple-noun",

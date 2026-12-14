@@ -9,7 +9,7 @@ export function TopicPage() {
     <TopicLoader skeleton={<TopicSkeleton />}>
       {(view) => (
         <Container className="grid gap-12 py-8 sm:py-12 lg:gap-16">
-          <title>{`${view.topic.name}, ${view.current.level} · EnglishPath`}</title>
+          <title>{`${view.current.name}, ${view.current.level} · EnglishPath`}</title>
           <TopicHeader {...view} />
           <WordList words={view.current.words} />
         </Container>

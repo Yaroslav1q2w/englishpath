@@ -1,3 +1,4 @@
+import type { WordTopic } from '@englishpath/domain'
 import type { Client } from 'pg'
 import type { DraftWord } from '../src/words/cefr-j.js'
 import { insertDrafts, publishTopic } from '../src/words/words.queries.js'
@@ -9,6 +10,14 @@ const garlicDraft: DraftWord = {
   word: 'garlic',
   partOfSpeech: 'noun',
   level: 'B1',
+}
+
+const food: WordTopic = {
+  id: 'food',
+  section: 'topics',
+  position: 3,
+  names: { A2: 'Готуємо і замовляємо' },
+  words: [word('garlic', 'A2', 'часник')],
 }
 
 describe('Words import (e2e)', () => {
@@ -52,12 +61,7 @@ describe('Words import (e2e)', () => {
   it('publishes a draft with the data of the topic', async () => {
     await insertDrafts(db, [garlicDraft])
 
-    await publishTopic(db, {
-      id: 'food',
-      name: 'Їжа',
-      section: 'topics',
-      words: [word('garlic', 'A2', 'часник')],
-    })
+    await publishTopic(db, food)
 
     expect(await findWord('garlic-noun')).toEqual({
       level: 'A2',
@@ -67,13 +71,7 @@ describe('Words import (e2e)', () => {
   })
 
   it('does not turn a published word back into a draft', async () => {
-    const words = [word('garlic', 'A2', 'часник')]
-    await publishTopic(db, {
-      id: 'food',
-      name: 'Їжа',
-      section: 'topics',
-      words,
-    })
+    await publishTopic(db, food)
 
     await insertDrafts(db, [garlicDraft])
 
@@ -84,23 +82,27 @@ describe('Words import (e2e)', () => {
   })
 
   it('keeps the topic the same as its file', async () => {
-    const [garlic, salt] = [word('garlic', 'A2'), word('salt', 'A2')]
+    const [garlic, salt] = [word('garlic', 'A2'), word('salt', 'A1')]
     await publishTopic(db, {
       id: 'food',
-      name: 'Продукти',
       section: 'basics',
+      position: 1,
+      names: { A1: 'Продукти', A2: 'Смаки' },
       words: [garlic, salt],
     })
 
     await publishTopic(db, {
-      id: 'food',
-      name: 'Їжа',
-      section: 'topics',
+      ...food,
+      names: { A1: 'Їжа і напої' },
       words: [salt],
     })
 
-    const { rows } = await db.query('SELECT id, name, section FROM topics')
-    expect(rows).toEqual([{ id: 'food', name: 'Їжа', section: 'topics' }])
+    const topics = await db.query('SELECT id, section, position FROM topics')
+    expect(topics.rows).toEqual([
+      { id: 'food', section: 'topics', position: 3 },
+    ])
+    const names = await db.query('SELECT level, name FROM topic_levels')
+    expect(names.rows).toEqual([{ level: 'A1', name: 'Їжа і напої' }])
     expect(await topicWords('food')).toEqual(['salt-noun'])
   })
 })

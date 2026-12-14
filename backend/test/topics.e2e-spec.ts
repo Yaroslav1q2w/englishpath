@@ -18,8 +18,9 @@ describe('Topics API (e2e)', () => {
     db = await openFreshDatabase()
     await publishTopic(db, {
       id: 'food',
-      name: 'Їжа',
       section: 'topics',
+      position: 2,
+      names: { A1: 'Їжа і напої', A2: 'Готуємо і замовляємо' },
       words: [
         word('pear', 'A2'),
         word('tea', 'A1'),
@@ -29,12 +30,10 @@ describe('Topics API (e2e)', () => {
     })
     await publishTopic(db, {
       id: 'place',
-      name: 'Де і куди',
       section: 'basics',
-      words: [
-        word('outside', 'A1'),
-        { ...word('outside', 'A1'), id: 'outside-adv', partOfSpeech: 'adv' },
-      ],
+      position: 1,
+      names: { A1: 'Де і куди' },
+      words: [word('abroad', 'A1')],
     })
     await insertDrafts(db, [
       { id: 'onion-noun', word: 'onion', partOfSpeech: 'noun', level: 'A2' },
@@ -59,64 +58,55 @@ describe('Topics API (e2e)', () => {
   const get = (path: string) => request(app.getHttpServer()).get(path)
 
   describe('GET /api/topics', () => {
-    it('lists the topics in Ukrainian alphabetical order', async () => {
+    it('lists the topics in their order with the names of every level', async () => {
       const response = await get('/api/topics').expect(200)
 
-      const topics = TopicSummary.array().parse(response.body)
-      expect(topics.map(({ name }) => name)).toEqual(['Де і куди', 'Їжа'])
-    })
-
-    it('tells the section of every topic', async () => {
-      const { body } = await get('/api/topics').expect(200)
-
-      expect(body).toMatchObject([
-        { id: 'place', section: 'basics' },
-        { id: 'food', section: 'topics' },
+      expect(TopicSummary.array().parse(response.body)).toEqual([
+        {
+          id: 'place',
+          section: 'basics',
+          levels: [
+            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
+          ],
+        },
+        {
+          id: 'food',
+          section: 'topics',
+          levels: [
+            { level: 'A1', name: 'Їжа і напої', wordIds: ['tea-noun'] },
+            {
+              level: 'A2',
+              name: 'Готуємо і замовляємо',
+              wordIds: ['garlic-noun', 'pate-noun', 'pear-noun'],
+            },
+          ],
+        },
       ])
     })
 
-    it('counts only published words on every level', async () => {
-      const { body } = await get('/api/topics').expect(200)
+    it('does not mention drafts', async () => {
+      const { text } = await get('/api/topics').expect(200)
 
-      expect(body[1].levels).toMatchObject([
-        { level: 'A1', wordCount: 1 },
-        { level: 'A2', wordCount: 3 },
-      ])
-    })
-
-    it('gives a few words of every level as examples', async () => {
-      const response = await get('/api/topics').expect(200)
-
-      const [, food] = TopicSummary.array().parse(response.body)
-      expect(food.levels.map(({ examples }) => examples.toSorted())).toEqual([
-        ['tea'],
-        ['garlic', 'pear', 'pâté'],
-      ])
-    })
-
-    it('shows a word once in the examples, even if it is two parts of speech', async () => {
-      const response = await get('/api/topics').expect(200)
-
-      const [place] = TopicSummary.array().parse(response.body)
-      expect(place.levels).toEqual([
-        { level: 'A1', wordCount: 2, examples: ['outside'] },
-      ])
+      expect(text).not.toContain('onion')
     })
   })
 
   describe('GET /api/topics/:topicId', () => {
-    it('returns published words from easy to hard, then by alphabet', async () => {
+    it('groups published words by level and sorts them by alphabet', async () => {
       const response = await get('/api/topics/food').expect(200)
 
-      const topic = PublicTopic.parse(response.body)
-      expect(topic.name).toBe('Їжа')
-      expect(topic.words.map((item) => item.word)).toEqual([
-        'tea',
-        'garlic',
-        'pâté',
-        'pear',
+      const { levels } = PublicTopic.parse(response.body)
+      expect(
+        levels.map(({ level, name, words }) => [
+          level,
+          name,
+          words.map((item) => item.word),
+        ]),
+      ).toEqual([
+        ['A1', 'Їжа і напої', ['tea']],
+        ['A2', 'Готуємо і замовляємо', ['garlic', 'pâté', 'pear']],
       ])
-      expect(topic.words[0]).toEqual(word('tea', 'A1'))
+      expect(levels[0].words[0]).toEqual(word('tea', 'A1'))
     })
 
     it('is 404 for an unknown topic', async () => {

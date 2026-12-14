@@ -18,27 +18,50 @@ export function topicWord(
 
 export const foodTopic: PublicTopic = {
   id: 'food',
-  name: 'Їжа',
-  words: [
-    topicWord('apple', 'A1', 'яблуко'),
-    topicWord('bread', 'A1', 'хліб'),
-    topicWord('garlic', 'A2', 'часник'),
+  levels: [
+    {
+      level: 'A1',
+      name: 'Їжа і напої',
+      words: [
+        topicWord('apple', 'A1', 'яблуко'),
+        topicWord('bread', 'A1', 'хліб'),
+      ],
+    },
+    {
+      level: 'A2',
+      name: 'Готуємо і замовляємо',
+      words: [topicWord('garlic', 'A2', 'часник')],
+    },
   ],
+}
+
+export const homeSummary: TopicSummary = {
+  id: 'home',
+  section: 'topics',
+  levels: [{ level: 'A1', name: 'Мій дім', wordIds: ['bed-noun'] }],
 }
 
 export const foodSummary: TopicSummary = {
   id: 'food',
-  name: 'Їжа',
   section: 'topics',
   levels: [
-    { level: 'A1', wordCount: 2, examples: ['apple', 'bread'] },
-    { level: 'A2', wordCount: 1, examples: ['garlic'] },
+    {
+      level: 'A1',
+      name: 'Їжа і напої',
+      wordIds: ['apple-noun', 'bread-noun'],
+    },
+    { level: 'A2', name: 'Готуємо і замовляємо', wordIds: ['garlic-noun'] },
   ],
 }
 
 export const numbersSummary: TopicSummary = {
   id: 'numbers',
-  name: 'Числа',
   section: 'basics',
-  levels: [{ level: 'A1', wordCount: 3, examples: ['seven', 'ten'] }],
+  levels: [
+    {
+      level: 'A1',
+      name: 'Числа',
+      wordIds: ['seven-num', 'ten-num', 'two-num'],
+    },
+  ],
 }

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import type { PublicTopic } from '@englishpath/domain'
+import type { PublicTopic, TopicLevel } from '@englishpath/domain'
 import { useQuery } from '@tanstack/react-query'
 import { Link, useParams } from 'react-router'
 import { UnknownLevel, parseLevel } from '@/entities/course'
@@ -9,12 +9,10 @@ import { paths } from '@/shared/config'
 import { Button } from '@/shared/ui/button'
 import { Container } from '@/shared/ui/container'
 import { Message } from '@/shared/ui/message'
-import { type LevelWords, groupByLevel } from '../model/topic-levels'
 
 export interface TopicView {
   topic: PublicTopic
-  levels: LevelWords[]
-  current: LevelWords
+  current: TopicLevel
 }
 
 interface TopicLoaderProps {
@@ -61,14 +59,14 @@ export function TopicLoader({ skeleton, children }: TopicLoaderProps) {
     )
   }
 
-  const levels = groupByLevel(topic.data.words)
+  const { levels } = topic.data
   const current = levels.find((item) => item.level === level)
   if (!current) {
     const [easiest] = levels
     return (
       <Container className="py-24 sm:py-32">
         <Message
-          title={`У темі «${topic.data.name}» ще немає слів ${level}`}
+          title={`У темі «${easiest.name}» ще немає слів ${level}`}
           action={
             <Button asChild>
               <Link to={paths.topic(easiest.level, topicId)}>
@@ -80,5 +78,5 @@ export function TopicLoader({ skeleton, children }: TopicLoaderProps) {
       </Container>
     )
   }
-  return children({ topic: topic.data, levels, current })
+  return children({ topic: topic.data, current })
 }

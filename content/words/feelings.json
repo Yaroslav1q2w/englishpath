@@ -1,7 +1,11 @@
 {
   "id": "feelings",
-  "name": "Характер і почуття",
   "section": "topics",
+  "position": 13,
+  "names": {
+    "A1": "Почуття і враження",
+    "A2": "Характер і настрій"
+  },
   "words": [
     {
       "id": "afraid-adj",

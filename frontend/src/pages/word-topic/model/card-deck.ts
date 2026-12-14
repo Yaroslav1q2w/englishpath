@@ -1,4 +1,4 @@
-import type { TopicWord } from '@englishpath/domain'
+import type { KnownWords, TopicWord } from '@englishpath/domain'
 import { shuffle } from '@/shared/lib/shuffle'
 
 export const ROUND_SIZE = 10
@@ -9,8 +9,15 @@ export interface CardDeck {
   round: number
 }
 
-export function dealFirstRound(words: readonly TopicWord[]): CardDeck {
-  return { words: shuffle(words), start: 0, round: 1 }
+export function dealFirstRound(
+  words: readonly TopicWord[],
+  known: KnownWords = new Set(),
+): CardDeck {
+  const unknownFirst = [
+    ...shuffle(words.filter(({ id }) => !known.has(id))),
+    ...shuffle(words.filter(({ id }) => known.has(id))),
+  ]
+  return { words: unknownFirst, start: 0, round: 1 }
 }
 
 export function dealNextRound(deck: CardDeck): CardDeck {

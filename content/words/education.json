@@ -1,7 +1,11 @@
 {
   "id": "education",
-  "name": "Навчання",
   "section": "topics",
+  "position": 10,
+  "names": {
+    "A1": "У школі",
+    "A2": "Навчання й іспити"
+  },
   "words": [
     {
       "id": "answer-noun",

@@ -100,22 +100,27 @@ export const TopicIdParam = z.string().max(50)
 
 export const TopicSummary = z.object({
   id: WordId,
-  name: z.string(),
   section: TopicSection,
   levels: z.array(
     z.object({
       level: Level,
-      wordCount: z.int(),
-      examples: z.array(z.string()),
+      name: z.string(),
+      wordIds: z.array(WordId),
     }),
   ),
 })
 export type TopicSummary = z.infer<typeof TopicSummary>
 
-export const PublicTopic = z.object({
-  id: WordId,
+export const TopicLevel = z.object({
+  level: Level,
   name: z.string(),
   words: z.array(TopicWord),
+})
+export type TopicLevel = z.infer<typeof TopicLevel>
+
+export const PublicTopic = z.object({
+  id: WordId,
+  levels: z.array(TopicLevel),
 })
 export type PublicTopic = z.infer<typeof PublicTopic>
 

@@ -1,7 +1,11 @@
 {
   "id": "family",
-  "name": "Сім’я і друзі",
   "section": "topics",
+  "position": 1,
+  "names": {
+    "A1": "Моя сім’я і друзі",
+    "A2": "Родина і стосунки"
+  },
   "words": [
     {
       "id": "address-noun",

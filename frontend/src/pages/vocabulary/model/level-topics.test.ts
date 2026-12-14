@@ -1,17 +1,16 @@
-import { foodSummary, numbersSummary } from '@/test/topic.fixture'
-import { countWords, topicsOfLevel } from './level-topics'
+import { foodSummary, homeSummary, numbersSummary } from '@/test/topic.fixture'
+import { levelProgress, topicsOfLevel } from './level-topics'
 
-const topics = [foodSummary, numbersSummary]
+const topics = [homeSummary, foodSummary, numbersSummary]
 
 describe('topicsOfLevel', () => {
-  it('takes the word count and the examples of the level', () => {
+  it('takes the name and the words of the level', () => {
     expect(topicsOfLevel([foodSummary], 'A2')).toEqual([
       {
         id: 'food',
-        name: 'Їжа',
         section: 'topics',
-        wordCount: 1,
-        examples: ['garlic'],
+        name: 'Готуємо і замовляємо',
+        wordIds: ['garlic-noun'],
       },
     ])
   })
@@ -22,8 +21,15 @@ describe('topicsOfLevel', () => {
   })
 })
 
-describe('countWords', () => {
-  it('sums the words of the topics', () => {
-    expect(countWords(topicsOfLevel(topics, 'A1'))).toBe(5)
+describe('levelProgress', () => {
+  it('counts the words and the passed topics of the level', () => {
+    const known = new Set(['bed-noun', 'apple-noun', 'garlic-noun'])
+
+    expect(levelProgress(topicsOfLevel(topics, 'A1'), known)).toEqual({
+      topics: 3,
+      passedTopics: 1,
+      words: 6,
+      knownWords: 2,
+    })
   })
 })

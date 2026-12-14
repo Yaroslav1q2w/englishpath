@@ -74,7 +74,7 @@ src/
   pages/      сторінки: lesson/, course-map/, vocabulary/…
   widgets/    великі блоки, які є на кількох сторінках: layout/
   features/   дії користувача, які є на кількох сторінках: auth/
-  entities/   поняття продукту: course/, lesson/, lesson-progress/, word-topic/
+  entities/   поняття продукту: course/, lesson/, lesson-progress/, word-topic/, word-progress/
   shared/     без знання про продукт: ui/, api/, lib/, config/
 ```
 

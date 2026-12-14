@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useKnownWords } from '@/entities/word-progress'
 import { Skeleton } from '@/shared/ui/skeleton'
 import { dealFirstRound, dealNextRound } from '../model/card-deck'
 import { CardRound } from './CardRound'
@@ -13,15 +14,16 @@ export function CardsPage() {
 }
 
 function Cards({ topic, current }: TopicView) {
-  const [deck, setDeck] = useState(() => dealFirstRound(current.words))
+  const known = useKnownWords()
+  const [deck, setDeck] = useState(() => dealFirstRound(current.words, known))
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-160 flex-col px-4 pb-6 sm:min-h-[min(100dvh,44rem)] sm:px-6">
-      <title>{`Картки: ${topic.name}, ${current.level} · EnglishPath`}</title>
+      <title>{`Картки: ${current.name}, ${current.level} · EnglishPath`}</title>
       <CardRound
         key={deck.round}
-        topic={topic}
-        level={current.level}
+        topicId={topic.id}
+        level={current}
         deck={deck}
         onNextRound={() => setDeck(dealNextRound)}
       />

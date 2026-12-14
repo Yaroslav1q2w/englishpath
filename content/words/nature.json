@@ -1,7 +1,11 @@
 {
   "id": "nature",
-  "name": "Погода і природа",
   "section": "topics",
+  "position": 6,
+  "names": {
+    "A1": "Погода і тварини",
+    "A2": "Природа і довкілля"
+  },
   "words": [
     {
       "id": "animal-noun",

@@ -1,7 +1,11 @@
 {
   "id": "travel",
-  "name": "Подорожі",
   "section": "topics",
+  "position": 9,
+  "names": {
+    "A1": "Транспорт і поїздки",
+    "A2": "Подорож за кордон"
+  },
   "words": [
     {
       "id": "airport-noun",

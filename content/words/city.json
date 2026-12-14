@@ -1,7 +1,11 @@
 {
   "id": "city",
-  "name": "Місто",
   "section": "topics",
+  "position": 7,
+  "names": {
+    "A1": "Моє місто",
+    "A2": "Життя в місті"
+  },
   "words": [
     {
       "id": "bank-noun",

@@ -1,6 +1,7 @@
 import { screen } from '@testing-library/react'
 import { HttpResponse, http } from 'msw'
 import { setupServer } from 'msw/node'
+import { useWordProgressStore } from '@/entities/word-progress/model/word-progress.store'
 import { renderRoutes } from '@/test/render-routes'
 import { foodTopic } from '@/test/topic.fixture'
 import { CardsPage } from './CardsPage'
@@ -17,7 +18,10 @@ const openCards = (level: string) =>
 
 const button = (name: string) => screen.findByRole('button', { name })
 
+const knownWordIds = () => useWordProgressStore.getState().knownWordIds
+
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
+beforeEach(() => useWordProgressStore.setState({ knownWordIds: [] }))
 afterAll(() => server.close())
 
 describe('CardsPage', () => {
@@ -68,6 +72,37 @@ describe('CardsPage', () => {
     expect(await screen.findByText('Варто повторити')).toBeVisible()
     expect(screen.getByText('З першого разу — 0 з 1.')).toBeVisible()
     expect(screen.getByText('garlic')).toBeVisible()
+  })
+
+  it('remembers the words the user knows', async () => {
+    const { user } = openCards('a2')
+
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+
+    expect(knownWordIds()).toEqual(['garlic-noun'])
+  })
+
+  it('forgets a word the user wants to repeat', async () => {
+    useWordProgressStore.setState({ knownWordIds: ['garlic-noun'] })
+    const { user } = openCards('a2')
+
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Повторити'))
+
+    expect(knownWordIds()).toEqual([])
+  })
+
+  it('says in the summary that the topic is passed', async () => {
+    const { user } = openCards('a2')
+
+    await user.click(await button('Показати переклад'))
+    await user.click(await button('Знаю'))
+
+    expect(
+      await screen.findByText('Тему «Готуємо і замовляємо» пройдено'),
+    ).toBeVisible()
+    expect(screen.getByText('1 з 1 слова')).toBeVisible()
   })
 
   it('starts a new round from the summary', async () => {

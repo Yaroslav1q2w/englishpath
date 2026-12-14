@@ -1,6 +1,11 @@
 import { useEffect, useRef } from 'react'
-import type { TopicWord } from '@englishpath/domain'
+import {
+  type TopicLevel,
+  type TopicWord,
+  countKnown,
+} from '@englishpath/domain'
 import { Link } from 'react-router'
+import { KnownWordsBar, useKnownWords } from '@/entities/word-progress'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import { SpeakButton } from '@/shared/ui/speak-button'
@@ -9,6 +14,7 @@ import { ROUND_SIZE } from '../model/card-deck'
 interface RoundSummaryProps {
   total: number
   repeated: TopicWord[]
+  level: TopicLevel
   left: number
   topicPath: string
   onNextRound: () => void
@@ -17,11 +23,16 @@ interface RoundSummaryProps {
 export function RoundSummary({
   total,
   repeated,
+  level,
   left,
   topicPath,
   onNextRound,
 }: RoundSummaryProps) {
   const headingRef = useRef<HTMLHeadingElement>(null)
+  const known = countKnown(
+    level.words.map(({ id }) => id),
+    useKnownWords(),
+  )
 
   useEffect(() => {
     // The button that had the focus is gone, so the result is read out instead.
@@ -41,6 +52,14 @@ export function RoundSummary({
               : `З першого разу — ${total - repeated.length} з ${total}.`}
           </p>
         </div>
+        <section className="grid gap-3 rounded-2xl bg-secondary p-6">
+          <h2 className="text-lg">
+            {known === level.words.length
+              ? `Тему «${level.name}» пройдено`
+              : `Тема «${level.name}»`}
+          </h2>
+          <KnownWordsBar known={known} total={level.words.length} />
+        </section>
         {repeated.length > 0 && (
           <section className="grid gap-3">
             <h2 className="text-lg">Варто повторити</h2>

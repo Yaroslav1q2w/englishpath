@@ -1,7 +1,11 @@
 {
   "id": "clothes",
-  "name": "Одяг",
   "section": "topics",
+  "position": 4,
+  "names": {
+    "A1": "Одяг і кольори",
+    "A2": "Мода і стиль"
+  },
   "words": [
     {
       "id": "black-adj",

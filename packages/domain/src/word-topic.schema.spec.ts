@@ -10,7 +10,13 @@ const garlic = {
   example: { en: 'I like garlic.', uk: 'Я люблю часник.' },
 }
 
-const food = { id: 'food', name: 'Їжа', section: 'topics', words: [garlic] }
+const food = {
+  id: 'food',
+  section: 'topics',
+  position: 3,
+  names: { A2: 'Готуємо і замовляємо' },
+  words: [garlic],
+}
 
 function isValid(words: object[]): boolean {
   return WordTopic.safeParse({ ...food, words }).success
@@ -27,6 +33,14 @@ describe('WordTopic', () => {
 
   it.each([undefined, 'adverbs'])('rejects the section "%s"', (section) => {
     expect(WordTopic.safeParse({ ...food, section }).success).toBe(false)
+  })
+
+  it.each([
+    ['no name for the level of a word', {}],
+    ['an empty name', { A2: '' }],
+    ['a name for a level without words', { A1: 'Їжа', A2: 'Готуємо' }],
+  ])('rejects %s', (_, names) => {
+    expect(WordTopic.safeParse({ ...food, names }).success).toBe(false)
   })
 
   it('requires a level for every word', () => {

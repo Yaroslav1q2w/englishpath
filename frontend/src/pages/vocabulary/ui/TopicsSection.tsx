@@ -2,7 +2,7 @@ import type { Level } from '@englishpath/domain'
 import type { PlannedTopic } from '../config/planned-topics'
 import type { SectionInfo } from '../config/topic-sections'
 import type { LevelTopic } from '../model/level-topics'
-import { TopicCard } from './TopicCard'
+import { TopicRow } from './TopicRow'
 
 interface TopicsSectionProps {
   section: SectionInfo
@@ -33,13 +33,13 @@ export function TopicsSection({
       </div>
       <div className="grid gap-8">
         {topics.length > 0 && (
-          <ul className="grid gap-4 sm:grid-cols-2 sm:gap-6">
-            {topics.map((topic) => (
+          <ol className="border-b">
+            {topics.map((topic, index) => (
               <li key={topic.id}>
-                <TopicCard topic={topic} level={level} />
+                <TopicRow topic={topic} level={level} number={index + 1} />
               </li>
             ))}
-          </ul>
+          </ol>
         )}
         {planned.length > 0 && <PlannedTopics topics={planned} />}
       </div>

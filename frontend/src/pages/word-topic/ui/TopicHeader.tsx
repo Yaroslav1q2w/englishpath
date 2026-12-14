@@ -1,12 +1,20 @@
+import { countKnown } from '@englishpath/domain'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router'
+import { KnownWordsBar, useKnownWords } from '@/entities/word-progress'
 import { paths } from '@/shared/config'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import { SegmentedLinks } from '@/shared/ui/segmented-links'
 import type { TopicView } from './TopicLoader'
 
-export function TopicHeader({ topic, levels, current }: TopicView) {
+export function TopicHeader({ topic, current }: TopicView) {
+  const total = current.words.length
+  const known = countKnown(
+    current.words.map(({ id }) => id),
+    useKnownWords(),
+  )
+
   return (
     <header className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:gap-16">
       <div className="grid justify-items-start gap-5">
@@ -18,12 +26,13 @@ export function TopicHeader({ topic, levels, current }: TopicView) {
           Теми {current.level}
         </Link>
         <h1 className="heading text-4xl sm:text-6xl">
-          {topic.name} <span className="text-sage-strong">{current.level}</span>
+          {current.name}{' '}
+          <span className="text-sage-strong">{current.level}</span>
         </h1>
         <SegmentedLinks
           label="Рівні теми"
           preventScrollReset
-          segments={levels.map(({ level, words }) => ({
+          segments={topic.levels.map(({ level, words }) => ({
             to: paths.topic(level, topic.id),
             label: `${level}, ${wordCount(words.length)}`,
             isCurrent: level === current.level,
@@ -39,8 +48,12 @@ export function TopicHeader({ topic, levels, current }: TopicView) {
         />
       </div>
       <div className="grid gap-5 rounded-2xl bg-secondary p-6">
-        <div className="grid gap-1">
-          <p className="heading text-2xl">{wordCount(current.words.length)}</p>
+        <div className="grid gap-3">
+          {known === 0 ? (
+            <p className="heading text-2xl">{wordCount(total)}</p>
+          ) : (
+            <KnownWordsBar known={known} total={total} />
+          )}
           <p>
             Картки показують по десять за раз. Невідомі повернуться в кінці
             заняття.

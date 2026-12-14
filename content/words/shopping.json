@@ -1,7 +1,11 @@
 {
   "id": "shopping",
-  "name": "Покупки",
   "section": "topics",
+  "position": 8,
+  "names": {
+    "A1": "У магазині",
+    "A2": "Гроші й покупки"
+  },
   "words": [
     {
       "id": "bag-noun",
