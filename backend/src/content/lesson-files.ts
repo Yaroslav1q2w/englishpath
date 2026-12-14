@@ -1,6 +1,7 @@
-import { glob, readFile } from 'node:fs/promises'
+import { glob } from 'node:fs/promises'
 import { join } from 'node:path'
 import { Lesson, lessonId } from '@englishpath/domain'
+import { readJsonFile } from './json-file.js'
 
 // src/content/ (or dist/content/ after build): three levels up is the repository root
 export const CONTENT_DIR = join(
@@ -34,29 +35,9 @@ export function lessonIdFromPath(path: string): string | null {
 }
 
 export async function validateFile(path: string): Promise<FileResult> {
-  let text: string
-  try {
-    text = await readFile(path, 'utf-8')
-  } catch (error) {
-    return { ok: false, errors: [`cannot read file: ${errorMessage(error)}`] }
-  }
-
-  let data: unknown
-  try {
-    data = JSON.parse(text)
-  } catch (error) {
-    return { ok: false, errors: [`invalid JSON: ${errorMessage(error)}`] }
-  }
-
-  const result = Lesson.safeParse(data)
-  if (!result.success) {
-    return {
-      ok: false,
-      errors: result.error.issues.map((issue) => {
-        const where = issue.path.map(String).join('.') || '(lesson)'
-        return `${where}: ${issue.message}`
-      }),
-    }
+  const file = await readJsonFile(path, Lesson)
+  if (!file.ok) {
+    return file
   }
 
   const expectedId = lessonIdFromPath(path)
@@ -66,16 +47,16 @@ export async function validateFile(path: string): Promise<FileResult> {
       errors: ['file must be at <level>/unit-XX/lesson-XX.json'],
     }
   }
-  if (result.data.id !== expectedId) {
+  if (file.data.id !== expectedId) {
     return {
       ok: false,
       errors: [
-        `id "${result.data.id}" does not match the file path (expected "${expectedId}")`,
+        `id "${file.data.id}" does not match the file path (expected "${expectedId}")`,
       ],
     }
   }
 
-  return { ok: true, lesson: result.data }
+  return { ok: true, lesson: file.data }
 }
 
 export function checkWordReferences(lessons: Lesson[]): string[] {
@@ -103,8 +84,4 @@ export function checkWordReferences(lessons: Lesson[]): string[] {
     }
   }
   return errors
-}
-
-function errorMessage(error: unknown): string {
-  return error instanceof Error ? error.message : String(error)
 }

@@ -6,6 +6,7 @@ import {
   findLessonFiles,
   validateFile,
 } from './lesson-files.js'
+import { findRepeatedWords, readTopics } from '../words/topic-files.js'
 
 async function main(): Promise<number> {
   const files = await findLessonFiles(CONTENT_DIR)
@@ -31,7 +32,15 @@ async function main(): Promise<number> {
     }
   }
 
-  const crossErrors = checkWordReferences(lessons)
+  const { topics, errors: topicErrors } = await readTopics()
+  const lessonWordIds = lessons.flatMap(({ newWords }) =>
+    newWords.map(({ id }) => id),
+  )
+  const crossErrors = [
+    ...checkWordReferences(lessons),
+    ...topicErrors,
+    ...findRepeatedWords(topics, lessonWordIds),
+  ]
   for (const error of crossErrors) {
     console.error(`✗ ${error}`)
   }
@@ -39,8 +48,8 @@ async function main(): Promise<number> {
   const ok = invalidFiles === 0 && crossErrors.length === 0
   console.log(
     ok
-      ? `\nAll ${files.length} lesson(s) are valid.`
-      : `\n${invalidFiles} invalid file(s), ${crossErrors.length} cross-lesson error(s).`,
+      ? `\nAll ${files.length} lesson(s) and ${topics.length} word topic(s) are valid.`
+      : `\n${invalidFiles} invalid file(s), ${crossErrors.length} other error(s).`,
   )
   return ok ? 0 : 1
 }

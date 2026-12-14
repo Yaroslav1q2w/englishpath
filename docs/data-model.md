@@ -55,7 +55,7 @@ for file in backend/src/database/migrations/*.sql; do
 done
 ```
 
-Далі — `backend/.env` за зразком `backend/.env.example` та імпорт слів: `npm run words:import -w backend`. Його можна повторювати: слова, які вже є в базі, він не змінює.
+Далі — `backend/.env` за зразком `backend/.env.example` та імпорт слів: `npm run words:import -w backend`. Він додає слова CEFR-J як чернетки й публікує теми з `content/words/`. Його можна повторювати: опубліковані слова оновлюються з файлів, решта не змінюється.
 
 Перевірка обмежень — на окремій базі `englishpath_test`, де є лише міграції:
 
