@@ -60,6 +60,7 @@ Run from the repository root. Add `-w frontend`, `-w backend` or `-w packages/do
 - [docs/architecture.md](docs/architecture.md) — system overview, repository structure, how features are built
 - [docs/frontend.md](docs/frontend.md) — frontend stack, state management, Feature-Sliced Design
 - [docs/backend.md](docs/backend.md) — backend stack, layers, API contracts, security
+- [docs/data-model.md](docs/data-model.md) — database tables, keys and constraints
 - [docs/design.md](docs/design.md) — colors, typography, components, screens
 - [docs/specs/](docs/specs/) — feature specs
 - [docs/lesson-format.md](docs/lesson-format.md) — lesson JSON format
