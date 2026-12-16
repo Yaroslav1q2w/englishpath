@@ -21,10 +21,19 @@
 ## Структура
 
 - `frontend/src/` — FSD: `app/`, `pages/`, `widgets/`, `features/`, `entities/`, `shared/`. Шар створюємо, коли в ньому з'являється код. Імпорти через `@/`.
-- `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `lessons/`, `words/`, далі `auth/`…), `config/` — змінні оточення, `database/` — підключення й міграції. У модулі: controller → service; з появою бази — repository.
-- `backend/src/**/*.spec.ts` — unit-тести поруч із кодом; `backend/test/*.e2e-spec.ts` — e2e-тести через HTTP.
-- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `course-progress.ts` (які уроки відкрито), `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
-- `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`).
+- `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `lessons/`, `words/`, далі `auth/`…), `config/` — змінні оточення, `database/` — підключення й міграції, `content/` — читання й перевірка файлів `content/`. У модулі: controller → service → repository; шар додаємо, коли йому є що робити (`health/` — лише контролер).
+- Тести лежать поруч із кодом. Суфікс залежить від частини: бекенд і domain — `*.spec.ts`, e2e — `backend/test/*.e2e-spec.ts`, фронтенд — `*.test.ts(x)` (спільне — `frontend/src/test/`). Кожен Vitest шукає лише свій суфікс, тож тест із чужим просто не запуститься.
+- `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `course-progress.ts` (які уроки відкрито), `reading-text.ts` (розмітка `[worked](work-verb)` у тексті й діалозі), `emphasis.ts` (виділення `**...**` у граматиці), `word-topic.schema.ts` (тема словника), `word-progress.ts` (статус теми за вивченими словами), `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
+- `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`); `content/words/<тема>.json` — теми словника; `content/words/cefr-j-1.5.csv` — список CEFR-J, не редагуємо.
+
+## Звідки беруться дані
+
+- **Уроки — з файлів.** `LessonsRepository` під час старту API читає `content/` у пам'ять, бази для уроків ще немає. Змінили JSON — перезапустіть API.
+- **Словник — з PostgreSQL.** `DatabaseModule` віддає `Pool` з `pg`, репозиторії пишуть параметризований SQL руками (ORM обираємо у v0.2). Теми в базі повторюють `content/words/`: змінили файл теми — запустіть `words:import`.
+- **Прогрес (уроки й слова) — у браузері**: Zustand `persist` у `localStorage`, дані перевіряє `mergePersisted(schema)`. Акаунтів поки немає.
+- `backend/src/configure-app.ts` спільний для `main.ts` і e2e-тестів: префікс `/api` (крім `/health`), глобальні `StandardSchemaValidationPipe` і `StandardSchemaSerializerInterceptor`. Вони діють лише там, де вказано схему.
+- Фронтенд звертається до відносного `/api` (Vite проксує його на `:3000`). `request()` з `@/shared/api` перевіряє відповідь схемою Zod, а в разі помилки кидає `ApiError` з `errorCode`.
+- Міграції — нумеровані SQL-файли в `backend/src/database/migrations/`. Інструменту міграцій ще немає: застосовуємо їх через `psql` (команда — в docs/data-model.md). Застосовану міграцію не редагуємо, пишемо нову з наступним номером. E2e-тести самі очищують базу й застосовують усі міграції; вони відмовляються працювати з базою, назва якої не закінчується на `_test` (адреса — `TEST_DATABASE_URL`, без неї — локальна `englishpath_test`).
 
 ## NestJS 12: на що зважати
 
@@ -52,9 +61,11 @@
 npm workspaces: один `npm install` і один `package-lock.json` у корені. Команди — з кореня, одна частина — через `-w frontend`, `-w backend`, `-w packages/domain`.
 
 - `npm run dev` — усе разом: сайт http://localhost:5173, API http://localhost:3000 (перевірка: `/health`), збірка `packages/domain`. Окремо — `npm run dev:frontend`, `npm run dev:backend`
-- `npm run check` — усе, що перевіряє CI: збірка, лінтер, формат, типи, тести
+- `npm run check` — усе, що перевіряє CI: збірка, лінтер (на фронтенді з ним Steiger), формат, типи, тести. Сюди входять і e2e, тож потрібен запущений PostgreSQL з базою `englishpath_test`
 - `npm test -w packages/domain`, `npm run test:watch -w packages/domain` — тести правил
+- `npm test -w frontend`, `npm run test:watch -w frontend` — тести фронтенду
 - `npm test -w backend`, `npm run test:e2e -w backend` (e2e потрібна база: `createdb englishpath_test`)
+- Один файл або тест: шлях — від папки частини, після `--`: `npm test -w backend -- src/lessons/public-lesson.spec.ts -t "answer"`, `npm run test:e2e -w backend -- test/lessons.e2e-spec.ts`
 - `npm run format` — відформатувати все
 - `npm run content:validate -w backend` — перевірити всі уроки й теми слів у `content/`
 - `npm run words:import -w backend` — завантажити слова CEFR-J і теми з `content/words/` у базу (потрібен `backend/.env`)

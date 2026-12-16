@@ -1,19 +1,22 @@
+import type { ReactNode } from 'react'
 import { cn } from 'cn'
 import { Volume2 } from 'lucide-react'
-import { canSpeak, speak } from '../lib/speech'
+import { canSpeak, speak, speakAll } from '../lib/speech'
+import { Button } from './button'
 
 interface SpeakButtonProps {
   text: string
+  label?: string
   className?: string
 }
 
-export function SpeakButton({ text, className }: SpeakButtonProps) {
+export function SpeakButton({ text, label, className }: SpeakButtonProps) {
   if (!canSpeak()) return null
 
   return (
     <button
       type="button"
-      aria-label={`Прослухати ${text}`}
+      aria-label={label ?? `Прослухати ${text}`}
       onClick={() => speak(text)}
       className={cn(
         'grid size-11 shrink-0 place-items-center rounded-full bg-secondary text-sage-strong transition-colors duration-150 hover:bg-primary hover:text-primary-foreground',
@@ -22,5 +25,21 @@ export function SpeakButton({ text, className }: SpeakButtonProps) {
     >
       <Volume2 className="size-5" aria-hidden />
     </button>
+  )
+}
+
+interface ListenButtonProps {
+  texts: readonly string[]
+  children: ReactNode
+}
+
+export function ListenButton({ texts, children }: ListenButtonProps) {
+  if (!canSpeak()) return null
+
+  return (
+    <Button type="button" variant="outline" onClick={() => speakAll(texts)}>
+      <Volume2 aria-hidden />
+      {children}
+    </Button>
   )
 }

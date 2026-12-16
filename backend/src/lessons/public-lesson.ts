@@ -1,12 +1,12 @@
 import {
+  type ExerciseSet,
   type Lesson,
   type LessonSummary,
-  type PublicExercise,
+  type PublicExerciseSet,
   type PublicLesson,
-  type PublicReadingQuestion,
-  type Task,
   type Word,
-  lessonTasks,
+  itemId,
+  lessonSets,
   sentenceWords,
 } from '@englishpath/domain'
 
@@ -14,17 +14,6 @@ export function toPublicLesson(
   lesson: Lesson,
   reviewWords: Word[],
 ): PublicLesson {
-  const questions: PublicReadingQuestion[] = []
-  const exercises: PublicExercise[] = []
-  for (const { taskId, task } of lessonTasks(lesson)) {
-    if (task.type === 'reading_question') {
-      const { type, question, options } = task
-      questions.push({ type, taskId, question, options })
-    } else {
-      exercises.push(toPublicExercise(taskId, task))
-    }
-  }
-
   return {
     id: lesson.id,
     level: lesson.level,
@@ -32,16 +21,15 @@ export function toPublicLesson(
     lesson: lesson.lesson,
     title: lesson.title,
     intro: lesson.intro,
+    goals: lesson.goals,
     studyTip: lesson.studyTip,
+    warmUp: lesson.warmUp ?? null,
     newWords: lesson.newWords,
     reviewWords,
     grammar: lesson.grammar,
-    reading: {
-      title: lesson.reading.title,
-      text: lesson.reading.text,
-      questions,
-    },
-    exercises,
+    reading: lesson.reading,
+    dialogue: lesson.dialogue ?? null,
+    exercises: lessonSets(lesson).map(({ id, set }) => toPublicSet(id, set)),
   }
 }
 
@@ -54,44 +42,125 @@ export function toLessonSummary(lesson: Lesson): LessonSummary {
     title: lesson.title,
     intro: lesson.intro,
     wordCount: lesson.newWords.length,
-    taskCount: lessonTasks(lesson).length,
+    exerciseCount: lesson.exercises.filter(({ section }) => section !== 'test')
+      .length,
   }
 }
 
-function toPublicExercise(
-  taskId: string,
-  task: Exclude<Task, { type: 'reading_question' }>,
-): PublicExercise {
-  switch (task.type) {
-    case 'choose_translation':
+export function toPublicSet(id: string, set: ExerciseSet): PublicExerciseSet {
+  const fields = {
+    id,
+    section: set.section,
+    title: set.title,
+    instruction: set.instruction,
+  }
+  switch (set.type) {
+    case 'choose':
       return {
-        type: task.type,
-        taskId,
-        wordId: task.wordId,
-        options: task.options,
+        ...fields,
+        type: set.type,
+        promptLang: set.promptLang,
+        optionsLang: set.optionsLang,
+        items: set.items.map(({ prompt, options }, index) => ({
+          id: itemId(index),
+          prompt,
+          options,
+        })),
       }
-    case 'match_pairs':
-      return { type: task.type, taskId, wordIds: task.wordIds }
+    case 'true_false':
+      return {
+        ...fields,
+        type: set.type,
+        items: set.items.map(({ statement }, index) => ({
+          id: itemId(index),
+          statement,
+        })),
+      }
+    case 'match':
+      return {
+        ...fields,
+        type: set.type,
+        rights: hideOrder(set.items.map(({ right }) => right)),
+        items: set.items.map(({ left }, index) => ({
+          id: itemId(index),
+          left,
+        })),
+      }
     case 'fill_gap':
       return {
-        type: task.type,
-        taskId,
-        sentence: task.sentence,
-        hint: task.hint,
+        ...fields,
+        type: set.type,
+        bank: set.bank
+          ? sorted(set.items.map(({ accepted }) => accepted[0]))
+          : [],
+        items: set.items.map(({ sentence, hint }, index) => ({
+          id: itemId(index),
+          sentence,
+          hint,
+        })),
+      }
+    case 'write_sentence':
+      return {
+        ...fields,
+        type: set.type,
+        promptLang: set.promptLang,
+        prefill: set.prefill,
+        items: set.items.map(({ prompt, cue }, index) => ({
+          id: itemId(index),
+          prompt,
+          cue,
+        })),
       }
     case 'build_sentence':
       return {
-        type: task.type,
-        taskId,
-        uk: task.uk,
-        words: hideOrder(sentenceWords(task.answer)),
+        ...fields,
+        type: set.type,
+        items: set.items.map(({ uk, answer }, index) => ({
+          id: itemId(index),
+          uk,
+          words: hideOrder(sentenceWords(answer)),
+        })),
+      }
+    case 'order':
+      return {
+        ...fields,
+        type: set.type,
+        items: set.items.map(({ lines }, index) => ({
+          id: itemId(index),
+          lines: hideOrder(lines),
+        })),
+      }
+    case 'categorize':
+      return {
+        ...fields,
+        type: set.type,
+        groups: set.groups,
+        items: set.items.map(({ text }, index) => ({
+          id: itemId(index),
+          text,
+        })),
       }
   }
 }
 
 // Alphabetical rather than random, so the response can be cached.
-export function hideOrder(words: string[]): string[] {
-  const sorted = [...words].sort((a, b) => a.localeCompare(b, 'en'))
-  const isAnswer = sorted.every((word, index) => word === words[index])
-  return isAnswer ? sorted.reverse() : sorted
+// A rotation of the alphabetical order: stable between requests, and the one
+// that leaves the fewest values where the answer has them.
+export function hideOrder(values: string[]): string[] {
+  const alphabetical = sorted(values)
+  const inPlace = (order: string[]) =>
+    order.filter((value, index) => value === values[index]).length
+  return alphabetical
+    .map((_, shift) => [
+      ...alphabetical.slice(shift),
+      ...alphabetical.slice(0, shift),
+    ])
+    .reduce(
+      (best, order) => (inPlace(order) < inPlace(best) ? order : best),
+      alphabetical,
+    )
+}
+
+function sorted(values: string[]): string[] {
+  return [...values].sort((a, b) => a.localeCompare(b, 'en'))
 }

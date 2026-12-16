@@ -30,16 +30,6 @@ export function VocabularyPage() {
           </ol>
         )}
       </TopicsLoader>
-      <p className="max-w-[65ch] text-sm text-muted-foreground">
-        Рівні слів — за списком{' '}
-        <a
-          href="http://www.cefr-j.org/download.html"
-          className="text-sage-strong underline underline-offset-4"
-        >
-          CEFR-J Wordlist 1.5
-        </a>{' '}
-        (Yukio Tono, Tokyo University of Foreign Studies).
-      </p>
     </Container>
   )
 }

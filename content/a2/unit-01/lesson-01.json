@@ -4,8 +4,30 @@
   "unit": 1,
   "lesson": 1,
   "title": "Мій звичайний тиждень",
-  "intro": "Після уроку ти зможеш розповісти про свій звичайний тиждень: що робиш зазвичай, іноді й ніколи.",
+  "intro": "Після уроку ти зможеш розповісти про свій звичайний тиждень: що робиш зазвичай, як часто і чого не робиш ніколи.",
+  "goals": [
+    "Розповісти про свій день: get up, have breakfast, go to work, get home, go to bed.",
+    "Сказати, як часто щось робиш: usually, sometimes, hardly ever, never, once a week.",
+    "Утворювати Present Simple: he works, she doesn't cook, Do you relax?",
+    "Ставити слова частоти на правильне місце: I usually cook, I am never late."
+  ],
   "studyTip": "Складай приклади про себе: речення про власне життя запам'ятовуються краще за чужі.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "What time do you usually get up?",
+        "uk": "О котрій ти зазвичай встаєш?"
+      },
+      {
+        "en": "What do you do at the weekend?",
+        "uk": "Що ти робиш на вихідних?"
+      },
+      {
+        "en": "How often do you cook?",
+        "uk": "Як часто ти готуєш?"
+      }
+    ]
+  },
   "newWords": [
     {
       "id": "usually-adv",
@@ -13,7 +35,10 @@
       "partOfSpeech": "adv",
       "translation": "зазвичай",
       "ipa": "/ˈjuː.ʒu.ə.li/",
-      "example": { "en": "I usually get up at seven.", "uk": "Я зазвичай встаю о сьомій." }
+      "example": {
+        "en": "I usually get up at seven.",
+        "uk": "Я зазвичай встаю о сьомій."
+      }
     },
     {
       "id": "sometimes-adv",
@@ -21,7 +46,10 @@
       "partOfSpeech": "adv",
       "translation": "іноді",
       "ipa": "/ˈsʌm.taɪmz/",
-      "example": { "en": "I sometimes work from home.", "uk": "Я іноді працюю з дому." }
+      "example": {
+        "en": "I sometimes work from home.",
+        "uk": "Я іноді працюю з дому."
+      }
     },
     {
       "id": "never-adv",
@@ -40,7 +68,10 @@
       "partOfSpeech": "verb",
       "translation": "вставати (з ліжка)",
       "ipa": "/ɡet ˈʌp/",
-      "example": { "en": "He gets up early on Mondays.", "uk": "Він рано встає по понеділках." }
+      "example": {
+        "en": "He gets up early on Mondays.",
+        "uk": "Він рано встає по понеділках."
+      }
     },
     {
       "id": "early-adv",
@@ -48,7 +79,10 @@
       "partOfSpeech": "adv",
       "translation": "рано",
       "ipa": "/ˈɜː.li/",
-      "example": { "en": "We start work early.", "uk": "Ми починаємо роботу рано." }
+      "example": {
+        "en": "We start work early.",
+        "uk": "Ми починаємо роботу рано."
+      }
     },
     {
       "id": "busy-adj",
@@ -56,7 +90,10 @@
       "partOfSpeech": "adj",
       "translation": "зайнятий",
       "ipa": "/ˈbɪz.i/",
-      "example": { "en": "I am very busy on weekdays.", "uk": "Я дуже зайнятий у будні." }
+      "example": {
+        "en": "I am very busy on weekdays.",
+        "uk": "Я дуже зайнятий у будні."
+      }
     },
     {
       "id": "weekend-noun",
@@ -97,166 +134,2116 @@
       "partOfSpeech": "verb",
       "translation": "відпочивати",
       "ipa": "/rɪˈlæks/",
-      "example": { "en": "On Sundays I relax at home.", "uk": "У неділю я відпочиваю вдома." }
+      "example": {
+        "en": "On Sundays I relax at home.",
+        "uk": "У неділю я відпочиваю вдома."
+      }
+    },
+    {
+      "id": "have-breakfast-phrase",
+      "word": "have breakfast",
+      "partOfSpeech": "phrase",
+      "translation": "снідати",
+      "ipa": "/ˌhæv ˈbrek.fəst/",
+      "example": {
+        "en": "We have breakfast at eight.",
+        "uk": "Ми снідаємо о восьмій."
+      }
+    },
+    {
+      "id": "take-a-shower-phrase",
+      "word": "take a shower",
+      "partOfSpeech": "phrase",
+      "translation": "приймати душ",
+      "ipa": "/ˌteɪk ə ˈʃaʊ.ə/",
+      "example": {
+        "en": "I take a shower every morning.",
+        "uk": "Я щоранку приймаю душ."
+      }
+    },
+    {
+      "id": "go-to-work-phrase",
+      "word": "go to work",
+      "partOfSpeech": "phrase",
+      "translation": "ходити (їздити) на роботу",
+      "ipa": "/ˌɡəʊ tə ˈwɜːk/",
+      "example": {
+        "en": "She goes to work by bus.",
+        "uk": "Вона їздить на роботу автобусом."
+      }
+    },
+    {
+      "id": "work-from-home-phrase",
+      "word": "work from home",
+      "partOfSpeech": "phrase",
+      "translation": "працювати з дому",
+      "ipa": "/ˌwɜːk frəm ˈhəʊm/",
+      "example": {
+        "en": "I work from home on Fridays.",
+        "uk": "По п'ятницях я працюю з дому."
+      }
+    },
+    {
+      "id": "get-home-phrase",
+      "word": "get home",
+      "partOfSpeech": "phrase",
+      "translation": "приходити додому",
+      "ipa": "/ˌɡet ˈhəʊm/",
+      "example": {
+        "en": "He gets home at six.",
+        "uk": "Він приходить додому о шостій."
+      }
+    },
+    {
+      "id": "do-the-shopping-phrase",
+      "word": "do the shopping",
+      "partOfSpeech": "phrase",
+      "translation": "робити покупки",
+      "ipa": "/ˌduː ðə ˈʃɒp.ɪŋ/",
+      "example": {
+        "en": "We do the shopping on Saturdays.",
+        "uk": "Ми робимо покупки по суботах."
+      }
+    },
+    {
+      "id": "go-to-bed-phrase",
+      "word": "go to bed",
+      "partOfSpeech": "phrase",
+      "translation": "лягати спати",
+      "ipa": "/ˌɡəʊ tə ˈbed/",
+      "example": {
+        "en": "I usually go to bed at eleven.",
+        "uk": "Я зазвичай лягаю спати об одинадцятій."
+      }
+    },
+    {
+      "id": "hardly-ever-adv",
+      "word": "hardly ever",
+      "partOfSpeech": "adv",
+      "translation": "майже ніколи",
+      "ipa": "/ˌhɑːd.li ˈev.ə/",
+      "example": {
+        "en": "I hardly ever watch TV.",
+        "uk": "Я майже ніколи не дивлюся телевізор."
+      }
+    },
+    {
+      "id": "once-a-week-phrase",
+      "word": "once a week",
+      "partOfSpeech": "phrase",
+      "translation": "раз на тиждень",
+      "ipa": "/ˌwʌns ə ˈwiːk/",
+      "example": {
+        "en": "We visit my parents once a week.",
+        "uk": "Ми відвідуємо моїх батьків раз на тиждень."
+      }
+    },
+    {
+      "id": "twice-a-week-phrase",
+      "word": "twice a week",
+      "partOfSpeech": "phrase",
+      "translation": "двічі на тиждень",
+      "ipa": "/ˌtwaɪs ə ˈwiːk/",
+      "example": {
+        "en": "She goes to the gym twice a week.",
+        "uk": "Вона ходить у спортзал двічі на тиждень."
+      }
     }
   ],
   "reviewWords": [],
   "grammar": {
     "topic": "Present Simple: звички й розпорядок",
-    "summary": "Present Simple описує те, що відбувається регулярно: звички, розпорядок дня, факти про тебе.",
-    "usage": [
-      "Звички й розпорядок: I get up at seven.",
-      "Як часто щось робимо — зі словами usually, sometimes, never.",
-      "Факти про себе: I work in IT."
-    ],
-    "formation": [
+    "summary": "Present Simple — найуживаніший час в англійській. Ним розповідають про те, що повторюється: звички, розпорядок дня, факти про себе. Розберемо його крок за кроком: коли вживати, як будувати ствердження, заперечення й питання і куди ставити usually, sometimes, never.",
+    "points": [
       {
-        "label": "Ствердження",
-        "pattern": "I / you / we / they + дієслово; he / she / it + дієслово + -s",
-        "example": { "en": "She works from home.", "uk": "Вона працює з дому." }
+        "title": "Коли вживаємо Present Simple",
+        "explanation": [
+          "Уяви, що розповідаєш другові про свій звичайний тиждень: о котрій встаєш, де працюєш, що робиш на вихідних. Усе це — Present Simple. Це час для того, що **повторюється** або є **правдою про тебе** довгий час.",
+          "Перш ніж будувати речення, постав собі одне питання: це буває **регулярно** чи відбувається **просто зараз**? Якщо регулярно — Present Simple. Для того, що відбувається в цю хвилину, є інший час, Present Continuous. Його розберемо в наступному уроці."
+        ],
+        "tables": [
+          {
+            "head": ["Що описуємо", "Приклад", "Переклад"],
+            "rows": [
+              [
+                "Звичку",
+                "I **drink** coffee every morning.",
+                "Я п'ю каву щоранку."
+              ],
+              [
+                "Розпорядок дня",
+                "We **start** work at nine.",
+                "Ми починаємо роботу о дев'ятій."
+              ],
+              [
+                "Факт про себе",
+                "My sister **works** in a bank.",
+                "Моя сестра працює в банку."
+              ],
+              [
+                "Як часто",
+                "I **cook** twice a week.",
+                "Я готую двічі на тиждень."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "I **get up** at seven every day.",
+            "uk": "Я встаю о сьомій щодня."
+          },
+          {
+            "en": "My husband **works** from home.",
+            "uk": "Мій чоловік працює з дому."
+          },
+          {
+            "en": "We **do** the shopping on Saturdays.",
+            "uk": "Ми робимо покупки в суботу."
+          },
+          {
+            "en": "They **go** to bed late at the weekend.",
+            "uk": "На вихідних вони лягають спати пізно."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській «я працюю» означає і «працюю взагалі», і «працюю саме зараз». В англійській це два різні часи: I **work** — регулярно, взагалі; I **am working** — саме зараз. Тому щоразу питай себе: регулярно чи зараз?"
+          },
+          {
+            "kind": "remember",
+            "text": "Слова-підказки для Present Simple: every day, every morning, on Mondays, at the weekend, always, usually, often, sometimes, never."
+          }
+        ]
       },
       {
-        "label": "Заперечення",
-        "pattern": "don't / doesn't + дієслово",
-        "example": { "en": "He doesn't cook.", "uk": "Він не готує." }
+        "title": "Ствердження: I work, she works",
+        "explanation": [
+          "Тут майже нічого не треба вчити: беремо дієслово таким, як воно є в словнику, і ставимо після того, хто діє. I **work**. You **work**. We **work**. They **work**.",
+          "Одне правило треба запам'ятати: якщо діє **he, she або it** — одна людина чи одна річ, — до дієслова додаємо **-s**. She work**s**. He cook**s**. It open**s** at nine.",
+          "he / she / it — це не лише самі займенники. Будь-яка одна людина чи річ теж: my mum, Tom, our boss, the shop. My mum work**s** in a school. The shop open**s** at nine."
+        ],
+        "tables": [
+          {
+            "head": ["Хто діє", "Дієслово", "Приклад"],
+            "rows": [
+              ["I", "work", "I **work** in an office."],
+              ["you", "work", "You **work** a lot."],
+              ["we / they", "work", "They **work** from home."],
+              ["he / she / it", "work**s**", "She work**s** from home."],
+              [
+                "my mum, Tom, the shop…",
+                "work**s**",
+                "My brother work**s** in IT."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "I **get up** at seven, but my husband get**s** up at six.",
+            "uk": "Я встаю о сьомій, а мій чоловік — о шостій."
+          },
+          {
+            "en": "Anna cook**s** dinner every evening.",
+            "uk": "Анна готує вечерю щовечора."
+          },
+          {
+            "en": "The bus leave**s** at 8:15.",
+            "uk": "Автобус відходить о 8:15."
+          },
+          {
+            "en": "Our children **go** to school by bus.",
+            "uk": "Наші діти їздять до школи автобусом."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Найчастіша помилка українців в англійській — забути -s: She work from home. Перевіряй себе щоразу, коли в реченні he, she, it або чиєсь ім'я."
+          },
+          {
+            "kind": "remember",
+            "text": "Одна людина чи річ → дієслово + -s. Кілька людей або I / you → без змін: My parents **work**, але My dad work**s**."
+          }
+        ]
       },
       {
-        "label": "Питання",
-        "pattern": "Do / Does + підмет + дієслово?",
-        "example": { "en": "Do you relax at the weekend?", "uk": "Ти відпочиваєш на вихідних?" }
+        "title": "Правопис і вимова: works, watches, studies",
+        "explanation": [
+          "Зазвичай -s просто додаємо в кінець: work → work**s**, cook → cook**s**. Але деякі дієслова змінюються трохи інакше. Таких правил лише кілька, і всі вони залежать від того, на що закінчується дієслово.",
+          "Вимова теж важлива: -s звучить по-різному. Якщо одразу не виходить — не страшно, тебе зрозуміють. Але після s, sh, ch, x закінчення **-es** звучить як окремий склад /ɪz/: watch — watch**es** (два склади)."
+        ],
+        "tables": [
+          {
+            "caption": "Правопис",
+            "head": ["Дієслово закінчується на", "Що робимо", "Приклади"],
+            "rows": [
+              [
+                "більшість дієслів",
+                "додаємо -s",
+                "work → work**s**, cook → cook**s**, get → get**s**"
+              ],
+              [
+                "-s, -ss, -sh, -ch, -x, -o",
+                "додаємо -es",
+                "relax → relax**es**, wash → wash**es**, watch → watch**es**, go → go**es**, do → do**es**"
+              ],
+              [
+                "приголосна + y",
+                "y змінюємо на -ies",
+                "study → stud**ies**, try → tr**ies**"
+              ],
+              [
+                "голосна + y",
+                "додаємо -s",
+                "play → play**s**, enjoy → enjoy**s**"
+              ],
+              ["have", "особлива форма", "have → **has**"]
+            ]
+          },
+          {
+            "caption": "Вимова",
+            "head": ["Звук", "Коли", "Приклади"],
+            "rows": [
+              [
+                "/s/",
+                "після глухих звуків p, t, k, f",
+                "work**s**, get**s**, cook**s**"
+              ],
+              [
+                "/z/",
+                "після дзвінких звуків і голосних",
+                "play**s**, go**es**, live**s**"
+              ],
+              [
+                "/ɪz/",
+                "після s, sh, ch, x — це окремий склад",
+                "relax**es**, wash**es**, watch**es**"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "She watch**es** TV in the evening.",
+            "uk": "Вона дивиться телевізор увечері."
+          },
+          {
+            "en": "He stud**ies** English twice a week.",
+            "uk": "Він вчить англійську двічі на тиждень."
+          },
+          {
+            "en": "My son play**s** football on Saturdays.",
+            "uk": "Мій син грає у футбол по суботах."
+          },
+          {
+            "en": "Ann **has** breakfast at eight.",
+            "uk": "Анна снідає о восьмій."
+          },
+          {
+            "en": "Tom **does** the shopping on Fridays.",
+            "uk": "Том робить покупки щоп'ятниці."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "have для he / she / it стає **has**: I **have** breakfast, але She **has** breakfast. Форми haves немає."
+          },
+          {
+            "kind": "attention",
+            "text": "do і go теж отримують -es: he **does**, she **goes**. does вимовляється /dʌz/ — не так, як пишеться."
+          }
+        ]
+      },
+      {
+        "title": "Заперечення: don't і doesn't",
+        "explanation": [
+          "В українській заперечення просте: ставимо «не» перед дієсловом — я **не** готую. В англійській так не можна: перед дієсловом потрібне допоміжне слово **don't** або **doesn't**.",
+          "**don't** (скорочено від do not) — для I, you, we, they. **doesn't** (does not) — для he, she, it.",
+          "Головна пастка: -s з дієслова «переходить» у doesn't. Тому після doesn't дієслово завжди без -s: She **doesn't work**, а не She doesn't works. Одного -s у реченні досить."
+        ],
+        "tables": [
+          {
+            "head": ["Хто", "Як утворюємо", "Приклад"],
+            "rows": [
+              [
+                "I / you / we / they",
+                "don't + дієслово",
+                "I **don't cook** on weekdays."
+              ],
+              [
+                "he / she / it",
+                "doesn't + дієслово",
+                "He **doesn't cook** at all."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "We **don't watch** TV in the morning.",
+            "uk": "Ми не дивимося телевізор зранку."
+          },
+          {
+            "en": "My husband **doesn't work** on Fridays.",
+            "uk": "Мій чоловік не працює по п'ятницях."
+          },
+          {
+            "en": "I **don't drink** coffee after six.",
+            "uk": "Я не п'ю каву після шостої."
+          },
+          {
+            "en": "Kate **doesn't get up** early at the weekend.",
+            "uk": "Кейт не встає рано на вихідних."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Дослівно «I not cook» сказати не можна. Без don't / doesn't заперечення в Present Simple не буває."
+          },
+          {
+            "kind": "attention",
+            "text": "never уже означає «ніколи не». Тому don't з ним не потрібне: I **never** cook, а не I don't never cook."
+          },
+          {
+            "kind": "remember",
+            "text": "У розмові майже завжди кажуть скорочено: don't, doesn't. Повні do not, does not трапляються в офіційних текстах."
+          }
+        ]
+      },
+      {
+        "title": "Питання і короткі відповіді",
+        "explanation": [
+          "Українське питання часто відрізняється від ствердження лише інтонацією: «Ти готуєш?». В англійській потрібне допоміжне слово на самому початку: **Do** або **Does**.",
+          "Схема: **Do / Does** + хто + дієслово? Does — для he, she, it. І знову -s переходить у does, тому дієслово без -s: **Does** she **work** from home?",
+          "Відповідати одним словом Yes чи No звучить різкувато. Зазвичай додають коротку відповідь: хто + do / does / don't / doesn't. Основне дієслово не повторюють: Yes, I **do**. No, she **doesn't**."
+        ],
+        "tables": [
+          {
+            "head": ["Питання", "Так", "Ні"],
+            "rows": [
+              ["**Do** you cook?", "Yes, I **do**.", "No, I **don't**."],
+              [
+                "**Does** she work from home?",
+                "Yes, she **does**.",
+                "No, she **doesn't**."
+              ],
+              [
+                "**Do** they get up early?",
+                "Yes, they **do**.",
+                "No, they **don't**."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "**Do** you **relax** at the weekend? — Yes, I **do**.",
+            "uk": "Ти відпочиваєш на вихідних? — Так."
+          },
+          {
+            "en": "**Does** your brother **cook**? — No, he **doesn't**.",
+            "uk": "Твій брат готує? — Ні."
+          },
+          {
+            "en": "**Do** your parents **live** in Kyiv? — Yes, they **do**.",
+            "uk": "Твої батьки живуть у Києві? — Так."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Питання без Do / Does (You cook?) звучить як здивування, а не як звичайне запитання. Щоб просто спитати, починай з Do або Does."
+          },
+          {
+            "kind": "attention",
+            "text": "Після Does дієслово без -s: **Does** he **work**?, а не Does he works?"
+          }
+        ]
+      },
+      {
+        "title": "Питання з What time, Where, How often",
+        "explanation": [
+          "Щоб дізнатися подробиці — коли, де, як часто, — ставимо питальне слово **перед** do / does. Решта така сама, як у звичайному питанні.",
+          "Порядок завжди однаковий: питальне слово → do / does → хто → дієслово. Його варто вивчити як формулу."
+        ],
+        "tables": [
+          {
+            "head": ["Питальне слово", "do / does", "Хто", "Дієслово"],
+            "rows": [
+              ["What time", "do", "you", "get up?"],
+              ["Where", "does", "your sister", "work?"],
+              ["How often", "do", "you", "cook?"],
+              ["When", "does", "the shop", "open?"],
+              ["What", "do", "you", "do at the weekend?"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "What time **do** you **get up**? — At seven.",
+            "uk": "О котрій ти встаєш? — О сьомій."
+          },
+          {
+            "en": "How often **does** she **go** to the gym? — Twice a week.",
+            "uk": "Як часто вона ходить у спортзал? — Двічі на тиждень."
+          },
+          {
+            "en": "Where **do** your parents **live**? — In Odesa.",
+            "uk": "Де живуть твої батьки? — В Одесі."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській порядок слів вільний: «Де працює твоя сестра?», «Твоя сестра де працює?». В англійській він сталий, і do / does стоїть одразу після питального слова."
+          },
+          {
+            "kind": "attention",
+            "text": "What do you **do**? — тут два do. Перше допоміжне, воно робить речення питанням. Друге — звичайне дієслово «робити». А ще What do you do? означає «Ким ти працюєш?»."
+          },
+          {
+            "kind": "remember",
+            "text": "How often…? — «як часто?». Відповідь: every day, once a week, twice a week, sometimes, never."
+          }
+        ]
+      },
+      {
+        "title": "Як часто: always, usually, never",
+        "explanation": [
+          "Щоб сказати, як часто щось робиш, є два види слів, і стоять вони в різних місцях речення.",
+          "**Одне слово** — always, usually, often, sometimes, hardly ever, never. Ставимо його **перед** основним дієсловом: I **usually** get up at seven. She **never** cooks.",
+          "Але якщо в реченні є am / is / are, слово частоти стоїть **після** них: I am **never** late. He is **usually** busy.",
+          "**Вираз із кількох слів** — every day, once a week, twice a week, at the weekend. Його ставимо **в кінець** речення: I go to the gym **twice a week**."
+        ],
+        "tables": [
+          {
+            "caption": "Від найчастішого до найрідшого",
+            "head": ["Слово", "Значення", "Приклад"],
+            "rows": [
+              ["always", "завжди", "I **always** have breakfast."],
+              ["usually", "зазвичай", "She **usually** walks to work."],
+              ["often", "часто", "We **often** cook together."],
+              ["sometimes", "іноді", "He **sometimes** works late."],
+              ["hardly ever", "майже ніколи", "I **hardly ever** watch TV."],
+              ["never", "ніколи", "They **never** get up early."]
+            ]
+          },
+          {
+            "caption": "Де стоїть у реченні",
+            "head": ["Що є в реченні", "Де слово частоти", "Приклад"],
+            "rows": [
+              ["звичайне дієслово", "перед дієсловом", "I **usually** cook."],
+              [
+                "am / is / are",
+                "після am / is / are",
+                "I am **usually** at home."
+              ],
+              [
+                "don't / doesn't",
+                "між don't / doesn't і дієсловом",
+                "She doesn't **often** cook."
+              ],
+              [
+                "вираз: once a week, every day",
+                "у кінці речення",
+                "I cook **twice a week**."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "I **usually** get up at seven.",
+            "uk": "Я зазвичай встаю о сьомій."
+          },
+          {
+            "en": "My brother is **always** busy.",
+            "uk": "Мій брат завжди зайнятий."
+          },
+          {
+            "en": "We **hardly ever** go to bed early.",
+            "uk": "Ми майже ніколи не лягаємо рано."
+          },
+          {
+            "en": "I do the shopping **once a week**.",
+            "uk": "Я роблю покупки раз на тиждень."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "«Я ніколи не готую» — в українській два заперечення: «ніколи» і «не». В англійській досить одного: I **never** cook. Так само з hardly ever: I **hardly ever** watch TV — «майже ніколи не дивлюся»."
+          },
+          {
+            "kind": "remember",
+            "text": "Слово частоти — перед дієсловом, але після am / is / are: I **usually** cook. I am **usually** at home."
+          }
+        ]
       }
     ],
-    "examples": [
-      { "en": "I usually get up at seven.", "uk": "Я зазвичай встаю о сьомій." },
-      { "en": "My sister works in a bank.", "uk": "Моя сестра працює в банку." },
-      { "en": "We sometimes cook together.", "uk": "Ми іноді готуємо разом." },
-      { "en": "He never relaxes on weekdays.", "uk": "Він ніколи не відпочиває в будні." },
-      { "en": "Does she get up early?", "uk": "Вона рано встає?" }
-    ],
+    "cheatSheet": {
+      "caption": "Present Simple на одній сторінці",
+      "head": ["Форма", "I / you / we / they", "he / she / it"],
+      "rows": [
+        ["Ствердження", "I **work**.", "She work**s**."],
+        ["Заперечення", "I **don't work**.", "She **doesn't work**."],
+        ["Питання", "**Do** you **work**?", "**Does** she **work**?"],
+        [
+          "Коротка відповідь",
+          "Yes, I **do**. / No, I **don't**.",
+          "Yes, she **does**. / No, she **doesn't**."
+        ],
+        [
+          "Питання з подробицями",
+          "Where **do** you **work**?",
+          "Where **does** she **work**?"
+        ],
+        ["Слово частоти", "I **usually** work.", "She **usually** works."]
+      ]
+    },
     "commonMistakes": [
       {
         "wrong": "She work from home.",
-        "right": "She works from home.",
+        "right": "She work**s** from home.",
         "note": "Після he / she / it додаємо -s."
       },
       {
+        "wrong": "I not cook on Mondays.",
+        "right": "I **don't** cook on Mondays.",
+        "note": "Заперечення в Present Simple — лише з don't / doesn't."
+      },
+      {
         "wrong": "I am usually get up at seven.",
-        "right": "I usually get up at seven.",
+        "right": "I **usually get up** at seven.",
         "note": "У Present Simple перед дієсловом не потрібні am / is / are."
       },
       {
         "wrong": "I don't never cook.",
-        "right": "I never cook.",
-        "note": "never вже означає заперечення, don't не потрібне."
+        "right": "I **never** cook.",
+        "note": "never уже означає заперечення, don't не потрібне."
       },
       {
         "wrong": "Does she works?",
-        "right": "Does she work?",
+        "right": "Does she **work**?",
         "note": "Після does дієслово без -s."
+      },
+      {
+        "wrong": "Where she works?",
+        "right": "Where **does** she **work**?",
+        "note": "У питанні потрібне do / does одразу після питального слова."
+      },
+      {
+        "wrong": "He watchs TV.",
+        "right": "He watch**es** TV.",
+        "note": "Після -ch, -sh, -s, -x, -o додаємо -es: watches, goes."
+      },
+      {
+        "wrong": "She studys at night.",
+        "right": "She stud**ies** at night.",
+        "note": "Приголосна + y → -ies: study → studies."
+      },
+      {
+        "wrong": "I go never to bed early.",
+        "right": "I **never go** to bed early.",
+        "note": "Слово частоти стоїть перед основним дієсловом."
       }
     ],
-    "tip": "Слова usually, sometimes, never стоять перед основним дієсловом: I usually cook."
+    "tip": "Перевіряй кожне речення двома питаннями. Хто діє — he, she, it? Тоді потрібне -s або does / doesn't. Є в реченні does / doesn't? Тоді дієслово без -s."
   },
   "reading": {
     "title": "My week",
-    "text": "Hi! My name is Olena. I work in an office in Kyiv, so I am [busy](busy-adj) on weekdays. I [usually](usually-adv) [get up](get-up-verb) [early](early-adv), at half past six. I [sometimes](sometimes-adv) work from home on Fridays. In the evening I [cook](cook-verb) dinner with my husband. At the [weekend](weekend-noun) I [relax](relax-verb). I [never](never-adv) [get up](get-up-verb) [early](early-adv) on Saturdays! In my [free time](free-time-noun) I read books and walk in the park.",
-    "questions": [
+    "text": "Hi! My name is Olena. I'm thirty-two, and I work in an office in Kyiv, so I am [busy](busy-adj) on weekdays.\n\nI [usually](usually-adv) [get up](get-up-verb) [early](early-adv), at half past six. I [take a shower](take-a-shower-phrase) and [have breakfast](have-breakfast-phrase) with my husband, Andriy. Then I [go to work](go-to-work-phrase) by metro. Andriy is a designer, so he [works from home](work-from-home-phrase). I [sometimes](sometimes-adv) work from home too, but only on Fridays.\n\nI [get home](get-home-phrase) at about seven. In the evening we [cook](cook-verb) dinner together. I [hardly ever](hardly-ever-adv) watch TV, because I prefer books. I [go to bed](go-to-bed-phrase) at eleven.\n\nI go to the gym [twice a week](twice-a-week-phrase), on Tuesdays and Thursdays. On Saturday morning we [do the shopping](do-the-shopping-phrase), and we visit my parents [once a week](once-a-week-phrase), on Sundays.\n\nAt the [weekend](weekend-noun) I [relax](relax-verb). I [never](never-adv) [get up](get-up-verb) [early](early-adv) on Saturdays! In my [free time](free-time-noun) I read books and walk in the park."
+  },
+  "dialogue": {
+    "title": "Coffee break",
+    "situation": "Ольга і Сем працюють разом. На перерві вони п'ють каву й говорять про свій звичайний тиждень.",
+    "lines": [
       {
-        "id": "q1",
-        "question": "Where does Olena work?",
-        "options": [
-          { "id": "a", "text": "In a shop" },
-          { "id": "b", "text": "In an office" },
-          { "id": "c", "text": "At home every day" }
-        ],
-        "answer": "b"
+        "speaker": "Sam",
+        "text": "Morning, Olha! Do you want a coffee?",
+        "uk": "Доброго ранку, Ольго! Хочеш кави?"
       },
       {
-        "id": "q2",
-        "question": "When does she sometimes work from home?",
-        "options": [
-          { "id": "a", "text": "On Mondays" },
-          { "id": "b", "text": "On Fridays" },
-          { "id": "c", "text": "On Sundays" }
-        ],
-        "answer": "b"
+        "speaker": "Olha",
+        "text": "Yes, please! I [get up](get-up-verb) at six on weekdays, so I always need coffee.",
+        "uk": "Так, будь ласка! У будні я встаю о шостій, тож мені завжди потрібна кава."
       },
       {
-        "id": "q3",
-        "question": "What does she do at the weekend?",
-        "options": [
-          { "id": "a", "text": "She relaxes." },
-          { "id": "b", "text": "She works in the office." },
-          { "id": "c", "text": "She gets up at six." }
-        ],
-        "answer": "a"
+        "speaker": "Sam",
+        "text": "Six? That's [early](early-adv)! What do you do in the morning?",
+        "uk": "О шостій? Це рано! Що ти робиш уранці?"
+      },
+      {
+        "speaker": "Olha",
+        "text": "I [take a shower](take-a-shower-phrase), [have breakfast](have-breakfast-phrase) and walk my dog. What about you?",
+        "uk": "Приймаю душ, снідаю і вигулюю собаку. А ти?"
+      },
+      {
+        "speaker": "Sam",
+        "text": "I [usually](usually-adv) get up at eight. I [work from home](work-from-home-phrase) on Mondays and Fridays.",
+        "uk": "Я зазвичай встаю о восьмій. По понеділках і п'ятницях я працюю з дому."
+      },
+      {
+        "speaker": "Olha",
+        "text": "Lucky you! Do you [cook](cook-verb) in the evening?",
+        "uk": "Щасливчик! А ти готуєш увечері?"
+      },
+      {
+        "speaker": "Sam",
+        "text": "[Hardly ever](hardly-ever-adv). I'm not a good cook. My wife cooks, and I [do the shopping](do-the-shopping-phrase).",
+        "uk": "Майже ніколи. Я поганий кухар. Готує дружина, а я роблю покупки."
+      },
+      {
+        "speaker": "Olha",
+        "text": "And what do you do at the [weekend](weekend-noun)?",
+        "uk": "А що ти робиш на вихідних?"
+      },
+      {
+        "speaker": "Sam",
+        "text": "We play tennis [twice a week](twice-a-week-phrase), on Saturdays and Sundays. And you?",
+        "uk": "Ми граємо в теніс двічі на тиждень, у суботу й неділю. А ти?"
+      },
+      {
+        "speaker": "Olha",
+        "text": "I [relax](relax-verb)! I [never](never-adv) get up early at the weekend.",
+        "uk": "Я відпочиваю! На вихідних я ніколи не встаю рано."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "What do you do in the morning?",
+        "uk": "Що ти робиш уранці?"
+      },
+      {
+        "en": "How often do you…?",
+        "uk": "Як часто ти…?"
+      },
+      {
+        "en": "What about you? / And you?",
+        "uk": "А ти?"
+      },
+      {
+        "en": "Lucky you!",
+        "uk": "Пощастило тобі!"
+      },
+      {
+        "en": "That's early!",
+        "uk": "Це рано!"
       }
     ]
   },
   "exercises": [
     {
-      "type": "choose_translation",
-      "id": "e1",
-      "wordId": "usually-adv",
-      "options": [
-        { "id": "a", "text": "завжди" },
-        { "id": "b", "text": "зазвичай" },
-        { "id": "c", "text": "ніколи" },
-        { "id": "d", "text": "іноді" }
-      ],
-      "answer": "b"
+      "section": "words",
+      "type": "choose",
+      "title": "Вибери переклад",
+      "instruction": "Вибери правильний переклад слова.",
+      "optionsLang": "uk",
+      "items": [
+        {
+          "prompt": "usually",
+          "options": [
+            {
+              "id": "a",
+              "text": "завжди"
+            },
+            {
+              "id": "b",
+              "text": "зазвичай"
+            },
+            {
+              "id": "c",
+              "text": "ніколи"
+            },
+            {
+              "id": "d",
+              "text": "іноді"
+            }
+          ],
+          "answer": "b",
+          "explanation": "usually — зазвичай. «Завжди» — always."
+        },
+        {
+          "prompt": "busy",
+          "options": [
+            {
+              "id": "a",
+              "text": "вільний"
+            },
+            {
+              "id": "b",
+              "text": "зайнятий"
+            },
+            {
+              "id": "c",
+              "text": "втомлений"
+            },
+            {
+              "id": "d",
+              "text": "щасливий"
+            }
+          ],
+          "answer": "b",
+          "explanation": "busy — зайнятий. Протилежність — free."
+        },
+        {
+          "prompt": "hardly ever",
+          "options": [
+            {
+              "id": "a",
+              "text": "майже завжди"
+            },
+            {
+              "id": "b",
+              "text": "іноді"
+            },
+            {
+              "id": "c",
+              "text": "майже ніколи"
+            },
+            {
+              "id": "d",
+              "text": "часто"
+            }
+          ],
+          "answer": "c",
+          "explanation": "hardly ever — майже ніколи: I hardly ever watch TV."
+        },
+        {
+          "prompt": "get home",
+          "options": [
+            {
+              "id": "a",
+              "text": "виходити з дому"
+            },
+            {
+              "id": "b",
+              "text": "приходити додому"
+            },
+            {
+              "id": "c",
+              "text": "бути вдома"
+            },
+            {
+              "id": "d",
+              "text": "працювати з дому"
+            }
+          ],
+          "answer": "b",
+          "explanation": "get home — приходити (діставатися) додому."
+        },
+        {
+          "prompt": "do the shopping",
+          "options": [
+            {
+              "id": "a",
+              "text": "працювати в магазині"
+            },
+            {
+              "id": "b",
+              "text": "прибирати"
+            },
+            {
+              "id": "c",
+              "text": "робити покупки"
+            },
+            {
+              "id": "d",
+              "text": "готувати"
+            }
+          ],
+          "answer": "c",
+          "explanation": "do the shopping — робити покупки."
+        },
+        {
+          "prompt": "twice a week",
+          "options": [
+            {
+              "id": "a",
+              "text": "раз на тиждень"
+            },
+            {
+              "id": "b",
+              "text": "щотижня"
+            },
+            {
+              "id": "c",
+              "text": "двічі на тиждень"
+            },
+            {
+              "id": "d",
+              "text": "двічі на день"
+            }
+          ],
+          "answer": "c",
+          "explanation": "twice — двічі, once — раз."
+        },
+        {
+          "prompt": "go to bed",
+          "options": [
+            {
+              "id": "a",
+              "text": "вставати"
+            },
+            {
+              "id": "b",
+              "text": "лягати спати"
+            },
+            {
+              "id": "c",
+              "text": "застеляти ліжко"
+            },
+            {
+              "id": "d",
+              "text": "спати вдень"
+            }
+          ],
+          "answer": "b",
+          "explanation": "go to bed — лягати спати. Протилежне — get up."
+        },
+        {
+          "prompt": "weekend",
+          "options": [
+            {
+              "id": "a",
+              "text": "будні"
+            },
+            {
+              "id": "b",
+              "text": "тиждень"
+            },
+            {
+              "id": "c",
+              "text": "вихідні"
+            },
+            {
+              "id": "d",
+              "text": "кінець дня"
+            }
+          ],
+          "answer": "c",
+          "explanation": "weekend — вихідні (субота й неділя). Будні — weekdays."
+        }
+      ]
     },
     {
-      "type": "choose_translation",
-      "id": "e2",
-      "wordId": "busy-adj",
-      "options": [
-        { "id": "a", "text": "вільний" },
-        { "id": "b", "text": "зайнятий" },
-        { "id": "c", "text": "втомлений" },
-        { "id": "d", "text": "щасливий" }
-      ],
-      "answer": "b"
+      "section": "words",
+      "type": "match",
+      "title": "Склади вирази",
+      "instruction": "Поєднай дієслово з другою частиною виразу.",
+      "items": [
+        {
+          "left": "take",
+          "right": "a shower",
+          "explanation": "take a shower — приймати душ."
+        },
+        {
+          "left": "have",
+          "right": "breakfast",
+          "explanation": "have breakfast — снідати."
+        },
+        {
+          "left": "do",
+          "right": "the shopping",
+          "explanation": "do the shopping — робити покупки."
+        },
+        {
+          "left": "go",
+          "right": "to bed",
+          "explanation": "go to bed — лягати спати."
+        },
+        {
+          "left": "get",
+          "right": "up",
+          "explanation": "get up — вставати."
+        },
+        {
+          "left": "work",
+          "right": "from home",
+          "explanation": "work from home — працювати з дому."
+        }
+      ]
     },
     {
-      "type": "match_pairs",
-      "id": "e3",
-      "wordIds": ["get-up-verb", "cook-verb", "relax-verb", "weekend-noun", "free-time-noun"]
+      "section": "words",
+      "type": "order",
+      "title": "Від «завжди» до «ніколи»",
+      "instruction": "Розстав слова частоти: від найчастішого до найрідшого.",
+      "items": [
+        {
+          "lines": [
+            "always",
+            "usually",
+            "often",
+            "sometimes",
+            "hardly ever",
+            "never"
+          ],
+          "explanation": "always (завжди) → usually (зазвичай) → often (часто) → sometimes (іноді) → hardly ever (майже ніколи) → never (ніколи)."
+        }
+      ]
     },
     {
+      "section": "words",
       "type": "fill_gap",
-      "id": "e4",
-      "sentence": "She ___ from home on Fridays.",
-      "hint": "work",
-      "accepted": ["works"]
+      "title": "Встав слово",
+      "instruction": "Встав слово з банку. Кожне слово — один раз.",
+      "bank": true,
+      "items": [
+        {
+          "sentence": "I ___ at seven every day.",
+          "accepted": ["get up"],
+          "explanation": "get up — вставати."
+        },
+        {
+          "sentence": "She starts work at six, so she gets up very ___.",
+          "accepted": ["early"],
+          "explanation": "early — рано."
+        },
+        {
+          "sentence": "I can't talk now — I'm very ___.",
+          "accepted": ["busy"],
+          "explanation": "busy — зайнятий."
+        },
+        {
+          "sentence": "My dad makes great pasta. He loves to ___.",
+          "accepted": ["cook"],
+          "explanation": "cook — готувати."
+        },
+        {
+          "sentence": "After work I sit on the sofa and ___.",
+          "accepted": ["relax"],
+          "explanation": "relax — відпочивати."
+        },
+        {
+          "sentence": "What do you do in your ___? — I read and swim.",
+          "accepted": ["free time"],
+          "explanation": "free time — вільний час."
+        },
+        {
+          "sentence": "On Saturday and Sunday — at the ___ — I sleep a lot.",
+          "accepted": ["weekend"],
+          "explanation": "weekend — вихідні."
+        },
+        {
+          "sentence": "I ___ watch TV — maybe once a year.",
+          "accepted": ["hardly ever"],
+          "explanation": "hardly ever — майже ніколи."
+        }
+      ]
     },
     {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Вибери форму",
+      "instruction": "Вибери правильну форму Present Simple.",
+      "items": [
+        {
+          "prompt": "She ___ in a bank.",
+          "options": [
+            {
+              "id": "a",
+              "text": "work"
+            },
+            {
+              "id": "b",
+              "text": "works"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Після he / she / it додаємо -s: she works."
+        },
+        {
+          "prompt": "They ___ dinner together.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cook"
+            },
+            {
+              "id": "b",
+              "text": "cooks"
+            }
+          ],
+          "answer": "a",
+          "explanation": "they — без -s: they cook."
+        },
+        {
+          "prompt": "My brother ___ TV in the morning.",
+          "options": [
+            {
+              "id": "a",
+              "text": "doesn't watch"
+            },
+            {
+              "id": "b",
+              "text": "don't watch"
+            }
+          ],
+          "answer": "a",
+          "explanation": "my brother = he, тому doesn't."
+        },
+        {
+          "prompt": "___ you relax at the weekend?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Does"
+            }
+          ],
+          "answer": "a",
+          "explanation": "you — Do you…?"
+        },
+        {
+          "prompt": "___ your sister get up early?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Does"
+            }
+          ],
+          "answer": "b",
+          "explanation": "your sister = she, тому Does."
+        },
+        {
+          "prompt": "He ___ home at seven.",
+          "options": [
+            {
+              "id": "a",
+              "text": "get"
+            },
+            {
+              "id": "b",
+              "text": "gets"
+            }
+          ],
+          "answer": "b",
+          "explanation": "he → gets."
+        },
+        {
+          "prompt": "We ___ work on Sundays.",
+          "options": [
+            {
+              "id": "a",
+              "text": "don't"
+            },
+            {
+              "id": "b",
+              "text": "doesn't"
+            }
+          ],
+          "answer": "a",
+          "explanation": "we — don't."
+        },
+        {
+          "prompt": "Where ___ Olena work?",
+          "options": [
+            {
+              "id": "a",
+              "text": "do"
+            },
+            {
+              "id": "b",
+              "text": "does"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Olena = she, тому does."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
       "type": "fill_gap",
-      "id": "e5",
-      "sentence": "He ___ dinner.",
-      "hint": "not / cook",
-      "accepted": ["doesn't cook", "does not cook"]
+      "title": "-s чи -es?",
+      "instruction": "Напиши дієслово у формі для he / she / it.",
+      "items": [
+        {
+          "sentence": "He ___ TV in the evening.",
+          "hint": "watch",
+          "accepted": ["watches"],
+          "explanation": "Після -ch додаємо -es: watches."
+        },
+        {
+          "sentence": "She ___ to work by bus.",
+          "hint": "go",
+          "accepted": ["goes"],
+          "explanation": "go → goes."
+        },
+        {
+          "sentence": "My son ___ his homework after school.",
+          "hint": "do",
+          "accepted": ["does"],
+          "explanation": "do → does."
+        },
+        {
+          "sentence": "Max ___ football on Saturdays.",
+          "hint": "play",
+          "accepted": ["plays"],
+          "explanation": "Голосна + y — просто -s: plays."
+        },
+        {
+          "sentence": "The shop ___ at nine.",
+          "hint": "close",
+          "accepted": ["closes"],
+          "explanation": "close → closes."
+        },
+        {
+          "sentence": "My mum ___ English in the evening.",
+          "hint": "study",
+          "accepted": ["studies"],
+          "explanation": "Приголосна + y → -ies: studies."
+        },
+        {
+          "sentence": "He ___ a new car.",
+          "hint": "have",
+          "accepted": ["has"],
+          "explanation": "have → has після he / she / it."
+        },
+        {
+          "sentence": "She ___ her teeth twice a day.",
+          "hint": "brush",
+          "accepted": ["brushes"],
+          "explanation": "Після -sh додаємо -es: brushes."
+        }
+      ]
     },
     {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Де стоїть слово частоти?",
+      "instruction": "Вибери правильний переклад речення.",
+      "promptLang": "uk",
+      "items": [
+        {
+          "prompt": "Я зазвичай встаю о сьомій.",
+          "options": [
+            {
+              "id": "a",
+              "text": "I usually get up at seven."
+            },
+            {
+              "id": "b",
+              "text": "I get up usually at seven."
+            },
+            {
+              "id": "c",
+              "text": "Usually I at seven get up."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Слово частоти — перед дієсловом: I usually get up."
+        },
+        {
+          "prompt": "Вона ніколи не запізнюється.",
+          "options": [
+            {
+              "id": "a",
+              "text": "She is never late."
+            },
+            {
+              "id": "b",
+              "text": "She never is late."
+            },
+            {
+              "id": "c",
+              "text": "She doesn't never late."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Після am / is / are слово частоти стоїть після: is never."
+        },
+        {
+          "prompt": "Ми іноді готуємо разом.",
+          "options": [
+            {
+              "id": "a",
+              "text": "We sometimes cook together."
+            },
+            {
+              "id": "b",
+              "text": "We cook sometimes together."
+            },
+            {
+              "id": "c",
+              "text": "We are sometimes cook together."
+            }
+          ],
+          "answer": "a",
+          "explanation": "sometimes — перед дієсловом cook."
+        },
+        {
+          "prompt": "Він майже ніколи не дивиться телевізор.",
+          "options": [
+            {
+              "id": "a",
+              "text": "He hardly ever watches TV."
+            },
+            {
+              "id": "b",
+              "text": "He doesn't hardly ever watch TV."
+            },
+            {
+              "id": "c",
+              "text": "He hardly ever watch TV."
+            }
+          ],
+          "answer": "a",
+          "explanation": "hardly ever уже означає «майже ніколи», doesn't не потрібне. І he → watches."
+        },
+        {
+          "prompt": "Я завжди зайнятий у будні.",
+          "options": [
+            {
+              "id": "a",
+              "text": "I am always busy on weekdays."
+            },
+            {
+              "id": "b",
+              "text": "I always am busy on weekdays."
+            },
+            {
+              "id": "c",
+              "text": "I always busy on weekdays."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Після am — always: I am always busy."
+        },
+        {
+          "prompt": "Вони ніколи не встають рано.",
+          "options": [
+            {
+              "id": "a",
+              "text": "They never get up early."
+            },
+            {
+              "id": "b",
+              "text": "They don't never get up early."
+            },
+            {
+              "id": "c",
+              "text": "They get never up early."
+            }
+          ],
+          "answer": "a",
+          "explanation": "never — уже заперечення, don't не потрібне."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Перетвори речення",
+      "instruction": "Перетвори речення так, як просить підказка. Напиши ціле речення.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "She cooks dinner.",
+          "cue": "заперечення",
+          "accepted": ["She doesn't cook dinner."],
+          "explanation": "she → doesn't + дієслово без -s."
+        },
+        {
+          "prompt": "You work from home.",
+          "cue": "питання",
+          "accepted": ["Do you work from home?"],
+          "explanation": "you → Do you…?"
+        },
+        {
+          "prompt": "He gets up early.",
+          "cue": "питання",
+          "accepted": ["Does he get up early?"],
+          "explanation": "he → Does he + дієслово без -s?"
+        },
+        {
+          "prompt": "They relax at the weekend.",
+          "cue": "заперечення",
+          "accepted": ["They don't relax at the weekend."],
+          "explanation": "they → don't."
+        },
+        {
+          "prompt": "Olena goes to work by metro.",
+          "cue": "питання",
+          "accepted": ["Does Olena go to work by metro?"],
+          "explanation": "Після does — go, а не goes."
+        },
+        {
+          "prompt": "I watch TV in the evening.",
+          "cue": "never",
+          "accepted": ["I never watch TV in the evening."],
+          "explanation": "never ставимо перед дієсловом, без don't."
+        },
+        {
+          "prompt": "My husband is late.",
+          "cue": "never",
+          "accepted": ["My husband is never late."],
+          "explanation": "Після is — never: is never late."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Знайди й виправ помилку",
+      "instruction": "У кожному реченні одна помилка. Виправ речення в полі.",
+      "promptLang": "en",
+      "prefill": true,
+      "items": [
+        {
+          "prompt": "She work from home.",
+          "accepted": ["She works from home."],
+          "explanation": "she → works."
+        },
+        {
+          "prompt": "I am usually get up at seven.",
+          "accepted": ["I usually get up at seven."],
+          "explanation": "У Present Simple перед дієсловом am не потрібне."
+        },
+        {
+          "prompt": "I don't never cook.",
+          "accepted": ["I never cook."],
+          "explanation": "never — уже заперечення."
+        },
+        {
+          "prompt": "Does she works on Fridays?",
+          "accepted": ["Does she work on Fridays?"],
+          "explanation": "Після does дієслово без -s."
+        },
+        {
+          "prompt": "He watchs TV every evening.",
+          "accepted": ["He watches TV every evening."],
+          "explanation": "watch → watches."
+        },
+        {
+          "prompt": "We go never to bed early.",
+          "accepted": ["We never go to bed early."],
+          "explanation": "never — перед дієсловом go."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "true_false",
+      "title": "Правда чи неправда?",
+      "instruction": "Прочитай текст і вибери: правда чи неправда.",
+      "items": [
+        {
+          "statement": "Olena works in a shop.",
+          "answer": false,
+          "explanation": "У тексті: I work in an office in Kyiv."
+        },
+        {
+          "statement": "She usually gets up at half past six.",
+          "answer": true,
+          "explanation": "У тексті: I usually get up early, at half past six."
+        },
+        {
+          "statement": "Andriy works from home.",
+          "answer": true,
+          "explanation": "У тексті: Andriy is a designer, so he works from home."
+        },
+        {
+          "statement": "Olena works from home every day.",
+          "answer": false,
+          "explanation": "Вона працює з дому only on Fridays."
+        },
+        {
+          "statement": "She often watches TV in the evening.",
+          "answer": false,
+          "explanation": "У тексті: I hardly ever watch TV."
+        },
+        {
+          "statement": "She goes to the gym twice a week.",
+          "answer": true,
+          "explanation": "У тексті: I go to the gym twice a week."
+        },
+        {
+          "statement": "Olena gets up early on Saturdays.",
+          "answer": false,
+          "explanation": "У тексті: I never get up early on Saturdays!"
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "choose",
+      "title": "Питання до тексту",
+      "instruction": "Вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "How does Olena go to work?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By metro"
+            },
+            {
+              "id": "b",
+              "text": "By bus"
+            },
+            {
+              "id": "c",
+              "text": "On foot"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Then I go to work by metro."
+        },
+        {
+          "prompt": "When does she get home?",
+          "options": [
+            {
+              "id": "a",
+              "text": "At about five"
+            },
+            {
+              "id": "b",
+              "text": "At about seven"
+            },
+            {
+              "id": "c",
+              "text": "At eleven"
+            }
+          ],
+          "answer": "b",
+          "explanation": "I get home at about seven."
+        },
+        {
+          "prompt": "What do they do on Saturday morning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They do the shopping."
+            },
+            {
+              "id": "b",
+              "text": "They visit her parents."
+            },
+            {
+              "id": "c",
+              "text": "They go to the gym."
+            }
+          ],
+          "answer": "a",
+          "explanation": "On Saturday morning we do the shopping."
+        },
+        {
+          "prompt": "How often do they visit her parents?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Once a week"
+            },
+            {
+              "id": "b",
+              "text": "Twice a week"
+            },
+            {
+              "id": "c",
+              "text": "Every day"
+            }
+          ],
+          "answer": "a",
+          "explanation": "We visit my parents once a week, on Sundays."
+        },
+        {
+          "prompt": "What does Olena do in her free time?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She watches TV."
+            },
+            {
+              "id": "b",
+              "text": "She reads books and walks in the park."
+            },
+            {
+              "id": "c",
+              "text": "She cooks."
+            }
+          ],
+          "answer": "b",
+          "explanation": "In my free time I read books and walk in the park."
+        }
+      ]
+    },
+    {
+      "section": "reading",
       "type": "fill_gap",
-      "id": "e6",
-      "sentence": "I ___ get up early on Saturdays.",
-      "hint": "ніколи",
-      "accepted": ["never"]
+      "title": "Перекажи текст",
+      "instruction": "Допиши речення про Олену. Дієслово — у формі для she.",
+      "items": [
+        {
+          "sentence": "Olena ___ to bed at eleven.",
+          "hint": "go",
+          "accepted": ["goes"],
+          "explanation": "she → goes."
+        },
+        {
+          "sentence": "Her husband ___ from home.",
+          "hint": "work",
+          "accepted": ["works"],
+          "explanation": "her husband = he → works."
+        },
+        {
+          "sentence": "In the evening she ___ dinner with her husband.",
+          "hint": "cook",
+          "accepted": ["cooks"],
+          "explanation": "she → cooks."
+        },
+        {
+          "sentence": "She ___ TV, because she prefers books.",
+          "hint": "hardly ever / watch",
+          "accepted": ["hardly ever watches"],
+          "explanation": "hardly ever — перед дієсловом, а дієслово з -es: watches."
+        },
+        {
+          "sentence": "She ___ to the gym on Tuesdays and Thursdays.",
+          "hint": "go",
+          "accepted": ["goes"],
+          "explanation": "she → goes."
+        }
+      ]
     },
     {
+      "section": "dialogue",
+      "type": "order",
+      "title": "Склади діалог",
+      "instruction": "Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Do you cook in the evening?",
+            "Hardly ever. I'm not a good cook.",
+            "So who cooks in your family?",
+            "My wife. And I do the shopping."
+          ],
+          "explanation": "Питання → відповідь → уточнення → відповідь."
+        },
+        {
+          "lines": [
+            "What do you do at the weekend?",
+            "I play tennis with my wife. What about you?",
+            "I relax. I never get up early at the weekend!"
+          ],
+          "explanation": "What about you? — повертаємо питання співрозмовнику."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "choose",
+      "title": "Яка відповідь підходить?",
+      "instruction": "Вибери репліку, яка підходить у розмові.",
+      "items": [
+        {
+          "prompt": "— Do you work from home? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes, I do. On Mondays."
+            },
+            {
+              "id": "b",
+              "text": "Yes, I work."
+            },
+            {
+              "id": "c",
+              "text": "Yes, I am."
+            }
+          ],
+          "answer": "a",
+          "explanation": "На питання з Do відповідаємо Yes, I do / No, I don't."
+        },
+        {
+          "prompt": "— How often do you go to the gym? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "Twice a week."
+            },
+            {
+              "id": "b",
+              "text": "At seven."
+            },
+            {
+              "id": "c",
+              "text": "By bus."
+            }
+          ],
+          "answer": "a",
+          "explanation": "How often — як часто: twice a week."
+        },
+        {
+          "prompt": "— What time do you get up? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "At half past six."
+            },
+            {
+              "id": "b",
+              "text": "Twice a week."
+            },
+            {
+              "id": "c",
+              "text": "In the office."
+            }
+          ],
+          "answer": "a",
+          "explanation": "What time — о котрій: at half past six."
+        },
+        {
+          "prompt": "— I work from home every day. — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lucky you!"
+            },
+            {
+              "id": "b",
+              "text": "Yes, I do."
+            },
+            {
+              "id": "c",
+              "text": "Hardly ever."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Lucky you! — пощастило тобі!"
+        },
+        {
+          "prompt": "— Does your husband cook? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "No, he doesn't."
+            },
+            {
+              "id": "b",
+              "text": "No, he don't."
+            },
+            {
+              "id": "c",
+              "text": "No, he isn't."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Does he…? — No, he doesn't."
+        },
+        {
+          "prompt": "— I get up at five every day. — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "Five? That's early!"
+            },
+            {
+              "id": "b",
+              "text": "Five? That's late!"
+            },
+            {
+              "id": "c",
+              "text": "Five? I'm busy."
+            }
+          ],
+          "answer": "a",
+          "explanation": "О п'ятій — це рано: That's early!"
+        }
+      ]
+    },
+    {
+      "section": "practice",
       "type": "build_sentence",
-      "id": "e7",
-      "uk": "Я зазвичай встаю рано.",
-      "answer": "I usually get up early"
+      "title": "Склади речення",
+      "instruction": "Натискай на слова по порядку, щоб скласти речення.",
+      "items": [
+        {
+          "uk": "Я зазвичай встаю рано.",
+          "answer": "I usually get up early",
+          "explanation": "usually — перед дієсловом get up."
+        },
+        {
+          "uk": "У вільний час я готую.",
+          "answer": "In my free time I cook",
+          "alternatives": ["I cook in my free time"]
+        },
+        {
+          "uk": "Вона ніколи не працює на вихідних.",
+          "answer": "She never works at the weekend",
+          "alternatives": ["At the weekend she never works"],
+          "explanation": "never — перед дієсловом, без doesn't."
+        },
+        {
+          "uk": "Ми робимо покупки раз на тиждень.",
+          "answer": "We do the shopping once a week",
+          "alternatives": ["Once a week we do the shopping"],
+          "explanation": "once a week — у кінці або на початку речення."
+        },
+        {
+          "uk": "Він майже ніколи не лягає спати рано.",
+          "answer": "He hardly ever goes to bed early",
+          "explanation": "hardly ever — перед дієсловом, а he → goes."
+        },
+        {
+          "uk": "Ти працюєш з дому?",
+          "answer": "Do you work from home",
+          "explanation": "Питання: Do + you + дієслово."
+        }
+      ]
     },
     {
-      "type": "build_sentence",
-      "id": "e8",
-      "uk": "У вільний час я готую.",
-      "answer": "In my free time I cook",
-      "alternatives": ["I cook in my free time"]
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Я снідаю о восьмій.",
+          "accepted": [
+            "I have breakfast at eight.",
+            "I have breakfast at 8.",
+            "At eight I have breakfast."
+          ],
+          "explanation": "have breakfast — снідати."
+        },
+        {
+          "prompt": "Вона не готує.",
+          "accepted": ["She doesn't cook."],
+          "explanation": "she → doesn't + cook."
+        },
+        {
+          "prompt": "Він приходить додому о шостій.",
+          "accepted": ["He gets home at six.", "He gets home at 6."],
+          "explanation": "get home — приходити додому; he → gets."
+        },
+        {
+          "prompt": "Ти зазвичай зайнятий у будні?",
+          "accepted": ["Are you usually busy on weekdays?"],
+          "explanation": "busy — прикметник, тому питання з Are, а usually — після you."
+        },
+        {
+          "prompt": "Ми ходимо в спортзал двічі на тиждень.",
+          "accepted": ["We go to the gym twice a week."],
+          "explanation": "twice a week — у кінці речення."
+        },
+        {
+          "prompt": "Вони ніколи не відпочивають.",
+          "accepted": ["They never relax."],
+          "explanation": "never — без don't."
+        },
+        {
+          "prompt": "Моя сестра іноді працює з дому.",
+          "accepted": [
+            "My sister sometimes works from home.",
+            "Sometimes my sister works from home."
+          ],
+          "explanation": "my sister = she → works."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "My brother ___ in a bank.",
+          "options": [
+            {
+              "id": "a",
+              "text": "work"
+            },
+            {
+              "id": "b",
+              "text": "works"
+            },
+            {
+              "id": "c",
+              "text": "working"
+            }
+          ],
+          "answer": "b",
+          "explanation": "he → works."
+        },
+        {
+          "prompt": "___ your parents live in Kyiv?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Does"
+            },
+            {
+              "id": "c",
+              "text": "Are"
+            }
+          ],
+          "answer": "a",
+          "explanation": "your parents = they → Do."
+        },
+        {
+          "prompt": "She ___ coffee in the evening.",
+          "options": [
+            {
+              "id": "a",
+              "text": "doesn't drink"
+            },
+            {
+              "id": "b",
+              "text": "don't drink"
+            },
+            {
+              "id": "c",
+              "text": "isn't drink"
+            }
+          ],
+          "answer": "a",
+          "explanation": "she → doesn't + дієслово."
+        },
+        {
+          "prompt": "I ___ late for work.",
+          "options": [
+            {
+              "id": "a",
+              "text": "am never"
+            },
+            {
+              "id": "b",
+              "text": "never am"
+            },
+            {
+              "id": "c",
+              "text": "never"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Після am слово частоти стоїть після: am never."
+        },
+        {
+          "prompt": "We go to the gym ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "twice a week"
+            },
+            {
+              "id": "b",
+              "text": "twice week"
+            },
+            {
+              "id": "c",
+              "text": "two times week"
+            }
+          ],
+          "answer": "a",
+          "explanation": "twice a week — двічі на тиждень."
+        },
+        {
+          "prompt": "— What time do you get up? — ___",
+          "options": [
+            {
+              "id": "a",
+              "text": "At seven."
+            },
+            {
+              "id": "b",
+              "text": "Twice a week."
+            },
+            {
+              "id": "c",
+              "text": "Yes, I do."
+            }
+          ],
+          "answer": "a",
+          "explanation": "What time — о котрій."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав форму",
+      "instruction": "Встав одне або два слова.",
+      "items": [
+        {
+          "sentence": "He ___ TV in the evening.",
+          "hint": "watch",
+          "accepted": ["watches"],
+          "explanation": "watch → watches."
+        },
+        {
+          "sentence": "I ___ cook — maybe once a month.",
+          "hint": "майже ніколи",
+          "accepted": ["hardly ever"],
+          "explanation": "hardly ever — майже ніколи."
+        },
+        {
+          "sentence": "___ she get home late?",
+          "hint": "do / does",
+          "accepted": ["Does"],
+          "explanation": "she → Does."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Я зазвичай встаю о сьомій.",
+          "accepted": ["I usually get up at seven.", "I usually get up at 7."],
+          "explanation": "usually — перед дієсловом."
+        },
+        {
+          "prompt": "Вона не працює на вихідних.",
+          "accepted": [
+            "She doesn't work at the weekend.",
+            "She doesn't work at weekends.",
+            "She doesn't work on weekends.",
+            "She doesn't work on the weekend."
+          ],
+          "explanation": "she → doesn't work."
+        },
+        {
+          "prompt": "Ти готуєш вечерю?",
+          "accepted": ["Do you cook dinner?"],
+          "explanation": "you → Do you…?"
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "categorize",
+      "title": "-s, -es чи -ies?",
+      "instruction": "Як змінюється дієслово після he / she / it? Розклади дієслова.",
+      "groups": [
+        {
+          "id": "s",
+          "title": "+ -s"
+        },
+        {
+          "id": "es",
+          "title": "+ -es"
+        },
+        {
+          "id": "ies",
+          "title": "y → -ies"
+        }
+      ],
+      "items": [
+        {
+          "text": "play",
+          "group": "s",
+          "explanation": "play → plays: перед y голосна."
+        },
+        {
+          "text": "watch",
+          "group": "es",
+          "explanation": "watch → watches: після -ch."
+        },
+        {
+          "text": "study",
+          "group": "ies",
+          "explanation": "study → studies: перед y приголосна."
+        },
+        {
+          "text": "go",
+          "group": "es",
+          "explanation": "go → goes."
+        },
+        {
+          "text": "cook",
+          "group": "s",
+          "explanation": "cook → cooks."
+        },
+        {
+          "text": "try",
+          "group": "ies",
+          "explanation": "try → tries."
+        },
+        {
+          "text": "wash",
+          "group": "es",
+          "explanation": "wash → washes: після -sh."
+        },
+        {
+          "text": "relax",
+          "group": "es",
+          "explanation": "relax → relaxes: після -x."
+        },
+        {
+          "text": "fly",
+          "group": "ies",
+          "explanation": "fly → flies."
+        },
+        {
+          "text": "get",
+          "group": "s",
+          "explanation": "get → gets."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "write_sentence",
+      "title": "Переклади складніші речення",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Мій чоловік працює з дому, а я їжджу на роботу.",
+          "accepted": [
+            "My husband works from home, and I go to work.",
+            "My husband works from home, but I go to work."
+          ],
+          "explanation": "Два речення: he → works, I → go."
+        },
+        {
+          "prompt": "Як часто ти робиш покупки?",
+          "accepted": ["How often do you do the shopping?"],
+          "explanation": "How often — як часто. Друге do — частина виразу do the shopping."
+        },
+        {
+          "prompt": "Вона майже ніколи не лягає спати до півночі.",
+          "accepted": ["She hardly ever goes to bed before midnight."],
+          "explanation": "hardly ever — без doesn't; she → goes."
+        },
+        {
+          "prompt": "Що ти зазвичай робиш на вихідних?",
+          "accepted": [
+            "What do you usually do at the weekend?",
+            "What do you usually do at weekends?",
+            "What do you usually do on weekends?",
+            "What do you usually do on the weekend?"
+          ],
+          "explanation": "usually стоїть після підмета: do you usually do."
+        },
+        {
+          "prompt": "Він не снідає, бо завжди зайнятий.",
+          "accepted": ["He doesn't have breakfast because he is always busy."],
+          "explanation": "doesn't have breakfast; після is — always."
+        }
+      ]
     }
-  ],
-  "writingTask": "Напиши 3 речення про свій звичайний тиждень. Використай usually, sometimes і never."
+  ]
 }

@@ -33,7 +33,7 @@ React SPA за Feature-Sliced Design 2.1. Загальна картина — в
 | --- | --- | --- |
 | 1. Можна обчислити з того, що вже є? | Ніде, рахуємо під час рендеру | Відсоток за урок, «чи активна кнопка» |
 | 2. Прийшло з сервера? | TanStack Query | Урок, профіль |
-| 3. Має жити в посиланні й працювати з кнопкою «Назад»? | URL | Який урок і який крок відкрито |
+| 3. Має жити в посиланні й працювати з кнопкою «Назад»? | URL | Який урок і яка його сторінка відкриті |
 | 4. Це поля форми? | React Hook Form | Вхід, реєстрація |
 | 5. Потрібне віддаленим компонентам або має пережити перезавантаження? | Zustand | Відповіді в незавершеному уроці |
 | 6. Усе інше | `useState` | Чи перевернута картка |
@@ -53,15 +53,15 @@ React SPA за Feature-Sliced Design 2.1. Загальна картина — в
 const [lesson, setLesson] = useState<Lesson | null>(null)
 const [isLoading, setIsLoading] = useState(true)
 const [error, setError] = useState<Error | null>(null)
-const [step, setStep] = useState('intro')
+const [page, setPage] = useState('overview')
 const [answers, setAnswers] = useState({})
 const [score, setScore] = useState(0)
 
 // Добре: у кожного стану свій власник, результат обчислюється
-const { lessonId, step } = useLessonParams()                     // URL
+const { lessonId, page } = useParams()                            // URL
 const { data: lesson } = useQuery(lessonQueries.detail(lessonId)) // сервер
 const session = useSession(lessonId)                              // Zustand
-const result = lesson && lessonResult(lesson, session)            // обчислення
+const score = lesson && testScore(lesson, session)                // обчислення
 ```
 
 Якщо після цього лишилося три й більше пов'язаних `useState` — `useReducer` або власний хук у сегменті `model/`.

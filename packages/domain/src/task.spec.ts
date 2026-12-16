@@ -1,40 +1,51 @@
-import { readFile } from 'node:fs/promises'
-import { join } from 'node:path'
+import { lessonFixture } from './lesson.fixture.js'
 import { Lesson } from './lesson.schema.js'
-import { Answer, lessonTasks } from './task.js'
+import { Answer, lessonSets, lessonTasks } from './task.js'
 
-const lesson = Lesson.parse(
-  JSON.parse(
-    await readFile(
-      join(import.meta.dirname, '../../../content/a2/unit-01/lesson-01.json'),
-      'utf-8',
-    ),
-  ),
-)
+const lesson = Lesson.parse(lessonFixture())
 
-describe('lessonTasks', () => {
-  it('lists reading questions first, then exercises', () => {
-    const taskIds = lessonTasks(lesson).map(({ taskId }) => taskId)
-
-    expect(taskIds).toHaveLength(11)
-    expect(taskIds.slice(0, 4)).toEqual([
-      'reading:q1',
-      'reading:q2',
-      'reading:q3',
-      'exercise:e1',
+describe('lessonSets', () => {
+  it('numbers exercises within their section', () => {
+    expect(lessonSets(lesson).map(({ id }) => id)).toEqual([
+      'words-1',
+      'words-2',
+      'words-3',
+      'grammar-1',
+      'grammar-2',
+      'reading-1',
+      'dialogue-1',
+      'practice-1',
+      'test-1',
     ])
   })
+})
 
-  it('gives every task a unique id', () => {
-    const taskIds = lessonTasks(lesson).map(({ taskId }) => taskId)
+describe('lessonTasks', () => {
+  it('numbers items within their exercise and tags them with its type', () => {
+    const tasks = lessonTasks(lesson)
 
-    expect(new Set(taskIds).size).toBe(taskIds.length)
+    expect(tasks).toHaveLength(19)
+    expect(tasks[1]).toMatchObject({
+      setId: 'words-2',
+      itemId: '1',
+      section: 'words',
+      task: { type: 'match', left: 'busy', right: 'зайнятий' },
+    })
+    expect(tasks.at(-1)).toMatchObject({ setId: 'test-1', itemId: '8' })
+  })
+
+  it('gives every item a unique key', () => {
+    const keys = lessonTasks(lesson).map(
+      ({ setId, itemId }) => `${setId}/${itemId}`,
+    )
+
+    expect(new Set(keys).size).toBe(keys.length)
   })
 })
 
 describe('Answer schema', () => {
   it('accepts an answer of a known type', () => {
-    const answer = { type: 'fill_gap', text: 'works' }
+    const answer = { type: 'true_false', value: false }
 
     expect(Answer.parse(answer)).toEqual(answer)
   })

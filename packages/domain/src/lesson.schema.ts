@@ -1,8 +1,10 @@
 // Format description: docs/lesson-format.md
 import { z } from 'zod'
+import { hasUnclosedEmphasis } from './emphasis.js'
 import { wordRefs } from './reading-text.js'
 
 export const GAP = '___'
+export const MIN_TEST_ITEMS = 8
 
 const NonEmpty = z.string().min(1)
 export const LessonId = z.string().regex(/^(a1|a2|b1|b2)-u\d{2}-l\d{2}$/)
@@ -25,7 +27,11 @@ export const PartOfSpeech = z.enum([
 ])
 export type PartOfSpeech = z.infer<typeof PartOfSpeech>
 
-const Example = z.strictObject({ en: NonEmpty, uk: NonEmpty })
+export const Lang = z.enum(['en', 'uk'])
+export type Lang = z.infer<typeof Lang>
+
+export const Example = z.strictObject({ en: NonEmpty, uk: NonEmpty })
+export type Example = z.infer<typeof Example>
 
 export const Word = z.strictObject({
   id: WordId,
@@ -39,97 +45,149 @@ export const Word = z.strictObject({
 })
 export type Word = z.infer<typeof Word>
 
-export const Grammar = z.strictObject({
-  topic: NonEmpty,
-  summary: NonEmpty,
-  usage: z.array(NonEmpty).min(1),
-  formation: z
-    .array(
-      z.strictObject({ label: NonEmpty, pattern: NonEmpty, example: Example }),
+export const GrammarTable = z
+  .strictObject({
+    caption: z.string().min(1).nullish(),
+    head: z.array(NonEmpty).min(2),
+    rows: z.array(z.array(z.string())).min(1),
+  })
+  .superRefine((table, ctx) => {
+    const width = table.head.length
+    report(
+      ctx,
+      table.rows
+        .filter((row) => row.length !== width)
+        .map(
+          (row) =>
+            `table row "${row.join(' | ')}" has ${row.length} cells, the head has ${width}`,
+        ),
     )
-    .min(1),
-  examples: z.array(Example).min(1),
-  commonMistakes: z
-    .array(z.strictObject({ wrong: NonEmpty, right: NonEmpty, note: NonEmpty }))
-    .default([]),
-  tip: z.string().nullish(),
+  })
+export type GrammarTable = z.infer<typeof GrammarTable>
+
+export const GRAMMAR_NOTE_KINDS = [
+  'ukrainian',
+  'attention',
+  'remember',
+] as const
+export const GrammarNote = z.strictObject({
+  kind: z.enum(GRAMMAR_NOTE_KINDS),
+  text: NonEmpty,
 })
+export type GrammarNote = z.infer<typeof GrammarNote>
+
+export const GrammarPoint = z.strictObject({
+  title: NonEmpty,
+  explanation: z.array(NonEmpty).min(1),
+  tables: z.array(GrammarTable).default([]),
+  examples: z.array(Example).default([]),
+  notes: z.array(GrammarNote).default([]),
+})
+export type GrammarPoint = z.infer<typeof GrammarPoint>
+
+const CommonMistake = z.strictObject({
+  wrong: NonEmpty,
+  right: NonEmpty,
+  note: NonEmpty,
+})
+
+export const Grammar = z
+  .strictObject({
+    topic: NonEmpty,
+    summary: NonEmpty,
+    points: z.array(GrammarPoint).min(1).max(8),
+    cheatSheet: GrammarTable,
+    commonMistakes: z.array(CommonMistake).default([]),
+    tip: z.string().nullish(),
+  })
+  .superRefine((grammar, ctx) => {
+    report(
+      ctx,
+      grammarTexts(grammar)
+        .filter(hasUnclosedEmphasis)
+        .map((text) => `unclosed ** in "${text}"`),
+    )
+  })
 export type Grammar = z.infer<typeof Grammar>
 
 export const Option = z.strictObject({ id: NonEmpty, text: NonEmpty })
 export type Option = z.infer<typeof Option>
 
+// The order is the order of the lesson outline.
+export const SECTIONS = [
+  'words',
+  'grammar',
+  'reading',
+  'dialogue',
+  'practice',
+  'test',
+  'extra',
+] as const
+export const Section = z.enum(SECTIONS)
+export type Section = z.infer<typeof Section>
+
+const Explanation = z.string().min(1).nullish()
+
 // `answer` is an option id, not an index: options get shuffled.
-const choiceFields = {
-  options: z.array(Option).min(2),
-  answer: NonEmpty,
-}
-
-function refineChoice(
-  choice: { options: { id: string }[]; answer: string },
-  ctx: z.RefinementCtx,
-): void {
-  const optionIds = choice.options.map((option) => option.id)
-  report(ctx, duplicates('option id', optionIds))
-  if (!optionIds.includes(choice.answer)) {
-    report(ctx, [
-      `answer "${choice.answer}" is not one of the options: ${optionIds.join(', ')}`,
-    ])
-  }
-}
-
-export const ReadingQuestion = z
-  .strictObject({ id: NonEmpty, question: NonEmpty, ...choiceFields })
-  .superRefine(refineChoice)
-
-export type ReadingQuestion = z.infer<typeof ReadingQuestion>
-
-const Reading = z.strictObject({
-  title: NonEmpty,
-  text: NonEmpty,
-  questions: z.array(ReadingQuestion).min(1),
-})
-
-const ChooseTranslation = z
+const ChooseItem = z
   .strictObject({
-    type: z.literal('choose_translation'),
-    id: NonEmpty,
-    wordId: WordId,
-    ...choiceFields,
+    prompt: NonEmpty,
+    options: z.array(Option).min(2).max(5),
+    answer: NonEmpty,
+    explanation: Explanation,
   })
-  .superRefine(refineChoice)
+  .superRefine((item, ctx) => {
+    const optionIds = item.options.map((option) => option.id)
+    report(ctx, duplicates('option id', optionIds))
+    if (!optionIds.includes(item.answer)) {
+      report(ctx, [
+        `answer "${item.answer}" is not one of the options: ${optionIds.join(', ')}`,
+      ])
+    }
+  })
 
-const MatchPairs = z.strictObject({
-  type: z.literal('match_pairs'),
-  id: NonEmpty,
-  wordIds: z.array(WordId).min(3).max(6),
+const TrueFalseItem = z.strictObject({
+  statement: NonEmpty,
+  answer: z.boolean(),
+  explanation: Explanation,
 })
 
-const FillGap = z
+const MatchItem = z.strictObject({
+  left: NonEmpty,
+  right: NonEmpty,
+  explanation: Explanation,
+})
+
+const FillGapItem = z
   .strictObject({
-    type: z.literal('fill_gap'),
-    id: NonEmpty,
     sentence: NonEmpty,
     hint: z.string().nullish(),
     accepted: z.array(NonEmpty).min(1),
+    explanation: Explanation,
   })
-  .superRefine((exercise, ctx) => {
-    if (exercise.sentence.split(GAP).length !== 2) {
+  .superRefine((item, ctx) => {
+    if (item.sentence.split(GAP).length !== 2) {
       report(ctx, [`sentence must contain exactly one "${GAP}"`])
     }
   })
 
-const BuildSentence = z
+const WriteSentenceItem = z.strictObject({
+  prompt: NonEmpty,
+  cue: z.string().nullish(),
+  accepted: z.array(NonEmpty).min(1),
+  explanation: Explanation,
+})
+
+const BuildSentenceItem = z
   .strictObject({
-    type: z.literal('build_sentence'),
-    id: NonEmpty,
     uk: NonEmpty,
     answer: NonEmpty,
     alternatives: z.array(NonEmpty).default([]),
+    explanation: Explanation,
   })
-  .superRefine((exercise, ctx) => {
-    const expected = sortedWords(exercise.answer)
-    for (const alternative of exercise.alternatives) {
+  .superRefine((item, ctx) => {
+    const expected = sortedWords(item.answer)
+    for (const alternative of item.alternatives) {
       if (sortedWords(alternative) !== expected) {
         report(ctx, [
           `alternative "${alternative}" must use the answer's words`,
@@ -138,13 +196,149 @@ const BuildSentence = z
     }
   })
 
-export const Exercise = z.discriminatedUnion('type', [
-  ChooseTranslation,
-  MatchPairs,
-  FillGap,
-  BuildSentence,
+const OrderItem = z
+  .strictObject({
+    lines: z.array(NonEmpty).min(3).max(10),
+    explanation: Explanation,
+  })
+  .superRefine((item, ctx) => {
+    report(ctx, duplicates('line', item.lines))
+  })
+
+const CategorizeItem = z.strictObject({
+  text: NonEmpty,
+  group: NonEmpty,
+  explanation: Explanation,
+})
+
+const setFields = {
+  section: Section,
+  title: NonEmpty,
+  instruction: NonEmpty,
+}
+
+function items<T extends z.ZodType>(item: T) {
+  return z.array(item).min(1).max(12)
+}
+
+const ChooseSet = z.strictObject({
+  ...setFields,
+  type: z.literal('choose'),
+  promptLang: Lang.default('en'),
+  optionsLang: Lang.default('en'),
+  items: items(ChooseItem),
+})
+
+const TrueFalseSet = z.strictObject({
+  ...setFields,
+  type: z.literal('true_false'),
+  items: items(TrueFalseItem),
+})
+
+const MatchSet = z
+  .strictObject({
+    ...setFields,
+    type: z.literal('match'),
+    items: z.array(MatchItem).min(3).max(8),
+  })
+  .superRefine((set, ctx) => {
+    report(
+      ctx,
+      duplicates(
+        'left side',
+        set.items.map(({ left }) => left),
+      ),
+    )
+    report(
+      ctx,
+      duplicates(
+        'right side',
+        set.items.map(({ right }) => right),
+      ),
+    )
+  })
+
+const FillGapSet = z.strictObject({
+  ...setFields,
+  type: z.literal('fill_gap'),
+  bank: z.boolean().default(false),
+  items: items(FillGapItem),
+})
+
+const WriteSentenceSet = z
+  .strictObject({
+    ...setFields,
+    type: z.literal('write_sentence'),
+    promptLang: Lang.default('uk'),
+    prefill: z.boolean().default(false),
+    items: items(WriteSentenceItem),
+  })
+  .superRefine((set, ctx) => {
+    if (!set.prefill) return
+    for (const { prompt, accepted } of set.items) {
+      if (accepted.includes(prompt)) {
+        report(ctx, [`prefilled prompt "${prompt}" is already an answer`])
+      }
+    }
+  })
+
+const BuildSentenceSet = z.strictObject({
+  ...setFields,
+  type: z.literal('build_sentence'),
+  items: items(BuildSentenceItem),
+})
+
+const OrderSet = z.strictObject({
+  ...setFields,
+  type: z.literal('order'),
+  items: z.array(OrderItem).min(1).max(3),
+})
+
+const CategorizeSet = z
+  .strictObject({
+    ...setFields,
+    type: z.literal('categorize'),
+    groups: z
+      .array(z.strictObject({ id: NonEmpty, title: NonEmpty }))
+      .min(2)
+      .max(4),
+    items: items(CategorizeItem),
+  })
+  .superRefine((set, ctx) => {
+    const groupIds = set.groups.map(({ id }) => id)
+    report(ctx, duplicates('group id', groupIds))
+    const used = new Set(set.items.map(({ group }) => group))
+    for (const group of used) {
+      if (!groupIds.includes(group)) {
+        report(ctx, [`group "${group}" is not one of: ${groupIds.join(', ')}`])
+      }
+    }
+    for (const id of groupIds.filter((groupId) => !used.has(groupId))) {
+      report(ctx, [`group "${id}" has no items`])
+    }
+  })
+
+export const ExerciseSet = z.discriminatedUnion('type', [
+  ChooseSet,
+  TrueFalseSet,
+  MatchSet,
+  FillGapSet,
+  WriteSentenceSet,
+  BuildSentenceSet,
+  OrderSet,
+  CategorizeSet,
 ])
-export type Exercise = z.infer<typeof Exercise>
+export type ExerciseSet = z.infer<typeof ExerciseSet>
+export type ExerciseType = ExerciseSet['type']
+
+const Dialogue = z.strictObject({
+  title: NonEmpty,
+  situation: NonEmpty,
+  lines: z
+    .array(z.strictObject({ speaker: NonEmpty, text: NonEmpty, uk: NonEmpty }))
+    .min(4),
+  phrases: z.array(Example).default([]),
+})
 
 export const Lesson = z
   .strictObject({
@@ -154,13 +348,17 @@ export const Lesson = z
     lesson: z.int().min(1).max(4),
     title: NonEmpty,
     intro: NonEmpty,
+    goals: z.array(NonEmpty).min(1).max(6),
     studyTip: NonEmpty,
+    warmUp: z
+      .strictObject({ questions: z.array(Example).min(1).max(5) })
+      .nullish(),
     newWords: z.array(Word).min(1),
     reviewWords: z.array(WordId).default([]),
     grammar: Grammar,
-    reading: Reading,
-    exercises: z.array(Exercise).min(1),
-    writingTask: z.string().nullish(),
+    reading: z.strictObject({ title: NonEmpty, text: NonEmpty }),
+    dialogue: Dialogue.nullish(),
+    exercises: z.array(ExerciseSet).min(1),
   })
   .superRefine((lesson, ctx) => {
     const expectedId = lessonId(lesson.level, lesson.unit, lesson.lesson)
@@ -172,25 +370,11 @@ export const Lesson = z
 
     const newIds = lesson.newWords.map((word) => word.id)
     report(ctx, duplicates('word id', [...newIds, ...lesson.reviewWords]))
-    report(
-      ctx,
-      duplicates(
-        'exercise id',
-        lesson.exercises.map((exercise) => exercise.id),
-      ),
-    )
-    report(
-      ctx,
-      duplicates(
-        'question id',
-        lesson.reading.questions.map((question) => question.id),
-      ),
-    )
 
     const known = new Set([...newIds, ...lesson.reviewWords])
     const referenced = [
       ...wordRefs(lesson.reading.text),
-      ...lesson.exercises.flatMap(exerciseWordRefs),
+      ...(lesson.dialogue?.lines ?? []).flatMap(({ text }) => wordRefs(text)),
     ]
     const unknown = [
       ...new Set(referenced.filter((id) => !known.has(id))),
@@ -200,23 +384,21 @@ export const Lesson = z
         `unknown word ids (not in newWords or reviewWords): ${unknown.join(', ')}`,
       ])
     }
+
+    const testItems = lesson.exercises
+      .filter(({ section }) => section === 'test')
+      .reduce((count, set) => count + set.items.length, 0)
+    if (testItems < MIN_TEST_ITEMS) {
+      report(ctx, [
+        `the test needs at least ${MIN_TEST_ITEMS} items, found ${testItems}`,
+      ])
+    }
   })
 export type Lesson = z.infer<typeof Lesson>
 
 export function lessonId(level: string, unit: number, lesson: number): string {
   const pad = (n: number) => String(n).padStart(2, '0')
   return `${level.toLowerCase()}-u${pad(unit)}-l${pad(lesson)}`
-}
-
-function exerciseWordRefs(exercise: Exercise): string[] {
-  switch (exercise.type) {
-    case 'choose_translation':
-      return [exercise.wordId]
-    case 'match_pairs':
-      return exercise.wordIds
-    default:
-      return []
-  }
 }
 
 function sortedWords(sentence: string): string {
@@ -241,4 +423,35 @@ function report(ctx: z.RefinementCtx, messages: string[]): void {
   for (const message of messages) {
     ctx.addIssue({ code: 'custom', message })
   }
+}
+
+function grammarTexts(grammar: {
+  summary: string
+  points: GrammarPoint[]
+  cheatSheet: GrammarTable
+  commonMistakes: z.infer<typeof CommonMistake>[]
+  tip?: string | null
+}): string[] {
+  const tableTexts = (table: GrammarTable) => [
+    ...(table.caption ? [table.caption] : []),
+    ...table.head,
+    ...table.rows.flat(),
+  ]
+  return [
+    grammar.summary,
+    ...grammar.points.flatMap((point) => [
+      point.title,
+      ...point.explanation,
+      ...point.tables.flatMap(tableTexts),
+      ...point.examples.flatMap(({ en, uk }) => [en, uk]),
+      ...point.notes.map(({ text }) => text),
+    ]),
+    ...tableTexts(grammar.cheatSheet),
+    ...grammar.commonMistakes.flatMap(({ wrong, right, note }) => [
+      wrong,
+      right,
+      note,
+    ]),
+    ...(grammar.tip ? [grammar.tip] : []),
+  ]
 }

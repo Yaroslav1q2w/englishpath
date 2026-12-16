@@ -1,14 +1,15 @@
-import { CheckAnswerRequest } from '@englishpath/domain'
+import { CheckAnswersRequest } from '@englishpath/domain'
 import { screen, waitFor, within } from '@testing-library/react'
+import type { UserEvent } from '@testing-library/user-event'
 import { HttpResponse, http } from 'msw'
 import { setupServer } from 'msw/node'
 import { recordLessonResult } from '@/entities/lesson-progress'
 import { useLessonProgressStore } from '@/entities/lesson-progress/model/lesson-progress.store'
 import { courseFixture, secondLesson } from '@/test/course.fixture'
 import { renderRoutes } from '@/test/render-routes'
-import { correctAnswers, lessonFixture } from '../lesson.fixture'
+import { correctAnswers, explanationOf, lessonFixture } from '../lesson.fixture'
 import {
-  type LessonSession,
+  EMPTY_SESSION,
   getSession,
   useLessonSessionStore,
 } from '../model/lesson-session.store'
@@ -22,31 +23,38 @@ const server = setupServer(
       : HttpResponse.json({ errorCode: 'LESSON_NOT_FOUND' }, { status: 404 }),
   ),
   http.post('*/api/lessons/:lessonId/answers', async ({ request }) => {
-    const { taskId, answer } = CheckAnswerRequest.parse(await request.json())
-    const correctAnswer = correctAnswers[taskId]
-    const correct = JSON.stringify(answer) === JSON.stringify(correctAnswer)
-    return HttpResponse.json({ correct, correctAnswer })
+    const { answers } = CheckAnswersRequest.parse(await request.json())
+    const results = answers.map(({ setId, itemId, answer }) => {
+      const key = `${setId}/${itemId}`
+      const correctAnswer = correctAnswers[key]
+      return {
+        setId,
+        itemId,
+        correct: JSON.stringify(answer) === JSON.stringify(correctAnswer),
+        correctAnswer,
+        explanation: explanationOf(key),
+      }
+    })
+    return HttpResponse.json({ results })
   }),
 )
 
-const READY_FOR_READING: LessonSession = {
-  viewedSteps: ['intro', 'words', 'grammar'],
-  wordsSeen: 2,
-  results: {},
-}
-
-function openLesson(path = `/lessons/${lessonFixture.id}`) {
+function openLesson(page?: string, lessonId = lessonFixture.id) {
+  const path = page ? `/lessons/${lessonId}/${page}` : `/lessons/${lessonId}`
   return renderRoutes(
-    [{ path: '/lessons/:lessonId/:step?', Component: LessonPage }],
+    [{ path: '/lessons/:lessonId/:page?', Component: LessonPage }],
     path,
   )
 }
 
-function startFrom(session: LessonSession) {
-  useLessonSessionStore.setState({ sessions: { [lessonFixture.id]: session } })
-}
-
+const heading = (name: string) =>
+  screen.findByRole('heading', { level: 1, name })
 const button = (name: string) => screen.findByRole('button', { name })
+
+async function choose(user: UserEvent, item: string, option: string) {
+  const group = await screen.findByRole('group', { name: item })
+  await user.click(within(group).getByRole('radio', { name: option }))
+}
 
 beforeAll(() => server.listen({ onUnhandledRequest: 'error' }))
 beforeEach(() => {
@@ -57,93 +65,118 @@ afterEach(() => server.resetHandlers())
 afterAll(() => server.close())
 
 describe('LessonPage', () => {
-  it('goes through the whole lesson', async () => {
-    const { router, user } = openLesson()
+  it('opens a new lesson on the overview and starts it', async () => {
+    const { user, router } = openLesson()
 
-    await user.click(await button('Почати'))
-    for (let card = 0; card < lessonFixture.newWords.length; card++) {
-      await user.click(await button('Показати переклад'))
-      await user.click(await button('Далі'))
-    }
-    await screen.findByRole('heading', { name: 'Present Simple' })
-    await user.click(await button('Далі'))
+    expect(await heading(lessonFixture.title)).toBeVisible()
+    expect(screen.getByText('Розповісти про свій тиждень.')).toBeVisible()
 
-    await user.click(await screen.findByRole('radio', { name: 'At home' }))
-    await user.click(await button('Перевірити'))
-    await user.click(await button('До практики'))
+    await user.click(screen.getByRole('link', { name: /Почати урок/ }))
 
-    await user.click(await screen.findByRole('radio', { name: 'готувати' }))
-    await user.click(await button('Перевірити'))
-    await user.click(await button('Далі'))
-
-    for (const translation of ['готувати', 'відпочивати', 'працювати']) {
-      await user.click(await button(translation))
-    }
-    await user.click(await button('Перевірити'))
-    await user.click(await button('Далі'))
-
-    await user.type(await screen.findByLabelText('Пропущене слово'), 'cooks')
-    await user.keyboard('{Enter}')
-    await user.click(await button('Далі'))
-
-    const bank = await screen.findByRole('group', { name: 'Слова' })
-    for (const word of ['I', 'relax', 'at', 'home']) {
-      await user.click(within(bank).getByRole('button', { name: word }))
-    }
-    await user.click(await button('Перевірити'))
-    await user.click(await button('До підсумку'))
-
-    expect(await screen.findByText('Урок пройдено')).toBeVisible()
-    expect(
-      screen.getByRole('link', {
-        name: `Наступний урок: ${secondLesson.title}`,
-      }),
-    ).toHaveAttribute('href', `/lessons/${secondLesson.id}`)
-    expect(screen.getByText('100%')).toBeVisible()
+    expect(await heading('Розминка')).toBeVisible()
     expect(router.state.location.pathname).toBe(
-      `/lessons/${lessonFixture.id}/summary`,
+      `/lessons/${lessonFixture.id}/warm-up`,
     )
   })
 
-  it('opens the first step that is not done instead of a closed one', async () => {
-    startFrom(READY_FOR_READING)
+  it('opens any page from the outline', async () => {
+    const { user } = openLesson('overview')
+    const outline = await screen.findByRole('navigation', {
+      name: 'План уроку',
+    })
 
-    const { router } = openLesson(`/lessons/${lessonFixture.id}/summary`)
+    await user.click(within(outline).getByRole('link', { name: /Встав форму/ }))
 
-    await screen.findByRole('heading', { name: 'My day' })
-    expect(router.state.location.pathname).toBe(
-      `/lessons/${lessonFixture.id}/reading`,
-    )
-  })
-
-  it('shows the translation of a word in the text', async () => {
-    startFrom(READY_FOR_READING)
-    const { user } = openLesson()
-
-    await user.click(await button('work'))
-
-    expect(await screen.findByText('працювати')).toBeVisible()
-  })
-
-  it('shows the correct answer after a wrong one and locks the task', async () => {
-    startFrom(READY_FOR_READING)
-    const { user } = openLesson()
-
-    expect(await button('Перевірити')).toBeDisabled()
-    await user.click(screen.getByRole('radio', { name: 'In an office' }))
-    await user.click(await button('Перевірити'))
-
-    const feedback = await screen.findByText('Неправильно')
-    expect(feedback.parentElement).toHaveTextContent(
-      'Правильна відповідь: At home',
-    )
+    expect(await heading('Встав форму')).toBeVisible()
     expect(
-      screen.getByRole('radio', { name: 'At home, правильно' }),
-    ).toBeDisabled()
+      screen.getByText('Граматика на практиці · Вправа 1 з 1'),
+    ).toBeVisible()
   })
 
-  it('keeps the answer when the check fails, and checks it again', async () => {
-    startFrom(READY_FOR_READING)
+  it('teaches the rule part by part before the words', async () => {
+    const { user } = openLesson('warm-up')
+    await heading('Розминка')
+
+    await user.click(screen.getByRole('link', { name: /Далі/ }))
+
+    expect(await heading('Ствердження')).toBeVisible()
+    expect(screen.getByText('Граматика · Правило 1 з 2')).toBeVisible()
+    expect(
+      screen.getByRole('heading', { name: 'Present Simple' }),
+    ).toBeVisible()
+    expect(screen.getByText('cook', { selector: 'mark' })).toBeVisible()
+    expect(screen.getByRole('table', { name: 'Форми' })).toBeVisible()
+    expect(screen.getByText('Як в українській')).toBeVisible()
+    expect(screen.getByRole('list', { name: 'Приклади' })).toHaveTextContent(
+      'He cooks every day.',
+    )
+
+    const parts = screen.getByRole('list', { name: 'Частини правила' })
+    await user.click(within(parts).getByRole('link', { name: 'Заперечення' }))
+    expect(await heading('Заперечення')).toBeVisible()
+  })
+
+  it('sums up the rule on the cheat sheet and links to it from the grammar exercises', async () => {
+    const { user } = openLesson('grammar-1')
+    await heading('Встав форму')
+
+    await user.click(
+      screen.getByRole('link', { name: 'Шпаргалка з граматики' }),
+    )
+
+    expect(await heading('Шпаргалка')).toBeVisible()
+    expect(screen.getByRole('table')).toHaveTextContent("He doesn't cook.")
+    expect(screen.getByText('Після he — -s.')).toBeVisible()
+    expect(screen.getByText(/^Хто діє — he\? Тоді/)).toBeVisible()
+  })
+
+  it('continues from the first page that is not done', async () => {
+    useLessonSessionStore.setState({
+      sessions: {
+        [lessonFixture.id]: {
+          ...EMPTY_SESSION,
+          visited: ['overview', 'warm-up'],
+        },
+      },
+    })
+
+    openLesson()
+
+    expect(await heading('Ствердження')).toBeVisible()
+  })
+
+  it('opens the overview for an unknown page', async () => {
+    openLesson('homework')
+
+    expect(await heading(lessonFixture.title)).toBeVisible()
+  })
+
+  it('checks an exercise, explains the mistakes and lets fix them', async () => {
+    const { user } = openLesson('words-1')
+    await heading('Вибери переклад')
+
+    await choose(user, 'cook', 'готувати')
+    await choose(user, 'relax', 'працювати')
+    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
+
+    expect(await screen.findByText('Правильно 1 з 2')).toBeVisible()
+    expect(
+      screen.getByText('Правильна відповідь:').parentElement,
+    ).toHaveTextContent('відпочивати')
+    expect(screen.getByText(explanationOf('words-1/2'))).toBeVisible()
+
+    await user.click(screen.getByRole('button', { name: 'Виправити помилки' }))
+    await choose(user, 'relax', 'відпочивати')
+    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
+
+    expect(await screen.findByText('Правильно 2 з 2')).toBeVisible()
+    const outline = screen.getByRole('navigation', { name: 'План уроку' })
+    expect(
+      within(outline).getByRole('link', { name: /Вибери переклад/ }),
+    ).toHaveTextContent('зроблено')
+  })
+
+  it('keeps the answers when the check fails, and checks them again', async () => {
     server.use(
       http.post(
         '*/api/lessons/:lessonId/answers',
@@ -151,61 +184,69 @@ describe('LessonPage', () => {
         { once: true },
       ),
     )
-    const { user } = openLesson()
+    const { user } = openLesson('grammar-1')
+    await user.type(await screen.findByLabelText('Пропущене слово'), 'cooks')
 
-    await user.click(await screen.findByRole('radio', { name: 'At home' }))
-    await user.click(await button('Перевірити'))
-    await screen.findByText(/Не вдалося перевірити відповідь/)
-    expect(screen.getByRole('radio', { name: 'At home' })).toBeChecked()
+    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
 
-    await user.click(await button('Спробувати ще раз'))
-    expect(await screen.findByText('Правильно')).toBeVisible()
+    expect(
+      await screen.findByText(
+        'Не вдалося перевірити відповіді. Спробуй ще раз.',
+      ),
+    ).toBeVisible()
+    expect(screen.getByLabelText('Пропущене слово')).toHaveValue('cooks')
+
+    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
+
+    expect(await screen.findByText('Правильно 1 з 1')).toBeVisible()
   })
 
-  it('repeats only the mistakes and updates the result', async () => {
-    const results = Object.fromEntries(
-      Object.entries(correctAnswers).map(([taskId, correctAnswer], index) => [
-        taskId,
-        { answer: correctAnswer, correct: index > 1, correctAnswer },
-      ]),
-    )
-    startFrom({ ...READY_FOR_READING, results })
-    const { user } = openLesson()
+  it('shows the test result only after finishing and keeps the best one', async () => {
+    const { user } = openLesson('test')
+    await heading('Перевір себе')
 
-    expect(await screen.findByText('60%')).toBeVisible()
-    await user.click(await button('Попрацювати над помилками'))
-    expect(await screen.findByText(/1 з 2/)).toBeVisible()
+    for (const letter of ['A', 'B', 'C', 'D']) {
+      await choose(user, `Statement ${letter}.`, 'Правда')
+    }
+    await choose(user, 'Statement E.', 'Неправда')
+    expect(
+      screen.queryByText(explanationOf('test-1/5')),
+    ).not.toBeInTheDocument()
 
-    await user.click(await screen.findByRole('radio', { name: 'At home' }))
-    await user.click(await button('Перевірити'))
-    await user.click(await button('Далі'))
-    await user.click(await screen.findByRole('radio', { name: 'їсти' }))
-    await user.click(await button('Перевірити'))
-    await user.click(await button('До підсумку'))
+    await user.click(screen.getByRole('button', { name: 'Завершити тест' }))
 
-    expect(await screen.findByText('80%')).toBeVisible()
-    expect(screen.getByText('Урок пройдено')).toBeVisible()
-    expect(screen.getByRole('heading', { name: '1 помилка' })).toBeVisible()
+    expect(
+      await screen.findByRole('heading', { name: '80% Урок пройдено' }),
+    ).toBeVisible()
+    expect(screen.getByText(explanationOf('test-1/5'))).toBeVisible()
+    expect(
+      screen.getByRole('link', {
+        name: `Наступний урок: ${secondLesson.title}`,
+      }),
+    ).toBeVisible()
+    expect(useLessonProgressStore.getState().bestPercentByLesson).toEqual({
+      [lessonFixture.id]: 80,
+    })
+
+    await user.click(screen.getByRole('button', { name: 'Пройти тест ще раз' }))
+
+    expect(await button('Завершити тест')).toBeDisabled()
+    expect(getSession(lessonFixture.id).results['test-1']).toBeUndefined()
+    expect(useLessonProgressStore.getState().bestPercentByLesson).toEqual({
+      [lessonFixture.id]: 80,
+    })
   })
 
-  it('starts the lesson over', async () => {
-    const results = Object.fromEntries(
-      Object.entries(correctAnswers).map(([taskId, correctAnswer]) => [
-        taskId,
-        { answer: correctAnswer, correct: true, correctAnswer },
-      ]),
-    )
-    startFrom({ ...READY_FOR_READING, results })
-    const { user } = openLesson()
+  it('shows the translation of a word in the text', async () => {
+    const { user } = openLesson('reading')
 
-    await user.click(await button('Пройти урок спочатку'))
+    await user.click(await screen.findByRole('button', { name: 'cook' }))
 
-    expect(await button('Почати')).toBeVisible()
-    expect(getSession(lessonFixture.id).results).toEqual({})
+    expect(await screen.findByText('готувати')).toBeVisible()
   })
 
   it('does not open a locked lesson by its address', async () => {
-    openLesson(`/lessons/${secondLesson.id}`)
+    openLesson(undefined, secondLesson.id)
 
     expect(await screen.findByText('Цей урок ще закрито')).toBeVisible()
     expect(
@@ -216,9 +257,9 @@ describe('LessonPage', () => {
   it('opens a lesson when the previous one is passed', async () => {
     recordLessonResult(lessonFixture.id, 80)
 
-    openLesson(`/lessons/${secondLesson.id}`)
+    openLesson(undefined, secondLesson.id)
 
-    expect(await button('Почати')).toBeVisible()
+    expect(await heading(lessonFixture.title)).toBeVisible()
   })
 
   it('opens the lesson even if the course list fails', async () => {
@@ -228,11 +269,11 @@ describe('LessonPage', () => {
 
     openLesson()
 
-    expect(await button('Почати')).toBeVisible()
+    expect(await heading(lessonFixture.title)).toBeVisible()
   })
 
   it('says that there is no such lesson', async () => {
-    openLesson('/lessons/a2-u09-l09')
+    openLesson(undefined, 'a2-u09-l09')
 
     expect(await screen.findByText('Такого уроку немає')).toBeVisible()
   })
@@ -249,8 +290,8 @@ describe('LessonPage', () => {
 
     await user.click(await button('Спробувати ще раз'))
 
-    await waitFor(() =>
-      expect(screen.getByText(lessonFixture.title)).toBeVisible(),
+    await waitFor(async () =>
+      expect(await heading(lessonFixture.title)).toBeVisible(),
     )
   })
 })

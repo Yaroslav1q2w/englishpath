@@ -8,7 +8,8 @@
   "lessonWords": {
     "usually-adv": "A1",
     "sometimes-adv": "A1",
-    "never-adv": "A1"
+    "never-adv": "A1",
+    "hardly-ever-adv": "A2"
   },
   "words": [
     {
@@ -549,18 +550,6 @@
       "example": {
         "en": "I can hardly hear you.",
         "uk": "Я тебе ледве чую."
-      }
-    },
-    {
-      "id": "hardly-ever-adv",
-      "word": "hardly ever",
-      "partOfSpeech": "adv",
-      "level": "A2",
-      "translation": "майже ніколи",
-      "ipa": "/ˌhɑːd.li ˈev.ə/",
-      "example": {
-        "en": "He hardly ever eats meat.",
-        "uk": "Він майже ніколи не їсть м'яса."
       }
     },
     {

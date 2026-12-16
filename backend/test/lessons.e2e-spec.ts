@@ -1,6 +1,6 @@
 import type { INestApplication } from '@nestjs/common'
 import {
-  CheckAnswerResult,
+  CheckAnswersResult,
   LessonSummary,
   PublicLesson,
 } from '@englishpath/domain'
@@ -42,24 +42,50 @@ describe('Lessons API (e2e)', () => {
         'a2-u01-l01',
         'a2-u01-l02',
       ])
-      expect(lessons[0]).toMatchObject({ wordCount: 10, taskCount: 11 })
+      expect(lessons[0]).toMatchObject({ wordCount: 20, exerciseCount: 18 })
     })
   })
 
   describe('GET /api/lessons/:lessonId', () => {
-    it('returns the lesson', async () => {
+    it('returns the lesson with ids for exercises and items', async () => {
       const response = await get('/api/lessons/a2-u01-l01').expect(200)
 
       const lesson = PublicLesson.parse(response.body)
       expect(lesson.title).toBe('Мій звичайний тиждень')
-      expect(lesson.reading.questions[0].taskId).toBe('reading:q1')
+      expect(lesson.exercises[0]).toMatchObject({
+        id: 'words-1',
+        section: 'words',
+        items: expect.arrayContaining([
+          expect.objectContaining({ id: '1', prompt: 'usually' }),
+        ]),
+      })
     })
 
-    it('does not send the fields with answers', async () => {
+    it('does not send answers and explanations', async () => {
       const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
 
-      const json = JSON.stringify([body.reading.questions, body.exercises])
-      expect(json).not.toMatch(/"(answer|accepted|alternatives)"/)
+      expect(JSON.stringify(body.exercises)).not.toMatch(
+        /"(answer|accepted|alternatives|explanation|group)"/,
+      )
+    })
+
+    it('does not send lines to put in order in their right order', async () => {
+      const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
+
+      const frequency = PublicLesson.parse(body).exercises.find(
+        ({ id }) => id === 'words-3',
+      )
+      expect(frequency).toMatchObject({ type: 'order' })
+      expect(frequency?.items[0]).not.toMatchObject({
+        lines: [
+          'always',
+          'usually',
+          'often',
+          'sometimes',
+          'hardly ever',
+          'never',
+        ],
+      })
     })
 
     it('sends full data of the words from earlier lessons', async () => {
@@ -79,59 +105,76 @@ describe('Lessons API (e2e)', () => {
   })
 
   describe('POST /api/lessons/:lessonId/answers', () => {
-    const correct = {
-      taskId: 'exercise:e5',
-      answer: { type: 'fill_gap', text: 'Doesn’t  cook.' },
+    const negation = {
+      setId: 'grammar-4',
+      itemId: '1',
+      answer: { type: 'write_sentence', text: 'She does not  cook dinner' },
+    }
+    const wrongForm = {
+      setId: 'grammar-1',
+      itemId: '1',
+      answer: { type: 'choose', optionId: 'a' },
     }
 
-    it('accepts a correct answer', async () => {
-      const response = await answer('a2-u01-l01', correct).expect(200)
-
-      expect(CheckAnswerResult.parse(response.body)).toEqual({
-        correct: true,
-        correctAnswer: { type: 'fill_gap', text: "doesn't cook" },
-      })
-    })
-
-    it('returns the correct answer after a wrong one', async () => {
-      const { body } = await answer('a2-u01-l01', {
-        taskId: 'reading:q1',
-        answer: { type: 'reading_question', optionId: 'a' },
+    it('checks every answer and explains it', async () => {
+      const response = await answer('a2-u01-l01', {
+        answers: [negation, wrongForm],
       }).expect(200)
 
-      expect(body).toEqual({
-        correct: false,
-        correctAnswer: { type: 'reading_question', optionId: 'b' },
-      })
+      expect(CheckAnswersResult.parse(response.body).results).toEqual([
+        {
+          setId: 'grammar-4',
+          itemId: '1',
+          correct: true,
+          correctAnswer: {
+            type: 'write_sentence',
+            text: "She doesn't cook dinner.",
+          },
+          explanation: "she → doesn't + дієслово без -s.",
+        },
+        {
+          setId: 'grammar-1',
+          itemId: '1',
+          correct: false,
+          correctAnswer: { type: 'choose', optionId: 'b' },
+          explanation: 'Після he / she / it додаємо -s: she works.',
+        },
+      ])
     })
 
     it('is 404 for an unknown lesson', async () => {
-      const { body } = await answer('a2-u09-l01', correct).expect(404)
+      const { body } = await answer('a2-u09-l01', {
+        answers: [negation],
+      }).expect(404)
 
       expect(body.errorCode).toBe('LESSON_NOT_FOUND')
     })
 
-    it('is 404 for an unknown task', async () => {
+    it.each([
+      ['exercise', { ...negation, setId: 'grammar-9' }],
+      ['item', { ...negation, itemId: '99' }],
+    ])('is 404 for an unknown %s', async (_, unknown) => {
       const { body } = await answer('a2-u01-l01', {
-        ...correct,
-        taskId: 'exercise:e99',
+        answers: [negation, unknown],
       }).expect(404)
 
       expect(body.errorCode).toBe('TASK_NOT_FOUND')
     })
 
-    it('is 400 when the answer has another type than the task', async () => {
+    it('is 400 when an answer has another type than the exercise', async () => {
       const { body } = await answer('a2-u01-l01', {
-        ...correct,
-        taskId: 'reading:q1',
+        answers: [{ ...negation, setId: 'grammar-1' }],
       }).expect(400)
 
       expect(body.errorCode).toBe('ANSWER_TYPE_MISMATCH')
     })
 
     it('is 400 for a body that does not match the schema', async () => {
-      await answer('a2-u01-l01', { taskId: 'exercise:e5' }).expect(400)
-      await answer('a2-u01-l01', { ...correct, extra: true }).expect(400)
+      await answer('a2-u01-l01', { answers: [] }).expect(400)
+      await answer('a2-u01-l01', negation).expect(400)
+      await answer('a2-u01-l01', { answers: [negation], extra: true }).expect(
+        400,
+      )
     })
   })
 })

@@ -57,7 +57,7 @@ export const routes: RouteObject[] = [
         }),
       },
       {
-        path: '/lessons/:lessonId/:step?',
+        path: '/lessons/:lessonId/:page?',
         lazy: async () => ({
           Component: (await import('@/pages/lesson')).LessonPage,
         }),

@@ -8,8 +8,8 @@ import {
   SerializeOptions,
 } from '@nestjs/common'
 import {
-  CheckAnswerRequest,
-  CheckAnswerResult,
+  CheckAnswersRequest,
+  CheckAnswersResult,
   LessonIdParam,
   LessonSummary,
   PublicLesson,
@@ -35,14 +35,14 @@ export class LessonsController {
     return this.lessons.getLesson(lessonId)
   }
 
-  // 200, not 201: the answer is checked, nothing is created.
+  // 200, not 201: the answers are checked, nothing is created.
   @Post(':lessonId/answers')
   @HttpCode(200)
-  @SerializeOptions({ schema: CheckAnswerResult })
-  checkAnswer(
+  @SerializeOptions({ schema: CheckAnswersResult })
+  checkAnswers(
     @Param('lessonId', { schema: LessonIdParam }) lessonId: string,
-    @Body({ schema: CheckAnswerRequest }) body: CheckAnswerRequest,
-  ): Promise<CheckAnswerResult> {
-    return this.lessons.checkAnswer(lessonId, body.taskId, body.answer)
+    @Body({ schema: CheckAnswersRequest }) body: CheckAnswersRequest,
+  ): Promise<CheckAnswersResult> {
+    return this.lessons.checkAnswers(lessonId, body.answers)
   }
 }

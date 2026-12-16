@@ -7,12 +7,12 @@ import { ApiError } from '@/shared/api'
 import { paths } from '@/shared/config'
 import { Button } from '@/shared/ui/button'
 import { MessageScreen } from '@/shared/ui/message-screen'
-import { LessonPlayer } from './LessonPlayer'
 import { LessonSkeleton } from './LessonSkeleton'
+import { LessonView } from './LessonView'
 import { LockedLesson } from './LockedLesson'
 
 export function LessonPage() {
-  const { lessonId = '', step } = useParams()
+  const { lessonId = '', page } = useParams()
   const lesson = useQuery(lessonQueries.detail(lessonId))
   const course = useQuery(lessonQueries.list())
   const bestPercents = useBestPercents()
@@ -49,5 +49,5 @@ export function LessonPage() {
   ) {
     return <LockedLesson lessons={course.data} bestPercents={bestPercents} />
   }
-  return <LessonPlayer lesson={lesson.data} step={step} />
+  return <LessonView lesson={lesson.data} pageId={page} />
 }

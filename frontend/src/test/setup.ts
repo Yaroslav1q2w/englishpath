@@ -6,3 +6,8 @@ globalThis.ResizeObserver ??= class {
   unobserve() {}
   disconnect() {}
 }
+
+// jsdom has no scrolling: the lesson scrolls to the top on every page, and its
+// outline scrolls to the current page.
+window.scrollTo = () => {}
+Element.prototype.scrollIntoView = () => {}

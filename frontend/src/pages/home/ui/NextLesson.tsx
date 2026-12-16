@@ -96,7 +96,7 @@ function LessonPanel({ lesson, isFirst }: LessonPanelProps) {
         <p className="text-center text-sm text-sage-strong">
           {plural(lesson.wordCount, 'нове слово', 'нові слова', 'нових слів')}
           {' · '}
-          {plural(lesson.taskCount, 'завдання', 'завдання', 'завдань')}
+          {plural(lesson.exerciseCount, 'вправа', 'вправи', 'вправ')}
         </p>
       </div>
     </section>

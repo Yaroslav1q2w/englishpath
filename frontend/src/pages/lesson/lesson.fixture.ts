@@ -1,4 +1,5 @@
 import type { Answer, PublicLesson, Word } from '@englishpath/domain'
+import { firstLesson } from '@/test/course.fixture'
 
 function word(id: string, text: string, translation: string): Word {
   return {
@@ -6,98 +7,129 @@ function word(id: string, text: string, translation: string): Word {
     word: text,
     partOfSpeech: 'verb',
     translation,
-    ipa: '/x/',
-    example: { en: `Example: ${text}.`, uk: `Приклад: ${translation}.` },
+    ipa: `/${text}/`,
+    example: { en: `I ${text}.`, uk: `Я ${translation}.` },
   }
 }
 
-// 5 tasks, so 4 correct ones are exactly 80%.
+const setFields = (id: string, title: string) => ({
+  id,
+  section: id.split('-')[0] as PublicLesson['exercises'][number]['section'],
+  title,
+  instruction: `Інструкція до «${title}».`,
+})
+
 export const lessonFixture: PublicLesson = {
-  id: 'a2-u01-l01',
+  id: firstLesson.id,
   level: 'A2',
   unit: 1,
   lesson: 1,
-  title: 'Тестовий урок',
-  intro: 'Про що урок.',
-  studyTip: 'Як учити.',
-  newWords: [
-    word('cook-verb', 'cook', 'готувати'),
-    word('relax-verb', 'relax', 'відпочивати'),
-  ],
-  reviewWords: [word('work-verb', 'work', 'працювати')],
+  title: firstLesson.title,
+  intro: 'Про звички.',
+  goals: ['Розповісти про свій тиждень.'],
+  studyTip: 'Складай речення про себе.',
+  warmUp: {
+    questions: [{ en: 'When do you get up?', uk: 'Коли ти встаєш?' }],
+  },
+  newWords: [word('cook-verb', 'cook', 'готувати')],
+  reviewWords: [],
   grammar: {
     topic: 'Present Simple',
-    summary: 'Про звички.',
-    usage: ['Звички.'],
-    formation: [
+    summary: 'Час для звичок.',
+    points: [
       {
-        label: 'Ствердження',
-        pattern: 'I + дієслово',
-        example: { en: 'I cook.', uk: 'Я готую.' },
-      },
-    ],
-    examples: [{ en: 'I relax.', uk: 'Я відпочиваю.' }],
-    commonMistakes: [],
-  },
-  reading: {
-    title: 'My day',
-    text: 'I [work](work-verb) at home.',
-    questions: [
-      {
-        type: 'reading_question',
-        taskId: 'reading:q1',
-        question: 'Where do I work?',
-        options: [
-          { id: 'a', text: 'At home' },
-          { id: 'b', text: 'In an office' },
+        title: 'Ствердження',
+        explanation: ['Після he / she / it додаємо **-s**.'],
+        tables: [
+          {
+            caption: 'Форми',
+            head: ['Хто', 'Приклад'],
+            rows: [
+              ['I / you', 'I **cook**.'],
+              ['he / she', 'He cook**s**.'],
+            ],
+          },
         ],
+        examples: [{ en: 'He cook**s** every day.', uk: 'Він готує щодня.' }],
+        notes: [{ kind: 'ukrainian', text: 'В українській -s немає.' }],
+      },
+      {
+        title: 'Заперечення',
+        explanation: ["Перед дієсловом ставимо **don't** або **doesn't**."],
+        tables: [],
+        examples: [],
+        notes: [],
       },
     ],
+    cheatSheet: {
+      head: ['Форма', 'Приклад'],
+      rows: [
+        ['Ствердження', 'He cook**s**.'],
+        ['Заперечення', "He **doesn't** cook."],
+      ],
+    },
+    commonMistakes: [
+      { wrong: 'He cook.', right: 'He cook**s**.', note: 'Після he — -s.' },
+    ],
+    tip: 'Хто діє — he? Тоді -s.',
   },
+  reading: { title: 'My week', text: 'I [cook](cook-verb) every day.' },
+  dialogue: null,
   exercises: [
     {
-      type: 'choose_translation',
-      taskId: 'exercise:e1',
-      wordId: 'cook-verb',
-      options: [
-        { id: 'a', text: 'готувати' },
-        { id: 'b', text: 'їсти' },
+      ...setFields('words-1', 'Вибери переклад'),
+      type: 'choose',
+      promptLang: 'en',
+      optionsLang: 'uk',
+      items: [
+        {
+          id: '1',
+          prompt: 'cook',
+          options: [
+            { id: 'a', text: 'готувати' },
+            { id: 'b', text: 'прибирати' },
+          ],
+        },
+        {
+          id: '2',
+          prompt: 'relax',
+          options: [
+            { id: 'a', text: 'працювати' },
+            { id: 'b', text: 'відпочивати' },
+          ],
+        },
       ],
     },
     {
-      type: 'match_pairs',
-      taskId: 'exercise:e2',
-      wordIds: ['cook-verb', 'relax-verb', 'work-verb'],
-    },
-    {
+      ...setFields('grammar-1', 'Встав форму'),
       type: 'fill_gap',
-      taskId: 'exercise:e3',
-      sentence: 'She ___ dinner.',
-      hint: 'cook',
+      bank: [],
+      items: [{ id: '1', sentence: 'She ___ every day.', hint: 'cook' }],
     },
     {
-      type: 'build_sentence',
-      taskId: 'exercise:e4',
-      uk: 'Я відпочиваю вдома.',
-      words: ['relax', 'I', 'home', 'at'],
+      ...setFields('test-1', 'Тест'),
+      type: 'true_false',
+      items: ['A', 'B', 'C', 'D', 'E'].map((letter, index) => ({
+        id: String(index + 1),
+        statement: `Statement ${letter}.`,
+      })),
     },
   ],
 }
 
+// "setId/itemId" -> the right answer, as the API would check it.
 export const correctAnswers: Record<string, Answer> = {
-  'reading:q1': { type: 'reading_question', optionId: 'a' },
-  'exercise:e1': { type: 'choose_translation', optionId: 'a' },
-  'exercise:e2': {
-    type: 'match_pairs',
-    pairs: {
-      'cook-verb': 'cook-verb',
-      'relax-verb': 'relax-verb',
-      'work-verb': 'work-verb',
-    },
-  },
-  'exercise:e3': { type: 'fill_gap', text: 'cooks' },
-  'exercise:e4': {
-    type: 'build_sentence',
-    words: ['I', 'relax', 'at', 'home'],
-  },
+  'words-1/1': { type: 'choose', optionId: 'a' },
+  'words-1/2': { type: 'choose', optionId: 'b' },
+  'grammar-1/1': { type: 'fill_gap', text: 'cooks' },
+  ...Object.fromEntries(
+    [1, 2, 3, 4, 5].map((id) => [
+      `test-1/${id}`,
+      { type: 'true_false', value: true },
+    ]),
+  ),
+}
+
+export function explanationOf(key: string): string {
+  return `Пояснення до ${key}.`
 }

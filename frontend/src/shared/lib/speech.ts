@@ -20,10 +20,22 @@ export function pickVoice(
 }
 
 export function speak(text: string): void {
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'en-GB'
-  utterance.rate = 0.9
-  utterance.voice = pickVoice(speechSynthesis.getVoices()) ?? null
+  speakAll([text])
+}
+
+// One after another: the browser queues the utterances.
+export function speakAll(texts: readonly string[]): void {
+  const voice = pickVoice(speechSynthesis.getVoices()) ?? null
   speechSynthesis.cancel()
-  speechSynthesis.speak(utterance)
+  for (const text of texts) {
+    const utterance = new SpeechSynthesisUtterance(text)
+    utterance.lang = 'en-GB'
+    utterance.rate = 0.9
+    utterance.voice = voice
+    speechSynthesis.speak(utterance)
+  }
+}
+
+export function stopSpeaking(): void {
+  if (canSpeak()) speechSynthesis.cancel()
 }

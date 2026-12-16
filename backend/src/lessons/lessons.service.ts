@@ -4,8 +4,8 @@ import {
   NotFoundException,
 } from '@nestjs/common'
 import {
-  type Answer,
-  type CheckAnswerResult,
+  type CheckAnswersRequest,
+  type CheckAnswersResult,
   ERROR_CODES,
   type Lesson,
   type LessonSummary,
@@ -32,30 +32,39 @@ export class LessonsService {
     return toPublicLesson(lesson, reviewWords)
   }
 
-  async checkAnswer(
+  async checkAnswers(
     lessonId: string,
-    taskId: string,
-    answer: Answer,
-  ): Promise<CheckAnswerResult> {
+    answers: CheckAnswersRequest['answers'],
+  ): Promise<CheckAnswersResult> {
     const lesson = await this.findLesson(lessonId)
-    const task = lessonTasks(lesson).find(
-      (item) => item.taskId === taskId,
-    )?.task
-    if (!task) {
-      throw new NotFoundException('Task not found', {
-        errorCode: ERROR_CODES.taskNotFound,
-      })
-    }
-    if (answer.type !== task.type) {
-      throw new BadRequestException(
-        `Expected an answer of type ${task.type}, got ${answer.type}`,
-        { errorCode: ERROR_CODES.answerTypeMismatch },
-      )
-    }
-    return {
-      correct: checkAnswer(task, answer),
-      correctAnswer: correctAnswer(task),
-    }
+    const tasks = new Map(
+      lessonTasks(lesson).map((item) => [
+        taskKey(item.setId, item.itemId),
+        item.task,
+      ]),
+    )
+    const results = answers.map(({ setId, itemId, answer }) => {
+      const task = tasks.get(taskKey(setId, itemId))
+      if (!task) {
+        throw new NotFoundException(`Task ${setId}/${itemId} not found`, {
+          errorCode: ERROR_CODES.taskNotFound,
+        })
+      }
+      if (answer.type !== task.type) {
+        throw new BadRequestException(
+          `Expected an answer of type ${task.type}, got ${answer.type}`,
+          { errorCode: ERROR_CODES.answerTypeMismatch },
+        )
+      }
+      return {
+        setId,
+        itemId,
+        correct: checkAnswer(task, answer),
+        correctAnswer: correctAnswer(task),
+        explanation: task.explanation ?? null,
+      }
+    })
+    return { results }
   }
 
   private async findLesson(lessonId: string): Promise<Lesson> {
@@ -67,4 +76,8 @@ export class LessonsService {
     }
     return lesson
   }
+}
+
+function taskKey(setId: string, itemId: string): string {
+  return `${setId}/${itemId}`
 }

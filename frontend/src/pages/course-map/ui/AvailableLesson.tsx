@@ -37,7 +37,7 @@ export function AvailableLesson({
           : [
               topic,
               plural(lesson.wordCount, 'слово', 'слова', 'слів'),
-              plural(lesson.taskCount, 'завдання', 'завдання', 'завдань'),
+              plural(lesson.exerciseCount, 'вправа', 'вправи', 'вправ'),
             ]
               .filter(Boolean)
               .join(' · ')}

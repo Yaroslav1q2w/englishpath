@@ -16,24 +16,25 @@ export function LessonAnatomy() {
           Один урок, п’ять кроків
         </h2>
         <p className="max-w-[60ch] text-lg text-muted-foreground">
-          Від знайомства зі словом до власних відповідей. Кроки відкриваються по
-          черзі, а місце в уроці зберігається, навіть якщо закрити вкладку.
+          Від правила до власних відповідей. План уроку завжди поруч: відкривай
+          будь-який розділ, а місце в уроці зберігається, навіть якщо закрити
+          вкладку.
         </p>
       </div>
       <ol className="grid gap-4 lg:grid-cols-6">
         <Step
-          title="Слова"
-          text="Спершу згадай переклад, потім перевір себе."
-          className="lg:col-span-2"
-        >
-          <WordsPreview />
-        </Step>
-        <Step
           title="Граматика"
-          text="Одне правило українською і типові помилки."
+          text="Правило по частинах і простими словами: таблиці, приклади з озвучкою, порівняння з українською."
           className="lg:col-span-4"
         >
           <GrammarPreview />
+        </Step>
+        <Step
+          title="Слова"
+          text="Картки з перекладом і транскрипцією, потім вправи."
+          className="lg:col-span-2"
+        >
+          <WordsPreview />
         </Step>
         <Step
           title="Читання"
@@ -44,14 +45,14 @@ export function LessonAnatomy() {
         </Step>
         <Step
           title="Практика"
-          text="Від вибору перекладу до цілих речень. Відповідь видно одразу."
+          text="Від вибору перекладу до цілих речень. Помилився — бачиш пояснення й виправляєш."
           className="lg:col-span-3"
         >
           <PracticePreview />
         </Step>
         <Step
-          title="Підсумок"
-          text={`Від ${PASS_PERCENT}% урок пройдено. Менше — повторюєш лише свої помилки.`}
+          title="Перевір себе"
+          text={`Тест наприкінці уроку. Від ${PASS_PERCENT}% урок пройдено й відкривається наступний.`}
           className="lg:col-span-6 lg:grid-cols-2 lg:items-center"
         >
           <SummaryPreview />
