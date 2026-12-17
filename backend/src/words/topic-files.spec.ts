@@ -42,6 +42,16 @@ describe('readTopics', () => {
     expect(topics.map(({ id }) => id)).toEqual(['food', 'home'])
   })
 
+  it('leaves out the list of excluded CEFR-J words', async () => {
+    await writeFile(join(dir, 'food.json'), JSON.stringify(topic('food', 'a')))
+    await writeFile(join(dir, 'cefr-j-excluded.json'), '{ "rare": ["b"] }')
+
+    const { topics, errors } = await readTopics(dir)
+
+    expect(errors).toEqual([])
+    expect(topics.map(({ id }) => id)).toEqual(['food'])
+  })
+
   it('reports an invalid file by name', async () => {
     await writeFile(join(dir, 'food.json'), '{ "id": "food" }')
 

@@ -40,6 +40,7 @@ export const Word = z.strictObject({
   translation: NonEmpty,
   ipa: NonEmpty,
   example: Example,
+  note: NonEmpty.nullish(),
   audio: z.string().nullish(),
   image: z.string().nullish(),
 })

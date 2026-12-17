@@ -1,13 +1,9 @@
 {
   "id": "time",
-  "position": 11,
+  "position": 13,
   "names": {
     "A1": "Дні й час",
     "A2": "Раніше чи пізніше"
-  },
-  "lessonWords": {
-    "early-adv": "A1",
-    "weekend-noun": "A1"
   },
   "words": [
     {
@@ -56,7 +52,8 @@
       "example": {
         "en": "We came here two years ago.",
         "uk": "Ми приїхали сюди два роки тому."
-      }
+      },
+      "note": "Ставимо після проміжку: two days ago."
     },
     {
       "id": "already-adv",
@@ -452,7 +449,8 @@
       "example": {
         "en": "The museum is closed on Wednesday.",
         "uk": "У середу музей зачинений."
-      }
+      },
+      "note": "Вимовляємо /ˈwenz.deɪ/: першу d не чути."
     },
     {
       "id": "week-noun",
@@ -704,7 +702,8 @@
       "example": {
         "en": "I have lived here since May.",
         "uk": "Я живу тут із травня."
-      }
+      },
+      "note": "Since + момент: since 2020. Протягом часу — for: for two years."
     },
     {
       "id": "still-adv",
@@ -730,5 +729,9 @@
         "uk": "Бібліотека працює в будні."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "early-adv": "A1",
+    "weekend-noun": "A1"
+  }
 }

@@ -31,10 +31,16 @@ describe('CardsPage', () => {
     expect(await screen.findByText('garlic')).toBeVisible()
     expect(screen.queryByText('часник')).not.toBeInTheDocument()
     expect(screen.getByText('Згадай переклад')).toBeVisible()
+    expect(
+      screen.queryByText('Незлічуване: some garlic.', { exact: false }),
+    ).not.toBeInTheDocument()
     await user.click(await button('Показати переклад'))
 
     expect(screen.getByText('часник')).toBeVisible()
     expect(screen.queryByText('Згадай переклад')).not.toBeInTheDocument()
+    expect(
+      screen.getByText('Незлічуване: some garlic.', { exact: false }),
+    ).toBeVisible()
   })
 
   it('leads back to the topic on the same level', async () => {

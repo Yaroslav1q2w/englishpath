@@ -1,6 +1,6 @@
 {
   "id": "clothes",
-  "position": 16,
+  "position": 18,
   "names": {
     "A1": "Одяг і взуття",
     "A2": "Мода і стиль"
@@ -40,7 +40,8 @@
       "example": {
         "en": "I need some warm clothes.",
         "uk": "Мені потрібен теплий одяг."
-      }
+      },
+      "note": "Тільки множина: my clothes are… Слова «clothe» немає."
     },
     {
       "id": "coat-noun",
@@ -115,18 +116,6 @@
       }
     },
     {
-      "id": "jewellery-noun",
-      "word": "jewellery",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "прикраси (ювелірні)",
-      "ipa": "/ˈdʒuː.əl.ri/",
-      "example": {
-        "en": "She never wears jewellery at work.",
-        "uk": "На роботі вона ніколи не носить прикрас."
-      }
-    },
-    {
       "id": "pair-noun",
       "word": "pair",
       "partOfSpeech": "noun",
@@ -136,18 +125,6 @@
       "example": {
         "en": "I need a new pair of shoes.",
         "uk": "Мені потрібна нова пара взуття."
-      }
-    },
-    {
-      "id": "pants-noun",
-      "word": "pants",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "штани (у США)",
-      "ipa": "/pænts/",
-      "example": {
-        "en": "His pants are black.",
-        "uk": "У нього чорні штани."
       }
     },
     {
@@ -247,18 +224,6 @@
       }
     },
     {
-      "id": "tight-adj",
-      "word": "tight",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "тісний, вузький",
-      "ipa": "/taɪt/",
-      "example": {
-        "en": "These jeans are too tight.",
-        "uk": "Ці джинси затісні."
-      }
-    },
-    {
       "id": "trousers-noun",
       "word": "trousers",
       "partOfSpeech": "noun",
@@ -268,7 +233,8 @@
       "example": {
         "en": "These trousers are very comfortable.",
         "uk": "Ці штани дуже зручні."
-      }
+      },
+      "note": "Американською — pants. Британське pants — це труси."
     },
     {
       "id": "watch-noun",
@@ -427,6 +393,18 @@
       }
     },
     {
+      "id": "jewellery-noun",
+      "word": "jewellery",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "прикраси (ювелірні)",
+      "ipa": "/ˈdʒuː.əl.ri/",
+      "example": {
+        "en": "She never wears jewellery at work.",
+        "uk": "На роботі вона ніколи не носить прикрас."
+      }
+    },
+    {
       "id": "jumper-noun",
       "word": "jumper",
       "partOfSpeech": "noun",
@@ -436,7 +414,8 @@
       "example": {
         "en": "Take a jumper. It's cold outside.",
         "uk": "Візьми светр. Надворі холодно."
-      }
+      },
+      "note": "Британське слово. Американською — sweater."
     },
     {
       "id": "leather-noun",
@@ -460,7 +439,8 @@
       "example": {
         "en": "In summer I wear loose clothes.",
         "uk": "Улітку я ношу вільний одяг."
-      }
+      },
+      "note": "Вільний (про одяг). Не плутай з lose — губити."
     },
     {
       "id": "make-up-noun",
@@ -628,7 +608,8 @@
       "example": {
         "en": "This sweater is too warm for spring.",
         "uk": "Цей светр затеплий для весни."
-      }
+      },
+      "note": "Британською частіше — jumper."
     },
     {
       "id": "swimsuit-noun",
@@ -652,6 +633,18 @@
       "example": {
         "en": "My dad wears a tie to work.",
         "uk": "Мій тато ходить на роботу в краватці."
+      }
+    },
+    {
+      "id": "tight-adj",
+      "word": "tight",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "тісний, вузький",
+      "ipa": "/taɪt/",
+      "example": {
+        "en": "These jeans are too tight.",
+        "uk": "Ці джинси затісні."
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "id": "house",
-  "position": 9,
+  "position": 11,
   "names": {
     "A1": "Будинок і квартира",
     "A2": "Переїзд і ремонт"
@@ -76,7 +76,8 @@
       "example": {
         "en": "They live in a small flat.",
         "uk": "Вони живуть у маленькій квартирі."
-      }
+      },
+      "note": "Американською — apartment."
     },
     {
       "id": "floor-noun",
@@ -124,7 +125,8 @@
       "example": {
         "en": "Their home is near the sea.",
         "uk": "Їхній дім біля моря."
-      }
+      },
+      "note": "Додому — home без to: go home, come home."
     },
     {
       "id": "house-noun",
@@ -247,18 +249,6 @@
       }
     },
     {
-      "id": "apartment-noun",
-      "word": "apartment",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "квартира (у США)",
-      "ipa": "/əˈpɑːt.mənt/",
-      "example": {
-        "en": "They bought an apartment in New York.",
-        "uk": "Вони купили квартиру в Нью-Йорку."
-      }
-    },
-    {
       "id": "balcony-noun",
       "word": "balcony",
       "partOfSpeech": "noun",
@@ -280,7 +270,8 @@
       "example": {
         "en": "This bed is very comfortable.",
         "uk": "Це ліжко дуже зручне."
-      }
+      },
+      "note": "Вимовляємо /ˈkʌmf.tə.bəl/. Зручний за часом — convenient."
     },
     {
       "id": "empty-adj",
@@ -364,6 +355,18 @@
       "example": {
         "en": "We moved to a new flat last month.",
         "uk": "Минулого місяця ми переїхали в нову квартиру."
+      }
+    },
+    {
+      "id": "rent-noun",
+      "word": "rent",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "орендна плата",
+      "ipa": "/rent/",
+      "example": {
+        "en": "The rent is 500 euros a month.",
+        "uk": "Оренда — 500 євро на місяць."
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "id": "home",
-  "position": 10,
+  "position": 12,
   "names": {
     "A1": "Меблі й речі в домі",
     "A2": "Меблі й побут"
@@ -55,15 +55,15 @@
       }
     },
     {
-      "id": "bucket-noun",
-      "word": "bucket",
-      "partOfSpeech": "noun",
+      "id": "brush-verb",
+      "word": "brush",
+      "partOfSpeech": "verb",
       "level": "A1",
-      "translation": "відро",
-      "ipa": "/ˈbʌk.ɪt/",
+      "translation": "чистити щіткою; розчісувати",
+      "ipa": "/brʌʃ/",
       "example": {
-        "en": "I need a bucket of warm water.",
-        "uk": "Мені потрібне відро теплої води."
+        "en": "Brush your teeth twice a day.",
+        "uk": "Чисть зуби двічі на день."
       }
     },
     {
@@ -124,7 +124,8 @@
       "example": {
         "en": "We sit on the couch and watch TV.",
         "uk": "Ми сидимо на дивані й дивимося телевізор."
-      }
+      },
+      "note": "Те саме, що sofa."
     },
     {
       "id": "desk-noun",
@@ -136,18 +137,6 @@
       "example": {
         "en": "My computer is on the desk.",
         "uk": "Мій комп'ютер стоїть на письмовому столі."
-      }
-    },
-    {
-      "id": "garbage-noun",
-      "word": "garbage",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "сміття (у США)",
-      "ipa": "/ˈɡɑː.bɪdʒ/",
-      "example": {
-        "en": "He takes out the garbage every evening.",
-        "uk": "Він щовечора виносить сміття."
       }
     },
     {
@@ -331,6 +320,18 @@
       }
     },
     {
+      "id": "bucket-noun",
+      "word": "bucket",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відро",
+      "ipa": "/ˈbʌk.ɪt/",
+      "example": {
+        "en": "I need a bucket of warm water.",
+        "uk": "Мені потрібне відро теплої води."
+      }
+    },
+    {
       "id": "carpet-noun",
       "word": "carpet",
       "partOfSpeech": "noun",
@@ -352,7 +353,8 @@
       "example": {
         "en": "We need to buy a new cooker.",
         "uk": "Нам треба купити нову плиту."
-      }
+      },
+      "note": "Плита. Кухар — cook, а не cooker."
     },
     {
       "id": "cupboard-noun",
@@ -412,7 +414,8 @@
       "example": {
         "en": "Put the milk in the fridge.",
         "uk": "Постав молоко в холодильник."
-      }
+      },
+      "note": "Скорочено від refrigerator; у розмові кажуть fridge."
     },
     {
       "id": "furniture-noun",
@@ -424,7 +427,21 @@
       "example": {
         "en": "We bought new furniture for the living room.",
         "uk": "Ми купили нові меблі у вітальню."
-      }
+      },
+      "note": "Незлічуване: a piece of furniture, а не «a furniture»."
+    },
+    {
+      "id": "gas-noun",
+      "word": "gas",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "газ",
+      "ipa": "/ɡæs/",
+      "example": {
+        "en": "We cook on gas.",
+        "uk": "Ми готуємо на газі."
+      },
+      "note": "Американською gas — ще й бензин (британською petrol)."
     },
     {
       "id": "lamp-noun",
@@ -499,16 +516,17 @@
       }
     },
     {
-      "id": "refrigerator-noun",
-      "word": "refrigerator",
+      "id": "rubbish-noun",
+      "word": "rubbish",
       "partOfSpeech": "noun",
       "level": "A2",
-      "translation": "холодильник (у США)",
-      "ipa": "/rɪˈfrɪdʒ.ər.eɪ.tə/",
+      "translation": "сміття; нісенітниця",
+      "ipa": "/ˈrʌb.ɪʃ/",
       "example": {
-        "en": "There is some cheese in the refrigerator.",
-        "uk": "У холодильнику є трохи сиру."
-      }
+        "en": "Can you take out the rubbish?",
+        "uk": "Можеш винести сміття?"
+      },
+      "note": "Американською — garbage або trash."
     },
     {
       "id": "scissors-noun",
@@ -592,6 +610,18 @@
       "example": {
         "en": "I tidied my room yesterday.",
         "uk": "Учора я прибрав у своїй кімнаті."
+      }
+    },
+    {
+      "id": "tool-noun",
+      "word": "tool",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "інструмент",
+      "ipa": "/tuːl/",
+      "example": {
+        "en": "We need the right tools for this job.",
+        "uk": "Для цієї роботи потрібні правильні інструменти."
       }
     },
     {

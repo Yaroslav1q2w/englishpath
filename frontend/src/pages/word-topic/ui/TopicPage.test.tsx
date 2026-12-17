@@ -30,6 +30,14 @@ describe('TopicPage', () => {
     expect(screen.queryByText('apple')).not.toBeInTheDocument()
   })
 
+  it('says what to watch out for in a word', async () => {
+    openTopic('/words/a2/food')
+
+    expect(
+      await screen.findByText('Незлічуване: some garlic.', { exact: false }),
+    ).toBeVisible()
+  })
+
   it('stays on the level from the address', async () => {
     openTopic('/words/a1/food')
 

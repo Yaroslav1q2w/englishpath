@@ -1,5 +1,6 @@
 import type { TopicWord } from '@englishpath/domain'
 import { SpeakButton } from '@/shared/ui/speak-button'
+import { WordNote } from '@/shared/ui/word-note'
 import { groupByLetter } from '../model/letters'
 
 export function WordList({ words }: { words: TopicWord[] }) {
@@ -47,6 +48,7 @@ function WordRow({ word }: { word: TopicWord }) {
             {word.example.en}
           </p>
           <p className="text-muted-foreground">{word.example.uk}</p>
+          {word.note && <WordNote note={word.note} className="mt-2" />}
         </div>
       </div>
     </li>

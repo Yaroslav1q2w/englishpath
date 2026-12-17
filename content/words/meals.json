@@ -1,12 +1,9 @@
 {
   "id": "meals",
-  "position": 15,
+  "position": 17,
   "names": {
     "A1": "Страви й напої",
     "A2": "Готуємо і замовляємо"
-  },
-  "lessonWords": {
-    "cook-verb": "A1"
   },
   "words": [
     {
@@ -31,7 +28,8 @@
       "example": {
         "en": "Would you like a biscuit with your tea?",
         "uk": "Хочеш печива до чаю?"
-      }
+      },
+      "note": "Американською — cookie."
     },
     {
       "id": "bottle-noun",
@@ -106,18 +104,6 @@
       }
     },
     {
-      "id": "candy-noun",
-      "word": "candy",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "цукерки (у США)",
-      "ipa": "/ˈkæn.di/",
-      "example": {
-        "en": "The children want some candy.",
-        "uk": "Діти хочуть цукерок."
-      }
-    },
-    {
       "id": "chocolate-noun",
       "word": "chocolate",
       "partOfSpeech": "noun",
@@ -139,18 +125,6 @@
       "example": {
         "en": "I drink coffee without sugar.",
         "uk": "Я п'ю каву без цукру."
-      }
-    },
-    {
-      "id": "cookie-noun",
-      "word": "cookie",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "печиво (у США)",
-      "ipa": "/ˈkʊk.i/",
-      "example": {
-        "en": "These cookies are very good.",
-        "uk": "Це печиво дуже смачне."
       }
     },
     {
@@ -430,6 +404,19 @@
       }
     },
     {
+      "id": "sweet-noun",
+      "word": "sweets",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "цукерки",
+      "ipa": "/swiːts/",
+      "example": {
+        "en": "Don't eat too many sweets.",
+        "uk": "Не їж забагато цукерок."
+      },
+      "note": "Американською — candy."
+    },
+    {
       "id": "tea-noun",
       "word": "tea",
       "partOfSpeech": "noun",
@@ -487,7 +474,8 @@
       "example": {
         "en": "Could we have the bill, please?",
         "uk": "Можна нам рахунок, будь ласка?"
-      }
+      },
+      "note": "Рахунок у ресторані. Американською — check."
     },
     {
       "id": "boil-verb",
@@ -535,7 +523,21 @@
       "example": {
         "en": "He works as a chef in a hotel.",
         "uk": "Він працює кухарем у готелі."
-      }
+      },
+      "note": "Кухар у ресторані. Начальник — boss."
+    },
+    {
+      "id": "chips-noun",
+      "word": "chips",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "картопля фрі",
+      "ipa": "/tʃɪps/",
+      "example": {
+        "en": "Fish and chips is a famous British dish.",
+        "uk": "Риба з картоплею фрі — відома британська страва."
+      },
+      "note": "Американською — fries або French fries."
     },
     {
       "id": "cola-noun",
@@ -548,6 +550,19 @@
         "en": "Two colas and a water, please.",
         "uk": "Дві коли й воду, будь ласка."
       }
+    },
+    {
+      "id": "crisp-noun",
+      "word": "crisps",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чипси",
+      "ipa": "/krɪsps/",
+      "example": {
+        "en": "A packet of crisps, please.",
+        "uk": "Пачку чипсів, будь ласка."
+      },
+      "note": "Британське chips — картопля фрі, а американське chips — чипси."
     },
     {
       "id": "curry-noun",
@@ -610,6 +625,18 @@
       }
     },
     {
+      "id": "fried-adj",
+      "word": "fried",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "смажений",
+      "ipa": "/fraɪd/",
+      "example": {
+        "en": "I'd like fried eggs, please.",
+        "uk": "Мені смажені яйця, будь ласка."
+      }
+    },
+    {
       "id": "lemonade-noun",
       "word": "lemonade",
       "partOfSpeech": "noun",
@@ -634,6 +661,18 @@
       }
     },
     {
+      "id": "main-course-noun",
+      "word": "main course",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "основна страва",
+      "ipa": "/ˌmeɪn ˈkɔːs/",
+      "example": {
+        "en": "For the main course I'll have the chicken.",
+        "uk": "На основну страву я візьму курку."
+      }
+    },
+    {
       "id": "menu-noun",
       "word": "menu",
       "partOfSpeech": "noun",
@@ -655,6 +694,18 @@
       "example": {
         "en": "A bottle of mineral water, please.",
         "uk": "Пляшку мінеральної води, будь ласка."
+      }
+    },
+    {
+      "id": "mix-verb",
+      "word": "mix",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "змішувати",
+      "ipa": "/mɪks/",
+      "example": {
+        "en": "Mix the flour and the milk.",
+        "uk": "Змішай борошно з молоком."
       }
     },
     {
@@ -694,6 +745,31 @@
       }
     },
     {
+      "id": "pour-verb",
+      "word": "pour",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "наливати",
+      "ipa": "/pɔː/",
+      "example": {
+        "en": "Can you pour me some water?",
+        "uk": "Наллєш мені води?"
+      }
+    },
+    {
+      "id": "recipe-noun",
+      "word": "recipe",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рецепт (страви)",
+      "ipa": "/ˈres.ɪ.pi/",
+      "example": {
+        "en": "Can you give me the recipe for this cake?",
+        "uk": "Даси мені рецепт цього торта?"
+      },
+      "note": "Рецепт від лікаря — prescription."
+    },
+    {
       "id": "sauce-noun",
       "word": "sauce",
       "partOfSpeech": "noun",
@@ -727,18 +803,6 @@
       "example": {
         "en": "An apple is a healthy snack.",
         "uk": "Яблуко — корисний перекус."
-      }
-    },
-    {
-      "id": "soda-noun",
-      "word": "soda",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "газований напій",
-      "ipa": "/ˈsəʊ.də/",
-      "example": {
-        "en": "She drinks soda instead of water.",
-        "uk": "Вона п'є газовані напої замість води."
       }
     },
     {
@@ -802,6 +866,18 @@
       }
     },
     {
+      "id": "tip-noun",
+      "word": "tip",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "чайові; порада",
+      "ipa": "/tɪp/",
+      "example": {
+        "en": "We left a tip for the waiter.",
+        "uk": "Ми залишили офіціантові чайові."
+      }
+    },
+    {
       "id": "toast-noun",
       "word": "toast",
       "partOfSpeech": "noun",
@@ -825,5 +901,8 @@
         "uk": "У цьому регіоні роблять вино."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "cook-verb": "A1"
+  }
 }

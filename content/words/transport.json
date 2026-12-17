@@ -1,6 +1,6 @@
 {
   "id": "transport",
-  "position": 25,
+  "position": 28,
   "names": {
     "A1": "Транспорт"
   },
@@ -126,18 +126,6 @@
       }
     },
     {
-      "id": "jet-noun",
-      "word": "jet",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "реактивний літак",
-      "ipa": "/dʒet/",
-      "example": {
-        "en": "Jets fly very fast.",
-        "uk": "Реактивні літаки літають дуже швидко."
-      }
-    },
-    {
       "id": "plane-noun",
       "word": "plane",
       "partOfSpeech": "noun",
@@ -147,7 +135,8 @@
       "example": {
         "en": "The plane is two hours late.",
         "uk": "Літак запізнюється на дві години."
-      }
+      },
+      "note": "Повна британська форма — aeroplane, американська — airplane."
     },
     {
       "id": "ride-verb",
@@ -198,18 +187,6 @@
       }
     },
     {
-      "id": "subway-noun",
-      "word": "subway",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "метро (у США)",
-      "ipa": "/ˈsʌb.weɪ/",
-      "example": {
-        "en": "I take the subway to work.",
-        "uk": "Я їжджу на роботу на метро."
-      }
-    },
-    {
       "id": "taxi-noun",
       "word": "taxi",
       "partOfSpeech": "noun",
@@ -255,7 +232,8 @@
       "example": {
         "en": "He drives a big truck.",
         "uk": "Він водить велику вантажівку."
-      }
+      },
+      "note": "Британською також lorry."
     },
     {
       "id": "wheel-noun",

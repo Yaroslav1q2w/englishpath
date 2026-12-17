@@ -1,8 +1,9 @@
 {
   "id": "colours",
-  "position": 6,
+  "position": 8,
   "names": {
-    "A1": "Кольори"
+    "A1": "Кольори",
+    "A2": "Форми й матеріали"
   },
   "words": [
     {
@@ -63,7 +64,8 @@
       "example": {
         "en": "What colour is your dress?",
         "uk": "Якого кольору твоя сукня?"
-      }
+      },
+      "note": "Американською — color."
     },
     {
       "id": "dark-adj",
@@ -160,6 +162,129 @@
         "en": "Your yellow umbrella is beautiful.",
         "uk": "Твоя жовта парасолька дуже гарна."
       }
+    },
+    {
+      "id": "circle-noun",
+      "word": "circle",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "коло",
+      "ipa": "/ˈsɜː.kəl/",
+      "example": {
+        "en": "Draw a circle.",
+        "uk": "Намалюй коло."
+      }
+    },
+    {
+      "id": "gold-noun",
+      "word": "gold",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "золото",
+      "ipa": "/ɡəʊld/",
+      "example": {
+        "en": "Her ring is made of gold.",
+        "uk": "Її каблучка із золота."
+      }
+    },
+    {
+      "id": "line-noun",
+      "word": "line",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "лінія; рядок",
+      "ipa": "/laɪn/",
+      "example": {
+        "en": "Draw a line under the word.",
+        "uk": "Підкресли слово."
+      },
+      "note": "Американською line — ще й черга (британською queue)."
+    },
+    {
+      "id": "material-noun",
+      "word": "material",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "матеріал, тканина",
+      "ipa": "/məˈtɪə.ri.əl/",
+      "example": {
+        "en": "What material is this jacket?",
+        "uk": "З якого матеріалу ця куртка?"
+      }
+    },
+    {
+      "id": "metal-noun",
+      "word": "metal",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "метал",
+      "ipa": "/ˈmet.əl/",
+      "example": {
+        "en": "The chair is made of metal.",
+        "uk": "Стілець металевий."
+      }
+    },
+    {
+      "id": "plastic-adj",
+      "word": "plastic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "пластиковий",
+      "ipa": "/ˈplæs.tɪk/",
+      "example": {
+        "en": "Don't use plastic bags.",
+        "uk": "Не користуйся пластиковими пакетами."
+      },
+      "note": "Іменник теж plastic — пластик."
+    },
+    {
+      "id": "round-adj",
+      "word": "round",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "круглий",
+      "ipa": "/raʊnd/",
+      "example": {
+        "en": "We have a round table in the kitchen.",
+        "uk": "На кухні в нас круглий стіл."
+      }
+    },
+    {
+      "id": "shape-noun",
+      "word": "shape",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "форма (предмета)",
+      "ipa": "/ʃeɪp/",
+      "example": {
+        "en": "What shape is it? It's round.",
+        "uk": "Якої воно форми? Кругле."
+      }
+    },
+    {
+      "id": "silver-noun",
+      "word": "silver",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "срібло",
+      "ipa": "/ˈsɪl.və/",
+      "example": {
+        "en": "This spoon is silver.",
+        "uk": "Ця ложка срібна."
+      }
+    },
+    {
+      "id": "square-adj",
+      "word": "square",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "квадратний",
+      "ipa": "/skweə/",
+      "example": {
+        "en": "We have a square table in the kitchen.",
+        "uk": "На кухні в нас квадратний стіл."
+      },
+      "note": "Іменник square — квадрат, а ще площа в місті."
     }
   ]
 }

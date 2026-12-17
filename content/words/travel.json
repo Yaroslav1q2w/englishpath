@@ -1,6 +1,6 @@
 {
   "id": "travel",
-  "position": 26,
+  "position": 29,
   "names": {
     "A1": "Подорожі",
     "A2": "Подорож за кордон"
@@ -16,7 +16,8 @@
       "example": {
         "en": "The train arrives at six.",
         "uk": "Потяг прибуває о шостій."
-      }
+      },
+      "note": "Arrive in (місто, країна) або arrive at (вокзал, аеропорт), а не «arrive to»."
     },
     {
       "id": "camp-noun",
@@ -52,7 +53,8 @@
       "example": {
         "en": "Do you speak any foreign languages?",
         "uk": "Ти розмовляєш якоюсь іноземною мовою?"
-      }
+      },
+      "note": "Літеру g не вимовляємо."
     },
     {
       "id": "foreigner-noun",
@@ -76,7 +78,8 @@
       "example": {
         "en": "We are on holiday in Italy.",
         "uk": "Ми у відпустці в Італії."
-      }
+      },
+      "note": "Відпустка або канікули; американською — vacation. Свято теж holiday."
     },
     {
       "id": "hotel-noun",
@@ -148,18 +151,6 @@
       "example": {
         "en": "Have a good trip!",
         "uk": "Гарної поїздки!"
-      }
-    },
-    {
-      "id": "vacation-noun",
-      "word": "vacation",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "відпустка, канікули (у США)",
-      "ipa": "/vəˈkeɪ.ʃən/",
-      "example": {
-        "en": "Our vacation starts in July.",
-        "uk": "Наша відпустка починається в липні."
       }
     },
     {
@@ -379,6 +370,30 @@
       }
     },
     {
+      "id": "id-card-noun",
+      "word": "ID card",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "посвідчення особи",
+      "ipa": "/ˌaɪˈdiː ˌkɑːd/",
+      "example": {
+        "en": "Show your ID card, please.",
+        "uk": "Покажіть посвідчення особи, будь ласка."
+      }
+    },
+    {
+      "id": "include-verb",
+      "word": "include",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "включати",
+      "ipa": "/ɪnˈkluːd/",
+      "example": {
+        "en": "Is breakfast included in the price?",
+        "uk": "Сніданок включено в ціну?"
+      }
+    },
+    {
       "id": "international-adj",
       "word": "international",
       "partOfSpeech": "adj",
@@ -415,6 +430,19 @@
       }
     },
     {
+      "id": "land-verb",
+      "word": "land",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "приземлятися",
+      "ipa": "/lænd/",
+      "example": {
+        "en": "Our plane lands at six.",
+        "uk": "Наш літак приземляється о шостій."
+      },
+      "note": "Злітати — take off."
+    },
+    {
       "id": "lost-adj",
       "word": "lost",
       "partOfSpeech": "adj",
@@ -436,7 +464,8 @@
       "example": {
         "en": "You can leave your luggage here.",
         "uk": "Ви можете залишити багаж тут."
-      }
+      },
+      "note": "Незлічуване: a lot of luggage, але two bags."
     },
     {
       "id": "motorway-noun",
@@ -448,7 +477,8 @@
       "example": {
         "en": "There was a lot of traffic on the motorway.",
         "uk": "На автомагістралі було багато машин."
-      }
+      },
+      "note": "Американською — highway."
     },
     {
       "id": "pack-verb",
@@ -496,7 +526,8 @@
       "example": {
         "en": "We stopped to buy some petrol.",
         "uk": "Ми зупинилися, щоб купити бензину."
-      }
+      },
+      "note": "Американською — gas."
     },
     {
       "id": "petrol-station-noun",
@@ -592,7 +623,8 @@
       "example": {
         "en": "Check the timetable before you go.",
         "uk": "Перш ніж їхати, перевір розклад."
-      }
+      },
+      "note": "Американською — schedule."
     },
     {
       "id": "tour-noun",
@@ -643,6 +675,18 @@
       }
     },
     {
+      "id": "traditional-adj",
+      "word": "traditional",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "традиційний",
+      "ipa": "/trəˈdɪʃ.ən.əl/",
+      "example": {
+        "en": "We tried traditional Polish food.",
+        "uk": "Ми скуштували традиційну польську їжу."
+      }
+    },
+    {
       "id": "tram-noun",
       "word": "tram",
       "partOfSpeech": "noun",
@@ -664,6 +708,18 @@
       "example": {
         "en": "The travellers were tired but happy.",
         "uk": "Мандрівники були втомлені, але щасливі."
+      }
+    },
+    {
+      "id": "visitor-noun",
+      "word": "visitor",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відвідувач, гість",
+      "ipa": "/ˈvɪz.ɪ.tə/",
+      "example": {
+        "en": "The museum has many visitors in summer.",
+        "uk": "Улітку в музеї багато відвідувачів."
       }
     }
   ]

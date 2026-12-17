@@ -25,7 +25,7 @@ describe('Topics API (e2e)', () => {
           word('pear', 'A2'),
           word('tea', 'A1'),
           word('pâté', 'A2'),
-          word('garlic', 'A2'),
+          { ...word('garlic', 'A2'), note: 'Незлічуване: some garlic.' },
         ],
       },
       {
@@ -105,6 +105,16 @@ describe('Topics API (e2e)', () => {
         ['A2', 'Готуємо і замовляємо', ['garlic', 'pâté', 'pear']],
       ])
       expect(levels[0].words[0]).toEqual(word('tea', 'A1'))
+    })
+
+    it('adds what to watch out for in a word', async () => {
+      const response = await get('/api/topics/food').expect(200)
+
+      const { levels } = PublicTopic.parse(response.body)
+      expect(levels[1].words[0]).toEqual({
+        ...word('garlic', 'A2'),
+        note: 'Незлічуване: some garlic.',
+      })
     })
 
     it('is 404 for an unknown topic', async () => {

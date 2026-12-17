@@ -1,6 +1,6 @@
 {
   "id": "people",
-  "position": 8,
+  "position": 10,
   "names": {
     "A1": "Люди навколо"
   },
@@ -210,6 +210,18 @@
       }
     },
     {
+      "id": "nationality-noun",
+      "word": "nationality",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "громадянство; національність",
+      "ipa": "/ˌnæʃ.ənˈæl.ə.ti/",
+      "example": {
+        "en": "What's your nationality? I'm Ukrainian.",
+        "uk": "Яке в тебе громадянство? Я українка."
+      }
+    },
+    {
       "id": "neighbour-noun",
       "word": "neighbour",
       "partOfSpeech": "noun",
@@ -219,7 +231,8 @@
       "example": {
         "en": "Our neighbours have two dogs.",
         "uk": "У наших сусідів два собаки."
-      }
+      },
+      "note": "Американською — neighbor."
     },
     {
       "id": "partner-noun",
@@ -255,7 +268,8 @@
       "example": {
         "en": "There are six people in my family.",
         "uk": "У моїй сім'ї шестеро людей."
-      }
+      },
+      "note": "Множина: people are. Одна людина — person."
     },
     {
       "id": "person-noun",

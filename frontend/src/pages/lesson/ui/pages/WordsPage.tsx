@@ -5,6 +5,7 @@ import { Eye, EyeOff } from 'lucide-react'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import { SpeakButton } from '@/shared/ui/speak-button'
+import { WordNote } from '@/shared/ui/word-note'
 import { PART_OF_SPEECH } from '../../lib/text'
 import { PageHeader } from './PageHeader'
 
@@ -125,6 +126,12 @@ function WordEntry({ word, isHidden, onReveal }: WordEntryProps) {
         >
           {word.example.uk}
         </p>
+        {word.note && (
+          <WordNote
+            note={word.note}
+            className={cn('mt-1', isHidden && 'invisible')}
+          />
+        )}
       </div>
     </li>
   )

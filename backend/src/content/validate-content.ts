@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises'
 import { relative } from 'node:path'
 import type { Lesson } from '@englishpath/domain'
 import {
@@ -6,7 +7,14 @@ import {
   findLessonFiles,
   validateFile,
 } from './lesson-files.js'
+import { CEFR_J_FILE, parseCefrJ } from '../words/cefr-j.js'
 import { checkTopicWords, readTopics } from '../words/topic-files.js'
+import {
+  EXCLUDED_WORDS_FILE,
+  ExcludedWords,
+  checkWordCoverage,
+} from '../words/word-coverage.js'
+import { readJsonFile } from './json-file.js'
 import { checkWordPractice } from './word-practice.js'
 
 async function main(): Promise<number> {
@@ -37,11 +45,22 @@ async function main(): Promise<number> {
   const lessonWordIds = lessons.flatMap(({ newWords }) =>
     newWords.map(({ id }) => id),
   )
+  const publishedIds = [
+    ...topics.flatMap(({ words }) => words.map(({ id }) => id)),
+    ...lessonWordIds,
+  ]
+  const drafts = parseCefrJ(await readFile(CEFR_J_FILE, 'utf-8'))
+  const excluded = await readJsonFile(EXCLUDED_WORDS_FILE, ExcludedWords)
   const crossErrors = [
     ...checkWordReferences(lessons),
     ...lessons.flatMap(checkWordPractice),
     ...topicErrors,
     ...checkTopicWords(topics, lessonWordIds),
+    ...(excluded.ok
+      ? checkWordCoverage(drafts, publishedIds, excluded.data)
+      : excluded.errors.map(
+          (error) => `${relative(CONTENT_DIR, EXCLUDED_WORDS_FILE)}: ${error}`,
+        )),
   ]
   for (const error of crossErrors) {
     console.error(`✗ ${error}`)

@@ -1,6 +1,6 @@
 {
   "id": "animals",
-  "position": 21,
+  "position": 23,
   "names": {
     "A1": "Тварини"
   },
@@ -102,6 +102,19 @@
       }
     },
     {
+      "id": "fly-noun",
+      "word": "fly",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "муха",
+      "ipa": "/flaɪ/",
+      "example": {
+        "en": "There's a fly in my soup!",
+        "uk": "У моєму супі муха!"
+      },
+      "note": "Дієслово fly — літати."
+    },
+    {
       "id": "frog-noun",
       "word": "frog",
       "partOfSpeech": "noun",
@@ -196,6 +209,19 @@
         "en": "My daughter has a white rabbit.",
         "uk": "У моєї доньки є білий кролик."
       }
+    },
+    {
+      "id": "rat-noun",
+      "word": "rat",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "щур",
+      "ipa": "/ræt/",
+      "example": {
+        "en": "There's a rat in the garden!",
+        "uk": "У саду щур!"
+      },
+      "note": "Миша — mouse."
     },
     {
       "id": "sheep-noun",

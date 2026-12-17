@@ -1,6 +1,6 @@
 {
   "id": "city",
-  "position": 23,
+  "position": 25,
   "names": {
     "A1": "Моє місто",
     "A2": "Життя в місті"
@@ -16,18 +16,6 @@
       "example": {
         "en": "The bank opens at nine.",
         "uk": "Банк відчиняється о дев'ятій."
-      }
-    },
-    {
-      "id": "block-noun",
-      "word": "block",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "квартал",
-      "ipa": "/blɒk/",
-      "example": {
-        "en": "The school is two blocks from here.",
-        "uk": "Школа за два квартали звідси."
       }
     },
     {
@@ -127,30 +115,6 @@
       }
     },
     {
-      "id": "noise-noun",
-      "word": "noise",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "шум",
-      "ipa": "/nɔɪz/",
-      "example": {
-        "en": "There is a lot of noise in the street.",
-        "uk": "На вулиці багато шуму."
-      }
-    },
-    {
-      "id": "palace-noun",
-      "word": "palace",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "палац",
-      "ipa": "/ˈpæl.ɪs/",
-      "example": {
-        "en": "The king lives in this palace.",
-        "uk": "У цьому палаці живе король."
-      }
-    },
-    {
       "id": "park-noun",
       "word": "park",
       "partOfSpeech": "noun",
@@ -196,18 +160,6 @@
       "example": {
         "en": "What is the name of this street?",
         "uk": "Як називається ця вулиця?"
-      }
-    },
-    {
-      "id": "temple-noun",
-      "word": "temple",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "храм",
-      "ipa": "/ˈtem.pəl/",
-      "example": {
-        "en": "This temple is a thousand years old.",
-        "uk": "Цьому храму тисяча років."
       }
     },
     {
@@ -295,6 +247,18 @@
       }
     },
     {
+      "id": "block-noun",
+      "word": "block",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "квартал",
+      "ipa": "/blɒk/",
+      "example": {
+        "en": "The school is two blocks from here.",
+        "uk": "Школа за два квартали звідси."
+      }
+    },
+    {
       "id": "capital-noun",
       "word": "capital",
       "partOfSpeech": "noun",
@@ -316,7 +280,8 @@
       "example": {
         "en": "The car park behind the hotel is free.",
         "uk": "Стоянка за готелем безкоштовна."
-      }
+      },
+      "note": "Американською — parking lot."
     },
     {
       "id": "castle-noun",
@@ -340,19 +305,8 @@
       "example": {
         "en": "They live in the city centre.",
         "uk": "Вони живуть у центрі міста."
-      }
-    },
-    {
-      "id": "citizen-noun",
-      "word": "citizen",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "громадянин, громадянка",
-      "ipa": "/ˈsɪt.ɪ.zən/",
-      "example": {
-        "en": "She is a citizen of Canada.",
-        "uk": "Вона громадянка Канади."
-      }
+      },
+      "note": "Американською — center."
     },
     {
       "id": "crime-noun",
@@ -400,18 +354,6 @@
       "example": {
         "en": "The buses are crowded in the morning.",
         "uk": "Уранці автобуси переповнені."
-      }
-    },
-    {
-      "id": "elevator-noun",
-      "word": "elevator",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "ліфт (у США)",
-      "ipa": "/ˈel.ɪ.veɪ.tə/",
-      "example": {
-        "en": "Take the elevator to the tenth floor.",
-        "uk": "Підніміться ліфтом на десятий поверх."
       }
     },
     {
@@ -463,18 +405,6 @@
       }
     },
     {
-      "id": "government-noun",
-      "word": "government",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "уряд",
-      "ipa": "/ˈɡʌv.ən.mənt/",
-      "example": {
-        "en": "The government wants to build new roads.",
-        "uk": "Уряд хоче будувати нові дороги."
-      }
-    },
-    {
       "id": "law-noun",
       "word": "law",
       "partOfSpeech": "noun",
@@ -496,7 +426,8 @@
       "example": {
         "en": "The lift doesn't work, so we took the stairs.",
         "uk": "Ліфт не працює, тому ми пішли сходами."
-      }
+      },
+      "note": "Американською — elevator."
     },
     {
       "id": "local-adj",
@@ -547,6 +478,18 @@
       }
     },
     {
+      "id": "noise-noun",
+      "word": "noise",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шум",
+      "ipa": "/nɔɪz/",
+      "example": {
+        "en": "There is a lot of noise in the street.",
+        "uk": "На вулиці багато шуму."
+      }
+    },
+    {
       "id": "noisy-adj",
       "word": "noisy",
       "partOfSpeech": "adj",
@@ -556,6 +499,18 @@
       "example": {
         "en": "Our street is very noisy at night.",
         "uk": "Уночі наша вулиця дуже шумна."
+      }
+    },
+    {
+      "id": "palace-noun",
+      "word": "palace",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "палац",
+      "ipa": "/ˈpæl.ɪs/",
+      "example": {
+        "en": "The king lives in this palace.",
+        "uk": "У цьому палаці живе король."
       }
     },
     {
@@ -604,7 +559,8 @@
       "example": {
         "en": "Someone called the police.",
         "uk": "Хтось викликав поліцію."
-      }
+      },
+      "note": "Множина: the police are."
     },
     {
       "id": "police-officer-noun",
@@ -655,6 +611,19 @@
       }
     },
     {
+      "id": "post-noun",
+      "word": "post",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пошта (листи й посилки)",
+      "ipa": "/pəʊst/",
+      "example": {
+        "en": "Has the post come yet?",
+        "uk": "Пошта вже прийшла?"
+      },
+      "note": "Надіслати поштою — send by post. Американською — mail."
+    },
+    {
       "id": "post-office-noun",
       "word": "post office",
       "partOfSpeech": "noun",
@@ -665,6 +634,19 @@
         "en": "I need to go to the post office.",
         "uk": "Мені треба на пошту."
       }
+    },
+    {
+      "id": "queue-noun",
+      "word": "queue",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "черга",
+      "ipa": "/kjuː/",
+      "example": {
+        "en": "There was a long queue at the post office.",
+        "uk": "На пошті була довга черга."
+      },
+      "note": "Американською — line."
     },
     {
       "id": "road-noun",
@@ -739,6 +721,18 @@
       }
     },
     {
+      "id": "temple-noun",
+      "word": "temple",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "храм",
+      "ipa": "/ˈtem.pəl/",
+      "example": {
+        "en": "This temple is a thousand years old.",
+        "uk": "Цьому храму тисяча років."
+      }
+    },
+    {
       "id": "thief-noun",
       "word": "thief",
       "partOfSpeech": "noun",
@@ -773,6 +767,19 @@
         "en": "Stop! The traffic light is red.",
         "uk": "Стій! На світлофорі червоне."
       }
+    },
+    {
+      "id": "underground-noun",
+      "word": "underground",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "метро",
+      "ipa": "/ˈʌn.də.ɡraʊnd/",
+      "example": {
+        "en": "It's quicker to go by underground.",
+        "uk": "Метро швидше."
+      },
+      "note": "Лондонське метро — the Tube, американське — subway."
     },
     {
       "id": "village-noun",

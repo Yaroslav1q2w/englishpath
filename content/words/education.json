@@ -1,6 +1,6 @@
 {
   "id": "education",
-  "position": 27,
+  "position": 30,
   "names": {
     "A1": "Школа",
     "A2": "Навчання й іспити"
@@ -112,7 +112,8 @@
       "example": {
         "en": "My son is in the first grade.",
         "uk": "Мій син у першому класі."
-      }
+      },
+      "note": "Американське слово. Британською оцінка — mark."
     },
     {
       "id": "history-noun",
@@ -136,7 +137,8 @@
       "example": {
         "en": "I do my homework after dinner.",
         "uk": "Я роблю домашнє завдання після вечері."
-      }
+      },
+      "note": "Незлічуване. Робити — do homework, а не «make»."
     },
     {
       "id": "lesson-noun",
@@ -160,7 +162,8 @@
       "example": {
         "en": "The library is open on Saturdays.",
         "uk": "У суботу бібліотека відчинена."
-      }
+      },
+      "note": "Бібліотека. Книгарня — bookshop."
     },
     {
       "id": "maths-noun",
@@ -448,7 +451,8 @@
       "example": {
         "en": "Could you explain this rule again?",
         "uk": "Можете пояснити це правило ще раз?"
-      }
+      },
+      "note": "Explain it to me, а не «explain me»."
     },
     {
       "id": "fail-verb",
@@ -460,6 +464,18 @@
       "example": {
         "en": "He failed his driving test twice.",
         "uk": "Він двічі не склав іспит з водіння."
+      }
+    },
+    {
+      "id": "form-noun",
+      "word": "form",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "бланк, анкета; форма",
+      "ipa": "/fɔːm/",
+      "example": {
+        "en": "Fill in the form, please.",
+        "uk": "Заповніть бланк, будь ласка."
       }
     },
     {
@@ -487,6 +503,18 @@
       }
     },
     {
+      "id": "invent-verb",
+      "word": "invent",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "винаходити",
+      "ipa": "/ɪnˈvent/",
+      "example": {
+        "en": "Who invented the telephone?",
+        "uk": "Хто винайшов телефон?"
+      }
+    },
+    {
       "id": "knowledge-noun",
       "word": "knowledge",
       "partOfSpeech": "noun",
@@ -499,6 +527,18 @@
       }
     },
     {
+      "id": "level-noun",
+      "word": "level",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рівень",
+      "ipa": "/ˈlev.əl/",
+      "example": {
+        "en": "What level is your English?",
+        "uk": "Який у тебе рівень англійської?"
+      }
+    },
+    {
       "id": "mark-noun",
       "word": "mark",
       "partOfSpeech": "noun",
@@ -508,7 +548,8 @@
       "example": {
         "en": "I got a good mark for my essay.",
         "uk": "Я отримав за твір гарну оцінку."
-      }
+      },
+      "note": "Американською оцінка — grade."
     },
     {
       "id": "meaning-noun",
@@ -520,6 +561,18 @@
       "example": {
         "en": "This word has two meanings.",
         "uk": "Це слово має два значення."
+      }
+    },
+    {
+      "id": "memory-noun",
+      "word": "memory",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пам'ять; спогад",
+      "ipa": "/ˈmem.ər.i/",
+      "example": {
+        "en": "I have a bad memory for names.",
+        "uk": "У мене погана пам'ять на імена."
       }
     },
     {
@@ -535,6 +588,32 @@
       }
     },
     {
+      "id": "native-adj",
+      "word": "native",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "рідний (про мову)",
+      "ipa": "/ˈneɪ.tɪv/",
+      "example": {
+        "en": "My native language is Ukrainian.",
+        "uk": "Моя рідна мова — українська."
+      },
+      "note": "Носій мови — native speaker."
+    },
+    {
+      "id": "note-noun",
+      "word": "note",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "нотатка; записка",
+      "ipa": "/nəʊt/",
+      "example": {
+        "en": "I took notes during the lesson.",
+        "uk": "Я робив нотатки на уроці."
+      },
+      "note": "Робити нотатки — take notes."
+    },
+    {
       "id": "noun-noun",
       "word": "noun",
       "partOfSpeech": "noun",
@@ -544,6 +623,18 @@
       "example": {
         "en": "\"Table\" is a noun.",
         "uk": "«Table» — це іменник."
+      }
+    },
+    {
+      "id": "paragraph-noun",
+      "word": "paragraph",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "абзац",
+      "ipa": "/ˈpær.ə.ɡrɑːf/",
+      "example": {
+        "en": "Read the second paragraph.",
+        "uk": "Прочитайте другий абзац."
       }
     },
     {
@@ -569,6 +660,19 @@
         "en": "The plural of \"child\" is \"children\".",
         "uk": "Множина від «child» — «children»."
       }
+    },
+    {
+      "id": "practice-noun",
+      "word": "practice",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "практика, тренування",
+      "ipa": "/ˈpræk.tɪs/",
+      "example": {
+        "en": "Speaking needs a lot of practice.",
+        "uk": "Говоріння потребує багато практики."
+      },
+      "note": "Британською іменник — practice, дієслово — practise."
     },
     {
       "id": "pronounce-verb",
@@ -607,6 +711,42 @@
       }
     },
     {
+      "id": "result-noun",
+      "word": "result",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "результат",
+      "ipa": "/rɪˈzʌlt/",
+      "example": {
+        "en": "I'm happy with my test results.",
+        "uk": "Я задоволений результатами тесту."
+      }
+    },
+    {
+      "id": "solve-verb",
+      "word": "solve",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "розв'язувати (задачу, проблему)",
+      "ipa": "/sɒlv/",
+      "example": {
+        "en": "Can you solve this problem?",
+        "uk": "Можеш розв'язати цю задачу?"
+      }
+    },
+    {
+      "id": "spell-verb",
+      "word": "spell",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "писати (називати) по літерах",
+      "ipa": "/spel/",
+      "example": {
+        "en": "How do you spell your name?",
+        "uk": "Як пишеться твоє ім'я?"
+      }
+    },
+    {
       "id": "text-noun",
       "word": "text",
       "partOfSpeech": "noun",
@@ -631,6 +771,18 @@
       }
     },
     {
+      "id": "topic-noun",
+      "word": "topic",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "тема",
+      "ipa": "/ˈtɒp.ɪk/",
+      "example": {
+        "en": "Today's topic is food.",
+        "uk": "Сьогоднішня тема — їжа."
+      }
+    },
+    {
       "id": "translate-verb",
       "word": "translate",
       "partOfSpeech": "verb",
@@ -652,6 +804,18 @@
       "example": {
         "en": "I don't understand this question.",
         "uk": "Я не розумію цього запитання."
+      }
+    },
+    {
+      "id": "unit-noun",
+      "word": "unit",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "розділ (підручника); одиниця",
+      "ipa": "/ˈjuː.nɪt/",
+      "example": {
+        "en": "We're on Unit 3.",
+        "uk": "Ми на третьому розділі."
       }
     },
     {

@@ -1,0 +1,303 @@
+{
+  "id": "phrasal-verbs",
+  "position": 5,
+  "names": {
+    "A1": "Дієслова з частками",
+    "A2": "Ще дієслова з частками"
+  },
+  "words": [
+    {
+      "id": "come-back-verb",
+      "word": "come back",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "повертатися",
+      "ipa": "/ˌkʌm ˈbæk/",
+      "example": {
+        "en": "When do you come back from your holiday?",
+        "uk": "Коли ти повертаєшся з відпустки?"
+      }
+    },
+    {
+      "id": "come-in-verb",
+      "word": "come in",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "заходити",
+      "ipa": "/ˌkʌm ˈɪn/",
+      "example": {
+        "en": "Come in and have a seat.",
+        "uk": "Заходьте й сідайте."
+      }
+    },
+    {
+      "id": "go-out-verb",
+      "word": "go out",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "виходити з дому; ходити кудись розважитися",
+      "ipa": "/ˌɡəʊ ˈaʊt/",
+      "example": {
+        "en": "We often go out on Friday evening.",
+        "uk": "У п'ятницю ввечері ми часто кудись ходимо."
+      }
+    },
+    {
+      "id": "sit-down-verb",
+      "word": "sit down",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "сідати",
+      "ipa": "/ˌsɪt ˈdaʊn/",
+      "example": {
+        "en": "Please sit down.",
+        "uk": "Сідайте, будь ласка."
+      }
+    },
+    {
+      "id": "stand-up-verb",
+      "word": "stand up",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вставати (на ноги)",
+      "ipa": "/ˌstænd ˈʌp/",
+      "example": {
+        "en": "Stand up and open your books.",
+        "uk": "Встаньте й відкрийте книжки."
+      }
+    },
+    {
+      "id": "turn-off-verb",
+      "word": "turn off",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вимикати",
+      "ipa": "/ˌtɜːn ˈɒf/",
+      "example": {
+        "en": "Turn off your phone, please.",
+        "uk": "Вимкніть телефон, будь ласка."
+      },
+      "note": "Те саме — switch off."
+    },
+    {
+      "id": "turn-on-verb",
+      "word": "turn on",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "вмикати",
+      "ipa": "/ˌtɜːn ˈɒn/",
+      "example": {
+        "en": "Can you turn on the light?",
+        "uk": "Можеш увімкнути світло?"
+      },
+      "note": "Те саме — switch on."
+    },
+    {
+      "id": "wake-up-verb",
+      "word": "wake up",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "прокидатися; будити",
+      "ipa": "/ˌweɪk ˈʌp/",
+      "example": {
+        "en": "I usually wake up at seven.",
+        "uk": "Зазвичай я прокидаюся о сьомій."
+      },
+      "note": "Прокинутися — wake up, а встати з ліжка — get up."
+    },
+    {
+      "id": "break-down-verb",
+      "word": "break down",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "ламатися (про машину, техніку)",
+      "ipa": "/ˌbreɪk ˈdaʊn/",
+      "example": {
+        "en": "Our car broke down on the motorway.",
+        "uk": "Наша машина зламалася на трасі."
+      }
+    },
+    {
+      "id": "calm-down-verb",
+      "word": "calm down",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "заспокоюватися",
+      "ipa": "/ˌkɑːm ˈdaʊn/",
+      "example": {
+        "en": "Calm down, everything is OK.",
+        "uk": "Заспокойся, усе гаразд."
+      }
+    },
+    {
+      "id": "check-in-verb",
+      "word": "check in",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "реєструватися (в аеропорту, готелі)",
+      "ipa": "/ˌtʃek ˈɪn/",
+      "example": {
+        "en": "We need to check in two hours before the flight.",
+        "uk": "Треба зареєструватися за дві години до рейсу."
+      }
+    },
+    {
+      "id": "eat-out-verb",
+      "word": "eat out",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "їсти поза домом (у кафе, ресторані)",
+      "ipa": "/ˌiːt ˈaʊt/",
+      "example": {
+        "en": "We eat out once a week.",
+        "uk": "Ми їмо в ресторані раз на тиждень."
+      }
+    },
+    {
+      "id": "fill-in-verb",
+      "word": "fill in",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "заповнювати (бланк)",
+      "ipa": "/ˌfɪl ˈɪn/",
+      "example": {
+        "en": "Please fill in this form.",
+        "uk": "Заповніть, будь ласка, цей бланк."
+      }
+    },
+    {
+      "id": "find-out-verb",
+      "word": "find out",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "дізнаватися, з'ясовувати",
+      "ipa": "/ˌfaɪnd ˈaʊt/",
+      "example": {
+        "en": "I want to find out the price.",
+        "uk": "Я хочу дізнатися ціну."
+      }
+    },
+    {
+      "id": "get-off-verb",
+      "word": "get off",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "виходити (з автобуса, потяга)",
+      "ipa": "/ˌɡet ˈɒf/",
+      "example": {
+        "en": "We get off at the station.",
+        "uk": "Ми виходимо на вокзалі."
+      }
+    },
+    {
+      "id": "get-on-verb",
+      "word": "get on",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "сідати (в автобус, потяг)",
+      "ipa": "/ˌɡet ˈɒn/",
+      "example": {
+        "en": "Get on the bus at the next stop.",
+        "uk": "Сідай на автобус на наступній зупинці."
+      },
+      "note": "У таксі чи машину сідаємо — get in, виходимо — get out of."
+    },
+    {
+      "id": "give-back-verb",
+      "word": "give back",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "повертати (річ)",
+      "ipa": "/ˌɡɪv ˈbæk/",
+      "example": {
+        "en": "I'll give you back your book tomorrow.",
+        "uk": "Я поверну тобі книжку завтра."
+      }
+    },
+    {
+      "id": "give-up-verb",
+      "word": "give up",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кидати (звичку); здаватися",
+      "ipa": "/ˌɡɪv ˈʌp/",
+      "example": {
+        "en": "My dad gave up smoking last year.",
+        "uk": "Мій тато кинув курити торік."
+      },
+      "note": "Після give up дієслово має -ing: give up smoking."
+    },
+    {
+      "id": "lie-down-verb",
+      "word": "lie down",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "лягати (відпочити)",
+      "ipa": "/ˌlaɪ ˈdaʊn/",
+      "example": {
+        "en": "I'm tired, I need to lie down.",
+        "uk": "Я втомився, мені треба прилягти."
+      }
+    },
+    {
+      "id": "look-after-verb",
+      "word": "look after",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "доглядати, піклуватися",
+      "ipa": "/ˌlʊk ˈɑːf.tə/",
+      "example": {
+        "en": "My mum looks after my son on Mondays.",
+        "uk": "Щопонеділка мама доглядає мого сина."
+      }
+    },
+    {
+      "id": "look-up-verb",
+      "word": "look up",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "шукати (слово в словнику, інформацію)",
+      "ipa": "/ˌlʊk ˈʌp/",
+      "example": {
+        "en": "Look up the word in a dictionary.",
+        "uk": "Знайди це слово в словнику."
+      }
+    },
+    {
+      "id": "pick-up-verb",
+      "word": "pick up",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "піднімати; забирати (когось)",
+      "ipa": "/ˌpɪk ˈʌp/",
+      "example": {
+        "en": "I pick up my daughter from school at four.",
+        "uk": "О четвертій я забираю доньку зі школи."
+      }
+    },
+    {
+      "id": "throw-away-verb",
+      "word": "throw away",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "викидати",
+      "ipa": "/ˌθrəʊ əˈweɪ/",
+      "example": {
+        "en": "Don't throw away the box.",
+        "uk": "Не викидай коробку."
+      }
+    },
+    {
+      "id": "write-down-verb",
+      "word": "write down",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "записувати",
+      "ipa": "/ˌraɪt ˈdaʊn/",
+      "example": {
+        "en": "Write down the new words.",
+        "uk": "Запишіть нові слова."
+      }
+    }
+  ]
+}

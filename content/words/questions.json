@@ -1,6 +1,6 @@
 {
   "id": "questions",
-  "position": 7,
+  "position": 9,
   "names": {
     "A1": "Питальні слова",
     "A2": "Запитуємо докладніше"
@@ -233,6 +233,19 @@
         "en": "How tall is your brother?",
         "uk": "Якого зросту твій брат?"
       }
+    },
+    {
+      "id": "kind-noun",
+      "word": "kind",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вид, різновид",
+      "ipa": "/kaɪnd/",
+      "example": {
+        "en": "They sell all kinds of tea.",
+        "uk": "Там продають усі види чаю."
+      },
+      "note": "Прикметник kind — добрий."
     },
     {
       "id": "of-course-phrase",

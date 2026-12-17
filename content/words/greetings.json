@@ -2,9 +2,22 @@
   "id": "greetings",
   "position": 1,
   "names": {
-    "A1": "Привітання й ввічливість"
+    "A1": "Привітання й ввічливість",
+    "A2": "Фрази для розмови"
   },
   "words": [
+    {
+      "id": "all-right-adj",
+      "word": "all right",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "гаразд, усе добре",
+      "ipa": "/ɔːl ˈraɪt/",
+      "example": {
+        "en": "Are you all right?",
+        "uk": "З тобою все гаразд?"
+      }
+    },
     {
       "id": "bye-interj",
       "word": "bye",
@@ -27,7 +40,8 @@
       "example": {
         "en": "Excuse me, where is the bank?",
         "uk": "Перепрошую, де тут банк?"
-      }
+      },
+      "note": "Щоб звернутися до когось або пройти. Вибачитися за провину — sorry."
     },
     {
       "id": "fine-adj",
@@ -102,6 +116,18 @@
       }
     },
     {
+      "id": "happy-birthday-phrase",
+      "word": "happy birthday",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "з днем народження",
+      "ipa": "/ˌhæp.i ˈbɜːθ.deɪ/",
+      "example": {
+        "en": "Happy birthday, Mum!",
+        "uk": "З днем народження, мамо!"
+      }
+    },
+    {
       "id": "hello-interj",
       "word": "hello",
       "partOfSpeech": "interj",
@@ -111,6 +137,18 @@
       "example": {
         "en": "Hello, my name is Oksana.",
         "uk": "Привіт, мене звати Оксана."
+      }
+    },
+    {
+      "id": "hey-interj",
+      "word": "hey",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "привіт; гей (розмовне)",
+      "ipa": "/heɪ/",
+      "example": {
+        "en": "Hey, how's it going?",
+        "uk": "Привіт, як справи?"
       }
     },
     {
@@ -126,16 +164,17 @@
       }
     },
     {
-      "id": "introduce-verb",
-      "word": "introduce",
-      "partOfSpeech": "verb",
+      "id": "how-are-you-phrase",
+      "word": "how are you",
+      "partOfSpeech": "phrase",
       "level": "A1",
-      "translation": "знайомити, представляти",
-      "ipa": "/ˌɪn.trəˈdjuːs/",
+      "translation": "як справи?",
+      "ipa": "/ˌhaʊ ˈɑː juː/",
       "example": {
-        "en": "Let me introduce my sister.",
-        "uk": "Дозвольте представити мою сестру."
-      }
+        "en": "Hi, Anna! How are you?",
+        "uk": "Привіт, Анно! Як справи?"
+      },
+      "note": "Звична відповідь — Fine, thanks. And you?"
     },
     {
       "id": "last-name-noun",
@@ -150,6 +189,18 @@
       }
     },
     {
+      "id": "me-too-phrase",
+      "word": "me too",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "я теж",
+      "ipa": "/ˌmiː ˈtuː/",
+      "example": {
+        "en": "\"I'm hungry.\" \"Me too.\"",
+        "uk": "— Я голодний. — Я теж."
+      }
+    },
+    {
       "id": "meet-verb",
       "word": "meet",
       "partOfSpeech": "verb",
@@ -160,6 +211,19 @@
         "en": "I meet my friends on Saturdays.",
         "uk": "Щосуботи я зустрічаюся з друзями."
       }
+    },
+    {
+      "id": "miss-noun",
+      "word": "Miss",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "міс (звертання до незаміжньої жінки)",
+      "ipa": "/mɪs/",
+      "example": {
+        "en": "Good morning, Miss Brown.",
+        "uk": "Доброго ранку, міс Браун."
+      },
+      "note": "Якщо не знаєш, чи жінка заміжня, звертайся Ms /mɪz/."
     },
     {
       "id": "mr-noun",
@@ -186,6 +250,18 @@
       }
     },
     {
+      "id": "ms-noun",
+      "word": "Ms",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "пані (звертання до жінки)",
+      "ipa": "/mɪz/",
+      "example": {
+        "en": "This is Ms Taylor, our new manager.",
+        "uk": "Це пані Тейлор, наша нова менеджерка."
+      }
+    },
+    {
       "id": "name-noun",
       "word": "name",
       "partOfSpeech": "noun",
@@ -195,6 +271,18 @@
       "example": {
         "en": "My name is Olena.",
         "uk": "Мене звати Олена."
+      }
+    },
+    {
+      "id": "nice-to-meet-you-phrase",
+      "word": "nice to meet you",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "приємно познайомитися",
+      "ipa": "/ˌnaɪs tə ˈmiːt juː/",
+      "example": {
+        "en": "Hello, I'm Oleh. Nice to meet you.",
+        "uk": "Привіт, я Олег. Приємно познайомитися."
       }
     },
     {
@@ -222,6 +310,18 @@
       }
     },
     {
+      "id": "pardon-interj",
+      "word": "pardon",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "перепрошую? (коли не розчув)",
+      "ipa": "/ˈpɑː.dən/",
+      "example": {
+        "en": "Pardon? Can you say that again?",
+        "uk": "Перепрошую? Можете повторити?"
+      }
+    },
+    {
       "id": "please-adv",
       "word": "please",
       "partOfSpeech": "adv",
@@ -231,6 +331,18 @@
       "example": {
         "en": "Can you open the door, please?",
         "uk": "Можеш відчинити двері, будь ласка?"
+      }
+    },
+    {
+      "id": "see-you-phrase",
+      "word": "see you",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "до зустрічі, бувай",
+      "ipa": "/ˈsiː juː/",
+      "example": {
+        "en": "See you tomorrow!",
+        "uk": "До завтра!"
       }
     },
     {
@@ -282,6 +394,18 @@
       }
     },
     {
+      "id": "yeah-interj",
+      "word": "yeah",
+      "partOfSpeech": "interj",
+      "level": "A1",
+      "translation": "ага, так (розмовне)",
+      "ipa": "/jeə/",
+      "example": {
+        "en": "\"Are you coming?\" \"Yeah, wait a minute.\"",
+        "uk": "— Ти йдеш? — Ага, хвилинку."
+      }
+    },
+    {
       "id": "yes-adv",
       "word": "yes",
       "partOfSpeech": "adv",
@@ -291,6 +415,214 @@
       "example": {
         "en": "Yes, I am ready.",
         "uk": "Так, я готовий."
+      }
+    },
+    {
+      "id": "youre-welcome-phrase",
+      "word": "you're welcome",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "нема за що (у відповідь на «дякую»)",
+      "ipa": "/jɔː ˈwel.kəm/",
+      "example": {
+        "en": "\"Thank you!\" \"You're welcome.\"",
+        "uk": "— Дякую! — Нема за що."
+      },
+      "note": "Прохання «будь ласка» — please."
+    },
+    {
+      "id": "bless-you-phrase",
+      "word": "bless you",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "будь здоров (коли хтось чхнув)",
+      "ipa": "/ˈbles juː/",
+      "example": {
+        "en": "\"Atchoo!\" \"Bless you!\"",
+        "uk": "— Апчхи! — Будь здоров!"
+      }
+    },
+    {
+      "id": "conversation-noun",
+      "word": "conversation",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "розмова",
+      "ipa": "/ˌkɒn.vəˈseɪ.ʃən/",
+      "example": {
+        "en": "We had a long conversation on the phone.",
+        "uk": "Ми довго розмовляли телефоном."
+      }
+    },
+    {
+      "id": "dear-adj",
+      "word": "dear",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "дорогий, шановний (на початку листа)",
+      "ipa": "/dɪə/",
+      "example": {
+        "en": "Dear Mr Smith, thank you for your letter.",
+        "uk": "Шановний пане Сміт, дякую за ваш лист."
+      }
+    },
+    {
+      "id": "good-luck-phrase",
+      "word": "good luck",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "удачі",
+      "ipa": "/ˌɡʊd ˈlʌk/",
+      "example": {
+        "en": "Good luck with your exam!",
+        "uk": "Удачі на іспиті!"
+      }
+    },
+    {
+      "id": "greet-verb",
+      "word": "greet",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "вітатися, вітати",
+      "ipa": "/ɡriːt/",
+      "example": {
+        "en": "She greeted us at the door.",
+        "uk": "Вона привіталася з нами біля дверей."
+      }
+    },
+    {
+      "id": "i-dont-mind-phrase",
+      "word": "I don't mind",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "я не проти; мені все одно",
+      "ipa": "/aɪ ˌdəʊnt ˈmaɪnd/",
+      "example": {
+        "en": "\"Tea or coffee?\" \"I don't mind.\"",
+        "uk": "— Чай чи каву? — Мені все одно."
+      }
+    },
+    {
+      "id": "im-afraid-phrase",
+      "word": "I'm afraid",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "на жаль (ввічливо)",
+      "ipa": "/aɪm əˈfreɪd/",
+      "example": {
+        "en": "I'm afraid we're closed.",
+        "uk": "На жаль, ми зачинені."
+      },
+      "note": "Тут afraid не про страх: так м'яко повідомляють неприємну новину."
+    },
+    {
+      "id": "introduce-verb",
+      "word": "introduce",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "знайомити, представляти",
+      "ipa": "/ˌɪn.trəˈdjuːs/",
+      "example": {
+        "en": "Let me introduce my sister.",
+        "uk": "Дозвольте представити мою сестру."
+      }
+    },
+    {
+      "id": "me-neither-phrase",
+      "word": "me neither",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "я теж ні",
+      "ipa": "/ˌmiː ˈnaɪ.ðə/",
+      "example": {
+        "en": "\"I don't like coffee.\" \"Me neither.\"",
+        "uk": "— Я не люблю каву. — Я теж ні."
+      },
+      "note": "На заперечення відповідаємо me neither, а не «me too»."
+    },
+    {
+      "id": "never-mind-phrase",
+      "word": "never mind",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "нічого страшного, не зважай",
+      "ipa": "/ˌnev.ə ˈmaɪnd/",
+      "example": {
+        "en": "\"I forgot your book.\" \"Never mind.\"",
+        "uk": "— Я забув твою книжку. — Нічого страшного."
+      }
+    },
+    {
+      "id": "no-problem-phrase",
+      "word": "no problem",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "без проблем",
+      "ipa": "/ˌnəʊ ˈprɒb.ləm/",
+      "example": {
+        "en": "\"Can you help me?\" \"No problem.\"",
+        "uk": "— Допоможеш мені? — Без проблем."
+      }
+    },
+    {
+      "id": "pleasure-noun",
+      "word": "pleasure",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "задоволення",
+      "ipa": "/ˈpleʒ.ə/",
+      "example": {
+        "en": "\"Thanks for your help.\" \"My pleasure.\"",
+        "uk": "— Дякую за допомогу. — Мені було приємно."
+      }
+    },
+    {
+      "id": "sir-noun",
+      "word": "sir",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пане, сер (ввічливе звертання)",
+      "ipa": "/sɜː/",
+      "example": {
+        "en": "Can I help you, sir?",
+        "uk": "Чим можу допомогти, пане?"
+      },
+      "note": "До жінки — madam."
+    },
+    {
+      "id": "take-care-phrase",
+      "word": "take care",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "бережи себе (на прощання)",
+      "ipa": "/ˌteɪk ˈkeə/",
+      "example": {
+        "en": "Bye, take care!",
+        "uk": "Бувай, бережи себе!"
+      }
+    },
+    {
+      "id": "well-done-phrase",
+      "word": "well done",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "молодець",
+      "ipa": "/ˌwel ˈdʌn/",
+      "example": {
+        "en": "You passed the test? Well done!",
+        "uk": "Ти склав тест? Молодець!"
+      }
+    },
+    {
+      "id": "whats-wrong-phrase",
+      "word": "what's wrong",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "що сталося?",
+      "ipa": "/ˌwɒts ˈrɒŋ/",
+      "example": {
+        "en": "You look sad. What's wrong?",
+        "uk": "Ти сумний. Що сталося?"
       }
     }
   ]

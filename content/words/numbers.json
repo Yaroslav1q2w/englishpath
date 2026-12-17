@@ -1,6 +1,6 @@
 {
   "id": "numbers",
-  "position": 5,
+  "position": 7,
   "names": {
     "A1": "Числа",
     "A2": "Великі числа і частини"
@@ -427,6 +427,31 @@
       }
     },
     {
+      "id": "average-adj",
+      "word": "average",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "середній",
+      "ipa": "/ˈæv.ər.ɪdʒ/",
+      "example": {
+        "en": "The average price is ten euros.",
+        "uk": "Середня ціна — десять євро."
+      }
+    },
+    {
+      "id": "centimetre-noun",
+      "word": "centimetre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "сантиметр",
+      "ipa": "/ˈsen.tɪˌmiː.tə/",
+      "example": {
+        "en": "The table is 80 centimetres wide.",
+        "uk": "Стіл завширшки 80 сантиметрів."
+      },
+      "note": "Американською — centimeter."
+    },
+    {
       "id": "count-verb",
       "word": "count",
       "partOfSpeech": "verb",
@@ -532,7 +557,8 @@
       "example": {
         "en": "Half of the class is ill today.",
         "uk": "Половина класу сьогодні хворіє."
-      }
+      },
+      "note": "Літеру l не вимовляємо."
     },
     {
       "id": "least-det",
@@ -557,6 +583,19 @@
         "en": "You should eat less sugar.",
         "uk": "Тобі варто їсти менше цукру."
       }
+    },
+    {
+      "id": "metre-noun",
+      "word": "metre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "метр",
+      "ipa": "/ˈmiː.tə/",
+      "example": {
+        "en": "The pool is 25 metres long.",
+        "uk": "Басейн завдовжки 25 метрів."
+      },
+      "note": "Американською — meter."
     },
     {
       "id": "million-num",

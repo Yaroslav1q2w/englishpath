@@ -1,0 +1,391 @@
+{
+  "id": "collocations",
+  "position": 6,
+  "names": {
+    "A1": "Сталі вирази",
+    "A2": "Ще сталі вирази"
+  },
+  "words": [
+    {
+      "id": "at-home-phrase",
+      "word": "at home",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "удома",
+      "ipa": "/ət ˈhəʊm/",
+      "example": {
+        "en": "I'm at home all day.",
+        "uk": "Я цілий день удома."
+      },
+      "note": "А додому — home без to: go home."
+    },
+    {
+      "id": "at-work-phrase",
+      "word": "at work",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "на роботі",
+      "ipa": "/ət ˈwɜːk/",
+      "example": {
+        "en": "She's at work until six.",
+        "uk": "Вона на роботі до шостої."
+      }
+    },
+    {
+      "id": "be-late-phrase",
+      "word": "be late",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "запізнюватися",
+      "ipa": "/bi ˈleɪt/",
+      "example": {
+        "en": "Sorry I'm late.",
+        "uk": "Вибач, що запізнився."
+      },
+      "note": "Запізнитися кудись — be late for: I'm late for work."
+    },
+    {
+      "id": "by-bus-phrase",
+      "word": "by bus",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "автобусом",
+      "ipa": "/baɪ ˈbʌs/",
+      "example": {
+        "en": "It's faster by bus.",
+        "uk": "Автобусом швидше."
+      },
+      "note": "Так само by car, by train, by plane — без артикля."
+    },
+    {
+      "id": "do-homework-phrase",
+      "word": "do homework",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "робити домашнє завдання",
+      "ipa": "/ˌduː ˈhəʊm.wɜːk/",
+      "example": {
+        "en": "I do my homework after dinner.",
+        "uk": "Я роблю домашнє завдання після вечері."
+      },
+      "note": "З do, а не з make."
+    },
+    {
+      "id": "go-shopping-phrase",
+      "word": "go shopping",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "ходити по магазинах",
+      "ipa": "/ˌɡəʊ ˈʃɒp.ɪŋ/",
+      "example": {
+        "en": "Let's go shopping on Saturday.",
+        "uk": "Ходімо по магазинах у суботу."
+      },
+      "note": "Купити продукти на тиждень — do the shopping."
+    },
+    {
+      "id": "have-fun-phrase",
+      "word": "have fun",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "розважатися, веселитися",
+      "ipa": "/ˌhæv ˈfʌn/",
+      "example": {
+        "en": "Have fun at the party!",
+        "uk": "Гарно повеселися на вечірці!"
+      }
+    },
+    {
+      "id": "listen-to-music-phrase",
+      "word": "listen to music",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "слухати музику",
+      "ipa": "/ˌlɪs.ən tə ˈmjuː.zɪk/",
+      "example": {
+        "en": "I listen to music on the bus.",
+        "uk": "Я слухаю музику в автобусі."
+      },
+      "note": "Слухати щось — завжди listen to."
+    },
+    {
+      "id": "on-foot-phrase",
+      "word": "on foot",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "пішки",
+      "ipa": "/ɒn ˈfʊt/",
+      "example": {
+        "en": "I go to work on foot.",
+        "uk": "Я ходжу на роботу пішки."
+      },
+      "note": "Транспортом — by: by bus, by car, by train."
+    },
+    {
+      "id": "take-a-photo-phrase",
+      "word": "take a photo",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "фотографувати",
+      "ipa": "/ˌteɪk ə ˈfəʊ.təʊ/",
+      "example": {
+        "en": "Can you take a photo of us?",
+        "uk": "Можеш нас сфотографувати?"
+      },
+      "note": "Кажемо take a photo, а не «make a photo»."
+    },
+    {
+      "id": "watch-tv-phrase",
+      "word": "watch TV",
+      "partOfSpeech": "phrase",
+      "level": "A1",
+      "translation": "дивитися телевізор",
+      "ipa": "/ˌwɒtʃ ˌtiːˈviː/",
+      "example": {
+        "en": "We watch TV in the evening.",
+        "uk": "Увечері ми дивимося телевізор."
+      },
+      "note": "Без артикля: watch TV, але listen to the radio."
+    },
+    {
+      "id": "at-first-phrase",
+      "word": "at first",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "спочатку",
+      "ipa": "/ət ˈfɜːst/",
+      "example": {
+        "en": "At first I didn't like the city.",
+        "uk": "Спочатку місто мені не подобалося."
+      }
+    },
+    {
+      "id": "at-last-phrase",
+      "word": "at last",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "нарешті",
+      "ipa": "/ət ˈlɑːst/",
+      "example": {
+        "en": "At last, the bus is here!",
+        "uk": "Нарешті автобус приїхав!"
+      }
+    },
+    {
+      "id": "at-the-moment-phrase",
+      "word": "at the moment",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "зараз, наразі",
+      "ipa": "/ət ðə ˈməʊ.mənt/",
+      "example": {
+        "en": "She's busy at the moment.",
+        "uk": "Зараз вона зайнята."
+      }
+    },
+    {
+      "id": "by-the-way-phrase",
+      "word": "by the way",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "до речі",
+      "ipa": "/ˌbaɪ ðə ˈweɪ/",
+      "example": {
+        "en": "By the way, where do you work?",
+        "uk": "До речі, де ти працюєш?"
+      }
+    },
+    {
+      "id": "get-lost-phrase",
+      "word": "get lost",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "заблукати",
+      "ipa": "/ˌɡet ˈlɒst/",
+      "example": {
+        "en": "We got lost in the old town.",
+        "uk": "Ми заблукали в старому місті."
+      }
+    },
+    {
+      "id": "get-married-phrase",
+      "word": "get married",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "одружуватися, виходити заміж",
+      "ipa": "/ˌɡet ˈmær.id/",
+      "example": {
+        "en": "They got married last summer.",
+        "uk": "Вони одружилися минулого літа."
+      },
+      "note": "З кимось — get married to someone, а не «with»."
+    },
+    {
+      "id": "get-ready-phrase",
+      "word": "get ready",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "готуватися, збиратися",
+      "ipa": "/ˌɡet ˈred.i/",
+      "example": {
+        "en": "Get ready, we're leaving in five minutes.",
+        "uk": "Збирайся, ми виходимо за п'ять хвилин."
+      }
+    },
+    {
+      "id": "go-for-a-walk-phrase",
+      "word": "go for a walk",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "піти на прогулянку",
+      "ipa": "/ˌɡəʊ fər ə ˈwɔːk/",
+      "example": {
+        "en": "Let's go for a walk in the park.",
+        "uk": "Ходімо прогуляємося в парку."
+      }
+    },
+    {
+      "id": "go-on-holiday-phrase",
+      "word": "go on holiday",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "їхати у відпустку",
+      "ipa": "/ˌɡəʊ ɒn ˈhɒl.ə.deɪ/",
+      "example": {
+        "en": "We're going on holiday in July.",
+        "uk": "У липні ми їдемо у відпустку."
+      }
+    },
+    {
+      "id": "have-a-good-time-phrase",
+      "word": "have a good time",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "гарно провести час",
+      "ipa": "/ˌhæv ə ˌɡʊd ˈtaɪm/",
+      "example": {
+        "en": "Did you have a good time in Lviv?",
+        "uk": "Ти гарно провів час у Львові?"
+      }
+    },
+    {
+      "id": "have-a-look-phrase",
+      "word": "have a look",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "поглянути",
+      "ipa": "/ˌhæv ə ˈlʊk/",
+      "example": {
+        "en": "Can I have a look at your photos?",
+        "uk": "Можна глянути на твої фото?"
+      }
+    },
+    {
+      "id": "in-fact-phrase",
+      "word": "in fact",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "насправді",
+      "ipa": "/ɪn ˈfækt/",
+      "example": {
+        "en": "It looks old, but in fact it's new.",
+        "uk": "Виглядає старим, але насправді воно нове."
+      }
+    },
+    {
+      "id": "make-a-decision-phrase",
+      "word": "make a decision",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "ухвалювати рішення",
+      "ipa": "/ˌmeɪk ə dɪˈsɪʒ.ən/",
+      "example": {
+        "en": "We need to make a decision today.",
+        "uk": "Нам треба ухвалити рішення сьогодні."
+      }
+    },
+    {
+      "id": "make-a-mistake-phrase",
+      "word": "make a mistake",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "помилятися",
+      "ipa": "/ˌmeɪk ə mɪˈsteɪk/",
+      "example": {
+        "en": "Everyone makes mistakes.",
+        "uk": "Усі помиляються."
+      },
+      "note": "З make, а не з do."
+    },
+    {
+      "id": "make-friends-phrase",
+      "word": "make friends",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "заводити друзів",
+      "ipa": "/ˌmeɪk ˈfrendz/",
+      "example": {
+        "en": "It's easy to make friends at a language club.",
+        "uk": "У мовному клубі легко знайти друзів."
+      }
+    },
+    {
+      "id": "make-money-phrase",
+      "word": "make money",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "заробляти гроші",
+      "ipa": "/ˌmeɪk ˈmʌn.i/",
+      "example": {
+        "en": "He makes money as a taxi driver.",
+        "uk": "Він заробляє таксистом."
+      }
+    },
+    {
+      "id": "miss-the-bus-phrase",
+      "word": "miss the bus",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "запізнитися на автобус",
+      "ipa": "/ˌmɪs ðə ˈbʌs/",
+      "example": {
+        "en": "Hurry up or we'll miss the bus!",
+        "uk": "Швидше, бо запізнимося на автобус!"
+      },
+      "note": "Встигнути на автобус — catch the bus."
+    },
+    {
+      "id": "on-the-phone-phrase",
+      "word": "on the phone",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "телефоном",
+      "ipa": "/ɒn ðə ˈfəʊn/",
+      "example": {
+        "en": "He's on the phone right now.",
+        "uk": "Він зараз розмовляє телефоном."
+      }
+    },
+    {
+      "id": "take-a-break-phrase",
+      "word": "take a break",
+      "partOfSpeech": "phrase",
+      "level": "A2",
+      "translation": "робити перерву",
+      "ipa": "/ˌteɪk ə ˈbreɪk/",
+      "example": {
+        "en": "Let's take a break for ten minutes.",
+        "uk": "Зробімо перерву на десять хвилин."
+      }
+    }
+  ],
+  "lessonWords": {
+    "get-home-phrase": "A1",
+    "go-to-bed-phrase": "A1",
+    "go-to-work-phrase": "A1",
+    "have-breakfast-phrase": "A1",
+    "take-a-shower-phrase": "A1",
+    "do-the-shopping-phrase": "A2",
+    "work-from-home-phrase": "A2"
+  }
+}

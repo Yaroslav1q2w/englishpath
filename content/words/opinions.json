@@ -1,0 +1,456 @@
+{
+  "id": "opinions",
+  "position": 39,
+  "names": {
+    "A2": "Думки й рішення"
+  },
+  "words": [
+    {
+      "id": "accept-verb",
+      "word": "accept",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "приймати (пропозицію, запрошення)",
+      "ipa": "/əkˈsept/",
+      "example": {
+        "en": "She accepted our invitation.",
+        "uk": "Вона прийняла наше запрошення."
+      }
+    },
+    {
+      "id": "advantage-noun",
+      "word": "advantage",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "перевага",
+      "ipa": "/ədˈvɑːn.tɪdʒ/",
+      "example": {
+        "en": "One advantage of the city is good transport.",
+        "uk": "Одна з переваг міста — хороший транспорт."
+      }
+    },
+    {
+      "id": "advice-noun",
+      "word": "advice",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "порада",
+      "ipa": "/ədˈvaɪs/",
+      "example": {
+        "en": "Can I give you some advice?",
+        "uk": "Можна дам тобі пораду?"
+      },
+      "note": "Незлічуване: some advice, a piece of advice, а не «an advice»."
+    },
+    {
+      "id": "advise-verb",
+      "word": "advise",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "радити",
+      "ipa": "/ədˈvaɪz/",
+      "example": {
+        "en": "The doctor advised me to rest.",
+        "uk": "Лікар порадив мені відпочити."
+      },
+      "note": "Дієслово пишемо з s і вимовляємо /z/; порада — advice з c і /s/."
+    },
+    {
+      "id": "apologise-verb",
+      "word": "apologise",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "вибачатися",
+      "ipa": "/əˈpɒl.ə.dʒaɪz/",
+      "example": {
+        "en": "I apologised to my friend.",
+        "uk": "Я вибачився перед другом."
+      },
+      "note": "Перед кимось за щось — apologise to someone for something."
+    },
+    {
+      "id": "argument-noun",
+      "word": "argument",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "суперечка, сварка; аргумент",
+      "ipa": "/ˈɑːɡ.jə.mənt/",
+      "example": {
+        "en": "They had an argument about money.",
+        "uk": "Вони посварилися через гроші."
+      }
+    },
+    {
+      "id": "certain-adj",
+      "word": "certain",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "упевнений; певний",
+      "ipa": "/ˈsɜː.tən/",
+      "example": {
+        "en": "Are you certain about this?",
+        "uk": "Ти в цьому впевнений?"
+      }
+    },
+    {
+      "id": "chance-noun",
+      "word": "chance",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "шанс, нагода",
+      "ipa": "/tʃɑːns/",
+      "example": {
+        "en": "This is a great chance to practise English.",
+        "uk": "Це чудова нагода попрактикувати англійську."
+      }
+    },
+    {
+      "id": "compare-verb",
+      "word": "compare",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "порівнювати",
+      "ipa": "/kəmˈpeə/",
+      "example": {
+        "en": "Compare the prices before you buy.",
+        "uk": "Порівняй ціни, перш ніж купувати."
+      }
+    },
+    {
+      "id": "complain-verb",
+      "word": "complain",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "скаржитися",
+      "ipa": "/kəmˈpleɪn/",
+      "example": {
+        "en": "He always complains about the weather.",
+        "uk": "Він завжди скаржиться на погоду."
+      },
+      "note": "Скаржитися на щось — complain about."
+    },
+    {
+      "id": "decide-verb",
+      "word": "decide",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "вирішувати",
+      "ipa": "/dɪˈsaɪd/",
+      "example": {
+        "en": "We decided to stay at home.",
+        "uk": "Ми вирішили залишитися вдома."
+      },
+      "note": "Після decide — to + дієслово: decide to go."
+    },
+    {
+      "id": "decision-noun",
+      "word": "decision",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "рішення",
+      "ipa": "/dɪˈsɪʒ.ən/",
+      "example": {
+        "en": "It was a difficult decision.",
+        "uk": "Це було складне рішення."
+      },
+      "note": "Ухвалити рішення — make a decision."
+    },
+    {
+      "id": "depend-verb",
+      "word": "depend",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "залежати",
+      "ipa": "/dɪˈpend/",
+      "example": {
+        "en": "\"Are you coming?\" \"It depends on the weather.\"",
+        "uk": "— Ти прийдеш? — Залежить від погоди."
+      },
+      "note": "Кажемо depend on, а не «from»."
+    },
+    {
+      "id": "difference-noun",
+      "word": "difference",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "різниця",
+      "ipa": "/ˈdɪf.ər.əns/",
+      "example": {
+        "en": "What's the difference between these two phones?",
+        "uk": "Яка різниця між цими двома телефонами?"
+      }
+    },
+    {
+      "id": "disadvantage-noun",
+      "word": "disadvantage",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "недолік",
+      "ipa": "/ˌdɪs.ədˈvɑːn.tɪdʒ/",
+      "example": {
+        "en": "The only disadvantage is the price.",
+        "uk": "Єдиний недолік — ціна."
+      }
+    },
+    {
+      "id": "disagree-verb",
+      "word": "disagree",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "не погоджуватися",
+      "ipa": "/ˌdɪs.əˈɡriː/",
+      "example": {
+        "en": "I'm sorry, but I disagree.",
+        "uk": "Вибач, але я не згоден."
+      }
+    },
+    {
+      "id": "expect-verb",
+      "word": "expect",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "очікувати",
+      "ipa": "/ɪkˈspekt/",
+      "example": {
+        "en": "I didn't expect so many people.",
+        "uk": "Я не очікував стільки людей."
+      },
+      "note": "Чекати на автобус — wait for, а не expect."
+    },
+    {
+      "id": "fact-noun",
+      "word": "fact",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "факт",
+      "ipa": "/fækt/",
+      "example": {
+        "en": "It's a fact, not an opinion.",
+        "uk": "Це факт, а не думка."
+      }
+    },
+    {
+      "id": "fair-adj",
+      "word": "fair",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "справедливий, чесний",
+      "ipa": "/feə/",
+      "example": {
+        "en": "That's not fair!",
+        "uk": "Це несправедливо!"
+      }
+    },
+    {
+      "id": "fault-noun",
+      "word": "fault",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "провина",
+      "ipa": "/fɒlt/",
+      "example": {
+        "en": "It's not your fault.",
+        "uk": "Ти не винен."
+      }
+    },
+    {
+      "id": "imagine-verb",
+      "word": "imagine",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "уявляти",
+      "ipa": "/ɪˈmædʒ.ɪn/",
+      "example": {
+        "en": "Imagine a life without the internet.",
+        "uk": "Уяви життя без інтернету."
+      }
+    },
+    {
+      "id": "matter-verb",
+      "word": "matter",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "мати значення",
+      "ipa": "/ˈmæt.ə/",
+      "example": {
+        "en": "It doesn't matter.",
+        "uk": "Це не має значення."
+      }
+    },
+    {
+      "id": "mind-verb",
+      "word": "mind",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "заперечувати, бути проти",
+      "ipa": "/maɪnd/",
+      "example": {
+        "en": "Do you mind if I open the window?",
+        "uk": "Ви не проти, якщо я відчиню вікно?"
+      },
+      "note": "Якщо не проти, відповідаємо No, not at all."
+    },
+    {
+      "id": "offer-verb",
+      "word": "offer",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пропонувати (дати щось)",
+      "ipa": "/ˈɒf.ə/",
+      "example": {
+        "en": "They offered me a job.",
+        "uk": "Мені запропонували роботу."
+      },
+      "note": "Запропонувати ідею — suggest."
+    },
+    {
+      "id": "opinion-noun",
+      "word": "opinion",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "думка",
+      "ipa": "/əˈpɪn.jən/",
+      "example": {
+        "en": "In my opinion, it's too expensive.",
+        "uk": "На мою думку, це задорого."
+      }
+    },
+    {
+      "id": "prefer-verb",
+      "word": "prefer",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "віддавати перевагу",
+      "ipa": "/prɪˈfɜː/",
+      "example": {
+        "en": "I prefer tea to coffee.",
+        "uk": "Я більше люблю чай, ніж каву."
+      },
+      "note": "Prefer A to B: prefer tea to coffee."
+    },
+    {
+      "id": "promise-noun",
+      "word": "promise",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "обіцянка",
+      "ipa": "/ˈprɒm.ɪs/",
+      "example": {
+        "en": "I always keep my promises.",
+        "uk": "Я завжди дотримую обіцянок."
+      },
+      "note": "Пообіцяти — make a promise."
+    },
+    {
+      "id": "realise-verb",
+      "word": "realise",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "усвідомлювати, розуміти",
+      "ipa": "/ˈrɪə.laɪz/",
+      "example": {
+        "en": "I didn't realise it was so late.",
+        "uk": "Я не помітив, що вже так пізно."
+      },
+      "note": "Це не «реалізовувати»: realise — зрозуміти, усвідомити."
+    },
+    {
+      "id": "reason-noun",
+      "word": "reason",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "причина",
+      "ipa": "/ˈriː.zən/",
+      "example": {
+        "en": "What's the reason for the delay?",
+        "uk": "Яка причина затримки?"
+      }
+    },
+    {
+      "id": "remind-verb",
+      "word": "remind",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "нагадувати",
+      "ipa": "/rɪˈmaɪnd/",
+      "example": {
+        "en": "Remind me to call Mum.",
+        "uk": "Нагадай мені подзвонити мамі."
+      },
+      "note": "Ти мені когось нагадуєш — You remind me of someone."
+    },
+    {
+      "id": "seem-verb",
+      "word": "seem",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "здаватися",
+      "ipa": "/siːm/",
+      "example": {
+        "en": "She seems tired.",
+        "uk": "Вона здається втомленою."
+      }
+    },
+    {
+      "id": "situation-noun",
+      "word": "situation",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ситуація",
+      "ipa": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+      "example": {
+        "en": "It's a difficult situation.",
+        "uk": "Це складна ситуація."
+      }
+    },
+    {
+      "id": "sound-verb",
+      "word": "sound",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "звучати",
+      "ipa": "/saʊnd/",
+      "example": {
+        "en": "That sounds great!",
+        "uk": "Звучить чудово!"
+      }
+    },
+    {
+      "id": "suggest-verb",
+      "word": "suggest",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "пропонувати (ідею), радити",
+      "ipa": "/səˈdʒest/",
+      "example": {
+        "en": "I suggest we meet at six.",
+        "uk": "Пропоную зустрітися о шостій."
+      },
+      "note": "Кажемо suggest that we…, а не «suggest us to…»."
+    },
+    {
+      "id": "truth-noun",
+      "word": "truth",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "правда",
+      "ipa": "/truːθ/",
+      "example": {
+        "en": "Tell me the truth.",
+        "uk": "Скажи мені правду."
+      }
+    },
+    {
+      "id": "wish-verb",
+      "word": "wish",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "бажати",
+      "ipa": "/wɪʃ/",
+      "example": {
+        "en": "I wish you a happy birthday!",
+        "uk": "Бажаю тобі щасливого дня народження!"
+      }
+    }
+  ]
+}

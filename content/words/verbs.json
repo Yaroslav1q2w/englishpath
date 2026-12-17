@@ -2,12 +2,22 @@
   "id": "verbs",
   "position": 4,
   "names": {
-    "A1": "Головні дієслова"
-  },
-  "lessonWords": {
-    "get-up-verb": "A1"
+    "A1": "Головні дієслова",
+    "A2": "Ще важливі дієслова"
   },
   "words": [
+    {
+      "id": "add-verb",
+      "word": "add",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "додавати",
+      "ipa": "/æd/",
+      "example": {
+        "en": "Add some salt to the soup.",
+        "uk": "Додай трохи солі в суп."
+      }
+    },
     {
       "id": "agree-verb",
       "word": "agree",
@@ -18,7 +28,8 @@
       "example": {
         "en": "I agree with you.",
         "uk": "Я з тобою погоджуюся."
-      }
+      },
+      "note": "Погоджуватися з кимось — agree with someone."
     },
     {
       "id": "become-verb",
@@ -45,6 +56,19 @@
       }
     },
     {
+      "id": "break-verb",
+      "word": "break",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "ламати, розбивати",
+      "ipa": "/breɪk/",
+      "example": {
+        "en": "Be careful, don't break the glass.",
+        "uk": "Обережно, не розбий склянку."
+      },
+      "note": "Неправильне дієслово: break – broke – broken."
+    },
+    {
       "id": "carry-verb",
       "word": "carry",
       "partOfSpeech": "verb",
@@ -67,6 +91,19 @@
         "en": "Catch the ball!",
         "uk": "Лови м'яч!"
       }
+    },
+    {
+      "id": "change-verb",
+      "word": "change",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "змінювати, змінюватися",
+      "ipa": "/tʃeɪndʒ/",
+      "example": {
+        "en": "My city has changed a lot.",
+        "uk": "Моє місто дуже змінилося."
+      },
+      "note": "change trains — пересідати на інший потяг, change money — обмінювати гроші."
     },
     {
       "id": "come-verb",
@@ -103,6 +140,32 @@
         "en": "Describe your room.",
         "uk": "Опиши свою кімнату."
       }
+    },
+    {
+      "id": "do-verb",
+      "word": "do",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "робити",
+      "ipa": "/duː/",
+      "example": {
+        "en": "What do you do at the weekend?",
+        "uk": "Що ти робиш на вихідних?"
+      },
+      "note": "Do — про дії й обов'язки: do homework, do sport. Make — створювати: make a cake, make a mistake."
+    },
+    {
+      "id": "fill-verb",
+      "word": "fill",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "наповнювати",
+      "ipa": "/fɪl/",
+      "example": {
+        "en": "Fill the bottle with water.",
+        "uk": "Наповни пляшку водою."
+      },
+      "note": "Заповнити бланк — fill in a form."
     },
     {
       "id": "finish-verb",
@@ -225,6 +288,19 @@
       }
     },
     {
+      "id": "join-verb",
+      "word": "join",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "приєднуватися; вступати (до клубу)",
+      "ipa": "/dʒɔɪn/",
+      "example": {
+        "en": "Do you want to join us for lunch?",
+        "uk": "Хочеш пообідати з нами?"
+      },
+      "note": "Без with: join us, а не «join with us»."
+    },
+    {
       "id": "jump-verb",
       "word": "jump",
       "partOfSpeech": "verb",
@@ -258,7 +334,8 @@
       "example": {
         "en": "I know the answer!",
         "uk": "Я знаю відповідь!"
-      }
+      },
+      "note": "Літеру k не вимовляємо."
     },
     {
       "id": "look-verb",
@@ -426,7 +503,8 @@
       "example": {
         "en": "Tell me about your family.",
         "uk": "Розкажи мені про свою сім'ю."
-      }
+      },
+      "note": "Tell someone something, але say something to someone."
     },
     {
       "id": "thank-verb",
@@ -486,7 +564,8 @@
       "example": {
         "en": "Wait for me, please!",
         "uk": "Зачекай на мене, будь ласка!"
-      }
+      },
+      "note": "Чекати на когось — wait for someone."
     },
     {
       "id": "want-verb",
@@ -499,6 +578,210 @@
         "en": "What do you want to buy?",
         "uk": "Що ти хочеш купити?"
       }
+    },
+    {
+      "id": "avoid-verb",
+      "word": "avoid",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "уникати",
+      "ipa": "/əˈvɔɪd/",
+      "example": {
+        "en": "Try to avoid sugar in the evening.",
+        "uk": "Намагайся не їсти цукру ввечері."
+      },
+      "note": "Після avoid дієслово має -ing: avoid eating."
+    },
+    {
+      "id": "belong-verb",
+      "word": "belong",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "належати",
+      "ipa": "/bɪˈlɒŋ/",
+      "example": {
+        "en": "This bag belongs to my sister.",
+        "uk": "Ця сумка належить моїй сестрі."
+      },
+      "note": "Кажемо belong to someone."
+    },
+    {
+      "id": "continue-verb",
+      "word": "continue",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "продовжувати",
+      "ipa": "/kənˈtɪn.juː/",
+      "example": {
+        "en": "Let's continue after the break.",
+        "uk": "Продовжимо після перерви."
+      }
+    },
+    {
+      "id": "disappear-verb",
+      "word": "disappear",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "зникати",
+      "ipa": "/ˌdɪs.əˈpɪə/",
+      "example": {
+        "en": "My keys have disappeared again.",
+        "uk": "Мої ключі знову зникли."
+      }
+    },
+    {
+      "id": "discover-verb",
+      "word": "discover",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "відкривати, виявляти",
+      "ipa": "/dɪˈskʌv.ə/",
+      "example": {
+        "en": "We discovered a great café near the river.",
+        "uk": "Ми знайшли чудове кафе біля річки."
+      }
+    },
+    {
+      "id": "drop-verb",
+      "word": "drop",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "упускати; кидати",
+      "ipa": "/drɒp/",
+      "example": {
+        "en": "Don't drop your phone!",
+        "uk": "Не впусти телефон!"
+      }
+    },
+    {
+      "id": "fall-verb",
+      "word": "fall",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "падати",
+      "ipa": "/fɔːl/",
+      "example": {
+        "en": "Be careful, you can fall on the ice.",
+        "uk": "Обережно, на льоду можна впасти."
+      },
+      "note": "Неправильне дієслово: fall – fell – fallen."
+    },
+    {
+      "id": "follow-verb",
+      "word": "follow",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "іти слідом; стежити (у соцмережах)",
+      "ipa": "/ˈfɒl.əʊ/",
+      "example": {
+        "en": "Follow me, please.",
+        "uk": "Ідіть за мною, будь ласка."
+      }
+    },
+    {
+      "id": "hit-verb",
+      "word": "hit",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "бити, ударяти; влучати",
+      "ipa": "/hɪt/",
+      "example": {
+        "en": "The ball hit the window.",
+        "uk": "М'яч ударив у вікно."
+      },
+      "note": "Усі три форми однакові: hit – hit – hit."
+    },
+    {
+      "id": "hurry-verb",
+      "word": "hurry",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "поспішати",
+      "ipa": "/ˈhʌr.i/",
+      "example": {
+        "en": "We don't need to hurry.",
+        "uk": "Нам не треба поспішати."
+      },
+      "note": "Hurry up! — Швидше!"
+    },
+    {
+      "id": "improve-verb",
+      "word": "improve",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "покращувати, покращуватися",
+      "ipa": "/ɪmˈpruːv/",
+      "example": {
+        "en": "I want to improve my English.",
+        "uk": "Я хочу покращити свою англійську."
+      }
+    },
+    {
+      "id": "pick-verb",
+      "word": "pick",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "вибирати; збирати (квіти, ягоди)",
+      "ipa": "/pɪk/",
+      "example": {
+        "en": "Pick a card.",
+        "uk": "Вибери картку."
+      },
+      "note": "Підняти щось або забрати когось — pick up."
+    },
+    {
+      "id": "prepare-verb",
+      "word": "prepare",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "готувати, готуватися",
+      "ipa": "/prɪˈpeə/",
+      "example": {
+        "en": "I need to prepare for the exam.",
+        "uk": "Мені треба підготуватися до іспиту."
+      },
+      "note": "Готуватися до чогось — prepare for something."
+    },
+    {
+      "id": "receive-verb",
+      "word": "receive",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "отримувати",
+      "ipa": "/rɪˈsiːv/",
+      "example": {
+        "en": "Did you receive my message?",
+        "uk": "Ти отримав моє повідомлення?"
+      },
+      "note": "У розмові частіше кажуть get."
+    },
+    {
+      "id": "throw-verb",
+      "word": "throw",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "кидати",
+      "ipa": "/θrəʊ/",
+      "example": {
+        "en": "Throw me the ball!",
+        "uk": "Кинь мені м'яча!"
+      },
+      "note": "Неправильне дієслово: throw – threw – thrown."
+    },
+    {
+      "id": "touch-verb",
+      "word": "touch",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "торкатися",
+      "ipa": "/tʌtʃ/",
+      "example": {
+        "en": "Please don't touch the pictures.",
+        "uk": "Будь ласка, не торкайтеся картин."
+      }
     }
-  ]
+  ],
+  "lessonWords": {
+    "get-up-verb": "A1"
+  }
 }

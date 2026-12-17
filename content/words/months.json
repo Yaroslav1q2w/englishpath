@@ -1,6 +1,6 @@
 {
   "id": "months",
-  "position": 12,
+  "position": 14,
   "names": {
     "A1": "Місяці й пори року"
   },
@@ -39,7 +39,8 @@
       "example": {
         "en": "Autumn in Kyiv is beautiful.",
         "uk": "Осінь у Києві чудова."
-      }
+      },
+      "note": "Американською — fall."
     },
     {
       "id": "date-noun",

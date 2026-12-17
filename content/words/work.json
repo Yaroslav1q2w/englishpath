@@ -1,6 +1,6 @@
 {
   "id": "work",
-  "position": 29,
+  "position": 32,
   "names": {
     "A1": "Професії й робота",
     "A2": "Професії й кар’єра"
@@ -40,18 +40,6 @@
       "example": {
         "en": "My uncle is a cook in a school.",
         "uk": "Мій дядько — кухар у школі."
-      }
-    },
-    {
-      "id": "discuss-verb",
-      "word": "discuss",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "обговорювати",
-      "ipa": "/dɪˈskʌs/",
-      "example": {
-        "en": "We discuss the plan every Monday.",
-        "uk": "Ми обговорюємо план щопонеділка."
       }
     },
     {
@@ -151,18 +139,6 @@
       }
     },
     {
-      "id": "leader-noun",
-      "word": "leader",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лідер, керівник",
-      "ipa": "/ˈliː.də/",
-      "example": {
-        "en": "She is the leader of our group.",
-        "uk": "Вона керівниця нашої групи."
-      }
-    },
-    {
       "id": "list-noun",
       "word": "list",
       "partOfSpeech": "noun",
@@ -172,7 +148,8 @@
       "example": {
         "en": "Your name is on the list.",
         "uk": "Твоє ім'я є у списку."
-      }
+      },
+      "note": "Список. Лист поштою — letter."
     },
     {
       "id": "meeting-noun",
@@ -223,18 +200,6 @@
       }
     },
     {
-      "id": "owner-noun",
-      "word": "owner",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "власник, власниця",
-      "ipa": "/ˈəʊ.nə/",
-      "example": {
-        "en": "Who is the owner of this café?",
-        "uk": "Хто власник цього кафе?"
-      }
-    },
-    {
       "id": "plan-noun",
       "word": "plan",
       "partOfSpeech": "noun",
@@ -256,18 +221,6 @@
       "example": {
         "en": "We have a small problem.",
         "uk": "У нас невелика проблема."
-      }
-    },
-    {
-      "id": "reporter-noun",
-      "word": "reporter",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "репортер, репортерка",
-      "ipa": "/rɪˈpɔː.tə/",
-      "example": {
-        "en": "The reporter asks a lot of questions.",
-        "uk": "Репортер ставить багато запитань."
       }
     },
     {
@@ -304,18 +257,6 @@
       "example": {
         "en": "Who is your favourite singer?",
         "uk": "Хто твій улюблений співак?"
-      }
-    },
-    {
-      "id": "successful-adj",
-      "word": "successful",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "успішний",
-      "ipa": "/səkˈses.fəl/",
-      "example": {
-        "en": "He is a successful writer.",
-        "uk": "Він успішний письменник."
       }
     },
     {
@@ -403,6 +344,19 @@
       }
     },
     {
+      "id": "apply-verb",
+      "word": "apply",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "подавати заяву (на роботу, навчання)",
+      "ipa": "/əˈplaɪ/",
+      "example": {
+        "en": "I want to apply for this job.",
+        "uk": "Я хочу податися на цю вакансію."
+      },
+      "note": "Подаватися на щось — apply for."
+    },
+    {
       "id": "appointment-noun",
       "word": "appointment",
       "partOfSpeech": "noun",
@@ -460,18 +414,6 @@
       "example": {
         "en": "She is a successful businesswoman.",
         "uk": "Вона успішна підприємниця."
-      }
-    },
-    {
-      "id": "call-verb",
-      "word": "call",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "телефонувати",
-      "ipa": "/kɔːl/",
-      "example": {
-        "en": "I'll call you after the meeting.",
-        "uk": "Я зателефоную тобі після наради."
       }
     },
     {
@@ -535,6 +477,18 @@
       }
     },
     {
+      "id": "discuss-verb",
+      "word": "discuss",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "обговорювати",
+      "ipa": "/dɪˈskʌs/",
+      "example": {
+        "en": "We discuss the plan every Monday.",
+        "uk": "Ми обговорюємо план щопонеділка."
+      }
+    },
+    {
       "id": "earn-verb",
       "word": "earn",
       "partOfSpeech": "verb",
@@ -569,6 +523,19 @@
         "en": "Write the address on the envelope.",
         "uk": "Напиши на конверті адресу."
       }
+    },
+    {
+      "id": "experience-noun",
+      "word": "experience",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "досвід; враження",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "example": {
+        "en": "Do you have any work experience?",
+        "uk": "У вас є досвід роботи?"
+      },
+      "note": "Досвід — незлічуване: much experience. Враження — злічуване: a great experience."
     },
     {
       "id": "expert-noun",
@@ -631,6 +598,31 @@
       }
     },
     {
+      "id": "leader-noun",
+      "word": "leader",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "лідер, керівник",
+      "ipa": "/ˈliː.də/",
+      "example": {
+        "en": "She is the leader of our group.",
+        "uk": "Вона керівниця нашої групи."
+      }
+    },
+    {
+      "id": "manage-verb",
+      "word": "manage",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "керувати; упоратися",
+      "ipa": "/ˈmæn.ɪdʒ/",
+      "example": {
+        "en": "She manages a small shop.",
+        "uk": "Вона керує невеликою крамницею."
+      },
+      "note": "Упоратися з чимось — manage to do something."
+    },
+    {
       "id": "manager-noun",
       "word": "manager",
       "partOfSpeech": "noun",
@@ -664,6 +656,18 @@
       "example": {
         "en": "We organised a party for our team.",
         "uk": "Ми організували вечірку для нашої команди."
+      }
+    },
+    {
+      "id": "owner-noun",
+      "word": "owner",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "власник, власниця",
+      "ipa": "/ˈəʊ.nə/",
+      "example": {
+        "en": "Who is the owner of this café?",
+        "uk": "Хто власник цього кафе?"
       }
     },
     {
@@ -727,6 +731,18 @@
       }
     },
     {
+      "id": "reporter-noun",
+      "word": "reporter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "репортер, репортерка",
+      "ipa": "/rɪˈpɔː.tə/",
+      "example": {
+        "en": "The reporter asks a lot of questions.",
+        "uk": "Репортер ставить багато запитань."
+      }
+    },
+    {
       "id": "retired-adj",
       "word": "retired",
       "partOfSpeech": "adj",
@@ -775,15 +791,15 @@
       }
     },
     {
-      "id": "soldier-noun",
-      "word": "soldier",
+      "id": "skill-noun",
+      "word": "skill",
       "partOfSpeech": "noun",
       "level": "A2",
-      "translation": "солдат, військовий",
-      "ipa": "/ˈsəʊl.dʒə/",
+      "translation": "уміння, навичка",
+      "ipa": "/skɪl/",
       "example": {
-        "en": "His father was a soldier.",
-        "uk": "Його батько був військовим."
+        "en": "Communication is an important skill.",
+        "uk": "Спілкування — важлива навичка."
       }
     },
     {
@@ -811,6 +827,18 @@
       }
     },
     {
+      "id": "successful-adj",
+      "word": "successful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "успішний",
+      "ipa": "/səkˈses.fəl/",
+      "example": {
+        "en": "He is a successful writer.",
+        "uk": "Він успішний письменник."
+      }
+    },
+    {
       "id": "task-noun",
       "word": "task",
       "partOfSpeech": "noun",
@@ -823,18 +851,6 @@
       }
     },
     {
-      "id": "text-message-noun",
-      "word": "text message",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "смс, текстове повідомлення",
-      "ipa": "/ˈtekst ˌmes.ɪdʒ/",
-      "example": {
-        "en": "She sent me a text message this morning.",
-        "uk": "Сьогодні вранці вона надіслала мені смс."
-      }
-    },
-    {
       "id": "training-noun",
       "word": "training",
       "partOfSpeech": "noun",
@@ -844,18 +860,6 @@
       "example": {
         "en": "New workers get two weeks of training.",
         "uk": "Нові працівники проходять двотижневе навчання."
-      }
-    },
-    {
-      "id": "website-noun",
-      "word": "website",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "вебсайт",
-      "ipa": "/ˈweb.saɪt/",
-      "example": {
-        "en": "You can find our address on the website.",
-        "uk": "Нашу адресу можна знайти на вебсайті."
       }
     }
   ]

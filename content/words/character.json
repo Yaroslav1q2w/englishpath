@@ -1,29 +1,9 @@
 {
   "id": "character",
-  "position": 18,
+  "position": 20,
   "names": {
     "A1": "Яка це людина",
     "A2": "Зовнішність і характер"
-  },
-  "lessonWords": {
-    "clever-adj": "A1",
-    "lazy-adj": "A1",
-    "look-like-verb": "A1",
-    "rude-adj": "A1",
-    "shy-adj": "A1",
-    "bald-adj": "A2",
-    "beard-noun": "A2",
-    "confident-adj": "A2",
-    "curly-hair-noun": "A2",
-    "friendly-adj": "A2",
-    "generous-adj": "A2",
-    "good-looking-adj": "A2",
-    "hard-working-adj": "A2",
-    "honest-adj": "A2",
-    "patient-adj": "A2",
-    "polite-adj": "A2",
-    "slim-adj": "A2",
-    "straight-hair-noun": "A2"
   },
   "words": [
     {
@@ -60,7 +40,8 @@
       "example": {
         "en": "Our cat is fat and lazy.",
         "uk": "Наш кіт товстий і лінивий."
-      }
+      },
+      "note": "Про людину звучить грубо. Ввічливіше — overweight."
     },
     {
       "id": "haircut-noun",
@@ -183,6 +164,30 @@
       }
     },
     {
+      "id": "beauty-noun",
+      "word": "beauty",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "краса",
+      "ipa": "/ˈbjuː.ti/",
+      "example": {
+        "en": "I love the beauty of the Carpathians.",
+        "uk": "Я люблю красу Карпат."
+      }
+    },
+    {
+      "id": "blonde-adj",
+      "word": "blonde",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "світловолосий",
+      "ipa": "/blɒnd/",
+      "example": {
+        "en": "She has long blonde hair.",
+        "uk": "У неї довге світле волосся."
+      }
+    },
+    {
       "id": "brave-adj",
       "word": "brave",
       "partOfSpeech": "adj",
@@ -300,7 +305,8 @@
       "example": {
         "en": "She is the most intelligent person I know.",
         "uk": "Вона найрозумніша людина з усіх, кого я знаю."
-      }
+      },
+      "note": "Розумний, тямущий. Не «інтелігентний»."
     },
     {
       "id": "kind-adj",
@@ -325,6 +331,19 @@
         "en": "They have three lively children.",
         "uk": "У них троє жвавих дітей."
       }
+    },
+    {
+      "id": "mean-adj",
+      "word": "mean",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "скупий; злий, недобрий",
+      "ipa": "/miːn/",
+      "example": {
+        "en": "Don't be mean to your sister.",
+        "uk": "Не будь злим до сестри."
+      },
+      "note": "Дієслово mean — означати."
     },
     {
       "id": "personality-noun",
@@ -375,6 +394,18 @@
       }
     },
     {
+      "id": "strict-adj",
+      "word": "strict",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "суворий",
+      "ipa": "/strɪkt/",
+      "example": {
+        "en": "Our teacher is strict but fair.",
+        "uk": "Наш учитель суворий, але справедливий."
+      }
+    },
+    {
       "id": "talent-noun",
       "word": "talent",
       "partOfSpeech": "noun",
@@ -398,5 +429,25 @@
         "uk": "Мій дідусь — мудра людина."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "clever-adj": "A1",
+    "lazy-adj": "A1",
+    "look-like-verb": "A1",
+    "rude-adj": "A1",
+    "shy-adj": "A1",
+    "bald-adj": "A2",
+    "beard-noun": "A2",
+    "confident-adj": "A2",
+    "curly-hair-noun": "A2",
+    "friendly-adj": "A2",
+    "generous-adj": "A2",
+    "good-looking-adj": "A2",
+    "hard-working-adj": "A2",
+    "honest-adj": "A2",
+    "patient-adj": "A2",
+    "polite-adj": "A2",
+    "slim-adj": "A2",
+    "straight-hair-noun": "A2"
+  }
 }

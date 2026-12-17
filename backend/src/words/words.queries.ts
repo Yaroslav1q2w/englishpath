@@ -16,6 +16,9 @@ const CLEAR_NAMES = 'DELETE FROM topic_levels'
 
 const CLEAR_WORDS = 'DELETE FROM word_topics'
 
+const UNPUBLISH_WORDS =
+  'UPDATE words SET is_published = false WHERE is_published'
+
 const DELETE_OLD_TOPICS = 'DELETE FROM topics WHERE id <> ALL($1::text[])'
 
 const SAVE_TOPIC = `
@@ -30,13 +33,15 @@ const SAVE_NAMES = `
 
 const PUBLISH_WORDS = `
   INSERT INTO words (
-    id, word, part_of_speech, level, translation, ipa, example_en, example_uk, is_published
+    id, word, part_of_speech, level, translation, ipa, example_en, example_uk, note,
+    is_published
   )
   SELECT
-    id, word, "partOfSpeech", level, translation, ipa, example->>'en', example->>'uk', true
+    id, word, "partOfSpeech", level, translation, ipa, example->>'en', example->>'uk', note,
+    true
   FROM jsonb_to_recordset($1) AS ready (
     id text, word text, "partOfSpeech" text, level text,
-    translation text, ipa text, example jsonb
+    translation text, ipa text, example jsonb, note text
   )
   ON CONFLICT (id) DO UPDATE SET
     word = excluded.word,
@@ -46,6 +51,7 @@ const PUBLISH_WORDS = `
     ipa = excluded.ipa,
     example_en = excluded.example_en,
     example_uk = excluded.example_uk,
+    note = excluded.note,
     is_published = true
 `
 
@@ -67,8 +73,10 @@ export async function publishTopics(
   topics: WordTopic[],
 ): Promise<void> {
   // Names and words move between topics, so the old ones go before any new one.
+  // A word that no topic keeps any more becomes a draft again.
   await db.query(CLEAR_NAMES)
   await db.query(CLEAR_WORDS)
+  await db.query(UNPUBLISH_WORDS)
   await db.query(DELETE_OLD_TOPICS, [topics.map(({ id }) => id)])
   for (const topic of topics) {
     await publishTopic(db, topic)

@@ -1,15 +1,9 @@
 {
   "id": "adverbs",
-  "position": 31,
+  "position": 34,
   "names": {
     "A1": "Скільки і як часто",
     "A2": "Як часто і наскільки"
-  },
-  "lessonWords": {
-    "usually-adv": "A1",
-    "sometimes-adv": "A1",
-    "never-adv": "A1",
-    "hardly-ever-adv": "A2"
   },
   "words": [
     {
@@ -394,7 +388,8 @@
       "example": {
         "en": "She sings very well.",
         "uk": "Вона дуже добре співає."
-      }
+      },
+      "note": "Прислівник від good: She sings well."
     },
     {
       "id": "a-bit-adv",
@@ -505,6 +500,19 @@
       }
     },
     {
+      "id": "everyday-adj",
+      "word": "everyday",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "повсякденний",
+      "ipa": "/ˈev.ri.deɪ/",
+      "example": {
+        "en": "These are words for everyday life.",
+        "uk": "Це слова для повсякденного життя."
+      },
+      "note": "Разом — прикметник: everyday life. Окремо every day — щодня."
+    },
+    {
       "id": "exactly-adv",
       "word": "exactly",
       "partOfSpeech": "adv",
@@ -538,6 +546,18 @@
       "example": {
         "en": "We meet from time to time.",
         "uk": "Ми зустрічаємося час від часу."
+      }
+    },
+    {
+      "id": "habit-noun",
+      "word": "habit",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "звичка",
+      "ipa": "/ˈhæb.ɪt/",
+      "example": {
+        "en": "Running every morning is a good habit.",
+        "uk": "Бігати щоранку — хороша звичка."
       }
     },
     {
@@ -732,5 +752,13 @@
         "uk": "Наша команда збирається щотижня."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "never-adv": "A1",
+    "sometimes-adv": "A1",
+    "usually-adv": "A1",
+    "hardly-ever-adv": "A2",
+    "once-a-week-phrase": "A2",
+    "twice-a-week-phrase": "A2"
+  }
 }

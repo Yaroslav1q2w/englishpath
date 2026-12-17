@@ -1,0 +1,298 @@
+{
+  "id": "society",
+  "position": 26,
+  "names": {
+    "A2": "Країна і суспільство"
+  },
+  "words": [
+    {
+      "id": "army-noun",
+      "word": "army",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "армія",
+      "ipa": "/ˈɑː.mi/",
+      "example": {
+        "en": "Her brother is in the army.",
+        "uk": "Її брат служить в армії."
+      }
+    },
+    {
+      "id": "attack-noun",
+      "word": "attack",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "напад, атака",
+      "ipa": "/əˈtæk/",
+      "example": {
+        "en": "The city was under attack.",
+        "uk": "Місто було під атакою."
+      }
+    },
+    {
+      "id": "citizen-noun",
+      "word": "citizen",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "громадянин, громадянка",
+      "ipa": "/ˈsɪt.ɪ.zən/",
+      "example": {
+        "en": "She is a citizen of Canada.",
+        "uk": "Вона громадянка Канади."
+      }
+    },
+    {
+      "id": "danger-noun",
+      "word": "danger",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "небезпека",
+      "ipa": "/ˈdeɪn.dʒə/",
+      "example": {
+        "en": "The children were in danger.",
+        "uk": "Діти були в небезпеці."
+      }
+    },
+    {
+      "id": "fight-noun",
+      "word": "fight",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "боротьба; бійка",
+      "ipa": "/faɪt/",
+      "example": {
+        "en": "The fight for freedom continues.",
+        "uk": "Боротьба за свободу триває."
+      }
+    },
+    {
+      "id": "flag-noun",
+      "word": "flag",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "прапор",
+      "ipa": "/flæɡ/",
+      "example": {
+        "en": "The Ukrainian flag is blue and yellow.",
+        "uk": "Український прапор синьо-жовтий."
+      }
+    },
+    {
+      "id": "freedom-noun",
+      "word": "freedom",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "свобода",
+      "ipa": "/ˈfriː.dəm/",
+      "example": {
+        "en": "Freedom is very important to us.",
+        "uk": "Свобода для нас дуже важлива."
+      }
+    },
+    {
+      "id": "government-noun",
+      "word": "government",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "уряд",
+      "ipa": "/ˈɡʌv.ən.mənt/",
+      "example": {
+        "en": "The government wants to build new roads.",
+        "uk": "Уряд хоче будувати нові дороги."
+      }
+    },
+    {
+      "id": "hero-noun",
+      "word": "hero",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "герой, героїня",
+      "ipa": "/ˈhɪə.rəʊ/",
+      "example": {
+        "en": "He is a real hero.",
+        "uk": "Він справжній герой."
+      },
+      "note": "Множина — heroes."
+    },
+    {
+      "id": "independence-noun",
+      "word": "independence",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "незалежність",
+      "ipa": "/ˌɪn.dɪˈpen.dəns/",
+      "example": {
+        "en": "Ukraine celebrates Independence Day on 24 August.",
+        "uk": "Україна святкує День незалежності 24 серпня."
+      }
+    },
+    {
+      "id": "kill-verb",
+      "word": "kill",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "убивати",
+      "ipa": "/kɪl/",
+      "example": {
+        "en": "Smoking can kill.",
+        "uk": "Куріння може вбити."
+      }
+    },
+    {
+      "id": "king-noun",
+      "word": "king",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "король",
+      "ipa": "/kɪŋ/",
+      "example": {
+        "en": "The king lives in a palace.",
+        "uk": "Король живе в палаці."
+      }
+    },
+    {
+      "id": "nation-noun",
+      "word": "nation",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "народ, нація; країна",
+      "ipa": "/ˈneɪ.ʃən/",
+      "example": {
+        "en": "The whole nation watched the match.",
+        "uk": "Увесь народ дивився матч."
+      }
+    },
+    {
+      "id": "national-adj",
+      "word": "national",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "національний, державний",
+      "ipa": "/ˈnæʃ.ən.əl/",
+      "example": {
+        "en": "The national museum is in the city centre.",
+        "uk": "Національний музей — у центрі міста."
+      }
+    },
+    {
+      "id": "peace-noun",
+      "word": "peace",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "мир; спокій",
+      "ipa": "/piːs/",
+      "example": {
+        "en": "We all want peace.",
+        "uk": "Ми всі хочемо миру."
+      }
+    },
+    {
+      "id": "president-noun",
+      "word": "president",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "президент",
+      "ipa": "/ˈprez.ɪ.dənt/",
+      "example": {
+        "en": "The president spoke on TV.",
+        "uk": "Президент виступив на телебаченні."
+      }
+    },
+    {
+      "id": "protect-verb",
+      "word": "protect",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "захищати",
+      "ipa": "/prəˈtekt/",
+      "example": {
+        "en": "Soldiers protect our country.",
+        "uk": "Солдати захищають нашу країну."
+      }
+    },
+    {
+      "id": "queen-noun",
+      "word": "queen",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "королева",
+      "ipa": "/kwiːn/",
+      "example": {
+        "en": "The queen visited the school.",
+        "uk": "Королева відвідала школу."
+      }
+    },
+    {
+      "id": "refugee-noun",
+      "word": "refugee",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "біженець, біженка",
+      "ipa": "/ˌref.juˈdʒiː/",
+      "example": {
+        "en": "Many refugees found new homes in Europe.",
+        "uk": "Багато біженців знайшли новий дім у Європі."
+      }
+    },
+    {
+      "id": "society-noun",
+      "word": "society",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "суспільство",
+      "ipa": "/səˈsaɪ.ə.ti/",
+      "example": {
+        "en": "Volunteers are important for our society.",
+        "uk": "Волонтери важливі для нашого суспільства."
+      }
+    },
+    {
+      "id": "soldier-noun",
+      "word": "soldier",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "солдат, військовий",
+      "ipa": "/ˈsəʊl.dʒə/",
+      "example": {
+        "en": "His father was a soldier.",
+        "uk": "Його батько був військовим."
+      }
+    },
+    {
+      "id": "volunteer-noun",
+      "word": "volunteer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "волонтер, волонтерка",
+      "ipa": "/ˌvɒl.ənˈtɪə/",
+      "example": {
+        "en": "She works as a volunteer at the hospital.",
+        "uk": "Вона волонтерить у лікарні."
+      }
+    },
+    {
+      "id": "vote-noun",
+      "word": "vote",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "голос (на виборах); голосування",
+      "ipa": "/vəʊt/",
+      "example": {
+        "en": "Every vote is important.",
+        "uk": "Кожен голос важливий."
+      }
+    },
+    {
+      "id": "war-noun",
+      "word": "war",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "війна",
+      "ipa": "/wɔː/",
+      "example": {
+        "en": "My grandfather remembers the war.",
+        "uk": "Мій дідусь пам'ятає війну."
+      }
+    }
+  ]
+}

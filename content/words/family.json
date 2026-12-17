@@ -199,18 +199,6 @@
       }
     },
     {
-      "id": "mom-noun",
-      "word": "mom",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "мама (у США)",
-      "ipa": "/mɒm/",
-      "example": {
-        "en": "Mom, where are you?",
-        "uk": "Мамо, ти де?"
-      }
-    },
-    {
       "id": "mother-noun",
       "word": "mother",
       "partOfSpeech": "noun",
@@ -232,7 +220,8 @@
       "example": {
         "en": "I call my mum every day.",
         "uk": "Я щодня телефоную мамі."
-      }
+      },
+      "note": "Американською — mom."
     },
     {
       "id": "parent-noun",
@@ -328,7 +317,8 @@
       "example": {
         "en": "My brothers often argue about football.",
         "uk": "Мої брати часто сперечаються про футбол."
-      }
+      },
+      "note": "Сперечатися, сваритися. Не «аргументувати»."
     },
     {
       "id": "bride-noun",
@@ -499,6 +489,18 @@
       }
     },
     {
+      "id": "kiss-noun",
+      "word": "kiss",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "поцілунок",
+      "ipa": "/kɪs/",
+      "example": {
+        "en": "She gave her son a kiss.",
+        "uk": "Вона поцілувала сина."
+      }
+    },
+    {
       "id": "male-adj",
       "word": "male",
       "partOfSpeech": "adj",
@@ -520,7 +522,8 @@
       "example": {
         "en": "They have been married for twenty years.",
         "uk": "Вони одружені вже двадцять років."
-      }
+      },
+      "note": "Одружений з кимось — married to someone."
     },
     {
       "id": "marry-verb",
@@ -532,19 +535,8 @@
       "example": {
         "en": "She married her school friend.",
         "uk": "Вона вийшла заміж за шкільного друга."
-      }
-    },
-    {
-      "id": "penfriend-noun",
-      "word": "penfriend",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "друг за листуванням",
-      "ipa": "/ˈpen.frend/",
-      "example": {
-        "en": "I have a penfriend in Canada.",
-        "uk": "У мене є друг за листуванням у Канаді."
-      }
+      },
+      "note": "Одружитися з кимось — marry someone, без with."
     },
     {
       "id": "relative-noun",

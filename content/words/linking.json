@@ -1,6 +1,6 @@
 {
   "id": "linking",
-  "position": 36,
+  "position": 40,
   "names": {
     "A1": "Сполучники й прийменники",
     "A2": "Поєднуємо речення"
@@ -244,7 +244,8 @@
       "example": {
         "en": "Actually, I don't like coffee.",
         "uk": "Насправді я не люблю каву."
-      }
+      },
+      "note": "Насправді. Не «актуально»: актуальний — relevant."
     },
     {
       "id": "against-prep",
@@ -352,6 +353,18 @@
       "example": {
         "en": "I like sports, for example tennis and swimming.",
         "uk": "Я люблю спорт, наприклад теніс і плавання."
+      }
+    },
+    {
+      "id": "fortunately-adv",
+      "word": "fortunately",
+      "partOfSpeech": "adv",
+      "level": "A2",
+      "translation": "на щастя",
+      "ipa": "/ˈfɔː.tʃən.ət.li/",
+      "example": {
+        "en": "Fortunately, nobody was hurt.",
+        "uk": "На щастя, ніхто не постраждав."
       }
     },
     {

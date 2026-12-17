@@ -1,6 +1,6 @@
 {
   "id": "feelings",
-  "position": 35,
+  "position": 38,
   "names": {
     "A1": "Почуття",
     "A2": "Настрій і емоції"
@@ -16,7 +16,21 @@
       "example": {
         "en": "Don't be afraid. Our dog is very nice.",
         "uk": "Не бійся. Наш собака дуже добрий."
-      }
+      },
+      "note": "Боятися чогось — be afraid of."
+    },
+    {
+      "id": "alone-adv",
+      "word": "alone",
+      "partOfSpeech": "adv",
+      "level": "A1",
+      "translation": "сам, наодинці",
+      "ipa": "/əˈləʊn/",
+      "example": {
+        "en": "I live alone.",
+        "uk": "Я живу сам."
+      },
+      "note": "Alone — без інших людей. Lonely — самотній, коли від цього сумно."
     },
     {
       "id": "angry-adj",
@@ -28,7 +42,8 @@
       "example": {
         "en": "Why are you angry with me?",
         "uk": "Чому ти на мене сердишся?"
-      }
+      },
+      "note": "Сердитися на когось — be angry with someone."
     },
     {
       "id": "believe-verb",
@@ -88,7 +103,8 @@
       "example": {
         "en": "The children are excited about the trip.",
         "uk": "Діти в захваті від майбутньої поїздки."
-      }
+      },
+      "note": "У захваті, у радісному очікуванні."
     },
     {
       "id": "exciting-adj",
@@ -148,7 +164,8 @@
       "example": {
         "en": "My uncle is very funny.",
         "uk": "Мій дядько дуже кумедний."
-      }
+      },
+      "note": "Смішний. Веселий, приємний — fun: The party was fun."
     },
     {
       "id": "glad-adj",
@@ -196,7 +213,8 @@
       "example": {
         "en": "She is interested in history.",
         "uk": "Вона цікавиться історією."
-      }
+      },
+      "note": "Цікавитися чимось — be interested in. Цікавий — interesting."
     },
     {
       "id": "interesting-adj",
@@ -343,18 +361,6 @@
       }
     },
     {
-      "id": "strict-adj",
-      "word": "strict",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "суворий",
-      "ipa": "/strɪkt/",
-      "example": {
-        "en": "Our teacher is strict but fair.",
-        "uk": "Наш учитель суворий, але справедливий."
-      }
-    },
-    {
       "id": "surprise-noun",
       "word": "surprise",
       "partOfSpeech": "noun",
@@ -391,6 +397,18 @@
       }
     },
     {
+      "id": "annoying-adj",
+      "word": "annoying",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "що дратує",
+      "ipa": "/əˈnɔɪ.ɪŋ/",
+      "example": {
+        "en": "This noise is really annoying.",
+        "uk": "Цей шум дуже дратує."
+      }
+    },
+    {
       "id": "anxious-adj",
       "word": "anxious",
       "partOfSpeech": "adj",
@@ -412,7 +430,8 @@
       "example": {
         "en": "I was bored at the party.",
         "uk": "На вечірці мені було нудно."
-      }
+      },
+      "note": "Мені нудно — I'm bored. I'm boring означає «я нудний»."
     },
     {
       "id": "confused-adj",
@@ -463,6 +482,32 @@
       }
     },
     {
+      "id": "disappointing-adj",
+      "word": "disappointing",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "що розчаровує",
+      "ipa": "/ˌdɪs.əˈpɔɪn.tɪŋ/",
+      "example": {
+        "en": "The film was disappointing.",
+        "uk": "Фільм розчарував."
+      },
+      "note": "Я розчарований — I'm disappointed. Disappointing — про те, що розчаровує."
+    },
+    {
+      "id": "dream-verb",
+      "word": "dream",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "мріяти; бачити сни",
+      "ipa": "/driːm/",
+      "example": {
+        "en": "I dream of a house by the sea.",
+        "uk": "Я мрію про будинок біля моря."
+      },
+      "note": "Мріяти про щось — dream of або dream about."
+    },
+    {
       "id": "embarrassed-adj",
       "word": "embarrassed",
       "partOfSpeech": "adj",
@@ -473,6 +518,19 @@
         "en": "I was embarrassed when I forgot her name.",
         "uk": "Мені стало ніяково, коли я забув її ім'я."
       }
+    },
+    {
+      "id": "embarrassing-adj",
+      "word": "embarrassing",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "незручний, ніяковий (про ситуацію)",
+      "ipa": "/ɪmˈbær.ə.sɪŋ/",
+      "example": {
+        "en": "It was an embarrassing moment.",
+        "uk": "Це була незручна мить."
+      },
+      "note": "Мені ніяково — I'm embarrassed."
     },
     {
       "id": "fear-noun",
@@ -571,6 +629,19 @@
       }
     },
     {
+      "id": "luck-noun",
+      "word": "luck",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "удача, щастя",
+      "ipa": "/lʌk/",
+      "example": {
+        "en": "It was just luck.",
+        "uk": "Це була просто удача."
+      },
+      "note": "Удачі! — Good luck!"
+    },
+    {
       "id": "mood-noun",
       "word": "mood",
       "partOfSpeech": "noun",
@@ -631,6 +702,18 @@
       }
     },
     {
+      "id": "secret-noun",
+      "word": "secret",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "таємниця, секрет",
+      "ipa": "/ˈsiː.krət/",
+      "example": {
+        "en": "Can you keep a secret?",
+        "uk": "Умієш тримати таємницю?"
+      }
+    },
+    {
       "id": "surprised-adj",
       "word": "surprised",
       "partOfSpeech": "adj",
@@ -640,6 +723,18 @@
       "example": {
         "en": "I was surprised to see him there.",
         "uk": "Я здивувався, коли побачив його там."
+      }
+    },
+    {
+      "id": "trouble-noun",
+      "word": "trouble",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "проблема, клопіт",
+      "ipa": "/ˈtrʌb.əl/",
+      "example": {
+        "en": "I have trouble sleeping.",
+        "uk": "Мені важко заснути."
       }
     },
     {

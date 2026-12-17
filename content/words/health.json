@@ -1,6 +1,6 @@
 {
   "id": "health",
-  "position": 17,
+  "position": 19,
   "names": {
     "A1": "Тіло і здоров’я",
     "A2": "Самопочуття і лікування"
@@ -148,7 +148,8 @@
       "example": {
         "en": "Her hair is long and dark.",
         "uk": "У неї довге темне волосся."
-      }
+      },
+      "note": "Волосся — незлічуване: her hair is long. A hair — одна волосинка."
     },
     {
       "id": "hand-noun",
@@ -439,6 +440,19 @@
       }
     },
     {
+      "id": "awake-adj",
+      "word": "awake",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "що не спить",
+      "ipa": "/əˈweɪk/",
+      "example": {
+        "en": "Are you still awake?",
+        "uk": "Ти ще не спиш?"
+      },
+      "note": "Прокинутися — wake up."
+    },
+    {
       "id": "blood-noun",
       "word": "blood",
       "partOfSpeech": "noun",
@@ -535,6 +549,18 @@
       }
     },
     {
+      "id": "dizzy-adj",
+      "word": "dizzy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "що має запаморочення",
+      "ipa": "/ˈdɪz.i/",
+      "example": {
+        "en": "I feel dizzy.",
+        "uk": "У мене паморочиться голова."
+      }
+    },
+    {
       "id": "drug-noun",
       "word": "drug",
       "partOfSpeech": "noun",
@@ -569,6 +595,19 @@
         "en": "I cut my finger with a knife.",
         "uk": "Я порізав палець ножем."
       }
+    },
+    {
+      "id": "fit-adj",
+      "word": "fit",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "у добрій фізичній формі",
+      "ipa": "/fɪt/",
+      "example": {
+        "en": "I go to the gym to stay fit.",
+        "uk": "Я ходжу в спортзал, щоб бути у формі."
+      },
+      "note": "Дієслово fit — пасувати за розміром: These jeans fit me."
     },
     {
       "id": "foot-noun",
@@ -688,6 +727,18 @@
       "example": {
         "en": "The sun is bad for your skin.",
         "uk": "Сонце шкодить шкірі."
+      }
+    },
+    {
+      "id": "sleepy-adj",
+      "word": "sleepy",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "сонний",
+      "ipa": "/ˈsliː.pi/",
+      "example": {
+        "en": "I always feel sleepy after lunch.",
+        "uk": "Після обіду мене завжди хилить на сон."
       }
     },
     {
@@ -821,6 +872,19 @@
         "en": "She wants to lose weight.",
         "uk": "Вона хоче схуднути."
       }
+    },
+    {
+      "id": "well-adj",
+      "word": "well",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "здоровий (про самопочуття)",
+      "ipa": "/wel/",
+      "example": {
+        "en": "I don't feel well today.",
+        "uk": "Сьогодні я погано почуваюся."
+      },
+      "note": "Get well soon! — Одужуй швидше!"
     },
     {
       "id": "wheelchair-noun",

@@ -1,6 +1,6 @@
 {
   "id": "sport",
-  "position": 32,
+  "position": 35,
   "names": {
     "A1": "Спорт",
     "A2": "Тренування і змагання"
@@ -76,7 +76,8 @@
       "example": {
         "en": "Do you play football?",
         "uk": "Ти граєш у футбол?"
-      }
+      },
+      "note": "Американською — soccer. American football — інша гра."
     },
     {
       "id": "game-noun",
@@ -247,6 +248,18 @@
       }
     },
     {
+      "id": "athlete-noun",
+      "word": "athlete",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "спортсмен, спортсменка",
+      "ipa": "/ˈæθ.liːt/",
+      "example": {
+        "en": "She is a professional athlete.",
+        "uk": "Вона професійна спортсменка."
+      }
+    },
+    {
       "id": "badminton-noun",
       "word": "badminton",
       "partOfSpeech": "noun",
@@ -295,6 +308,18 @@
       }
     },
     {
+      "id": "footballer-noun",
+      "word": "footballer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "футболіст",
+      "ipa": "/ˈfʊt.bɔː.lə/",
+      "example": {
+        "en": "He wants to be a footballer.",
+        "uk": "Він хоче стати футболістом."
+      }
+    },
+    {
       "id": "golf-noun",
       "word": "golf",
       "partOfSpeech": "noun",
@@ -331,6 +356,18 @@
       }
     },
     {
+      "id": "kick-verb",
+      "word": "kick",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "бити ногою",
+      "ipa": "/kɪk/",
+      "example": {
+        "en": "He kicked the ball into the goal.",
+        "uk": "Він ударом ноги забив м'яч у ворота."
+      }
+    },
+    {
       "id": "lose-verb",
       "word": "lose",
       "partOfSpeech": "verb",
@@ -340,6 +377,19 @@
       "example": {
         "en": "We lost the match two to one.",
         "uk": "Ми програли матч два — один."
+      },
+      "note": "Губити; програвати. Не плутай з loose — вільний."
+    },
+    {
+      "id": "medal-noun",
+      "word": "medal",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "медаль",
+      "ipa": "/ˈmed.əl/",
+      "example": {
+        "en": "She won a gold medal.",
+        "uk": "Вона виграла золоту медаль."
       }
     },
     {
@@ -379,6 +429,18 @@
       }
     },
     {
+      "id": "sports-centre-noun",
+      "word": "sports centre",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "спортивний центр",
+      "ipa": "/ˈspɔːts ˌsen.tə/",
+      "example": {
+        "en": "There's a pool at the sports centre.",
+        "uk": "У спортивному центрі є басейн."
+      }
+    },
+    {
       "id": "surfing-noun",
       "word": "surfing",
       "partOfSpeech": "noun",
@@ -400,6 +462,30 @@
       "example": {
         "en": "There is a table tennis table at school.",
         "uk": "У школі є стіл для настільного тенісу."
+      }
+    },
+    {
+      "id": "olympics-noun",
+      "word": "the Olympics",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "Олімпійські ігри",
+      "ipa": "/ði əˈlɪm.pɪks/",
+      "example": {
+        "en": "Ukraine won medals at the Olympics.",
+        "uk": "Україна виграла медалі на Олімпійських іграх."
+      }
+    },
+    {
+      "id": "train-verb",
+      "word": "train",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "тренуватися; тренувати",
+      "ipa": "/treɪn/",
+      "example": {
+        "en": "She trains three times a week.",
+        "uk": "Вона тренується тричі на тиждень."
       }
     },
     {

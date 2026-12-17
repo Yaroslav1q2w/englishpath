@@ -1,10 +1,23 @@
 {
   "id": "technology",
-  "position": 30,
+  "position": 33,
   "names": {
-    "A1": "Телефон і комп’ютер"
+    "A1": "Телефон і комп’ютер",
+    "A2": "Інтернет і гаджети"
   },
   "words": [
+    {
+      "id": "call-verb",
+      "word": "call",
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "translation": "телефонувати",
+      "ipa": "/kɔːl/",
+      "example": {
+        "en": "I'll call you after the meeting.",
+        "uk": "Я зателефоную тобі після наради."
+      }
+    },
     {
       "id": "camera-noun",
       "word": "camera",
@@ -15,7 +28,8 @@
       "example": {
         "en": "I take my camera everywhere.",
         "uk": "Я всюди беру із собою фотоапарат."
-      }
+      },
+      "note": "Фотоапарат або відеокамера."
     },
     {
       "id": "computer-noun",
@@ -51,7 +65,8 @@
       "example": {
         "en": "I need more information.",
         "uk": "Мені потрібно більше інформації."
-      }
+      },
+      "note": "Незлічуване: some information, а не «informations»."
     },
     {
       "id": "internet-noun",
@@ -111,7 +126,8 @@
       "example": {
         "en": "My mobile phone is in my bag.",
         "uk": "Мій мобільний телефон у сумці."
-      }
+      },
+      "note": "Американською — cell phone."
     },
     {
       "id": "phone-noun",
@@ -159,6 +175,381 @@
       "example": {
         "en": "I watch videos in English.",
         "uk": "Я дивлюся відео англійською."
+      }
+    },
+    {
+      "id": "app-noun",
+      "word": "app",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "застосунок",
+      "ipa": "/æp/",
+      "example": {
+        "en": "Download the app to buy tickets.",
+        "uk": "Завантаж застосунок, щоб купувати квитки."
+      }
+    },
+    {
+      "id": "battery-noun",
+      "word": "battery",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "акумулятор; батарейка",
+      "ipa": "/ˈbæt.ər.i/",
+      "example": {
+        "en": "My battery is almost dead.",
+        "uk": "У мене майже сів акумулятор."
+      }
+    },
+    {
+      "id": "call-noun",
+      "word": "call",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дзвінок (телефонний)",
+      "ipa": "/kɔːl/",
+      "example": {
+        "en": "I'm waiting for a call from the bank.",
+        "uk": "Я чекаю дзвінка з банку."
+      },
+      "note": "Зателефонувати — make a call або просто call."
+    },
+    {
+      "id": "charger-noun",
+      "word": "charger",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "зарядний пристрій, зарядка",
+      "ipa": "/ˈtʃɑː.dʒə/",
+      "example": {
+        "en": "Can I borrow your phone charger?",
+        "uk": "Можна позичити твою зарядку?"
+      }
+    },
+    {
+      "id": "chat-verb",
+      "word": "chat",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "балакати; листуватися в чаті",
+      "ipa": "/tʃæt/",
+      "example": {
+        "en": "We chat online every evening.",
+        "uk": "Ми щовечора листуємося онлайн."
+      }
+    },
+    {
+      "id": "click-verb",
+      "word": "click",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "клацати, натискати",
+      "ipa": "/klɪk/",
+      "example": {
+        "en": "Click on the link.",
+        "uk": "Натисни на посилання."
+      }
+    },
+    {
+      "id": "delete-verb",
+      "word": "delete",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "видаляти",
+      "ipa": "/dɪˈliːt/",
+      "example": {
+        "en": "I deleted the photo by mistake.",
+        "uk": "Я випадково видалив фото."
+      }
+    },
+    {
+      "id": "download-verb",
+      "word": "download",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "завантажувати (з інтернету)",
+      "ipa": "/ˌdaʊnˈləʊd/",
+      "example": {
+        "en": "You can download the book for free.",
+        "uk": "Книжку можна завантажити безкоштовно."
+      }
+    },
+    {
+      "id": "email-verb",
+      "word": "email",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "надсилати електронного листа",
+      "ipa": "/ˈiː.meɪl/",
+      "example": {
+        "en": "Please email me the photos.",
+        "uk": "Надішли мені фото електронною поштою, будь ласка."
+      }
+    },
+    {
+      "id": "file-noun",
+      "word": "file",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "файл; папка з документами",
+      "ipa": "/faɪl/",
+      "example": {
+        "en": "Send me the file by email.",
+        "uk": "Надішли мені файл електронною поштою."
+      }
+    },
+    {
+      "id": "folder-noun",
+      "word": "folder",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "папка",
+      "ipa": "/ˈfəʊl.də/",
+      "example": {
+        "en": "Put the photos in a new folder.",
+        "uk": "Поклади фото в нову папку."
+      }
+    },
+    {
+      "id": "headphone-noun",
+      "word": "headphones",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "навушники",
+      "ipa": "/ˈhed.fəʊnz/",
+      "example": {
+        "en": "I listen to podcasts with headphones.",
+        "uk": "Я слухаю подкасти в навушниках."
+      },
+      "note": "Зазвичай у множині: headphones."
+    },
+    {
+      "id": "keyboard-noun",
+      "word": "keyboard",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "клавіатура",
+      "ipa": "/ˈkiː.bɔːd/",
+      "example": {
+        "en": "This keyboard has Ukrainian letters.",
+        "uk": "На цій клавіатурі є українські літери."
+      }
+    },
+    {
+      "id": "laptop-noun",
+      "word": "laptop",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "ноутбук",
+      "ipa": "/ˈlæp.tɒp/",
+      "example": {
+        "en": "I work on my laptop at home.",
+        "uk": "Удома я працюю на ноутбуці."
+      }
+    },
+    {
+      "id": "link-noun",
+      "word": "link",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "посилання",
+      "ipa": "/lɪŋk/",
+      "example": {
+        "en": "I'll send you the link.",
+        "uk": "Я надішлю тобі посилання."
+      }
+    },
+    {
+      "id": "password-noun",
+      "word": "password",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пароль",
+      "ipa": "/ˈpɑːs.wɜːd/",
+      "example": {
+        "en": "Don't tell anyone your password.",
+        "uk": "Нікому не кажи свій пароль."
+      }
+    },
+    {
+      "id": "post-verb",
+      "word": "post",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "публікувати (у соцмережах); надсилати поштою",
+      "ipa": "/pəʊst/",
+      "example": {
+        "en": "He posts photos of his food every day.",
+        "uk": "Він щодня публікує фото своєї їжі."
+      }
+    },
+    {
+      "id": "print-verb",
+      "word": "print",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "друкувати",
+      "ipa": "/prɪnt/",
+      "example": {
+        "en": "Can you print my ticket?",
+        "uk": "Можеш надрукувати мій квиток?"
+      }
+    },
+    {
+      "id": "ring-verb",
+      "word": "ring",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "дзвонити",
+      "ipa": "/rɪŋ/",
+      "example": {
+        "en": "Your phone is ringing.",
+        "uk": "Твій телефон дзвонить."
+      },
+      "note": "Британською ring someone — зателефонувати комусь. Неправильне дієслово: ring – rang – rung."
+    },
+    {
+      "id": "screen-noun",
+      "word": "screen",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "екран",
+      "ipa": "/skriːn/",
+      "example": {
+        "en": "The screen of my phone is broken.",
+        "uk": "Екран мого телефона розбитий."
+      }
+    },
+    {
+      "id": "search-noun",
+      "word": "search",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "пошук",
+      "ipa": "/sɜːtʃ/",
+      "example": {
+        "en": "Type the word in the search box.",
+        "uk": "Введи слово в рядок пошуку."
+      }
+    },
+    {
+      "id": "selfie-noun",
+      "word": "selfie",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "селфі",
+      "ipa": "/ˈsel.fi/",
+      "example": {
+        "en": "Let's take a selfie!",
+        "uk": "Зробімо селфі!"
+      }
+    },
+    {
+      "id": "smartphone-noun",
+      "word": "smartphone",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "смартфон",
+      "ipa": "/ˈsmɑːt.fəʊn/",
+      "example": {
+        "en": "My smartphone is almost new.",
+        "uk": "Мій смартфон майже новий."
+      }
+    },
+    {
+      "id": "social-media-noun",
+      "word": "social media",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "соціальні мережі",
+      "ipa": "/ˌsəʊ.ʃəl ˈmiː.di.ə/",
+      "example": {
+        "en": "I don't spend much time on social media.",
+        "uk": "Я не проводжу багато часу в соцмережах."
+      }
+    },
+    {
+      "id": "tablet-noun",
+      "word": "tablet",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "планшет; пігулка",
+      "ipa": "/ˈtæb.lət/",
+      "example": {
+        "en": "My son reads books on a tablet.",
+        "uk": "Мій син читає книжки на планшеті."
+      }
+    },
+    {
+      "id": "text-verb",
+      "word": "text",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "писати повідомлення",
+      "ipa": "/tekst/",
+      "example": {
+        "en": "Text me when you get home.",
+        "uk": "Напиши мені, коли будеш удома."
+      }
+    },
+    {
+      "id": "text-message-noun",
+      "word": "text message",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "смс, текстове повідомлення",
+      "ipa": "/ˈtekst ˌmes.ɪdʒ/",
+      "example": {
+        "en": "She sent me a text message this morning.",
+        "uk": "Сьогодні вранці вона надіслала мені смс."
+      }
+    },
+    {
+      "id": "upload-verb",
+      "word": "upload",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "викладати, завантажувати (в інтернет)",
+      "ipa": "/ʌpˈləʊd/",
+      "example": {
+        "en": "She uploads a new video every week.",
+        "uk": "Вона викладає нове відео щотижня."
+      }
+    },
+    {
+      "id": "video-call-noun",
+      "word": "video call",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "відеодзвінок",
+      "ipa": "/ˈvɪd.i.əʊ ˌkɔːl/",
+      "example": {
+        "en": "I have a video call with my parents every Sunday.",
+        "uk": "Щонеділі в мене відеодзвінок з батьками."
+      }
+    },
+    {
+      "id": "website-noun",
+      "word": "website",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вебсайт",
+      "ipa": "/ˈweb.saɪt/",
+      "example": {
+        "en": "You can find our address on the website.",
+        "uk": "Нашу адресу можна знайти на вебсайті."
+      }
+    },
+    {
+      "id": "wifi-noun",
+      "word": "Wi-Fi",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вайфай, бездротовий інтернет",
+      "ipa": "/ˈwaɪ.faɪ/",
+      "example": {
+        "en": "Is there free Wi-Fi in the hotel?",
+        "uk": "У готелі є безкоштовний вайфай?"
       }
     }
   ]

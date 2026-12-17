@@ -24,7 +24,7 @@
 - `backend/src/` — NestJS: модуль на кожну фічу (`health/`, `lessons/`, `words/`, далі `auth/`…), `config/` — змінні оточення, `database/` — підключення й міграції, `content/` — читання й перевірка файлів `content/`. У модулі: controller → service → repository; шар додаємо, коли йому є що робити (`health/` — лише контролер).
 - Тести лежать поруч із кодом. Суфікс залежить від частини: бекенд і domain — `*.spec.ts`, e2e — `backend/test/*.e2e-spec.ts`, фронтенд — `*.test.ts(x)` (спільне — `frontend/src/test/`). Кожен Vitest шукає лише свій суфікс, тож тест із чужим просто не запуститься.
 - `packages/domain/src/` — `lesson.schema.ts`, `task.ts` (завдання й відповіді), `check-answer.ts`, `score.ts`, `course-progress.ts` (які уроки відкрито), `reading-text.ts` (розмітка `[worked](work-verb)` у тексті й діалозі), `emphasis.ts` (виділення `**...**` у граматиці), `word-topic.schema.ts` (тема словника), `word-progress.ts` (статус теми за вивченими словами), `api.ts` (контракти API). Після змін — `npm run build -w packages/domain`: застосунки беруть `dist/`.
-- `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`); `content/words/<тема>.json` — теми словника; `content/words/cefr-j-1.5.csv` — список CEFR-J, не редагуємо.
+- `content/` — JSON-уроки (`content/a2/unit-01/lesson-01.json`); `content/words/<тема>.json` — теми словника; `content/words/cefr-j-1.5.csv` — список CEFR-J, не редагуємо; `content/words/cefr-j-excluded.json` — слова CEFR-J A1–A2, яких у словнику немає, з причиною (без рішення про слово `content:validate` не пройде).
 
 ## Звідки беруться дані
 

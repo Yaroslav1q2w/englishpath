@@ -1,5 +1,6 @@
 import type { TopicWord } from '@englishpath/domain'
 import { SpeakButton } from '@/shared/ui/speak-button'
+import { WordNote } from '@/shared/ui/word-note'
 
 interface WordCardProps {
   word: TopicWord
@@ -37,6 +38,7 @@ export function WordCard({ word, isRevealed, cardsBehind }: WordCardProps) {
             <>
               <p className="text-xl font-semibold">{word.translation}</p>
               <p className="text-muted-foreground">{word.example.uk}</p>
+              {word.note && <WordNote note={word.note} className="mt-3" />}
             </>
           ) : (
             <p className="text-muted-foreground">Згадай переклад</p>

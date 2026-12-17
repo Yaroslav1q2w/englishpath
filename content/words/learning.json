@@ -1,6 +1,6 @@
 {
   "id": "learning",
-  "position": 28,
+  "position": 31,
   "names": {
     "A1": "Вчимо мову"
   },
@@ -27,7 +27,8 @@
       "example": {
         "en": "Answer the question, please.",
         "uk": "Дай, будь ласка, відповідь на запитання."
-      }
+      },
+      "note": "Літеру w не вимовляємо."
     },
     {
       "id": "ask-verb",
@@ -135,7 +136,8 @@
       "example": {
         "en": "Listen and repeat.",
         "uk": "Слухай і повторюй."
-      }
+      },
+      "note": "Літеру t не вимовляємо. Слухати щось — listen to."
     },
     {
       "id": "mean-verb",
@@ -159,7 +161,8 @@
       "example": {
         "en": "I practise my English every day.",
         "uk": "Я щодня практикую англійську."
-      }
+      },
+      "note": "Британською дієслово — practise, іменник — practice."
     },
     {
       "id": "question-noun",

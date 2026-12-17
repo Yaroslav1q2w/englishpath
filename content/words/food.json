@@ -1,6 +1,6 @@
 {
   "id": "food",
-  "position": 14,
+  "position": 16,
   "names": {
     "A1": "Продукти",
     "A2": "Що купити до столу"
@@ -292,7 +292,8 @@
       "example": {
         "en": "What vegetables do you like?",
         "uk": "Які овочі ти любиш?"
-      }
+      },
+      "note": "Вимовляємо три склади: /ˈvedʒ.tə.bəl/."
     },
     {
       "id": "yoghurt-noun",

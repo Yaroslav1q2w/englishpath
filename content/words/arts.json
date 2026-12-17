@@ -1,8 +1,9 @@
 {
   "id": "arts",
-  "position": 33,
+  "position": 36,
   "names": {
-    "A1": "Музика, кіно і книжки"
+    "A1": "Музика, кіно і книжки",
+    "A2": "Культура і медіа"
   },
   "words": [
     {
@@ -51,7 +52,8 @@
       "example": {
         "en": "Let's go to the cinema tonight.",
         "uk": "Ходімо сьогодні ввечері в кіно."
-      }
+      },
+      "note": "Американською — movie theater."
     },
     {
       "id": "concert-noun",
@@ -114,6 +116,19 @@
       }
     },
     {
+      "id": "film-noun",
+      "word": "film",
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "translation": "фільм",
+      "ipa": "/fɪlm/",
+      "example": {
+        "en": "The film was too long.",
+        "uk": "Фільм був задовгий."
+      },
+      "note": "Американською — movie, і британці теж часто так кажуть."
+    },
+    {
       "id": "guitar-noun",
       "word": "guitar",
       "partOfSpeech": "noun",
@@ -135,19 +150,8 @@
       "example": {
         "en": "She reads fashion magazines.",
         "uk": "Вона читає журнали про моду."
-      }
-    },
-    {
-      "id": "movie-noun",
-      "word": "movie",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "фільм (у США)",
-      "ipa": "/ˈmuː.vi/",
-      "example": {
-        "en": "This movie is very funny.",
-        "uk": "Цей фільм дуже смішний."
-      }
+      },
+      "note": "Журнал. Магазин — shop."
     },
     {
       "id": "music-noun",
@@ -171,7 +175,8 @@
       "example": {
         "en": "I watch the news in the evening.",
         "uk": "Увечері я дивлюся новини."
-      }
+      },
+      "note": "Незлічуване, з дієсловом в однині: the news is good."
     },
     {
       "id": "newspaper-noun",
@@ -183,18 +188,6 @@
       "example": {
         "en": "Grandma reads the newspaper every morning.",
         "uk": "Бабуся щоранку читає газету."
-      }
-    },
-    {
-      "id": "opera-noun",
-      "word": "opera",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "опера",
-      "ipa": "/ˈɒp.ər.ə/",
-      "example": {
-        "en": "We are going to the opera tonight.",
-        "uk": "Сьогодні ввечері ми йдемо в оперу."
       }
     },
     {
@@ -219,7 +212,8 @@
       "example": {
         "en": "I like programmes about nature.",
         "uk": "Я люблю передачі про природу."
-      }
+      },
+      "note": "Телепрограма, передача. Комп'ютерна програма — program."
     },
     {
       "id": "radio-noun",
@@ -303,6 +297,214 @@
       "example": {
         "en": "The theatre is in the city centre.",
         "uk": "Театр у центрі міста."
+      },
+      "note": "Американською — theater."
+    },
+    {
+      "id": "album-noun",
+      "word": "album",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "альбом",
+      "ipa": "/ˈæl.bəm/",
+      "example": {
+        "en": "The band has a new album.",
+        "uk": "У гурту новий альбом."
+      }
+    },
+    {
+      "id": "article-noun",
+      "word": "article",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "стаття",
+      "ipa": "/ˈɑː.tɪ.kəl/",
+      "example": {
+        "en": "I read an interesting article about sleep.",
+        "uk": "Я прочитав цікаву статтю про сон."
+      },
+      "note": "У граматиці article — артикль: a, an, the."
+    },
+    {
+      "id": "author-noun",
+      "word": "author",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "автор, авторка",
+      "ipa": "/ˈɔː.θə/",
+      "example": {
+        "en": "Who is the author of this book?",
+        "uk": "Хто автор цієї книжки?"
+      }
+    },
+    {
+      "id": "chapter-noun",
+      "word": "chapter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "розділ (книжки)",
+      "ipa": "/ˈtʃæp.tə/",
+      "example": {
+        "en": "Read the first chapter for tomorrow.",
+        "uk": "Прочитайте перший розділ на завтра."
+      }
+    },
+    {
+      "id": "character-noun",
+      "word": "character",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "персонаж; характер",
+      "ipa": "/ˈkær.ək.tə/",
+      "example": {
+        "en": "Who is your favourite character in the film?",
+        "uk": "Хто твій улюблений персонаж у фільмі?"
+      }
+    },
+    {
+      "id": "classical-music-noun",
+      "word": "classical music",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "класична музика",
+      "ipa": "/ˌklæs.ɪ.kəl ˈmjuː.zɪk/",
+      "example": {
+        "en": "I listen to classical music when I work.",
+        "uk": "Коли працюю, я слухаю класичну музику."
+      }
+    },
+    {
+      "id": "create-verb",
+      "word": "create",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "створювати",
+      "ipa": "/kriˈeɪt/",
+      "example": {
+        "en": "He creates music on his computer.",
+        "uk": "Він створює музику на комп'ютері."
+      }
+    },
+    {
+      "id": "design-noun",
+      "word": "design",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "дизайн",
+      "ipa": "/dɪˈzaɪn/",
+      "example": {
+        "en": "I like the design of this phone.",
+        "uk": "Мені подобається дизайн цього телефона."
+      }
+    },
+    {
+      "id": "opera-noun",
+      "word": "opera",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "опера",
+      "ipa": "/ˈɒp.ər.ə/",
+      "example": {
+        "en": "We are going to the opera tonight.",
+        "uk": "Сьогодні ввечері ми йдемо в оперу."
+      }
+    },
+    {
+      "id": "painter-noun",
+      "word": "painter",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "художник, художниця; маляр",
+      "ipa": "/ˈpeɪn.tə/",
+      "example": {
+        "en": "Kateryna Bilokur was a famous painter.",
+        "uk": "Катерина Білокур була відомою художницею."
+      }
+    },
+    {
+      "id": "photographer-noun",
+      "word": "photographer",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "фотограф",
+      "ipa": "/fəˈtɒɡ.rə.fə/",
+      "example": {
+        "en": "The photographer took pictures at the wedding.",
+        "uk": "Фотограф знімав на весіллі."
+      },
+      "note": "Наголос на другому складі: phoTOgrapher."
+    },
+    {
+      "id": "play-noun",
+      "word": "play",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "п'єса, вистава",
+      "ipa": "/pleɪ/",
+      "example": {
+        "en": "We saw a play at the theatre.",
+        "uk": "Ми дивилися виставу в театрі."
+      }
+    },
+    {
+      "id": "poem-noun",
+      "word": "poem",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "вірш",
+      "ipa": "/ˈpəʊ.ɪm/",
+      "example": {
+        "en": "She wrote a poem for her mother.",
+        "uk": "Вона написала вірш для мами."
+      }
+    },
+    {
+      "id": "pop-noun",
+      "word": "pop",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "поп-музика",
+      "ipa": "/pɒp/",
+      "example": {
+        "en": "My daughter listens to pop.",
+        "uk": "Моя донька слухає поп-музику."
+      }
+    },
+    {
+      "id": "scene-noun",
+      "word": "scene",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "сцена, епізод",
+      "ipa": "/siːn/",
+      "example": {
+        "en": "The last scene of the film is very sad.",
+        "uk": "Остання сцена фільму дуже сумна."
+      },
+      "note": "Сцена в театрі як місце — stage."
+    },
+    {
+      "id": "sound-noun",
+      "word": "sound",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "звук",
+      "ipa": "/saʊnd/",
+      "example": {
+        "en": "I love the sound of the sea.",
+        "uk": "Я люблю шум моря."
+      }
+    },
+    {
+      "id": "title-noun",
+      "word": "title",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "назва; заголовок",
+      "ipa": "/ˈtaɪ.təl/",
+      "example": {
+        "en": "I can't remember the title of the song.",
+        "uk": "Не можу згадати назву пісні."
       }
     }
   ]

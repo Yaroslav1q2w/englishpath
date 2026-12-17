@@ -84,6 +84,34 @@ describe('Words import (e2e)', () => {
     })
   })
 
+  it('saves what to watch out for in a word', async () => {
+    await publishTopics(db, [
+      { ...food, words: [{ ...word('garlic', 'A2'), note: 'Незлічуване.' }] },
+    ])
+
+    const { rows } = await db.query(
+      "SELECT note FROM words WHERE id = 'garlic-noun'",
+    )
+    expect(rows).toEqual([{ note: 'Незлічуване.' }])
+  })
+
+  it('turns a word that left every topic back into a draft', async () => {
+    await publishTopics(db, [
+      {
+        ...food,
+        names: { A1: 'Продукти', A2: 'Смаки' },
+        words: [word('garlic', 'A2'), word('salt', 'A1')],
+      },
+    ])
+
+    await publishTopics(db, [
+      { ...food, names: { A1: 'Продукти' }, words: [word('salt', 'A1')] },
+    ])
+
+    expect(await findWord('garlic-noun')).toMatchObject({ is_published: false })
+    expect(await findWord('salt-noun')).toMatchObject({ is_published: true })
+  })
+
   it('keeps the topic the same as its file', async () => {
     const [garlic, salt] = [word('garlic', 'A2'), word('salt', 'A1')]
     await publishTopics(db, [

@@ -30,7 +30,12 @@ export const foodTopic: PublicTopic = {
     {
       level: 'A2',
       name: 'Готуємо і замовляємо',
-      words: [topicWord('garlic', 'A2', 'часник')],
+      words: [
+        {
+          ...topicWord('garlic', 'A2', 'часник'),
+          note: 'Незлічуване: some garlic.',
+        },
+      ],
     },
   ],
 }

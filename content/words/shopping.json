@@ -1,6 +1,6 @@
 {
   "id": "shopping",
-  "position": 24,
+  "position": 27,
   "names": {
     "A1": "У магазині",
     "A2": "Гроші й покупки"
@@ -28,7 +28,8 @@
       "example": {
         "en": "Can I borrow ten dollars?",
         "uk": "Можна позичити в тебе десять доларів?"
-      }
+      },
+      "note": "Брати в борг. Давати в борг — lend."
     },
     {
       "id": "bring-verb",
@@ -40,7 +41,8 @@
       "example": {
         "en": "Bring some water, please.",
         "uk": "Принеси, будь ласка, води."
-      }
+      },
+      "note": "Bring — приносити сюди. Відносити звідси — take."
     },
     {
       "id": "buy-verb",
@@ -124,7 +126,8 @@
       "example": {
         "en": "I don't have any money.",
         "uk": "У мене немає грошей."
-      }
+      },
+      "note": "Незлічуване: money is, much money."
     },
     {
       "id": "pay-verb",
@@ -136,7 +139,8 @@
       "example": {
         "en": "You can pay here.",
         "uk": "Заплатити можна тут."
-      }
+      },
+      "note": "Платити за щось — pay for something."
     },
     {
       "id": "price-noun",
@@ -244,7 +248,8 @@
       "example": {
         "en": "The store opens at eight.",
         "uk": "Магазин відчиняється о восьмій."
-      }
+      },
+      "note": "Британською звичайний магазин — shop; store — великий магазин."
     },
     {
       "id": "supermarket-noun",
@@ -391,18 +396,6 @@
       }
     },
     {
-      "id": "cheque-noun",
-      "word": "cheque",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "чек (банківський)",
-      "ipa": "/tʃek/",
-      "example": {
-        "en": "She paid by cheque.",
-        "uk": "Вона заплатила чеком."
-      }
-    },
-    {
       "id": "choice-noun",
       "word": "choice",
       "partOfSpeech": "noun",
@@ -520,7 +513,8 @@
       "example": {
         "en": "Could you lend me some money?",
         "uk": "Можеш позичити мені трохи грошей?"
-      }
+      },
+      "note": "Давати в борг. Брати в борг — borrow."
     },
     {
       "id": "litre-noun",
@@ -544,7 +538,8 @@
       "example": {
         "en": "They spent the whole day at the mall.",
         "uk": "Вони провели цілий день у торговельному центрі."
-      }
+      },
+      "note": "Британською частіше — shopping centre."
     },
     {
       "id": "market-noun",
@@ -652,7 +647,8 @@
       "example": {
         "en": "Keep the receipt for your new phone.",
         "uk": "Збережіть чек на новий телефон."
-      }
+      },
+      "note": "Літеру p не вимовляємо. Рецепт страви — recipe."
     },
     {
       "id": "shop-assistant-noun",

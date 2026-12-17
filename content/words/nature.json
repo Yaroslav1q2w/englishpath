@@ -1,6 +1,6 @@
 {
   "id": "nature",
-  "position": 22,
+  "position": 24,
   "names": {
     "A1": "Погода і природа",
     "A2": "Природа і довкілля"
@@ -148,7 +148,8 @@
       "example": {
         "en": "They live on a small island.",
         "uk": "Вони живуть на маленькому острові."
-      }
+      },
+      "note": "Літеру s не вимовляємо."
     },
     {
       "id": "leaf-noun",
@@ -403,6 +404,19 @@
       }
     },
     {
+      "id": "blow-verb",
+      "word": "blow",
+      "partOfSpeech": "verb",
+      "level": "A2",
+      "translation": "дути",
+      "ipa": "/bləʊ/",
+      "example": {
+        "en": "The wind is blowing hard today.",
+        "uk": "Сьогодні дме сильний вітер."
+      },
+      "note": "Неправильне дієслово: blow – blew – blown."
+    },
+    {
       "id": "bush-noun",
       "word": "bush",
       "partOfSpeech": "noun",
@@ -424,6 +438,18 @@
       "example": {
         "en": "We drove along the coast.",
         "uk": "Ми їхали вздовж узбережжя."
+      }
+    },
+    {
+      "id": "continent-noun",
+      "word": "continent",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "континент, материк",
+      "ipa": "/ˈkɒn.tɪ.nənt/",
+      "example": {
+        "en": "Europe is a continent.",
+        "uk": "Європа — континент."
       }
     },
     {
@@ -583,6 +609,18 @@
       }
     },
     {
+      "id": "natural-adj",
+      "word": "natural",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "природний",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "example": {
+        "en": "I prefer natural light.",
+        "uk": "Я віддаю перевагу природному світлу."
+      }
+    },
+    {
       "id": "nature-noun",
       "word": "nature",
       "partOfSpeech": "noun",
@@ -703,6 +741,19 @@
       }
     },
     {
+      "id": "space-noun",
+      "word": "space",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "космос; простір, місце",
+      "ipa": "/speɪs/",
+      "example": {
+        "en": "I'd like to travel to space.",
+        "uk": "Я хотів би полетіти в космос."
+      },
+      "note": "Вільне місце — space або room."
+    },
+    {
       "id": "storm-noun",
       "word": "storm",
       "partOfSpeech": "noun",
@@ -712,6 +763,18 @@
       "example": {
         "en": "The storm started in the evening.",
         "uk": "Буря почалася ввечері."
+      }
+    },
+    {
+      "id": "sunflower-noun",
+      "word": "sunflower",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "соняшник",
+      "ipa": "/ˈsʌn.flaʊ.ə/",
+      "example": {
+        "en": "Ukraine grows a lot of sunflowers.",
+        "uk": "Україна вирощує багато соняшнику."
       }
     },
     {

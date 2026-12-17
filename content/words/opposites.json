@@ -1,13 +1,9 @@
 {
   "id": "opposites",
-  "position": 19,
+  "position": 21,
   "names": {
-    "A1": "Протилежності"
-  },
-  "lessonWords": {
-    "busy-adj": "A1",
-    "short-adj": "A1",
-    "tall-adj": "A1"
+    "A1": "Протилежності",
+    "A2": "Опис і оцінка"
   },
   "words": [
     {
@@ -21,6 +17,19 @@
         "en": "He is in a bad mood today.",
         "uk": "Він сьогодні в поганому настрої."
       }
+    },
+    {
+      "id": "best-adj",
+      "word": "best",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "найкращий",
+      "ipa": "/best/",
+      "example": {
+        "en": "She's my best friend.",
+        "uk": "Вона моя найкраща подруга."
+      },
+      "note": "Good – better – best."
     },
     {
       "id": "big-adj",
@@ -104,7 +113,8 @@
       "example": {
         "en": "Do you have this bag in a different colour?",
         "uk": "У вас є ця сумка іншого кольору?"
-      }
+      },
+      "note": "Відрізнятися від — different from."
     },
     {
       "id": "difficult-adj",
@@ -188,7 +198,8 @@
       "example": {
         "en": "This train is very fast.",
         "uk": "Цей потяг дуже швидкий."
-      }
+      },
+      "note": "Прислівник теж fast: drive fast. Слова «fastly» немає."
     },
     {
       "id": "free-adj",
@@ -200,7 +211,8 @@
       "example": {
         "en": "The coffee here is free.",
         "uk": "Кава тут безкоштовна."
-      }
+      },
+      "note": "Безкоштовний або вільний (не зайнятий)."
     },
     {
       "id": "full-adj",
@@ -236,7 +248,8 @@
       "example": {
         "en": "This bed is too hard.",
         "uk": "Це ліжко затверде."
-      }
+      },
+      "note": "Прислівник теж hard: work hard. Hardly — ледве, це інше слово."
     },
     {
       "id": "heavy-adj",
@@ -297,6 +310,19 @@
         "en": "Do you have this shirt in a large size?",
         "uk": "У вас є ця сорочка великого розміру?"
       }
+    },
+    {
+      "id": "little-adj",
+      "word": "little",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "маленький",
+      "ipa": "/ˈlɪt.əl/",
+      "example": {
+        "en": "They live in a little house.",
+        "uk": "Вони живуть у маленькому будиночку."
+      },
+      "note": "A little з артиклем — трохи: a little milk."
     },
     {
       "id": "long-adj",
@@ -455,6 +481,31 @@
       }
     },
     {
+      "id": "special-adj",
+      "word": "special",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "особливий, спеціальний",
+      "ipa": "/ˈspeʃ.əl/",
+      "example": {
+        "en": "Today is a special day.",
+        "uk": "Сьогодні особливий день."
+      }
+    },
+    {
+      "id": "thick-adj",
+      "word": "thick",
+      "partOfSpeech": "adj",
+      "level": "A1",
+      "translation": "товстий (про предмет); густий",
+      "ipa": "/θɪk/",
+      "example": {
+        "en": "This book is very thick.",
+        "uk": "Ця книжка дуже товста."
+      },
+      "note": "Про людину так не кажуть: людина — fat або big."
+    },
+    {
       "id": "true-adj",
       "word": "true",
       "partOfSpeech": "adj",
@@ -489,6 +540,270 @@
         "en": "This answer is wrong.",
         "uk": "Ця відповідь неправильна."
       }
+    },
+    {
+      "id": "awful-adj",
+      "word": "awful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "жахливий",
+      "ipa": "/ˈɔː.fəl/",
+      "example": {
+        "en": "The weather was awful.",
+        "uk": "Погода була жахлива."
+      }
+    },
+    {
+      "id": "basic-adj",
+      "word": "basic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "базовий, основний",
+      "ipa": "/ˈbeɪ.sɪk/",
+      "example": {
+        "en": "I know some basic words in Spanish.",
+        "uk": "Я знаю кілька базових слів іспанською."
+      }
+    },
+    {
+      "id": "brilliant-adj",
+      "word": "brilliant",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "чудовий; блискучий",
+      "ipa": "/ˈbrɪl.jənt/",
+      "example": {
+        "en": "What a brilliant idea!",
+        "uk": "Яка чудова ідея!"
+      },
+      "note": "У британській розмові Brilliant! — «Чудово!»"
+    },
+    {
+      "id": "clear-adj",
+      "word": "clear",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "зрозумілий; ясний, прозорий",
+      "ipa": "/klɪə/",
+      "example": {
+        "en": "Is everything clear?",
+        "uk": "Усе зрозуміло?"
+      }
+    },
+    {
+      "id": "common-adj",
+      "word": "common",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "поширений; спільний",
+      "ipa": "/ˈkɒm.ən/",
+      "example": {
+        "en": "Olena is a common name in Ukraine.",
+        "uk": "Олена — поширене ім'я в Україні."
+      }
+    },
+    {
+      "id": "convenient-adj",
+      "word": "convenient",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "зручний (за часом, місцем)",
+      "ipa": "/kənˈviː.ni.ənt/",
+      "example": {
+        "en": "Is Monday convenient for you?",
+        "uk": "Вам зручно в понеділок?"
+      },
+      "note": "Зручний диван чи взуття — comfortable."
+    },
+    {
+      "id": "deep-adj",
+      "word": "deep",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "глибокий",
+      "ipa": "/diːp/",
+      "example": {
+        "en": "The lake is very deep.",
+        "uk": "Озеро дуже глибоке."
+      }
+    },
+    {
+      "id": "excellent-adj",
+      "word": "excellent",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "відмінний, чудовий",
+      "ipa": "/ˈek.səl.ənt/",
+      "example": {
+        "en": "The food here is excellent.",
+        "uk": "Їжа тут чудова."
+      }
+    },
+    {
+      "id": "fantastic-adj",
+      "word": "fantastic",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "чудовий, фантастичний",
+      "ipa": "/fænˈtæs.tɪk/",
+      "example": {
+        "en": "We had a fantastic holiday.",
+        "uk": "У нас була чудова відпустка."
+      }
+    },
+    {
+      "id": "light-adj",
+      "word": "light",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "легкий; світлий",
+      "ipa": "/laɪt/",
+      "example": {
+        "en": "This bag is very light.",
+        "uk": "Ця сумка дуже легка."
+      },
+      "note": "light blue — світло-блакитний. Легкий у значенні «нескладний» — easy."
+    },
+    {
+      "id": "loud-adj",
+      "word": "loud",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "гучний",
+      "ipa": "/laʊd/",
+      "example": {
+        "en": "The music is too loud.",
+        "uk": "Музика занадто гучна."
+      },
+      "note": "Прислівник — loudly: Don't speak so loudly."
+    },
+    {
+      "id": "modern-adj",
+      "word": "modern",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "сучасний",
+      "ipa": "/ˈmɒd.ən/",
+      "example": {
+        "en": "They live in a modern flat.",
+        "uk": "Вони живуть у сучасній квартирі."
+      }
+    },
+    {
+      "id": "normal-adj",
+      "word": "normal",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "звичайний, нормальний",
+      "ipa": "/ˈnɔː.məl/",
+      "example": {
+        "en": "It's normal to make mistakes.",
+        "uk": "Помилятися — нормально."
+      }
+    },
+    {
+      "id": "perfect-adj",
+      "word": "perfect",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "ідеальний, бездоганний",
+      "ipa": "/ˈpɜː.fɪkt/",
+      "example": {
+        "en": "Your English is almost perfect.",
+        "uk": "Твоя англійська майже бездоганна."
+      }
+    },
+    {
+      "id": "pleasant-adj",
+      "word": "pleasant",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "приємний",
+      "ipa": "/ˈplez.ənt/",
+      "example": {
+        "en": "We had a pleasant evening.",
+        "uk": "У нас був приємний вечір."
+      }
+    },
+    {
+      "id": "private-adj",
+      "word": "private",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "приватний; особистий",
+      "ipa": "/ˈpraɪ.vət/",
+      "example": {
+        "en": "This is a private beach.",
+        "uk": "Це приватний пляж."
+      }
+    },
+    {
+      "id": "quick-adj",
+      "word": "quick",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "швидкий (недовгий)",
+      "ipa": "/kwɪk/",
+      "example": {
+        "en": "Can I ask a quick question?",
+        "uk": "Можна коротке запитання?"
+      },
+      "note": "Quick — про час: a quick lunch. Fast — про швидкість: a fast car."
+    },
+    {
+      "id": "similar-adj",
+      "word": "similar",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "схожий",
+      "ipa": "/ˈsɪm.ɪ.lə/",
+      "example": {
+        "en": "Our jobs are similar.",
+        "uk": "Наші роботи схожі."
+      },
+      "note": "Схожий на щось — similar to."
+    },
+    {
+      "id": "simple-adj",
+      "word": "simple",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "простий",
+      "ipa": "/ˈsɪm.pəl/",
+      "example": {
+        "en": "The rules are simple.",
+        "uk": "Правила прості."
+      }
+    },
+    {
+      "id": "useful-adj",
+      "word": "useful",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "корисний",
+      "ipa": "/ˈjuːs.fəl/",
+      "example": {
+        "en": "This app is very useful.",
+        "uk": "Цей застосунок дуже корисний."
+      },
+      "note": "Корисний для здоров'я — healthy."
+    },
+    {
+      "id": "wide-adj",
+      "word": "wide",
+      "partOfSpeech": "adj",
+      "level": "A2",
+      "translation": "широкий",
+      "ipa": "/waɪd/",
+      "example": {
+        "en": "The river is very wide here.",
+        "uk": "Тут річка дуже широка."
+      }
     }
-  ]
+  ],
+  "lessonWords": {
+    "busy-adj": "A1",
+    "short-adj": "A1",
+    "tall-adj": "A1"
+  }
 }

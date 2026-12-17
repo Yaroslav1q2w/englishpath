@@ -1,13 +1,9 @@
 {
   "id": "free-time",
-  "position": 34,
+  "position": 37,
   "names": {
     "A1": "Вільний час",
     "A2": "Розваги й захоплення"
-  },
-  "lessonWords": {
-    "free-time-noun": "A1",
-    "relax-verb": "A2"
   },
   "words": [
     {
@@ -104,7 +100,8 @@
       "example": {
         "en": "Have fun at the party!",
         "uk": "Гарно тобі повеселитися на вечірці!"
-      }
+      },
+      "note": "Незлічуване: have fun, а не «a fun»."
     },
     {
       "id": "hobby-noun",
@@ -287,6 +284,18 @@
       }
     },
     {
+      "id": "celebration-noun",
+      "word": "celebration",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "святкування",
+      "ipa": "/ˌsel.əˈbreɪ.ʃən/",
+      "example": {
+        "en": "There was a big celebration in the city.",
+        "uk": "У місті було велике святкування."
+      }
+    },
+    {
       "id": "chess-noun",
       "word": "chess",
       "partOfSpeech": "noun",
@@ -296,6 +305,18 @@
       "example": {
         "en": "My grandfather taught me to play chess.",
         "uk": "Дідусь навчив мене грати в шахи."
+      }
+    },
+    {
+      "id": "collection-noun",
+      "word": "collection",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "колекція",
+      "ipa": "/kəˈlek.ʃən/",
+      "example": {
+        "en": "He has a big collection of coins.",
+        "uk": "У нього велика колекція монет."
       }
     },
     {
@@ -320,6 +341,18 @@
       "example": {
         "en": "She wants to be a professional dancer.",
         "uk": "Вона хоче стати професійною танцівницею."
+      }
+    },
+    {
+      "id": "diary-noun",
+      "word": "diary",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "щоденник; записник для планів",
+      "ipa": "/ˈdaɪə.ri/",
+      "example": {
+        "en": "I write in my diary every evening.",
+        "uk": "Я пишу в щоденник щовечора."
       }
     },
     {
@@ -359,6 +392,18 @@
       }
     },
     {
+      "id": "event-noun",
+      "word": "event",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "подія, захід",
+      "ipa": "/ɪˈvent/",
+      "example": {
+        "en": "The concert is the biggest event of the year.",
+        "uk": "Концерт — найбільша подія року."
+      }
+    },
+    {
       "id": "exhibition-noun",
       "word": "exhibition",
       "partOfSpeech": "noun",
@@ -368,18 +413,6 @@
       "example": {
         "en": "There is an exhibition of old cars in the museum.",
         "uk": "У музеї проходить виставка старих автомобілів."
-      }
-    },
-    {
-      "id": "film-noun",
-      "word": "film",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "фільм",
-      "ipa": "/fɪlm/",
-      "example": {
-        "en": "The film was too long.",
-        "uk": "Фільм був задовгий."
       }
     },
     {
@@ -395,6 +428,30 @@
       }
     },
     {
+      "id": "interest-noun",
+      "word": "interest",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "інтерес; захоплення",
+      "ipa": "/ˈɪn.trəst/",
+      "example": {
+        "en": "We have the same interests.",
+        "uk": "У нас однакові захоплення."
+      }
+    },
+    {
+      "id": "member-noun",
+      "word": "member",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "член (клубу, команди)",
+      "ipa": "/ˈmem.bə/",
+      "example": {
+        "en": "I'm a member of a chess club.",
+        "uk": "Я член шахового клубу."
+      }
+    },
+    {
       "id": "novel-noun",
       "word": "novel",
       "partOfSpeech": "noun",
@@ -404,7 +461,8 @@
       "example": {
         "en": "I am reading a novel about the war.",
         "uk": "Я читаю роман про війну."
-      }
+      },
+      "note": "Роман. Новела — short story."
     },
     {
       "id": "photography-noun",
@@ -431,6 +489,19 @@
       }
     },
     {
+      "id": "turn-noun",
+      "word": "turn",
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "translation": "черга (чий хід)",
+      "ipa": "/tɜːn/",
+      "example": {
+        "en": "It's your turn.",
+        "uk": "Твоя черга."
+      },
+      "note": "Черга людей — queue."
+    },
+    {
       "id": "video-game-noun",
       "word": "video game",
       "partOfSpeech": "noun",
@@ -454,5 +525,9 @@
         "uk": "Вона почала грати на скрипці в п'ять років."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "free-time-noun": "A1",
+    "relax-verb": "A2"
+  }
 }
