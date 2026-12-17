@@ -17,6 +17,7 @@ import {
   useSession,
 } from '../../model/lesson-session.store'
 import { ExerciseItems } from '../exercises/ExerciseItems'
+import { ListenFirst } from './ListenFirst'
 import { ActionBar, PageHeader } from './PageHeader'
 
 interface PracticeSetPageProps {
@@ -41,6 +42,7 @@ export function PracticeSetPage({
     isAnswerComplete(set, item, drafts[item.id]),
   ).length
   const isChecked = pending.length === 0
+  const hasSamples = set.type === 'personal'
   const correct = Object.values(results ?? {}).filter((r) => r.correct).length
   const mistakeIds = set.items
     .filter((item) => results?.[item.id]?.correct === false)
@@ -88,6 +90,9 @@ export function PracticeSetPage({
           Шпаргалка з граматики
         </Link>
       )}
+      {set.section === 'listening' && lesson.dialogue && (
+        <ListenFirst dialogue={lesson.dialogue} />
+      )}
       <ExerciseItems
         set={set}
         drafts={drafts}
@@ -99,7 +104,9 @@ export function PracticeSetPage({
         <div role="status" className="grid">
           <p className="font-semibold tabular-nums">
             {isChecked
-              ? `Правильно ${correct} з ${set.items.length}`
+              ? hasSamples
+                ? 'Порівняй свої відповіді зі зразками'
+                : `Правильно ${correct} з ${set.items.length}`
               : `Відповіді: ${answered} з ${pending.length}`}
           </p>
           {check.isError && (
@@ -118,7 +125,7 @@ export function PracticeSetPage({
               {check.isPending && (
                 <LoaderCircle className="animate-spin" aria-hidden />
               )}
-              Перевірити
+              {hasSamples ? 'Показати зразки' : 'Перевірити'}
             </Button>
           )}
           {mistakeIds.length > 0 && (

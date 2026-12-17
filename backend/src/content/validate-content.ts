@@ -7,6 +7,7 @@ import {
   validateFile,
 } from './lesson-files.js'
 import { checkTopicWords, readTopics } from '../words/topic-files.js'
+import { checkWordPractice } from './word-practice.js'
 
 async function main(): Promise<number> {
   const files = await findLessonFiles(CONTENT_DIR)
@@ -38,6 +39,7 @@ async function main(): Promise<number> {
   )
   const crossErrors = [
     ...checkWordReferences(lessons),
+    ...lessons.flatMap(checkWordPractice),
     ...topicErrors,
     ...checkTopicWords(topics, lessonWordIds),
   ]

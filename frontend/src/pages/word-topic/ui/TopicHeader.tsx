@@ -5,7 +5,6 @@ import { KnownWordsBar, useKnownWords } from '@/entities/word-progress'
 import { paths } from '@/shared/config'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
-import { SegmentedLinks } from '@/shared/ui/segmented-links'
 import type { TopicView } from './TopicLoader'
 
 export function TopicHeader({ topic, current }: TopicView) {
@@ -29,27 +28,8 @@ export function TopicHeader({ topic, current }: TopicView) {
           {current.name}{' '}
           <span className="text-sage-strong">{current.level}</span>
         </h1>
-        {topic.levels.length > 1 && (
-          <SegmentedLinks
-            label="Рівні теми"
-            preventScrollReset
-            segments={topic.levels.map(({ level, words }) => ({
-              to: paths.topic(level, topic.id),
-              label: `${level}, ${wordCount(words.length)}`,
-              isCurrent: level === current.level,
-              content: (
-                <>
-                  {level}
-                  <span className="font-sans text-sm font-normal tracking-normal">
-                    {words.length}
-                  </span>
-                </>
-              ),
-            }))}
-          />
-        )}
       </div>
-      <div className="grid gap-5 rounded-2xl bg-secondary p-6">
+      <div className="grid gap-5 border-t-2 border-foreground pt-5">
         <div className="grid gap-3">
           {known === 0 ? (
             <p className="heading text-2xl">{wordCount(total)}</p>

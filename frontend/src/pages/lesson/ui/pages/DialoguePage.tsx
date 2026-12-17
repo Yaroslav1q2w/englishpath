@@ -4,7 +4,7 @@ import { cn } from 'cn'
 import { Languages } from 'lucide-react'
 import { Button } from '@/shared/ui/button'
 import { ListenButton, SpeakButton } from '@/shared/ui/speak-button'
-import { plainParagraphs } from '../../lib/text'
+import { spokenLines } from '../../lib/text'
 import { lessonWords } from '../../model/answer-text'
 import { MarkedLine } from '../MarkedText'
 import { PageHeader } from './PageHeader'
@@ -21,9 +21,7 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
   if (!dialogue) return null
 
   const speakers = [...new Set(dialogue.lines.map(({ speaker }) => speaker))]
-  const spoken = dialogue.lines.map(({ text }) =>
-    plainParagraphs(text).join(' '),
-  )
+  const spoken = spokenLines(dialogue)
 
   return (
     <div className="grid gap-8">
@@ -43,30 +41,27 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
         </Button>
       </div>
 
-      <ol className="flex flex-col gap-4 rounded-2xl border bg-card p-4 sm:p-6">
+      <ol className="grid gap-5 border-y py-6">
         {dialogue.lines.map((line, index) => {
           const isFirstSpeaker = speakers.indexOf(line.speaker) % 2 === 0
           return (
             <li
               key={index}
-              className={cn(
-                'flex max-w-[85%] items-end gap-2',
-                isFirstSpeaker ? 'self-start' : 'flex-row-reverse self-end',
-              )}
+              className="grid grid-cols-[4.5rem_1fr_auto] items-start gap-x-3 sm:grid-cols-[6rem_1fr_auto] sm:gap-x-5"
             >
-              <div
+              <p
                 className={cn(
-                  'grid gap-1 rounded-2xl px-4 py-3',
-                  isFirstSpeaker ? 'bg-secondary' : 'bg-accent',
+                  'pt-1.5 font-semibold',
+                  isFirstSpeaker ? 'text-foreground' : 'text-sage-strong',
                 )}
               >
-                <p className="text-sm font-semibold text-sage-strong">
-                  {line.speaker}
-                </p>
+                {line.speaker}
+              </p>
+              <div className="grid gap-1">
                 <MarkedLine
                   text={line.text}
                   words={words}
-                  className="text-lg"
+                  className="font-serif text-xl leading-8"
                 />
                 {isTranslated && (
                   <p className="text-muted-foreground">{line.uk}</p>
@@ -75,7 +70,7 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
               <SpeakButton
                 text={spoken[index]}
                 label={`Прослухати репліку ${index + 1}`}
-                className="size-9 bg-transparent"
+                className="size-9"
               />
             </li>
           )
@@ -84,17 +79,20 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
 
       {dialogue.phrases.length > 0 && (
         <section aria-labelledby="phrases" className="grid gap-3">
-          <h2 id="phrases" className="text-xl">
+          <h2 id="phrases" className="heading text-xl">
             Корисні фрази
           </h2>
-          <ul className="divide-y rounded-xl border bg-card">
+          <ul className="divide-y border-y">
             {dialogue.phrases.map((phrase) => (
               <li
                 key={phrase.en}
-                className="flex flex-wrap items-center gap-x-4 gap-y-1 px-5 py-3"
+                className="flex flex-wrap items-center gap-x-4 gap-y-1 py-3"
               >
                 <SpeakButton text={phrase.en} className="size-9" />
-                <span className="flex-1 font-semibold" lang="en">
+                <span
+                  className="flex-1 font-serif text-lg font-semibold"
+                  lang="en"
+                >
                   {phrase.en}
                 </span>
                 <span className="text-muted-foreground">{phrase.uk}</span>

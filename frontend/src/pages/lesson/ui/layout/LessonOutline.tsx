@@ -41,11 +41,14 @@ export function LessonOutline({
         >
           <h2
             id={`outline-${section.id}`}
-            className="px-3 pt-3 pb-1 text-sm font-semibold text-muted-foreground"
+            className="px-3 pt-4 pb-1 font-serif font-semibold"
           >
             {section.title}
             {section.isOptional && (
-              <span className="font-normal"> · за бажанням</span>
+              <span className="font-sans text-sm font-normal text-sage-strong">
+                {' '}
+                · за бажанням
+              </span>
             )}
           </h2>
           <ul className="grid gap-0.5">
@@ -58,10 +61,10 @@ export function LessonOutline({
                     aria-current={isCurrent ? 'page' : undefined}
                     onClick={onNavigate}
                     className={cn(
-                      'flex min-h-10 items-center gap-3 rounded-lg px-3 py-2 transition-colors duration-150',
+                      'relative flex min-h-10 items-center gap-3 rounded-md px-3 py-2 transition-colors duration-150',
                       isCurrent
-                        ? 'bg-secondary font-semibold'
-                        : 'hover:bg-accent',
+                        ? 'bg-muted font-semibold before:absolute before:inset-y-1.5 before:left-0 before:w-0.5 before:rounded-full before:bg-foreground'
+                        : 'hover:bg-muted/60',
                     )}
                   >
                     <StatusIcon status={pageStatus(page, lesson, session)} />
@@ -91,7 +94,7 @@ function PageMeta({
     const score = testScore(lesson, session)
     return (
       score && (
-        <span className="text-sm text-muted-foreground tabular-nums">
+        <span className="text-sm text-sage-strong tabular-nums">
           {score.percent}%
         </span>
       )
@@ -99,7 +102,7 @@ function PageMeta({
   }
   if (page.kind === 'exercise') {
     return (
-      <span className="text-sm text-muted-foreground tabular-nums">
+      <span className="text-sm text-sage-strong tabular-nums">
         <span className="sr-only">пунктів: </span>
         {page.set.items.length}
       </span>

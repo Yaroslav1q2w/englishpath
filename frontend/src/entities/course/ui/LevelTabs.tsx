@@ -12,7 +12,6 @@ export function LevelTabs({ label, current, to }: LevelTabsProps) {
   return (
     <SegmentedLinks
       label={label}
-      className="max-w-md"
       segments={COURSE_LEVELS.map(({ level, name }) => ({
         to: to(level),
         label: `${level}, ${name}`,

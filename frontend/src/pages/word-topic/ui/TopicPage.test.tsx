@@ -30,34 +30,14 @@ describe('TopicPage', () => {
     expect(screen.queryByText('apple')).not.toBeInTheDocument()
   })
 
-  it('switches to another level of the topic', async () => {
-    const { user, router } = openTopic('/words/a1/food')
+  it('stays on the level from the address', async () => {
+    openTopic('/words/a1/food')
 
     expect(
       await screen.findByRole('heading', { name: 'Їжа і напої A1' }),
     ).toBeVisible()
-    await user.click(screen.getByRole('link', { name: 'A2, 1 слово' }))
-
-    expect(
-      await screen.findByRole('heading', { name: 'Готуємо і замовляємо A2' }),
-    ).toBeVisible()
-    expect(router.state.location.pathname).toBe('/words/a2/food')
-    expect(screen.getByRole('link', { name: 'A2, 1 слово' })).toHaveAttribute(
-      'aria-current',
-      'page',
-    )
-  })
-
-  it('has no level switch when the topic has one level', async () => {
-    server.use(
-      http.get('*/api/topics/food', () =>
-        HttpResponse.json({ ...foodTopic, levels: [foodTopic.levels[0]] }),
-      ),
-    )
-    openTopic('/words/a1/food')
-
-    expect(await screen.findByText('apple')).toBeVisible()
     expect(screen.queryByRole('navigation', { name: 'Рівні теми' })).toBeNull()
+    expect(screen.queryByRole('link', { name: /A2/ })).toBeNull()
   })
 
   it('shows how many words of the level are known', async () => {
@@ -85,16 +65,17 @@ describe('TopicPage', () => {
     ).toHaveAttribute('href', '/words/a2')
   })
 
-  it('offers the easiest level when the topic has no such words', async () => {
+  it('leads back to the topics of the level when the topic is not on it', async () => {
     openTopic('/words/b1/food')
 
     expect(
-      await screen.findByText('У темі «Їжа і напої» ще немає слів B1'),
+      await screen.findByText('На рівні B1 теми «Їжа і напої» немає'),
     ).toBeVisible()
-    expect(screen.getByRole('link', { name: 'Перейти до A1' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Теми B1' })).toHaveAttribute(
       'href',
-      '/words/a1/food',
+      '/words/b1',
     )
+    expect(screen.queryByRole('link', { name: /A1/ })).toBeNull()
   })
 
   it('says that there is no such level', async () => {

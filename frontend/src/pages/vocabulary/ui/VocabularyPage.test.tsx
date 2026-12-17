@@ -40,28 +40,26 @@ describe('VocabularyPage', () => {
     expect(screen.queryByRole('link', { name: /Продовжити/ })).toBeNull()
   })
 
-  it('shows the progress and continues the last topic', async () => {
+  it('shows the progress and the topic in progress, leading to the level', async () => {
     useWordProgressStore.setState({ knownWordIds: ['bed-noun', 'apple-noun'] })
     openVocabulary()
 
     const a1 = await levelCard(/^A1/)
     expect(a1.getByText('Пройдено 1 з 3 тем')).toBeVisible()
     expect(a1.getByText('2 з 6 слів')).toBeVisible()
-    expect(a1.getByText('Далі: Їжа і напої')).toBeVisible()
-    expect(
-      a1.getByRole('link', { name: 'Продовжити: Їжа і напої' }),
-    ).toHaveAttribute('href', '/words/a1/food/cards')
+    expect(a1.getByText('Зараз вчиш: Їжа і напої')).toBeVisible()
+    expect(a1.getByRole('link')).toHaveAttribute('href', '/words/a1')
     const a2 = await levelCard(/^A2/)
-    expect(a2.queryByRole('link', { name: /Продовжити/ })).toBeNull()
+    expect(a2.queryByText(/Зараз вчиш/)).toBeNull()
   })
 
-  it('has nothing to continue on a passed level', async () => {
+  it('has no topic in progress on a passed level', async () => {
     useWordProgressStore.setState({ knownWordIds: ['garlic-noun'] })
     openVocabulary()
 
     const a2 = await levelCard(/^A2/)
     expect(a2.getByText('Рівень пройдено')).toBeVisible()
-    expect(a2.queryByRole('link', { name: /Продовжити/ })).toBeNull()
+    expect(a2.queryByText(/Зараз вчиш/)).toBeNull()
   })
 
   it('does not link to the levels without words', async () => {

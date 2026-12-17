@@ -46,7 +46,7 @@ export function ExerciseItems({
       {set.type === 'fill_gap' && set.bank.length > 0 && (
         <WordBank words={set.bank} drafts={drafts} results={results} />
       )}
-      <ol className="divide-y rounded-xl border bg-card px-4 sm:px-6">
+      <ol className="divide-y border-y">
         {set.items.map((item, index) => {
           const result = results?.[item.id]
           return (
@@ -57,6 +57,7 @@ export function ExerciseItems({
               correctText={
                 result && answerText(set, item.id, result.correctAnswer)
               }
+              hasSample={set.type === 'personal'}
             >
               <ItemBody
                 set={set}
@@ -181,7 +182,7 @@ function ItemBody({
             {after}
           </p>
           {item.hint && (
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-sage-strong">
               Підказка: <span className="font-semibold">{item.hint}</span>
             </p>
           )}
@@ -200,7 +201,7 @@ function ItemBody({
                 </p>
               )}
               {item.cue && (
-                <span className="rounded-md bg-secondary px-2 py-0.5 text-sm font-semibold text-sage-strong">
+                <span className="rounded-sm bg-secondary px-2 py-0.5 text-sm font-semibold text-sage-strong">
                   {item.cue}
                 </span>
               )}
@@ -230,6 +231,29 @@ function ItemBody({
             correct={result?.correct}
             disabled={disabled}
             onChange={(words) => onChange({ type: 'build_sentence', words })}
+          />
+        </>
+      )
+    }
+    case 'personal': {
+      const item = set.items[index]
+      return (
+        <>
+          <p className="text-lg">{item.prompt}</p>
+          {item.starter && (
+            <p className="text-sage-strong">
+              Почни так:{' '}
+              <span lang="en" className="font-serif text-lg text-foreground">
+                {item.starter}
+              </span>
+            </p>
+          )}
+          <TextField
+            label={item.prompt}
+            value={answer?.type === 'personal' ? answer.text : ''}
+            correct={undefined}
+            disabled={disabled}
+            onChange={(text) => onChange({ type: 'personal', text })}
           />
         </>
       )
@@ -319,7 +343,7 @@ function WordBank({
     ),
   )
   return (
-    <div className="grid gap-2 rounded-xl bg-secondary px-5 py-4">
+    <div className="grid gap-2 border-l-2 border-sage py-1 pl-4">
       <p className="text-sm font-semibold text-sage-strong">Банк слів</p>
       <ul className="flex flex-wrap gap-2" lang="en">
         {words.map((word) => {

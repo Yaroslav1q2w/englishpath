@@ -1,31 +1,16 @@
 import type { GrammarNote } from '@englishpath/domain'
 import { cn } from 'cn'
-import {
-  CircleAlert,
-  Languages,
-  Lightbulb,
-  type LucideIcon,
-} from 'lucide-react'
 import { Emphasis } from './Emphasis'
 
 const NOTE_LOOK: Record<
   GrammarNote['kind'],
-  { title: string; icon: LucideIcon; className: string }
+  { title: string; className: string }
 > = {
-  ukrainian: {
-    title: 'Як в українській',
-    icon: Languages,
-    className: 'border border-l-4 border-l-sage bg-card',
-  },
-  attention: {
-    title: 'Зверни увагу',
-    icon: CircleAlert,
-    className: 'bg-accent',
-  },
+  ukrainian: { title: 'Як в українській', className: 'border-sage' },
+  attention: { title: 'Зверни увагу', className: 'border-foreground' },
   remember: {
     title: 'Запам’ятай',
-    icon: Lightbulb,
-    className: 'bg-secondary',
+    className: 'rounded-r-md border-sage-strong bg-secondary py-3 pr-4',
   },
 }
 
@@ -33,24 +18,18 @@ export function GrammarNotes({ notes }: { notes: GrammarNote[] }) {
   if (notes.length === 0) return null
 
   return (
-    <div className="grid gap-3">
+    <div className="grid max-w-[65ch] gap-6">
       {notes.map((note) => {
-        const { title, icon: Icon, className } = NOTE_LOOK[note.kind]
+        const { title, className } = NOTE_LOOK[note.kind]
         return (
           <aside
             key={note.text}
-            className={cn('flex gap-4 rounded-xl p-5', className)}
+            className={cn('grid gap-1 border-l-2 py-1 pl-4', className)}
           >
-            <Icon
-              className="mt-0.5 size-5 shrink-0 text-sage-strong"
-              aria-hidden
-            />
-            <div className="grid gap-1">
-              <p className="font-semibold">{title}</p>
-              <p className="leading-relaxed">
-                <Emphasis text={note.text} />
-              </p>
-            </div>
+            <p className="text-sm font-semibold text-sage-strong">{title}</p>
+            <p className="leading-relaxed">
+              <Emphasis text={note.text} />
+            </p>
           </aside>
         )
       })}

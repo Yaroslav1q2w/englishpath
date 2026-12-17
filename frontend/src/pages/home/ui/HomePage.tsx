@@ -1,9 +1,7 @@
-import { ArrowRight } from 'lucide-react'
+import { PASS_PERCENT } from '@englishpath/domain'
 import { Link } from 'react-router'
 import { paths } from '@/shared/config'
-import { Button } from '@/shared/ui/button'
 import { Container } from '@/shared/ui/container'
-import { HeroTrail } from './HeroTrail'
 import { LessonAnatomy } from './LessonAnatomy'
 import { LevelPath } from './LevelPath'
 import { NextLesson } from './NextLesson'
@@ -13,33 +11,41 @@ export function HomePage() {
   return (
     <>
       <title>EnglishPath — англійська українською від A1 до B2</title>
-      <section className="relative isolate overflow-clip">
-        <HeroTrail />
-        <Container className="grid items-center gap-8 py-10 sm:py-16 lg:min-h-160 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
-          <div className="grid gap-5">
-            <h1 className="heading text-4xl sm:text-6xl">
-              Завжди знаєш, що вчити далі
-            </h1>
-            <p className="max-w-[46ch] lg:max-w-[40ch] text-lg text-muted-foreground">
-              Курс англійської українською, від A1 до B2. Один урок — одна тема:
-              слова, граматика, текст і практика. Набираєш 80% — відкривається
-              наступний.
+      <section className="overflow-x-clip border-b bg-muted">
+        <Container className="grid items-center gap-12 py-12 sm:py-16 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:py-24 xl:gap-20">
+          <div className="grid content-start gap-6">
+            <p className="text-sm font-semibold text-sage-strong">
+              Англійська українською · A1–B2
             </p>
+            <h1 className="heading text-4xl sm:text-6xl lg:text-5xl xl:text-6xl">
+              <span className="whitespace-nowrap">Від перших фраз</span>{' '}
+              <span className="whitespace-nowrap">
+                до{' '}
+                <span className="bg-[linear-gradient(to_top,transparent_18%,--alpha(var(--color-sage)/40%)_18%_46%,transparent_46%)] px-1">
+                  вільної розмови
+                </span>
+              </span>
+            </h1>
+            <p className="max-w-[52ch] text-lg">
+              Урок — це одна тема: правило по частинах, 20 нових слів, текст,
+              діалог і вправи. Наприкінці тест: від {PASS_PERCENT}%
+              відкривається наступний урок.
+            </p>
+            <Link
+              to={paths.words()}
+              className="w-fit rounded-sm font-medium underline decoration-sage underline-offset-4 transition-colors duration-150 hover:decoration-foreground"
+            >
+              Або вчи слова за темами у словнику
+            </Link>
           </div>
-          <div className="grid gap-3">
-            <NextLesson />
-            <Button asChild variant="ghost">
-              <Link to={paths.words()}>
-                Або вчи слова за темами
-                <ArrowRight aria-hidden />
-              </Link>
-            </Button>
-          </div>
+          <NextLesson />
         </Container>
       </section>
-      <Container className="grid gap-20 py-10 sm:py-16 lg:gap-32 lg:py-20">
+      <Container className="py-16 lg:py-24">
         <LevelPath />
-        <LessonAnatomy />
+      </Container>
+      <LessonAnatomy />
+      <Container className="py-16 lg:py-24">
         <PacePlanner />
       </Container>
     </>

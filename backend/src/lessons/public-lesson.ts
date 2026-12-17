@@ -21,6 +21,7 @@ export function toPublicLesson(
     lesson: lesson.lesson,
     title: lesson.title,
     intro: lesson.intro,
+    minutes: lesson.minutes,
     goals: lesson.goals,
     studyTip: lesson.studyTip,
     warmUp: lesson.warmUp ?? null,
@@ -41,6 +42,7 @@ export function toLessonSummary(lesson: Lesson): LessonSummary {
     lesson: lesson.lesson,
     title: lesson.title,
     intro: lesson.intro,
+    minutes: lesson.minutes,
     wordCount: lesson.newWords.length,
     exerciseCount: lesson.exercises.filter(({ section }) => section !== 'test')
       .length,
@@ -138,6 +140,16 @@ export function toPublicSet(id: string, set: ExerciseSet): PublicExerciseSet {
         items: set.items.map(({ text }, index) => ({
           id: itemId(index),
           text,
+        })),
+      }
+    case 'personal':
+      return {
+        ...fields,
+        type: set.type,
+        items: set.items.map(({ prompt, starter }, index) => ({
+          id: itemId(index),
+          prompt,
+          starter,
         })),
       }
   }

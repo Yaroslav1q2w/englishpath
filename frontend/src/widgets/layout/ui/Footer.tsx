@@ -7,7 +7,7 @@ import { Logo } from './Logo'
 const LEARNING_LINKS = [
   { title: 'Наступний урок', to: paths.home },
   { title: 'Словник', to: paths.words() },
-  { title: 'Як влаштований урок', to: paths.homeSection('lesson') },
+  { title: 'Як побудований урок', to: paths.homeSection('lesson') },
   { title: 'Скільки це триває', to: paths.homeSection('pace') },
 ]
 
@@ -23,8 +23,8 @@ export function Footer() {
         <div className="grid content-start justify-items-start gap-3 sm:max-lg:col-span-2">
           <Logo />
           <p className="max-w-80 text-primary-foreground/70">
-            Англійська українською: один урок, одна тема, один зрозумілий
-            наступний крок.
+            Курс англійської з поясненнями українською. Рівні від A1 до B2,
+            словник за темами.
           </p>
         </div>
         <FooterLinks title="Курс" links={LEVEL_LINKS} />

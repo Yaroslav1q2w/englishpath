@@ -48,6 +48,9 @@ export function checkAnswer(task: Task, answer: Answer): boolean {
       )
     case 'categorize':
       return answer.type === task.type && answer.groupId === task.group
+    // An answer about yourself has no right version: any answer counts.
+    case 'personal':
+      return answer.type === task.type && normalizeText(answer.text) !== ''
   }
 }
 
@@ -68,6 +71,8 @@ export function correctAnswer(task: Task): Answer {
       return { type: task.type, lines: task.lines }
     case 'categorize':
       return { type: task.type, groupId: task.group }
+    case 'personal':
+      return { type: task.type, text: task.sample }
   }
 }
 

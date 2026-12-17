@@ -41,6 +41,12 @@ const categorize: Task = {
   text: 'polite',
   group: 'character',
 }
+const personal: Task = {
+  type: 'personal',
+  prompt: 'Який характер у твого друга?',
+  starter: 'My friend is …',
+  sample: 'My friend is very friendly.',
+}
 
 describe('normalizeText', () => {
   it.each([
@@ -146,6 +152,15 @@ describe('checkAnswer', () => {
     expect(checkAnswer(categorize, answer('appearance'))).toBe(false)
   })
 
+  it.each([
+    ['any sentence', 'My friend is a bit lazy.', true],
+    ['a single word', 'kind', true],
+    ['an empty answer', '   ', false],
+    ['only punctuation', '…', false],
+  ])('personal: %s -> %s', (_, text, expected) => {
+    expect(checkAnswer(personal, { type: 'personal', text })).toBe(expected)
+  })
+
   it('is not correct when the answer has another type than the task', () => {
     expect(
       checkAnswer(gap, { type: 'write_sentence', text: "doesn't cook" }),
@@ -154,10 +169,24 @@ describe('checkAnswer', () => {
 })
 
 describe('correctAnswer', () => {
-  it.each([choose, trueFalse, match, gap, write, build, order, categorize])(
-    '$type: the shown answer passes the check',
-    (task) => {
-      expect(checkAnswer(task, correctAnswer(task))).toBe(true)
-    },
-  )
+  it.each([
+    choose,
+    trueFalse,
+    match,
+    gap,
+    write,
+    build,
+    order,
+    categorize,
+    personal,
+  ])('$type: the shown answer passes the check', (task) => {
+    expect(checkAnswer(task, correctAnswer(task))).toBe(true)
+  })
+
+  it('personal: shows the sample', () => {
+    expect(correctAnswer(personal)).toEqual({
+      type: 'personal',
+      text: 'My friend is very friendly.',
+    })
+  })
 })

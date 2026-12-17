@@ -5,7 +5,7 @@ import { Container } from '@/shared/ui/container'
 import { Logo } from './Logo'
 
 const linkClass =
-  'inline-flex min-h-11 items-center rounded-lg px-3 font-medium transition-colors duration-150 hover:bg-accent aria-[current=page]:bg-secondary sm:px-4'
+  'inline-flex min-h-11 items-center rounded-md px-3 font-medium decoration-sage decoration-2 underline-offset-8 transition-colors duration-150 hover:underline aria-[current=page]:underline sm:px-4'
 
 export function Header() {
   return (

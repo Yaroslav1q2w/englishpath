@@ -94,8 +94,8 @@ describe('LessonPage', () => {
   })
 
   it('teaches the rule part by part before the words', async () => {
-    const { user } = openLesson('warm-up')
-    await heading('Розминка')
+    const { user } = openLesson('review-1')
+    await heading('Пам’ятаєш урок 1?')
 
     await user.click(screen.getByRole('link', { name: /Далі/ }))
 
@@ -142,7 +142,48 @@ describe('LessonPage', () => {
 
     openLesson()
 
-    expect(await heading('Ствердження')).toBeVisible()
+    expect(await heading('Пам’ятаєш урок 1?')).toBeVisible()
+  })
+
+  it('asks to listen to the dialogue before its text', async () => {
+    const { user } = openLesson('listening-1')
+
+    expect(await heading('Послухай: про що розмова?')).toBeVisible()
+    expect(screen.getByText('Діалог · Вправа 1 з 1')).toBeVisible()
+    expect(
+      screen.getByText(/Прочитай діалог на наступній сторінці/),
+    ).toBeVisible()
+    expect(screen.queryByText('Are you busy?')).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('link', { name: /Далі/ }))
+
+    expect(await heading('At work')).toBeVisible()
+    expect(screen.getByText('Are you busy?')).toBeVisible()
+  })
+
+  it('shows a sample after an answer about yourself', async () => {
+    const { user } = openLesson('practice-1')
+    await heading('Про себе')
+
+    expect(screen.getByText('In the evening I usually …')).toBeVisible()
+    await user.type(
+      screen.getByRole('textbox', { name: 'Що ти зазвичай робиш увечері?' }),
+      'I watch films.',
+    )
+    await user.click(screen.getByRole('button', { name: 'Показати зразки' }))
+
+    expect(
+      await screen.findByText('Порівняй свої відповіді зі зразками'),
+    ).toBeVisible()
+    expect(screen.getByText('In the evening I usually read.')).toBeVisible()
+    expect(screen.getByLabelText('Готово')).toBeVisible()
+    expect(screen.queryByLabelText('Правильно')).not.toBeInTheDocument()
+  })
+
+  it('tells how long the lesson takes', async () => {
+    openLesson('overview')
+
+    expect(await screen.findByText(/близько 1 год 20 хв/)).toBeVisible()
   })
 
   it('opens the overview for an unknown page', async () => {

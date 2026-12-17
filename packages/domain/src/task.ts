@@ -32,6 +32,7 @@ export const Answer = z.discriminatedUnion('type', [
     lines: z.array(AnswerText).max(20),
   }),
   z.strictObject({ type: z.literal('categorize'), groupId: AnswerId }),
+  z.strictObject({ type: z.literal('personal'), text: AnswerText }),
 ])
 export type Answer = z.infer<typeof Answer>
 export type AnswerOf<T extends ExerciseType> = Extract<Answer, { type: T }>

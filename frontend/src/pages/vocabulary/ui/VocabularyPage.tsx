@@ -11,16 +11,19 @@ export function VocabularyPage() {
       <title>Словник · EnglishPath</title>
       <header className="grid gap-3">
         <h1 className="heading text-4xl sm:text-6xl">Словник</h1>
-        <p className="max-w-[52ch] text-lg text-muted-foreground">
+        <p className="max-w-[52ch] text-lg">
           Обери свій рівень, а в ньому — тему. Слухай вимову і вчи картками, по
           десять слів за раз.
         </p>
       </header>
       <TopicsLoader skeleton={<LevelsSkeleton />}>
         {(topics) => (
-          <ol className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+          <ol className="grid divide-y border-y md:grid-cols-4 md:divide-x md:divide-y-0">
             {COURSE_LEVELS.map((course) => (
-              <li key={course.level}>
+              <li
+                key={course.level}
+                className="py-6 md:px-6 md:first:pl-0 md:last:pr-0"
+              >
                 <LevelCard
                   course={course}
                   topics={topicsOfLevel(topics, course.level)}
@@ -36,13 +39,10 @@ export function VocabularyPage() {
 
 function LevelsSkeleton() {
   return (
-    <div
-      role="status"
-      className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4"
-    >
+    <div role="status" className="grid gap-4 md:grid-cols-4 md:gap-6">
       <span className="sr-only">Завантаження рівнів…</span>
       {COURSE_LEVELS.map(({ level }) => (
-        <Skeleton key={level} className="h-40 rounded-2xl sm:h-56" />
+        <Skeleton key={level} className="h-48" />
       ))}
     </div>
   )

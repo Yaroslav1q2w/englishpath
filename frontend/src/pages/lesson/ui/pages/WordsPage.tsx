@@ -26,47 +26,51 @@ export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
     <div className="grid gap-8">
       <PageHeader eyebrow={eyebrow} title="Нові слова">
         Прослухай кожне слово й прочитай приклад. Потім сховай переклад і
-        перевір себе: натисни на картку, щоб побачити відповідь.
+        перевір себе: натисни на розмитий переклад, щоб побачити відповідь.
       </PageHeader>
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-muted-foreground">
-          {plural(lesson.newWords.length, 'слово', 'слова', 'слів')}
-        </p>
-        <Button
-          variant="outline"
-          aria-pressed={isHidden}
-          onClick={toggleHidden}
-        >
-          {isHidden ? <Eye aria-hidden /> : <EyeOff aria-hidden />}
-          {isHidden ? 'Показати переклад' : 'Сховати переклад'}
-        </Button>
+      <div className="grid">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-foreground pb-3">
+          <p className="font-semibold">
+            {plural(lesson.newWords.length, 'слово', 'слова', 'слів')}
+          </p>
+          <Button
+            variant="outline"
+            aria-pressed={isHidden}
+            onClick={toggleHidden}
+          >
+            {isHidden ? <Eye aria-hidden /> : <EyeOff aria-hidden />}
+            {isHidden ? 'Показати переклад' : 'Сховати переклад'}
+          </Button>
+        </div>
+        <ul className="divide-y border-b">
+          {lesson.newWords.map((word) => (
+            <WordEntry
+              key={word.id}
+              word={word}
+              isHidden={isHidden && !revealed.has(word.id)}
+              onReveal={() => setRevealed(new Set(revealed).add(word.id))}
+            />
+          ))}
+        </ul>
       </div>
-
-      <ul className="grid gap-3 sm:grid-cols-2">
-        {lesson.newWords.map((word) => (
-          <WordCard
-            key={word.id}
-            word={word}
-            isHidden={isHidden && !revealed.has(word.id)}
-            onReveal={() => setRevealed(new Set(revealed).add(word.id))}
-          />
-        ))}
-      </ul>
 
       {lesson.reviewWords.length > 0 && (
         <section aria-labelledby="review" className="grid gap-3">
-          <h2 id="review" className="text-lg">
+          <h2 id="review" className="heading text-xl">
             Повторення з попередніх уроків
           </h2>
-          <ul className="divide-y rounded-xl border bg-card">
+          <ul className="divide-y border-y">
             {lesson.reviewWords.map((word) => (
-              <li key={word.id} className="flex items-center gap-4 px-5 py-3">
+              <li key={word.id} className="flex items-center gap-4 py-2">
                 <SpeakButton text={word.word} />
-                <span className="flex-1 font-semibold" lang="en">
+                <span
+                  className="flex-1 font-serif text-lg font-semibold"
+                  lang="en"
+                >
                   {word.word}
                 </span>
-                <span className="text-sage-strong">{word.translation}</span>
+                <span>{word.translation}</span>
               </li>
             ))}
           </ul>
@@ -76,45 +80,43 @@ export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
   )
 }
 
-interface WordCardProps {
+interface WordEntryProps {
   word: Word
   isHidden: boolean
   onReveal: () => void
 }
 
-function WordCard({ word, isHidden, onReveal }: WordCardProps) {
+function WordEntry({ word, isHidden, onReveal }: WordEntryProps) {
   return (
-    <li className="grid content-start gap-3 rounded-xl bg-secondary p-5">
-      <div className="flex items-start justify-between gap-3">
-        <div className="grid gap-0.5">
-          <p className="text-2xl font-semibold" lang="en">
-            {word.word}
-          </p>
-          <p className="text-sm text-muted-foreground">
-            <span lang="en">{word.ipa}</span> ·{' '}
-            {PART_OF_SPEECH[word.partOfSpeech]}
-          </p>
-        </div>
-        <SpeakButton text={word.word} className="bg-card" />
-      </div>
-      {isHidden ? (
-        <button
-          type="button"
-          onClick={onReveal}
-          className="w-fit rounded-md text-left text-lg font-semibold text-sage-strong"
-        >
-          <span aria-hidden className="blur-sm select-none">
-            {word.translation}
-          </span>
-          <span className="sr-only">Показати переклад</span>
-        </button>
-      ) : (
-        <p className="text-lg font-semibold text-sage-strong">
-          {word.translation}
+    <li className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-3 py-5 sm:grid-cols-[minmax(0,13rem)_1fr_auto] sm:gap-x-8">
+      <div className="grid content-start gap-1">
+        <p className="font-serif text-2xl font-semibold" lang="en">
+          {word.word}
         </p>
-      )}
-      <div className="grid gap-0.5 border-t border-sage/30 pt-3">
-        <p lang="en">{word.example.en}</p>
+        <p className="text-sm text-muted-foreground">
+          <span lang="en">{word.ipa}</span> ·{' '}
+          <i>{PART_OF_SPEECH[word.partOfSpeech]}</i>
+        </p>
+      </div>
+      <SpeakButton text={word.word} className="sm:order-last" />
+      <div className="col-span-2 grid content-start gap-1.5 sm:col-span-1">
+        {isHidden ? (
+          <button
+            type="button"
+            onClick={onReveal}
+            className="w-fit rounded-sm text-left text-lg font-semibold"
+          >
+            <span aria-hidden className="blur-sm select-none">
+              {word.translation}
+            </span>
+            <span className="sr-only">Показати переклад</span>
+          </button>
+        ) : (
+          <p className="text-lg font-semibold">{word.translation}</p>
+        )}
+        <p className="font-serif italic" lang="en">
+          {word.example.en}
+        </p>
         <p
           className={cn(
             'text-sm text-muted-foreground',

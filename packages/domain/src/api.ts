@@ -24,6 +24,7 @@ export const LessonSummary = z.object({
   lesson: z.int(),
   title: z.string(),
   intro: z.string(),
+  minutes: z.int(),
   wordCount: z.int(),
   exerciseCount: z.int(),
 })
@@ -97,6 +98,17 @@ export const PublicExerciseSet = z.discriminatedUnion('type', [
     groups: z.array(z.object({ id: z.string(), title: z.string() })),
     items: z.array(z.object({ id: ItemId, text: z.string() })),
   }),
+  z.object({
+    ...setFields,
+    type: z.literal('personal'),
+    items: z.array(
+      z.object({
+        id: ItemId,
+        prompt: z.string(),
+        starter: z.string().nullish(),
+      }),
+    ),
+  }),
 ])
 export type PublicExerciseSet = z.infer<typeof PublicExerciseSet>
 export type PublicSetOf<T extends PublicExerciseSet['type']> = Extract<
@@ -112,6 +124,7 @@ export const PublicLesson = z.object({
   lesson: z.int(),
   title: z.string(),
   intro: z.string(),
+  minutes: z.int(),
   goals: z.array(z.string()),
   studyTip: z.string(),
   warmUp: z.object({ questions: z.array(Example) }).nullable(),

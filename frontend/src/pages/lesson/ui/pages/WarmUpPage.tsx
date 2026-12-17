@@ -17,17 +17,17 @@ export function WarmUpPage({ lesson, eyebrow }: WarmUpPageProps) {
         не перевіряємо: це розігрів перед уроком.
       </PageHeader>
 
-      <ol className="grid gap-3">
+      <ol className="divide-y border-y">
         {questions.map((question, index) => (
-          <li
-            key={question.en}
-            className="flex items-start gap-4 rounded-xl border bg-card p-5"
-          >
-            <span className="grid size-8 shrink-0 place-items-center rounded-full bg-secondary text-sm font-semibold">
+          <li key={question.en} className="flex items-start gap-4 py-5">
+            <span
+              aria-hidden
+              className="w-6 shrink-0 font-serif text-2xl leading-7 font-semibold text-sage-strong tabular-nums"
+            >
               {index + 1}
             </span>
             <div className="grid flex-1 gap-1">
-              <p className="text-lg font-semibold" lang="en">
+              <p className="font-serif text-xl font-semibold" lang="en">
                 {question.en}
               </p>
               <p className="text-muted-foreground">{question.uk}</p>
@@ -40,20 +40,21 @@ export function WarmUpPage({ lesson, eyebrow }: WarmUpPageProps) {
       {lesson.reviewWords.length > 0 && (
         <section aria-labelledby="review-words" className="grid gap-3">
           <div className="grid gap-1">
-            <h2 id="review-words" className="text-lg">
+            <h2 id="review-words" className="heading text-xl">
               Слова з попередніх уроків
             </h2>
-            <p className="text-muted-foreground">
-              Вони зустрінуться в тексті й вправах. Пригадай переклад.
-            </p>
+            <p>Вони зустрінуться в тексті й вправах. Пригадай переклад.</p>
           </div>
-          <ul className="flex flex-wrap gap-2">
+          <ul className="grid gap-x-8 border-t sm:grid-cols-2">
             {lesson.reviewWords.map((word) => (
-              <li key={word.id} className="rounded-lg bg-secondary px-3 py-2">
-                <span className="font-semibold" lang="en">
+              <li
+                key={word.id}
+                className="flex items-baseline justify-between gap-4 border-b py-2.5"
+              >
+                <span className="font-serif text-lg font-semibold" lang="en">
                   {word.word}
-                </span>{' '}
-                — {word.translation}
+                </span>
+                <span>{word.translation}</span>
               </li>
             ))}
           </ul>

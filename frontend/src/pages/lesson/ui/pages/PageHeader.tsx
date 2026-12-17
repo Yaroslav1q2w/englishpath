@@ -22,15 +22,11 @@ export function PageHeader({
         id={PAGE_TITLE_ID}
         tabIndex={-1}
         lang={titleLang}
-        className="text-3xl outline-none"
+        className="heading text-3xl outline-none sm:text-4xl"
       >
         {title}
       </h1>
-      {children && (
-        <div className="max-w-[65ch] text-lg text-muted-foreground">
-          {children}
-        </div>
-      )}
+      {children && <div className="max-w-[65ch] text-lg">{children}</div>}
     </header>
   )
 }

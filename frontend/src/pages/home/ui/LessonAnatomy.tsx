@@ -1,201 +1,143 @@
-import type { ReactNode } from 'react'
 import { PASS_PERCENT } from '@englishpath/domain'
-import { cn } from 'cn'
-import { Check } from 'lucide-react'
 import { HOME_SECTIONS } from '@/shared/config'
-import { Progress } from '@/shared/ui/progress'
+import { Container } from '@/shared/ui/container'
+
+const STEPS = [
+  {
+    title: 'Граматика',
+    text: 'Правило по частинах: таблиці, приклади з озвучкою, порівняння з українською і шпаргалка з типовими помилками.',
+  },
+  {
+    title: 'Слова',
+    text: 'Двадцять слів теми з транскрипцією і прикладом. Сховай переклад і перевір, що запам’ятав.',
+  },
+  {
+    title: 'Читання і діалог',
+    text: 'Текст і розмова на ці самі слова. Натисни на слово — побачиш переклад.',
+  },
+  {
+    title: 'Практика',
+    text: 'Вправи від вибору слова до цілих речень. Помилився — читаєш пояснення й пробуєш ще раз.',
+  },
+  {
+    title: 'Перевір себе',
+    text: `Тест з нових завдань. Від ${PASS_PERCENT}% урок пройдено й відкривається наступний.`,
+  },
+]
 
 export function LessonAnatomy() {
   return (
     <section
       id={HOME_SECTIONS.lesson}
-      className="grid scroll-mt-24 gap-8 lg:gap-10"
+      className="scroll-mt-16 bg-primary text-primary-foreground"
     >
-      <div className="grid gap-3">
-        <h2 className="heading text-3xl sm:text-4xl">
-          Один урок, п’ять кроків
-        </h2>
-        <p className="max-w-[60ch] text-lg text-muted-foreground">
-          Від правила до власних відповідей. План уроку завжди поруч: відкривай
-          будь-який розділ, а місце в уроці зберігається, навіть якщо закрити
-          вкладку.
-        </p>
-      </div>
-      <ol className="grid gap-4 lg:grid-cols-6">
-        <Step
-          title="Граматика"
-          text="Правило по частинах і простими словами: таблиці, приклади з озвучкою, порівняння з українською."
-          className="lg:col-span-4"
-        >
-          <GrammarPreview />
-        </Step>
-        <Step
-          title="Слова"
-          text="Картки з перекладом і транскрипцією, потім вправи."
-          className="lg:col-span-2"
-        >
-          <WordsPreview />
-        </Step>
-        <Step
-          title="Читання"
-          text="Текст зі словами уроку. Натисни на слово — побачиш переклад."
-          className="lg:col-span-3"
-        >
-          <ReadingPreview />
-        </Step>
-        <Step
-          title="Практика"
-          text="Від вибору перекладу до цілих речень. Помилився — бачиш пояснення й виправляєш."
-          className="lg:col-span-3"
-        >
-          <PracticePreview />
-        </Step>
-        <Step
-          title="Перевір себе"
-          text={`Тест наприкінці уроку. Від ${PASS_PERCENT}% урок пройдено й відкривається наступний.`}
-          className="lg:col-span-6 lg:grid-cols-2 lg:items-center"
-        >
-          <SummaryPreview />
-        </Step>
-      </ol>
+      <Container className="grid gap-8 py-16 lg:py-24">
+        <div className="grid gap-3">
+          <h2 className="heading text-3xl sm:text-4xl">Як побудований урок</h2>
+          <p className="max-w-[60ch] text-lg text-primary-foreground/80">
+            П’ять частин у такому порядку. План уроку завжди ліворуч: можна
+            відкрити будь-яку частину, а місце, де зупинився, збережеться.
+          </p>
+        </div>
+        <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+          <ol className="grid content-start border-t border-primary-foreground/20">
+            {STEPS.map(({ title, text }, index) => (
+              <li
+                key={title}
+                className="grid grid-cols-[2.5rem_1fr] gap-x-3 border-b border-primary-foreground/20 py-5"
+              >
+                <span
+                  aria-hidden
+                  className="font-serif text-2xl font-semibold text-sage tabular-nums"
+                >
+                  {index + 1}
+                </span>
+                <div className="grid gap-1">
+                  <h3 className="text-lg">{title}</h3>
+                  <p className="max-w-[52ch] text-primary-foreground/80">
+                    {text}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <RuleExcerpt />
+        </div>
+      </Container>
     </section>
   )
 }
 
-interface StepProps {
-  title: string
-  text: string
-  className: string
-  children: ReactNode
-}
-
-function Step({ title, text, className, children }: StepProps) {
-  return (
-    <li
-      className={cn(
-        'grid content-between gap-6 rounded-2xl border bg-card p-6 sm:p-8',
-        className,
-      )}
-    >
-      <div className="grid gap-1">
-        <h3 className="heading text-xl">{title}</h3>
-        <p className="max-w-[44ch] text-muted-foreground">{text}</p>
-      </div>
-      <div aria-hidden>{children}</div>
-    </li>
-  )
-}
-
-function WordsPreview() {
-  return (
-    <div className="grid justify-items-center gap-1 rounded-lg bg-secondary px-4 py-8 text-center">
-      <span className="text-4xl font-semibold" lang="en">
-        curly hair
-      </span>
-      <span className="text-muted-foreground">/ˌkɜː.li ˈheə/</span>
-      <span className="text-lg font-semibold text-sage-strong">
-        кучеряве волосся
-      </span>
-    </div>
-  )
-}
-
-const GRAMMAR_ROWS = [
-  { when: 'Зазвичай', start: 'He ', form: 'wears', end: ' glasses.' },
-  { when: 'Зараз', start: 'He ', form: 'is wearing', end: ' a red jacket.' },
+const RULE_ROWS = [
+  {
+    question: 'Що описує?',
+    simple: 'звичку, розпорядок, факт',
+    continuous: 'дію зараз або тимчасову ситуацію',
+  },
+  {
+    question: 'Слова-підказки',
+    simple: 'always, usually, every day',
+    continuous: 'now, at the moment, this week',
+  },
 ]
 
-function GrammarPreview() {
+function RuleExcerpt() {
   return (
-    <div className="grid gap-4">
-      <dl className="grid divide-y rounded-lg border">
-        {GRAMMAR_ROWS.map(({ when, start, form, end }) => (
-          <div
-            key={when}
-            className="grid gap-x-4 p-4 sm:grid-cols-[7rem_1fr] sm:items-baseline"
-          >
-            <dt className="text-sm text-muted-foreground">{when}</dt>
-            <dd className="text-lg" lang="en">
-              {start}
-              <mark className="rounded-sm bg-secondary px-1 font-semibold text-foreground">
-                {form}
-              </mark>
-              {end}
-            </dd>
-          </div>
-        ))}
-      </dl>
-      <p className="flex flex-wrap gap-x-4 gap-y-1" lang="en">
-        <span className="text-destructive line-through">She working now.</span>
-        <span className="text-success">She is working now.</span>
-      </p>
-    </div>
-  )
-}
-
-function ReadingPreview() {
-  return (
-    <div className="grid gap-3 pb-12" lang="en">
-      <p className="text-lg font-semibold">My flatmates</p>
-      <p className="text-lg/8">
-        Max is tall and slim. He has straight hair and a beard. He works in IT
-        and he is very{' '}
-        <span className="relative inline-block">
-          <span className="border-b-2 border-dotted border-sage">
-            hard-working
+    <figure className="grid content-start gap-3">
+      <div className="grid gap-5 rounded-md bg-card p-6 text-card-foreground shadow-lg sm:p-8">
+        <p className="text-sm font-semibold text-sage-strong">
+          Граматика · Правило 3 з 5
+        </p>
+        <h3 className="heading text-2xl">Simple чи Continuous: як вибрати</h3>
+        <p>
+          Обидва часи теперішні, тому українською звучать однаково. Різниця в
+          тому, як ми дивимося на дію: це звичка чи те, що відбувається зараз?
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse text-left text-sm sm:text-base">
+            <thead>
+              <tr className="border-b-2 border-foreground">
+                <th scope="col" className="py-2 pr-3 font-semibold">
+                  <span className="sr-only">Питання</span>
+                </th>
+                <th scope="col" className="py-2 pr-3 font-semibold" lang="en">
+                  Present Simple
+                </th>
+                <th scope="col" className="py-2 font-semibold" lang="en">
+                  Present Continuous
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {RULE_ROWS.map(({ question, simple, continuous }) => (
+                <tr key={question} className="border-b align-top">
+                  <th scope="row" className="py-2.5 pr-3 font-semibold">
+                    {question}
+                  </th>
+                  <td className="py-2.5 pr-3">{simple}</td>
+                  <td className="py-2.5">{continuous}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="border-l-2 border-sage pl-4">
+          <span className="font-semibold">Як в українській. </span>
+          «Вона носить окуляри» і «вона зараз в окулярах» — різні слова. В
+          англійській — різні часи:{' '}
+          <span lang="en">
+            She <strong>wears</strong> glasses
+          </span>{' '}
+          і{' '}
+          <span lang="en">
+            She<strong>’s wearing</strong> glasses
           </span>
-          <span
-            className="absolute top-full left-1/2 mt-1 -translate-x-1/2 rounded-lg border bg-popover px-3 py-1 text-base font-semibold whitespace-nowrap shadow-md"
-            lang="uk"
-          >
-            працьовитий
-          </span>
-        </span>
-        .
-      </p>
-    </div>
-  )
-}
-
-const OPTIONS = [
-  { text: 'сміливий', isAnswer: false },
-  { text: 'сором’язливий', isAnswer: true },
-  { text: 'щедрий', isAnswer: false },
-]
-
-function PracticePreview() {
-  return (
-    <div className="grid gap-3">
-      <span className="text-2xl font-semibold" lang="en">
-        shy
-      </span>
-      <div className="grid gap-2">
-        {OPTIONS.map(({ text, isAnswer }) => (
-          <span
-            key={text}
-            className={cn(
-              'flex min-h-12 items-center justify-between rounded-lg border px-4',
-              isAnswer &&
-                'border-success bg-success-soft font-semibold text-success',
-            )}
-          >
-            {text}
-            {isAnswer && <Check className="size-5" />}
-          </span>
-        ))}
+          .
+        </p>
       </div>
-    </div>
-  )
-}
-
-function SummaryPreview() {
-  return (
-    <div className="grid gap-3">
-      <div className="flex items-baseline justify-between gap-4">
-        <span className="text-4xl font-semibold tabular-nums">86%</span>
-        <span className="font-semibold">Урок пройдено</span>
-      </div>
-      <Progress value={86} />
-    </div>
+      <figcaption className="text-sm text-primary-foreground/70">
+        Фрагмент уроку «Зовнішність і характер», рівень A2
+      </figcaption>
+    </figure>
   )
 }

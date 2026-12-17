@@ -16,6 +16,9 @@ describe('lessonSets', () => {
       'dialogue-1',
       'practice-1',
       'test-1',
+      'review-1',
+      'listening-1',
+      'practice-2',
     ])
   })
 })
@@ -24,14 +27,19 @@ describe('lessonTasks', () => {
   it('numbers items within their exercise and tags them with its type', () => {
     const tasks = lessonTasks(lesson)
 
-    expect(tasks).toHaveLength(19)
+    expect(tasks).toHaveLength(22)
     expect(tasks[1]).toMatchObject({
       setId: 'words-2',
       itemId: '1',
       section: 'words',
       task: { type: 'match', left: 'busy', right: 'зайнятий' },
     })
-    expect(tasks.at(-1)).toMatchObject({ setId: 'test-1', itemId: '8' })
+    expect(tasks.at(-1)).toMatchObject({
+      setId: 'practice-2',
+      itemId: '1',
+      section: 'practice',
+      task: { type: 'personal', sample: 'In my free time I cook.' },
+    })
   })
 
   it('gives every item a unique key', () => {

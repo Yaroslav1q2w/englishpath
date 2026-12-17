@@ -21,23 +21,25 @@ export function PacePlanner() {
   return (
     <section
       id={HOME_SECTIONS.pace}
-      className="grid scroll-mt-24 gap-10 rounded-2xl bg-secondary p-6 sm:p-10 lg:grid-cols-2 lg:gap-16 lg:p-14"
+      className="grid scroll-mt-24 gap-10 lg:grid-cols-2 lg:gap-16"
     >
       <div className="grid content-start gap-8">
         <div className="grid gap-3">
-          <h2 className="heading text-3xl sm:text-4xl">Обери свій темп</h2>
+          <h2 className="heading text-3xl sm:text-4xl">Скільки це триває</h2>
           <p className="max-w-[44ch] text-lg">
             У програмі {LEVEL.level} — {LESSONS} занять. Скільки встигаєш на
             тиждень?
           </p>
         </div>
         <fieldset>
-          <legend className="sr-only">Занять на тиждень</legend>
+          <legend className="mb-3 text-sm font-semibold text-sage-strong">
+            Занять на тиждень
+          </legend>
           <div className="grid max-w-96 grid-cols-3 gap-2">
             {PACES.map((option) => (
               <label
                 key={option}
-                className="heading grid min-h-14 cursor-pointer place-items-center rounded-lg border-2 border-transparent bg-card text-xl transition-colors duration-150 hover:border-sage has-checked:border-primary has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ring"
+                className="heading grid min-h-14 cursor-pointer place-items-center rounded-md border border-input text-xl transition-colors duration-150 hover:bg-accent has-checked:border-primary has-checked:bg-primary has-checked:text-primary-foreground has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ring"
               >
                 <input
                   type="radio"

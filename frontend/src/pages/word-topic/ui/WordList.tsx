@@ -38,14 +38,14 @@ function WordRow({ word }: { word: TopicWord }) {
           lang="en"
           className="flex flex-wrap items-baseline gap-x-3 md:block"
         >
-          <p className="text-lg font-semibold">{word.word}</p>
+          <p className="font-serif text-xl font-semibold">{word.word}</p>
           <p className="text-muted-foreground">{word.ipa}</p>
         </div>
-        <p className="text-lg font-semibold text-sage-strong">
-          {word.translation}
-        </p>
+        <p className="text-lg font-semibold">{word.translation}</p>
         <div className="mt-2 md:mt-0">
-          <p lang="en">{word.example.en}</p>
+          <p lang="en" className="font-serif italic">
+            {word.example.en}
+          </p>
           <p className="text-muted-foreground">{word.example.uk}</p>
         </div>
       </div>

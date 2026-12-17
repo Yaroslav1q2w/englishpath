@@ -43,17 +43,21 @@ export function RoundSummary({
     <>
       <div className="my-auto grid gap-8">
         <div className="grid gap-2">
-          <h1 ref={headingRef} tabIndex={-1} className="text-4xl outline-none">
+          <h1
+            ref={headingRef}
+            tabIndex={-1}
+            className="heading text-4xl outline-none"
+          >
             {wordCount(total)} пройдено
           </h1>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg">
             {repeated.length === 0
               ? 'Усі слова відомі з першого разу.'
               : `З першого разу — ${total - repeated.length} з ${total}.`}
           </p>
         </div>
-        <section className="grid gap-3 rounded-2xl bg-secondary p-6">
-          <h2 className="text-lg">
+        <section className="grid gap-3 border-t-2 border-foreground pt-5">
+          <h2 className="heading text-xl">
             {known === level.words.length
               ? `Тему «${level.name}» пройдено`
               : `Тема «${level.name}»`}
@@ -62,7 +66,7 @@ export function RoundSummary({
         </section>
         {repeated.length > 0 && (
           <section className="grid gap-3">
-            <h2 className="text-lg">Варто повторити</h2>
+            <h2 className="heading text-xl">Варто повторити</h2>
             <ul className="border-b">
               {repeated.map((word) => (
                 <li
@@ -70,7 +74,7 @@ export function RoundSummary({
                   className="flex items-center gap-4 border-t py-3"
                 >
                   <SpeakButton text={word.word} />
-                  <p lang="en" className="font-semibold">
+                  <p lang="en" className="font-serif text-lg font-semibold">
                     {word.word}
                   </p>
                   <p className="ml-auto text-right text-sage-strong">

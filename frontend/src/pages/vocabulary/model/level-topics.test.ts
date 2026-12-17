@@ -1,5 +1,5 @@
 import { foodSummary, homeSummary, numbersSummary } from '@/test/topic.fixture'
-import { levelProgress, topicsOfLevel } from './level-topics'
+import { currentTopic, levelProgress, topicsOfLevel } from './level-topics'
 
 const topics = [homeSummary, foodSummary, numbersSummary]
 
@@ -30,5 +30,25 @@ describe('levelProgress', () => {
       words: 6,
       knownWords: 2,
     })
+  })
+})
+
+describe('currentTopic', () => {
+  const a1 = topicsOfLevel(topics, 'A1')
+
+  it('is the unfinished topic of the latest known word', () => {
+    expect(currentTopic(a1, new Set(['bed-noun', 'apple-noun']))?.id).toBe(
+      'food',
+    )
+  })
+
+  it('is none before the level is started', () => {
+    expect(currentTopic(a1, new Set())).toBeUndefined()
+  })
+
+  it('is none when every topic is passed', () => {
+    const known = new Set(a1.flatMap(({ wordIds }) => wordIds))
+
+    expect(currentTopic(a1, known)).toBeUndefined()
   })
 })

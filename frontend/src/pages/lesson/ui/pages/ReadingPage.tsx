@@ -26,11 +26,11 @@ export function ReadingPage({ lesson, eyebrow }: ReadingPageProps) {
           Прослухати текст
         </ListenButton>
       </div>
-      <article className="rounded-2xl border bg-card p-6 sm:p-10">
+      <article className="border-y py-8">
         <MarkedParagraphs
           text={text}
           words={words}
-          className="max-w-[65ch] text-lg leading-[1.875rem]"
+          className="max-w-[62ch] font-serif text-xl leading-9"
         />
       </article>
     </div>

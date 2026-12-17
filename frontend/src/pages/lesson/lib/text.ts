@@ -1,10 +1,20 @@
-import { type PartOfSpeech, parseReadingText } from '@englishpath/domain'
+import {
+  type PartOfSpeech,
+  type PublicLesson,
+  parseReadingText,
+} from '@englishpath/domain'
 
 // "[worked](work-verb) hard" -> "worked hard", for reading aloud.
 export function plainParagraphs(text: string): string[] {
   return parseReadingText(text).map((segments) =>
     segments.map((segment) => segment.text).join(''),
   )
+}
+
+export function spokenLines(
+  dialogue: NonNullable<PublicLesson['dialogue']>,
+): string[] {
+  return dialogue.lines.map(({ text }) => plainParagraphs(text).join(' '))
 }
 
 export const PART_OF_SPEECH: Record<PartOfSpeech, string> = {

@@ -28,6 +28,7 @@ export function isAnswerComplete(
       return answer.right !== ''
     case 'fill_gap':
     case 'write_sentence':
+    case 'personal':
       return answer.text.trim() !== ''
     case 'build_sentence':
       return 'words' in item && answer.words.length === item.words.length

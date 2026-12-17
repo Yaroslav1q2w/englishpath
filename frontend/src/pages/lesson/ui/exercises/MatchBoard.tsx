@@ -73,7 +73,7 @@ export function MatchBoard({
   )
 
   return (
-    <div className="grid gap-4 rounded-xl border bg-card p-4 sm:p-6">
+    <div className="grid gap-4 border-y py-5">
       <p className="text-sm text-muted-foreground">
         Вибери пару праворуч для виділеного пункту. Щоб узяти інший пункт,
         натисни на нього.
@@ -153,7 +153,7 @@ function PairNumber({ value }: { value: number }) {
   return (
     <span
       aria-hidden
-      className="grid size-6 shrink-0 place-items-center rounded-full bg-secondary text-sm font-semibold text-secondary-foreground"
+      className="grid size-6 shrink-0 place-items-center font-serif font-semibold text-sage-strong"
     >
       {value}
     </span>

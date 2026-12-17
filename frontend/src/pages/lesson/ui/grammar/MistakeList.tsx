@@ -8,12 +8,9 @@ export function MistakeList({
   mistakes: Grammar['commonMistakes']
 }) {
   return (
-    <ul className="grid gap-3 md:grid-cols-2">
+    <ul className="divide-y border-y">
       {mistakes.map((mistake) => (
-        <li
-          key={mistake.wrong}
-          className="grid content-start gap-1 rounded-xl border bg-card p-5"
-        >
+        <li key={mistake.wrong} className="grid content-start gap-1 py-4">
           <p className="flex gap-2 text-destructive">
             <X className="mt-0.5 size-5 shrink-0" aria-label="Неправильно:" />
             <s lang="en">{mistake.wrong}</s>
@@ -27,7 +24,7 @@ export function MistakeList({
               <Emphasis text={mistake.right} />
             </span>
           </p>
-          <p className="pl-7 text-sm text-muted-foreground">{mistake.note}</p>
+          <p className="pl-7 text-sm">{mistake.note}</p>
         </li>
       ))}
     </ul>

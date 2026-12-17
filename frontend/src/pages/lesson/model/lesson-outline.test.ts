@@ -41,10 +41,13 @@ describe('lessonOutline', () => {
       outline.map(({ title, pages }) => [title, pages.map(({ id }) => id)]),
     ).toEqual([
       ['Початок', ['overview', 'warm-up']],
+      ['Повторення', ['review-1']],
       ['Граматика', ['rule-1', 'rule-2', 'cheat-sheet']],
       ['Слова', ['words', 'words-1']],
       ['Граматика на практиці', ['grammar-1']],
       ['Читання', ['reading']],
+      ['Діалог', ['listening-1', 'dialogue']],
+      ['Практика', ['practice-1']],
       ['Перевір себе', ['test']],
     ])
   })
@@ -117,7 +120,7 @@ describe('resumePage', () => {
   it('opens the first page that is not done', () => {
     const session = { ...EMPTY_SESSION, visited: ['overview', 'warm-up'] }
 
-    expect(resumePage(outline, lessonFixture, session).id).toBe('rule-1')
+    expect(resumePage(outline, lessonFixture, session).id).toBe('review-1')
   })
 })
 

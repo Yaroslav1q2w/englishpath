@@ -1,5 +1,4 @@
 import type { PublicLesson } from '@englishpath/domain'
-import { Lightbulb } from 'lucide-react'
 import { Emphasis } from '../grammar/Emphasis'
 import { GrammarTable } from '../grammar/GrammarTable'
 import { MistakeList } from '../grammar/MistakeList'
@@ -24,23 +23,19 @@ export function CheatSheetPage({ lesson, eyebrow }: CheatSheetPageProps) {
 
       {grammar.commonMistakes.length > 0 && (
         <section className="grid gap-3">
-          <h2 className="text-xl">Типові помилки</h2>
+          <h2 className="heading text-xl">Типові помилки</h2>
           <MistakeList mistakes={grammar.commonMistakes} />
         </section>
       )}
 
       {grammar.tip && (
-        <aside className="flex gap-4 rounded-xl bg-secondary p-5">
-          <Lightbulb
-            className="mt-0.5 size-5 shrink-0 text-sage-strong"
-            aria-hidden
-          />
-          <div className="grid gap-1">
-            <h2 className="text-base">Щоб запам’ятати</h2>
-            <p className="leading-relaxed">
-              <Emphasis text={grammar.tip} />
-            </p>
-          </div>
+        <aside className="grid max-w-[65ch] gap-1 rounded-r-md border-l-2 border-sage-strong bg-secondary py-3 pr-4 pl-4">
+          <h2 className="text-sm font-semibold text-sage-strong">
+            Щоб запам’ятати
+          </h2>
+          <p className="leading-relaxed">
+            <Emphasis text={grammar.tip} />
+          </p>
         </aside>
       )}
     </div>

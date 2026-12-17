@@ -10,6 +10,7 @@ function summary(unit: number, lesson: number): LessonSummary {
     lesson,
     title: `API ${unit}.${lesson}`,
     intro: '',
+    minutes: 80,
     wordCount: 20,
     exerciseCount: 10,
   }

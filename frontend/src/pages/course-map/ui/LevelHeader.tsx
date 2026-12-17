@@ -26,11 +26,9 @@ export function LevelHeader({
         <h1 className="heading text-4xl sm:text-6xl">
           {course.level} <span className="text-sage-strong">{course.name}</span>
         </h1>
-        <p className="max-w-[52ch] text-lg text-muted-foreground">
-          {course.outcome}
-        </p>
+        <p className="max-w-[52ch] text-lg">{course.outcome}</p>
       </div>
-      <div className="grid gap-5 rounded-2xl bg-secondary p-6">
+      <div className="grid gap-5 border-t-2 border-foreground pt-5">
         {isAvailable ? (
           <LevelProgress {...progress} />
         ) : (
@@ -54,11 +52,7 @@ function LevelProgress({ passed, total }: { passed: number; total: number }) {
         </span>{' '}
         пройдено з {total}
       </p>
-      <Progress
-        value={(passed / total) * 100}
-        className="bg-card"
-        aria-hidden
-      />
+      <Progress value={(passed / total) * 100} aria-hidden />
     </div>
   )
 }

@@ -27,7 +27,7 @@ export function PlannedUnits({ title, units }: PlannedUnitsProps) {
               )}
             </div>
             {unit.lessons.length > 0 && (
-              <ul className="grid gap-3 border-l-2 border-secondary pl-4">
+              <ul className="grid gap-3 border-l-2 border-sage/40 pl-4">
                 {unit.lessons.map(
                   (item) =>
                     item.type === 'planned' && (

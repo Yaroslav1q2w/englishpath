@@ -62,19 +62,21 @@ export function LessonLayout({
           </Sheet>
           <Link
             to={paths.course(lesson.level)}
-            className="hidden items-center gap-2 rounded-lg px-2 py-2 font-semibold hover:bg-accent lg:flex"
+            className="hidden items-center gap-2 rounded-md px-2 py-2 font-semibold decoration-sage decoration-2 underline-offset-4 hover:underline lg:flex"
           >
             <ArrowLeft className="size-5" aria-hidden />
             До курсу
           </Link>
           <div className="min-w-0 flex-1 lg:border-l lg:pl-4">
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-sage-strong">
               {lesson.level} · Юніт {lesson.unit} · Урок {lesson.lesson}
             </p>
-            <p className="truncate font-semibold">{lesson.title}</p>
+            <p className="truncate font-serif text-lg font-semibold">
+              {lesson.title}
+            </p>
           </div>
           <div className="hidden w-56 gap-1.5 sm:grid">
-            <p className="text-right text-sm text-muted-foreground tabular-nums">
+            <p className="text-right text-sm text-sage-strong tabular-nums">
               Зроблено {done} з {total}
             </p>
             <Progress
@@ -116,21 +118,22 @@ function Pager({
   previous: OutlinePage | undefined
   next: OutlinePage | undefined
 }) {
-  const linkStyle =
-    'grid gap-0.5 rounded-xl border bg-card px-5 py-4 transition-colors duration-150 hover:bg-accent'
+  const linkStyle = 'group grid content-start gap-1 rounded-md py-2'
+  const titleStyle =
+    'font-serif text-lg font-semibold decoration-sage decoration-2 underline-offset-4 group-hover:underline'
 
   return (
     <nav
       aria-label="Сусідні пункти"
-      className="mt-14 grid gap-3 border-t pt-8 sm:grid-cols-2"
+      className="mt-14 grid gap-4 border-t pt-6 sm:grid-cols-2"
     >
       {previous && (
         <Link to={paths.lesson(lessonId, previous.id)} className={linkStyle}>
-          <span className="flex items-center gap-1 text-sm text-muted-foreground">
+          <span className="flex items-center gap-1 text-sm text-sage-strong">
             <ArrowLeft className="size-4" aria-hidden />
             Назад
           </span>
-          <span className="font-semibold">{previous.title}</span>
+          <span className={titleStyle}>{previous.title}</span>
         </Link>
       )}
       {next && (
@@ -138,11 +141,11 @@ function Pager({
           to={paths.lesson(lessonId, next.id)}
           className={`${linkStyle} text-right sm:col-start-2`}
         >
-          <span className="flex items-center justify-end gap-1 text-sm text-muted-foreground">
+          <span className="flex items-center justify-end gap-1 text-sm text-sage-strong">
             Далі
             <ArrowRight className="size-4" aria-hidden />
           </span>
-          <span className="font-semibold">{next.title}</span>
+          <span className={titleStyle}>{next.title}</span>
         </Link>
       )}
     </nav>

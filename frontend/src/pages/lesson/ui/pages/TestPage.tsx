@@ -83,7 +83,7 @@ export function TestPage({ lesson, eyebrow }: TestPageProps) {
       {score ? (
         <TestResult lesson={lesson} score={score} onRetake={retake} />
       ) : (
-        <p className="rounded-xl bg-secondary px-5 py-4">
+        <p className="max-w-[65ch] border-l-2 border-sage py-1 pl-4">
           Відповіді й пояснення побачиш після завершення тесту. Не поспішай:
           тест можна пройти ще раз, а зберігається найкращий результат.
         </p>
@@ -96,10 +96,10 @@ export function TestPage({ lesson, eyebrow }: TestPageProps) {
           className="grid gap-4"
         >
           <div className="grid gap-1">
-            <h2 id={`${set.id}-title`} className="text-xl">
+            <h2 id={`${set.id}-title`} className="heading text-xl">
               {index + 1}. {set.title}
             </h2>
-            <p className="text-muted-foreground">{set.instruction}</p>
+            <p>{set.instruction}</p>
           </div>
           <ExerciseItems
             set={set}
@@ -159,12 +159,14 @@ function TestResult({ lesson, score, onRetake }: TestResultProps) {
   return (
     <section
       aria-labelledby="test-result"
-      className="grid gap-5 rounded-2xl bg-secondary p-6 sm:p-8"
+      className="grid gap-5 border-y-2 border-foreground py-6"
     >
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h2 id="test-result" className="grid gap-1">
-          <span className="text-5xl tabular-nums">{score.percent}%</span>{' '}
-          <span className="text-2xl">
+          <span className="font-serif text-6xl tabular-nums">
+            {score.percent}%
+          </span>{' '}
+          <span className="heading text-2xl">
             {score.passed ? 'Урок пройдено' : 'Ще трохи'}
           </span>
         </h2>

@@ -40,7 +40,8 @@ export interface OutlineSection {
 export const rulePageId = (number: number) => `rule-${number}`
 
 // The rule comes before the words: its examples are short and translated, while
-// the grammar exercises already use the new words.
+// the grammar exercises already use the new words. Listening comes before the
+// dialogue page: first by ear, then with the text.
 export function lessonOutline(lesson: PublicLesson): OutlineSection[] {
   const exercisesOf = (section: Section): OutlinePage[] =>
     lesson.exercises
@@ -55,6 +56,7 @@ export function lessonOutline(lesson: PublicLesson): OutlineSection[] {
       ...info('overview', 'Огляд уроку'),
       ...(lesson.warmUp ? info('warm-up', 'Розминка') : []),
     ]),
+    section('review', 'Повторення', exercisesOf('review')),
     section('grammar', 'Граматика', [
       ...lesson.grammar.points.map((point, index): OutlinePage => ({
         kind: 'rule',
@@ -79,7 +81,8 @@ export function lessonOutline(lesson: PublicLesson): OutlineSection[] {
       ...exercisesOf('reading'),
     ]),
     section('dialogue', 'Діалог', [
-      ...(lesson.dialogue ? info('dialogue', 'Діалог') : []),
+      ...exercisesOf('listening'),
+      ...(lesson.dialogue ? info('dialogue', 'Текст діалогу') : []),
       ...exercisesOf('dialogue'),
     ]),
     section('practice', 'Практика', exercisesOf('practice')),

@@ -30,6 +30,7 @@ export function answerText(
       return answer.right
     case 'fill_gap':
     case 'write_sentence':
+    case 'personal':
       return answer.text
     case 'build_sentence':
       return answer.words.join(' ')

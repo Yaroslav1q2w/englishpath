@@ -23,7 +23,7 @@ function TopicSkeleton() {
     <Container className="py-8 sm:py-12">
       <div role="status" className="grid gap-12 lg:gap-16">
         <span className="sr-only">Завантаження слів…</span>
-        <Skeleton className="h-56 rounded-2xl" />
+        <Skeleton className="h-56" />
         <div className="grid gap-4 lg:ml-40">
           <Skeleton className="h-20" />
           <Skeleton className="h-20" />

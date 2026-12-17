@@ -8,6 +8,7 @@ function lesson(number: number, title: string): LessonSummary {
     lesson: number,
     title,
     intro: `Про що урок ${number}.`,
+    minutes: 80,
     wordCount: 20,
     exerciseCount: 10,
   }

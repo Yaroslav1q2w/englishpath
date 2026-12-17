@@ -54,37 +54,40 @@ function RuleIntro({ lesson }: { lesson: PublicLesson }) {
   return (
     <section
       aria-labelledby="grammar-topic"
-      className="grid gap-4 rounded-2xl bg-secondary p-6 sm:p-8"
+      className="grid gap-5 border-t-2 border-foreground pt-5"
     >
       <div className="grid gap-2">
         <p className="text-sm font-semibold text-sage-strong">Тема уроку</p>
-        <h2 id="grammar-topic" className="text-2xl">
+        <h2 id="grammar-topic" className="heading text-2xl">
           {grammar.topic}
         </h2>
         <p className="max-w-[65ch] text-lg">{grammar.summary}</p>
       </div>
-      <ol
-        aria-label="Частини правила"
-        className="grid list-decimal gap-1 pl-6 marker:text-sage-strong"
-      >
-        {grammar.points.map((point, index) => (
-          <li key={point.title}>
+      <ol aria-label="Частини правила" className="grid border-t">
+        {[
+          ...grammar.points.map((point, index) => ({
+            title: point.title,
+            pageId: rulePageId(index + 1),
+          })),
+          { title: 'Шпаргалка', pageId: 'cheat-sheet' },
+        ].map(({ title, pageId }, index) => (
+          <li key={pageId} className="border-b">
             <Link
-              to={paths.lesson(lesson.id, rulePageId(index + 1))}
-              className="text-sage-strong underline decoration-sage underline-offset-4 hover:decoration-sage-strong"
+              to={paths.lesson(lesson.id, pageId)}
+              className="group grid grid-cols-[2rem_1fr] items-baseline py-2.5"
             >
-              {point.title}
+              <span
+                aria-hidden
+                className="font-serif font-semibold text-sage-strong tabular-nums"
+              >
+                {index + 1}
+              </span>
+              <span className="decoration-sage decoration-2 underline-offset-4 group-hover:underline">
+                {title}
+              </span>
             </Link>
           </li>
         ))}
-        <li>
-          <Link
-            to={paths.lesson(lesson.id, 'cheat-sheet')}
-            className="text-sage-strong underline decoration-sage underline-offset-4 hover:decoration-sage-strong"
-          >
-            Шпаргалка
-          </Link>
-        </li>
       </ol>
     </section>
   )

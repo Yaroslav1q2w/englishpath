@@ -26,6 +26,7 @@ export const lessonFixture: PublicLesson = {
   lesson: 1,
   title: firstLesson.title,
   intro: 'Про звички.',
+  minutes: 80,
   goals: ['Розповісти про свій тиждень.'],
   studyTip: 'Складай речення про себе.',
   warmUp: {
@@ -74,8 +75,26 @@ export const lessonFixture: PublicLesson = {
     tip: 'Хто діє — he? Тоді -s.',
   },
   reading: { title: 'My week', text: 'I [cook](cook-verb) every day.' },
-  dialogue: null,
+  dialogue: {
+    title: 'At work',
+    situation: 'Двоє колег говорять про тиждень.',
+    lines: [
+      { speaker: 'Ann', text: 'Are you busy?', uk: 'Ти зайнятий?' },
+      {
+        speaker: 'Ben',
+        text: 'Yes, I [cook](cook-verb) today.',
+        uk: 'Так, сьогодні я готую.',
+      },
+    ],
+    phrases: [],
+  },
   exercises: [
+    {
+      ...setFields('review-1', 'Пам’ятаєш урок 1?'),
+      type: 'fill_gap',
+      bank: [],
+      items: [{ id: '1', sentence: 'I ___ cook.', hint: 'зазвичай' }],
+    },
     {
       ...setFields('words-1', 'Вибери переклад'),
       type: 'choose',
@@ -107,6 +126,22 @@ export const lessonFixture: PublicLesson = {
       items: [{ id: '1', sentence: 'She ___ every day.', hint: 'cook' }],
     },
     {
+      ...setFields('listening-1', 'Послухай: про що розмова?'),
+      type: 'true_false',
+      items: [{ id: '1', statement: 'Ben cooks today.' }],
+    },
+    {
+      ...setFields('practice-1', 'Про себе'),
+      type: 'personal',
+      items: [
+        {
+          id: '1',
+          prompt: 'Що ти зазвичай робиш увечері?',
+          starter: 'In the evening I usually …',
+        },
+      ],
+    },
+    {
       ...setFields('test-1', 'Тест'),
       type: 'true_false',
       items: ['A', 'B', 'C', 'D', 'E'].map((letter, index) => ({
@@ -122,6 +157,9 @@ export const correctAnswers: Record<string, Answer> = {
   'words-1/1': { type: 'choose', optionId: 'a' },
   'words-1/2': { type: 'choose', optionId: 'b' },
   'grammar-1/1': { type: 'fill_gap', text: 'cooks' },
+  'review-1/1': { type: 'fill_gap', text: 'usually' },
+  'listening-1/1': { type: 'true_false', value: true },
+  'practice-1/1': { type: 'personal', text: 'In the evening I usually read.' },
   ...Object.fromEntries(
     [1, 2, 3, 4, 5].map((id) => [
       `test-1/${id}`,

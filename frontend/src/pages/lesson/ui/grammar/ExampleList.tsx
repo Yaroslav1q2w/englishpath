@@ -9,19 +9,16 @@ export function ExampleList({ examples }: { examples: Example[] }) {
 
   return (
     <section className="grid gap-3">
-      <h2 id={titleId} className="text-xl">
+      <h2 id={titleId} className="heading text-xl">
         Приклади
       </h2>
-      <ul
-        aria-labelledby={titleId}
-        className="divide-y rounded-xl border bg-card"
-      >
+      <ul aria-labelledby={titleId} className="divide-y border-y">
         {examples.map((example) => {
           const sentence = plainText(example.en)
           return (
-            <li key={example.en} className="flex items-center gap-4 px-5 py-3">
+            <li key={example.en} className="flex items-center gap-4 py-3">
               <div className="grid flex-1 gap-0.5">
-                <span lang="en" className="text-lg">
+                <span lang="en" className="font-serif text-lg">
                   <Emphasis text={example.en} />
                 </span>
                 <span className="text-muted-foreground">{example.uk}</span>

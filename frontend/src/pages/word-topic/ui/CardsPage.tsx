@@ -39,7 +39,7 @@ function CardsSkeleton() {
     >
       <span className="sr-only">Завантаження карток…</span>
       <Skeleton className="h-8" />
-      <Skeleton className="h-96 rounded-2xl" />
+      <Skeleton className="h-96" />
       <Skeleton className="h-12" />
     </div>
   )

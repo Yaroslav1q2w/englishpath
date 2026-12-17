@@ -89,4 +89,29 @@ describe('toPublicSet', () => {
     expect(withBank).toMatchObject({ bank: ['know', 'works'] })
     expect(withoutBank).toMatchObject({ bank: [] })
   })
+
+  it('keeps the sample of an answer about yourself for after the check', () => {
+    const set = toPublicSet('practice-3', {
+      ...fields,
+      section: 'practice',
+      type: 'personal',
+      items: [
+        {
+          prompt: 'Який твій друг?',
+          starter: 'My friend is …',
+          sample: 'My friend is very kind.',
+        },
+      ],
+    })
+
+    expect(set).toEqual({
+      ...fields,
+      id: 'practice-3',
+      section: 'practice',
+      type: 'personal',
+      items: [
+        { id: '1', prompt: 'Який твій друг?', starter: 'My friend is …' },
+      ],
+    })
+  })
 })

@@ -42,7 +42,11 @@ describe('Lessons API (e2e)', () => {
         'a2-u01-l01',
         'a2-u01-l02',
       ])
-      expect(lessons[0]).toMatchObject({ wordCount: 20, exerciseCount: 18 })
+      expect(lessons[0]).toMatchObject({
+        minutes: 85,
+        wordCount: 20,
+        exerciseCount: 23,
+      })
     })
   })
 
@@ -52,28 +56,34 @@ describe('Lessons API (e2e)', () => {
 
       const lesson = PublicLesson.parse(response.body)
       expect(lesson.title).toBe('Мій звичайний тиждень')
-      expect(lesson.exercises[0]).toMatchObject({
-        id: 'words-1',
-        section: 'words',
-        items: expect.arrayContaining([
-          expect.objectContaining({ id: '1', prompt: 'usually' }),
-        ]),
-      })
+      expect(lesson.exercises.slice(0, 2)).toMatchObject([
+        { id: 'review-1', section: 'review' },
+        {
+          id: 'words-1',
+          section: 'words',
+          items: expect.arrayContaining([
+            expect.objectContaining({ id: '1', prompt: 'usually' }),
+          ]),
+        },
+      ])
     })
 
-    it('does not send answers and explanations', async () => {
-      const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
+    it.each(['a2-u01-l01', 'a2-u01-l02'])(
+      'does not send answers, samples and explanations of %s',
+      async (lessonId) => {
+        const { body } = await get(`/api/lessons/${lessonId}`).expect(200)
 
-      expect(JSON.stringify(body.exercises)).not.toMatch(
-        /"(answer|accepted|alternatives|explanation|group)"/,
-      )
-    })
+        expect(JSON.stringify(body.exercises)).not.toMatch(
+          /"(answer|accepted|alternatives|explanation|group|sample)"/,
+        )
+      },
+    )
 
     it('does not send lines to put in order in their right order', async () => {
       const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
 
       const frequency = PublicLesson.parse(body).exercises.find(
-        ({ id }) => id === 'words-3',
+        ({ id }) => id === 'grammar-4',
       )
       expect(frequency).toMatchObject({ type: 'order' })
       expect(frequency?.items[0]).not.toMatchObject({
@@ -106,7 +116,7 @@ describe('Lessons API (e2e)', () => {
 
   describe('POST /api/lessons/:lessonId/answers', () => {
     const negation = {
-      setId: 'grammar-4',
+      setId: 'grammar-6',
       itemId: '1',
       answer: { type: 'write_sentence', text: 'She does not  cook dinner' },
     }
@@ -123,7 +133,7 @@ describe('Lessons API (e2e)', () => {
 
       expect(CheckAnswersResult.parse(response.body).results).toEqual([
         {
-          setId: 'grammar-4',
+          setId: 'grammar-6',
           itemId: '1',
           correct: true,
           correctAnswer: {

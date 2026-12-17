@@ -7,6 +7,7 @@ export function lessonFixture(): Record<string, any> {
     lesson: 1,
     title: 'Мій тиждень',
     intro: 'Про звички.',
+    minutes: 60,
     goals: ['Розповісти про свій тиждень.'],
     studyTip: 'Складай речення про себе.',
     warmUp: {
@@ -164,6 +165,35 @@ export function lessonFixture(): Record<string, any> {
           ],
           answer: 'b',
         })),
+      },
+      {
+        section: 'review',
+        type: 'fill_gap',
+        title: 'Повтори',
+        instruction: 'Встав слово.',
+        items: [
+          { sentence: 'I ___ cook.', hint: 'зазвичай', accepted: ['usually'] },
+        ],
+      },
+      {
+        section: 'listening',
+        type: 'true_false',
+        title: 'Послухай',
+        instruction: 'Послухай діалог.',
+        items: [{ statement: 'Ben is busy.', answer: true }],
+      },
+      {
+        section: 'practice',
+        type: 'personal',
+        title: 'Про себе',
+        instruction: 'Напиши про себе.',
+        items: [
+          {
+            prompt: 'Що ти робиш у вільний час?',
+            starter: 'In my free time I …',
+            sample: 'In my free time I cook.',
+          },
+        ],
       },
     ],
   }

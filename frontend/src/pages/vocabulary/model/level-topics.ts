@@ -3,6 +3,7 @@ import {
   type Level,
   type TopicSummary,
   countKnown,
+  nextTopic,
   topicStatus,
 } from '@englishpath/domain'
 
@@ -43,4 +44,12 @@ export function levelProgress(
     words: wordIds.length,
     knownWords: countKnown(wordIds, known),
   }
+}
+
+export function currentTopic(
+  topics: readonly LevelTopic[],
+  known: KnownWords,
+): LevelTopic | undefined {
+  const isStarted = topics.some(({ wordIds }) => countKnown(wordIds, known) > 0)
+  return isStarted ? nextTopic(topics, known) : undefined
 }

@@ -113,11 +113,12 @@ export type Grammar = z.infer<typeof Grammar>
 export const Option = z.strictObject({ id: NonEmpty, text: NonEmpty })
 export type Option = z.infer<typeof Option>
 
-// The order is the order of the lesson outline.
 export const SECTIONS = [
-  'words',
+  'review',
   'grammar',
+  'words',
   'reading',
+  'listening',
   'dialogue',
   'practice',
   'test',
@@ -208,6 +209,13 @@ const OrderItem = z
 const CategorizeItem = z.strictObject({
   text: NonEmpty,
   group: NonEmpty,
+  explanation: Explanation,
+})
+
+const PersonalItem = z.strictObject({
+  prompt: NonEmpty,
+  starter: z.string().nullish(),
+  sample: NonEmpty,
   explanation: Explanation,
 })
 
@@ -318,6 +326,12 @@ const CategorizeSet = z
     }
   })
 
+const PersonalSet = z.strictObject({
+  ...setFields,
+  type: z.literal('personal'),
+  items: items(PersonalItem),
+})
+
 export const ExerciseSet = z.discriminatedUnion('type', [
   ChooseSet,
   TrueFalseSet,
@@ -327,6 +341,7 @@ export const ExerciseSet = z.discriminatedUnion('type', [
   BuildSentenceSet,
   OrderSet,
   CategorizeSet,
+  PersonalSet,
 ])
 export type ExerciseSet = z.infer<typeof ExerciseSet>
 export type ExerciseType = ExerciseSet['type']
@@ -348,6 +363,7 @@ export const Lesson = z
     lesson: z.int().min(1).max(4),
     title: NonEmpty,
     intro: NonEmpty,
+    minutes: z.int().min(10).max(180),
     goals: z.array(NonEmpty).min(1).max(6),
     studyTip: NonEmpty,
     warmUp: z
@@ -385,13 +401,29 @@ export const Lesson = z
       ])
     }
 
-    const testItems = lesson.exercises
-      .filter(({ section }) => section === 'test')
-      .reduce((count, set) => count + set.items.length, 0)
+    const testSets = lesson.exercises.filter(
+      ({ section }) => section === 'test',
+    )
+    const testItems = testSets.reduce(
+      (count, set) => count + set.items.length,
+      0,
+    )
     if (testItems < MIN_TEST_ITEMS) {
       report(ctx, [
         `the test needs at least ${MIN_TEST_ITEMS} items, found ${testItems}`,
       ])
+    }
+    if (testSets.some(({ type }) => type === 'personal')) {
+      report(ctx, [
+        'the test can\'t have "personal" sets: they have no right answer',
+      ])
+    }
+
+    const hasListening = lesson.exercises.some(
+      ({ section }) => section === 'listening',
+    )
+    if (hasListening && !lesson.dialogue) {
+      report(ctx, ['"listening" sets need a dialogue to listen to'])
     }
   })
 export type Lesson = z.infer<typeof Lesson>

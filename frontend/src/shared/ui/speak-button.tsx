@@ -19,7 +19,7 @@ export function SpeakButton({ text, label, className }: SpeakButtonProps) {
       aria-label={label ?? `Прослухати ${text}`}
       onClick={() => speak(text)}
       className={cn(
-        'grid size-11 shrink-0 place-items-center rounded-full bg-secondary text-sage-strong transition-colors duration-150 hover:bg-primary hover:text-primary-foreground',
+        'grid size-11 shrink-0 place-items-center rounded-full border text-sage-strong transition-colors duration-150 hover:border-primary hover:bg-primary hover:text-primary-foreground',
         className,
       )}
     >

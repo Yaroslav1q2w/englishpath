@@ -62,16 +62,14 @@ export function TopicLoader({ skeleton, children }: TopicLoaderProps) {
   const { levels } = topic.data
   const current = levels.find((item) => item.level === level)
   if (!current) {
-    const [easiest] = levels
     return (
       <Container className="py-24 sm:py-32">
         <Message
-          title={`У темі «${easiest.name}» ще немає слів ${level}`}
+          title={`На рівні ${level} теми «${levels[0].name}» немає`}
+          text="Кожна тема відкривається в межах свого рівня."
           action={
             <Button asChild>
-              <Link to={paths.topic(easiest.level, topicId)}>
-                Перейти до {easiest.level}
-              </Link>
+              <Link to={paths.words(level)}>Теми {level}</Link>
             </Button>
           }
         />

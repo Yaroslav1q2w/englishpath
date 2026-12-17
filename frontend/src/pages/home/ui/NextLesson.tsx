@@ -6,6 +6,7 @@ import { Link } from 'react-router'
 import { lessonQueries } from '@/entities/lesson'
 import { useBestPercents } from '@/entities/lesson-progress'
 import { paths } from '@/shared/config'
+import { formatDuration } from '@/shared/lib/duration'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import { Skeleton } from '@/shared/ui/skeleton'
@@ -18,7 +19,7 @@ export function NextLesson() {
     return (
       <div role="status">
         <span className="sr-only">Завантаження уроку…</span>
-        <Skeleton className="h-80 rounded-2xl" />
+        <Skeleton className="h-96 rounded-md" />
       </div>
     )
   }
@@ -70,36 +71,63 @@ interface LessonPanelProps {
 
 function LessonPanel({ lesson, isFirst }: LessonPanelProps) {
   return (
-    <section
-      aria-labelledby="next-lesson"
-      className="grid gap-8 rounded-2xl border bg-card p-6 sm:p-8"
-    >
-      <div className="flex items-center justify-between gap-4 text-sm font-medium text-sage-strong">
-        <p>{isFirst ? 'Твій перший урок' : 'Твій наступний урок'}</p>
-        <p>
+    <Sheet labelledBy="next-lesson">
+      <p className="flex flex-wrap justify-between gap-x-4 text-sm font-semibold text-sage-strong">
+        <span>{isFirst ? 'Твій перший урок' : 'Твій наступний урок'}</span>
+        <span>
           {lesson.level} · Юніт {lesson.unit}
-        </p>
-      </div>
+        </span>
+      </p>
+      <p className="flex items-end gap-3 border-b-2 border-foreground pb-4">
+        <span className="font-serif text-7xl leading-none font-semibold tabular-nums">
+          {lesson.lesson}
+        </span>
+        <span className="pb-1.5 font-semibold">урок</span>
+      </p>
       <div className="grid gap-3">
-        <h2 id="next-lesson" className="heading text-3xl">
+        <h2 id="next-lesson" className="heading text-3xl sm:text-4xl">
           {lesson.title}
         </h2>
-        <p>{lesson.intro}</p>
+        <p className="text-lg">{lesson.intro}</p>
       </div>
-      <div className="grid gap-3">
-        <Button asChild className="w-full">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <Button asChild>
           <Link to={paths.lesson(lesson.id)}>
             {isFirst ? 'Почати урок' : 'Продовжити'}
             <ArrowRight aria-hidden />
           </Link>
         </Button>
-        <p className="text-center text-sm text-sage-strong">
+        <p className="text-sm text-sage-strong">
           {plural(lesson.wordCount, 'нове слово', 'нові слова', 'нових слів')}
           {' · '}
           {plural(lesson.exerciseCount, 'вправа', 'вправи', 'вправ')}
+          {' · '}
+          {formatDuration(lesson.minutes)}
         </p>
       </div>
-    </section>
+    </Sheet>
+  )
+}
+
+interface SheetProps {
+  labelledBy?: string
+  children: ReactNode
+}
+
+function Sheet({ labelledBy, children }: SheetProps) {
+  return (
+    <div className="relative">
+      <div
+        aria-hidden
+        className="absolute inset-0 translate-x-2 translate-y-2 rotate-2 rounded-md border bg-card"
+      />
+      <section
+        aria-labelledby={labelledBy}
+        className="relative grid content-start justify-items-stretch gap-6 rounded-md border bg-card p-6 shadow-sm sm:p-10"
+      >
+        {children}
+      </section>
+    </div>
   )
 }
 
@@ -111,12 +139,12 @@ interface NoticeProps {
 
 function Notice({ title, text, action }: NoticeProps) {
   return (
-    <section className="grid justify-items-start gap-6 rounded-2xl border bg-card p-6 sm:p-8">
+    <Sheet>
       <div className="grid gap-2">
         <h2 className="heading text-2xl">{title}</h2>
         <p>{text}</p>
       </div>
-      {action}
-    </section>
+      <div>{action}</div>
+    </Sheet>
   )
 }

@@ -33,7 +33,7 @@ describe('Lesson schema', () => {
   it('accepts a lesson with one exercise of every type', () => {
     const lesson = Lesson.parse(lessonFixture())
 
-    expect(new Set(lesson.exercises.map(({ type }) => type)).size).toBe(8)
+    expect(new Set(lesson.exercises.map(({ type }) => type)).size).toBe(9)
   })
 
   it('fills in defaults for optional fields', () => {
@@ -185,6 +185,30 @@ describe('Lesson schema', () => {
         l.unit = 2
       },
       message: 'does not match level/unit/lesson',
+    },
+    {
+      problem: 'the time of the lesson is missing',
+      breakIt: (l: RawLesson) => {
+        delete l.minutes
+      },
+      message: 'expected number',
+    },
+    {
+      problem: 'the test has an answer about yourself',
+      breakIt: (l: RawLesson) => {
+        const personal = l.exercises.find(
+          ({ type }: RawLesson) => type === 'personal',
+        )
+        personal.section = 'test'
+      },
+      message: 'the test can\'t have "personal" sets',
+    },
+    {
+      problem: 'there is listening without a dialogue',
+      breakIt: (l: RawLesson) => {
+        delete l.dialogue
+      },
+      message: '"listening" sets need a dialogue',
     },
   ])('rejects a lesson when $problem', ({ breakIt, message }) => {
     const messages = errorMessages(brokenLesson(breakIt))

@@ -9,6 +9,7 @@ import { Message } from '@/shared/ui/message'
 import { Skeleton } from '@/shared/ui/skeleton'
 import {
   type LevelTopic,
+  currentTopic,
   levelProgress,
   topicsOfLevel,
 } from '../model/level-topics'
@@ -34,13 +35,7 @@ export function LevelPage() {
           return (
             <>
               <LevelHeader level={level} topics={topics} />
-              <ol aria-label={`Теми ${level}`} className="border-b">
-                {topics.map((topic, index) => (
-                  <li key={topic.id}>
-                    <TopicRow topic={topic} level={level} number={index + 1} />
-                  </li>
-                ))}
-              </ol>
+              <TopicList level={level} topics={topics} />
             </>
           )
         }}
@@ -68,6 +63,25 @@ function LevelHeader({
   )
 }
 
+function TopicList({ level, topics }: { level: Level; topics: LevelTopic[] }) {
+  const current = currentTopic(topics, useKnownWords())
+
+  return (
+    <ol aria-label={`Теми ${level}`} className="border-t-2 border-foreground">
+      {topics.map((topic, index) => (
+        <li key={topic.id}>
+          <TopicRow
+            topic={topic}
+            level={level}
+            number={index + 1}
+            isCurrent={topic.id === current?.id}
+          />
+        </li>
+      ))}
+    </ol>
+  )
+}
+
 function LevelNotReady({ level }: { level: Level }) {
   return (
     <Message
@@ -86,7 +100,7 @@ function LevelSkeleton() {
   return (
     <div role="status" className="grid gap-10 lg:gap-14">
       <span className="sr-only">Завантаження тем…</span>
-      <Skeleton className="h-28 max-w-md rounded-2xl" />
+      <Skeleton className="h-28 max-w-md" />
       <div className="grid gap-4">
         <Skeleton className="h-16" />
         <Skeleton className="h-16" />

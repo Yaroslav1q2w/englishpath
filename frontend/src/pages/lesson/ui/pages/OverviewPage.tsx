@@ -1,7 +1,9 @@
 import type { PublicLesson } from '@englishpath/domain'
-import { ArrowRight, Check, Lightbulb } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router'
 import { paths } from '@/shared/config'
+import { formatDuration } from '@/shared/lib/duration'
+import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
 import type { OutlineSection } from '../../model/lesson-outline'
 import { outlinePages } from '../../model/lesson-outline'
@@ -21,23 +23,23 @@ export function OverviewPage({ lesson, outline }: OverviewPageProps) {
   const target = isStarted
     ? resumePage(outline, lesson, session)
     : outlinePages(outline)[1]
-  const stats = [
-    { value: lesson.newWords.length, label: 'нових слів' },
-    {
-      value: lesson.exercises.filter(({ section }) => section !== 'test')
-        .length,
-      label: 'вправ',
-    },
-    {
-      value: testSets(lesson).reduce((sum, set) => sum + set.items.length, 0),
-      label: 'завдань у тесті',
-    },
-    { value: '45–60', label: 'хвилин' },
+  const exerciseCount = lesson.exercises.filter(
+    ({ section }) => section !== 'test',
+  ).length
+  const testItemCount = testSets(lesson).reduce(
+    (sum, set) => sum + set.items.length,
+    0,
+  )
+  const facts = [
+    plural(lesson.newWords.length, 'нове слово', 'нові слова', 'нових слів'),
+    plural(exerciseCount, 'вправа', 'вправи', 'вправ'),
+    `тест на ${plural(testItemCount, 'завдання', 'завдання', 'завдань')}`,
+    `близько ${formatDuration(lesson.minutes)}`,
   ]
 
   return (
     <div className="grid gap-10">
-      <header className="grid gap-3">
+      <header className="grid gap-4">
         <p className="text-sm font-semibold text-sage-strong">
           {lesson.level} · Юніт {lesson.unit} · Урок {lesson.lesson}
         </p>
@@ -48,52 +50,38 @@ export function OverviewPage({ lesson, outline }: OverviewPageProps) {
         >
           {lesson.title}
         </h1>
-        <p className="max-w-[65ch] text-lg">{lesson.intro}</p>
+        <p className="max-w-[60ch] text-lg">{lesson.intro}</p>
+        <p className="text-sm">
+          <span className="sr-only">В уроці: </span>
+          {facts.join(' · ')}
+        </p>
       </header>
 
-      <section
-        aria-labelledby="goals"
-        className="grid gap-4 rounded-2xl bg-secondary p-6 sm:p-8"
-      >
-        <h2 id="goals" className="text-lg">
+      <section aria-labelledby="goals" className="grid gap-3">
+        <h2 id="goals" className="heading text-2xl">
           Після уроку ти зможеш
         </h2>
-        <ul className="grid gap-3">
+        <ul className="grid border-t">
           {lesson.goals.map((goal) => (
-            <li key={goal} className="flex gap-3">
-              <Check
-                className="mt-0.5 size-5 shrink-0 text-sage-strong"
-                aria-hidden
-              />
+            <li
+              key={goal}
+              className="grid grid-cols-[1.5rem_1fr] border-b py-3"
+            >
+              <span aria-hidden className="text-sage-strong">
+                —
+              </span>
               {goal}
             </li>
           ))}
         </ul>
       </section>
 
-      <section aria-labelledby="contents" className="grid gap-4">
-        <h2 id="contents" className="text-lg">
-          Що в уроці
-        </h2>
-        <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {stats.map(({ value, label }) => (
-            <div
-              key={label}
-              className="flex flex-col-reverse gap-1 rounded-xl border bg-card p-4"
-            >
-              <dt className="text-sm text-muted-foreground">{label}</dt>
-              <dd className="text-2xl font-semibold tabular-nums">{value}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
-      <aside className="flex gap-4 rounded-xl border bg-card p-5">
-        <Lightbulb className="size-6 shrink-0 text-sage-strong" aria-hidden />
-        <div className="grid gap-1">
-          <p className="font-semibold">Порада</p>
-          <p>{lesson.studyTip}</p>
-        </div>
+      <aside
+        aria-label="Порада"
+        className="grid max-w-[60ch] gap-1 border-l-2 border-sage pl-4"
+      >
+        <p className="text-sm font-semibold text-sage-strong">Порада</p>
+        <p>{lesson.studyTip}</p>
       </aside>
 
       {target && (

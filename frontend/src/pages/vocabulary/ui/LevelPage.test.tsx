@@ -76,6 +76,23 @@ describe('LevelPage', () => {
     expect(await topic(/Числа/)).toHaveTextContent('Не почато')
   })
 
+  it('marks the topic in progress', async () => {
+    useWordProgressStore.setState({ knownWordIds: ['bed-noun', 'apple-noun'] })
+    openLevel('/words/a1')
+
+    const topic = (name: RegExp) => screen.findByRole('link', { name })
+    expect(await topic(/Їжа і напої/)).toHaveTextContent('Зараз вчиш')
+    expect(await topic(/Мій дім/)).not.toHaveTextContent('Зараз вчиш')
+    expect(screen.getAllByText('Зараз вчиш')).toHaveLength(1)
+  })
+
+  it('marks no topic before the level is started', async () => {
+    openLevel('/words/a1')
+
+    expect(await screen.findByRole('link', { name: /Мій дім/ })).toBeVisible()
+    expect(screen.queryByText('Зараз вчиш')).toBeNull()
+  })
+
   it('shows the progress of the level once it is started', async () => {
     useWordProgressStore.setState({ knownWordIds: ['bed-noun', 'apple-noun'] })
     openLevel('/words/a1')
