@@ -49,6 +49,14 @@ function openLesson(page?: string, lessonId = lessonFixture.id) {
 
 const heading = (name: string) =>
   screen.findByRole('heading', { level: 1, name })
+const blockHeading = (name: string) =>
+  screen.findByRole('heading', { level: 2, name })
+const block = (name: string) => screen.findByRole('region', { name })
+const outlineLink = (name: RegExp) =>
+  within(screen.getByRole('navigation', { name: 'План уроку' })).getByRole(
+    'link',
+    { name },
+  )
 const button = (name: string) => screen.findByRole('button', { name })
 
 async function choose(user: UserEvent, item: string, option: string) {
@@ -79,23 +87,48 @@ describe('LessonPage', () => {
     )
   })
 
-  it('opens any page from the outline', async () => {
-    const { user } = openLesson('overview')
-    const outline = await screen.findByRole('navigation', {
-      name: 'План уроку',
+  it('opens the exercises of a section on one page', async () => {
+    const { user, router } = openLesson('overview')
+    await heading(lessonFixture.title)
+
+    await user.click(outlineLink(/Встав форму/))
+
+    expect(await heading('Граматика на практиці')).toBeVisible()
+    expect(await blockHeading('Встав форму')).toBeVisible()
+    expect(screen.getByText('Вправа 1 з 1')).toBeVisible()
+    expect(router.state.location.pathname).toBe(
+      `/lessons/${lessonFixture.id}/grammar-practice`,
+    )
+  })
+
+  it('links the outline to the exercises further down the page', async () => {
+    openLesson('words')
+
+    expect(await blockHeading('Нові слова')).toBeVisible()
+    expect(await blockHeading('Вибери переклад')).toBeVisible()
+    expect(outlineLink(/Вибери переклад/)).toHaveAttribute(
+      'href',
+      `/lessons/${lessonFixture.id}/words#words-1`,
+    )
+    expect(outlineLink(/Нові слова/)).toHaveAttribute(
+      'aria-current',
+      'location',
+    )
+  })
+
+  it('takes an old address of an exercise to its section', async () => {
+    const { router } = openLesson('words-1')
+
+    expect(await blockHeading('Вибери переклад')).toBeVisible()
+    expect(router.state.location).toMatchObject({
+      pathname: `/lessons/${lessonFixture.id}/words`,
+      hash: '#words-1',
     })
-
-    await user.click(within(outline).getByRole('link', { name: /Встав форму/ }))
-
-    expect(await heading('Встав форму')).toBeVisible()
-    expect(
-      screen.getByText('Граматика на практиці · Вправа 1 з 1'),
-    ).toBeVisible()
   })
 
   it('teaches the rule part by part before the words', async () => {
-    const { user } = openLesson('review-1')
-    await heading('Пам’ятаєш урок 1?')
+    const { user } = openLesson('review')
+    await blockHeading('Пам’ятаєш урок 1?')
 
     await user.click(screen.getByRole('link', { name: /Далі/ }))
 
@@ -117,8 +150,8 @@ describe('LessonPage', () => {
   })
 
   it('sums up the rule on the cheat sheet and links to it from the grammar exercises', async () => {
-    const { user } = openLesson('grammar-1')
-    await heading('Встав форму')
+    const { user } = openLesson('grammar-practice')
+    await heading('Граматика на практиці')
 
     await user.click(
       screen.getByRole('link', { name: 'Шпаргалка з граматики' }),
@@ -140,30 +173,43 @@ describe('LessonPage', () => {
       },
     })
 
-    openLesson()
+    const { router } = openLesson()
 
-    expect(await heading('Пам’ятаєш урок 1?')).toBeVisible()
+    expect(await blockHeading('Пам’ятаєш урок 1?')).toBeVisible()
+    expect(router.state.location.pathname).toBe(
+      `/lessons/${lessonFixture.id}/review`,
+    )
   })
 
   it('asks to listen to the dialogue before its text', async () => {
-    const { user } = openLesson('listening-1')
+    const { user } = openLesson('dialogue')
 
-    expect(await heading('Послухай: про що розмова?')).toBeVisible()
-    expect(screen.getByText('Діалог · Вправа 1 з 1')).toBeVisible()
-    expect(
-      screen.getByText(/Прочитай діалог на наступній сторінці/),
-    ).toBeVisible()
+    expect(await blockHeading('Послухай: про що розмова?')).toBeVisible()
+    expect(screen.getByText(/Відкрий текст діалогу нижче/)).toBeVisible()
+    expect(await blockHeading('At work')).toBeVisible()
     expect(screen.queryByText('Are you busy?')).not.toBeInTheDocument()
 
-    await user.click(screen.getByRole('link', { name: /Далі/ }))
+    const listening = await block('Послухай: про що розмова?')
+    await choose(user, 'Ben cooks today.', 'Правда')
+    await user.click(
+      within(listening).getByRole('button', { name: 'Перевірити' }),
+    )
 
-    expect(await heading('At work')).toBeVisible()
-    expect(screen.getByText('Are you busy?')).toBeVisible()
+    expect(await screen.findByText('Are you busy?')).toBeVisible()
+    expect(getSession(lessonFixture.id).visited).toContain('dialogue')
+  })
+
+  it('shows the text of the dialogue at once if asked', async () => {
+    const { user } = openLesson('dialogue')
+
+    await user.click(await button('Показати текст діалогу'))
+
+    expect(await screen.findByText('Are you busy?')).toBeVisible()
   })
 
   it('shows a sample after an answer about yourself', async () => {
-    const { user } = openLesson('practice-1')
-    await heading('Про себе')
+    const { user } = openLesson('practice')
+    await blockHeading('Про себе')
 
     expect(screen.getByText('In the evening I usually …')).toBeVisible()
     await user.type(
@@ -193,28 +239,34 @@ describe('LessonPage', () => {
   })
 
   it('checks an exercise, explains the mistakes and lets fix them', async () => {
-    const { user } = openLesson('words-1')
-    await heading('Вибери переклад')
+    const { user } = openLesson('words')
+    const exercise = await block('Вибери переклад')
 
     await choose(user, 'cook', 'готувати')
     await choose(user, 'relax', 'працювати')
-    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
+    await user.click(
+      within(exercise).getByRole('button', { name: 'Перевірити' }),
+    )
 
-    expect(await screen.findByText('Правильно 1 з 2')).toBeVisible()
+    expect(await within(exercise).findByText('Правильно 1 з 2')).toBeVisible()
     expect(
-      screen.getByText('Правильна відповідь:').parentElement,
+      within(exercise).getByText('Правильна відповідь:').parentElement,
     ).toHaveTextContent('відпочивати')
-    expect(screen.getByText(explanationOf('words-1/2'))).toBeVisible()
+    expect(within(exercise).getByText(explanationOf('words-1/2'))).toBeVisible()
 
-    await user.click(screen.getByRole('button', { name: 'Виправити помилки' }))
+    await user.click(
+      within(exercise).getByRole('button', { name: 'Виправити помилки' }),
+    )
     await choose(user, 'relax', 'відпочивати')
-    await user.click(screen.getByRole('button', { name: 'Перевірити' }))
+    await user.click(
+      within(exercise).getByRole('button', { name: 'Перевірити' }),
+    )
 
-    expect(await screen.findByText('Правильно 2 з 2')).toBeVisible()
-    const outline = screen.getByRole('navigation', { name: 'План уроку' })
+    expect(await within(exercise).findByText('Правильно 2 з 2')).toBeVisible()
+    expect(outlineLink(/Вибери переклад/)).toHaveTextContent('зроблено')
     expect(
-      within(outline).getByRole('link', { name: /Вибери переклад/ }),
-    ).toHaveTextContent('зроблено')
+      within(exercise).getByRole('link', { name: 'Далі' }),
+    ).toHaveAttribute('href', `/lessons/${lessonFixture.id}/grammar-practice`)
   })
 
   it('keeps the answers when the check fails, and checks them again', async () => {
@@ -225,7 +277,7 @@ describe('LessonPage', () => {
         { once: true },
       ),
     )
-    const { user } = openLesson('grammar-1')
+    const { user } = openLesson('grammar-practice')
     await user.type(await screen.findByLabelText('Пропущене слово'), 'cooks')
 
     await user.click(screen.getByRole('button', { name: 'Перевірити' }))

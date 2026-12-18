@@ -1,16 +1,23 @@
 import { lessonFixture } from '../lesson.fixture'
 import { EMPTY_SESSION, type LessonSession } from './lesson-session.store'
-import { lessonOutline, outlinePages } from './lesson-outline'
 import {
+  entryAddress,
+  entryPath,
+  lessonOutline,
+  lessonPages,
+  nextEntry,
+  outlineEntries,
+} from './lesson-outline'
+import {
+  entryStatus,
   lessonProgress,
-  pageStatus,
-  resumePage,
+  resumeEntry,
   testScore,
 } from './page-status'
 
 const outline = lessonOutline(lessonFixture)
-const pages = outlinePages(outline)
-const pageById = (id: string) => pages.find((page) => page.id === id)!
+const entries = outlineEntries(outline)
+const entryById = (id: string) => entries.find((entry) => entry.id === id)!
 
 const checked = (correct: boolean) => ({
   answer: { type: 'true_false' as const, value: true },
@@ -28,8 +35,8 @@ function testResults(correctCount: number): LessonSession['results'] {
 }
 
 describe('lessonOutline', () => {
-  it('names a rule page after its part of the rule', () => {
-    expect(pageById('rule-2')).toMatchObject({
+  it('names a rule after its part of the rule', () => {
+    expect(entryById('rule-2')).toMatchObject({
       kind: 'rule',
       title: 'Заперечення',
       number: 2,
@@ -38,7 +45,7 @@ describe('lessonOutline', () => {
 
   it('builds the sections from the lesson and skips the empty ones', () => {
     expect(
-      outline.map(({ title, pages }) => [title, pages.map(({ id }) => id)]),
+      outline.map(({ title, entries }) => [title, entries.map(({ id }) => id)]),
     ).toEqual([
       ['Початок', ['overview', 'warm-up']],
       ['Повторення', ['review-1']],
@@ -53,12 +60,71 @@ describe('lessonOutline', () => {
   })
 })
 
-describe('pageStatus', () => {
-  it('marks a page without tasks as done once it is opened', () => {
+describe('lessonPages', () => {
+  it('gives each part of the rule a page and each practice section one page', () => {
+    expect(
+      lessonPages(outline).map(({ id, entries }) => [
+        id,
+        entries.map(({ id }) => id),
+      ]),
+    ).toEqual([
+      ['overview', ['overview']],
+      ['warm-up', ['warm-up']],
+      ['review', ['review-1']],
+      ['rule-1', ['rule-1']],
+      ['rule-2', ['rule-2']],
+      ['cheat-sheet', ['cheat-sheet']],
+      ['words', ['words', 'words-1']],
+      ['grammar-practice', ['grammar-1']],
+      ['reading', ['reading']],
+      ['dialogue', ['listening-1', 'dialogue']],
+      ['practice', ['practice-1']],
+      ['test', ['test']],
+    ])
+  })
+})
+
+describe('entryAddress', () => {
+  it.each([
+    ['rule-2', { pageId: 'rule-2' }],
+    ['words', { pageId: 'words' }],
+    ['words-1', { pageId: 'words', hash: 'words-1' }],
+    ['review-1', { pageId: 'review' }],
+    ['dialogue', { pageId: 'dialogue', hash: 'dialogue' }],
+  ])('finds %s at %j', (entryId, address) => {
+    expect(entryAddress(outline, entryId)).toEqual(address)
+  })
+
+  it('is undefined for an unknown entry', () => {
+    expect(entryAddress(outline, 'homework')).toBeUndefined()
+  })
+
+  it('makes a path with the anchor, and leads an unknown entry to the overview', () => {
+    const lessonId = lessonFixture.id
+
+    expect(entryPath(lessonId, outline, 'words-1')).toBe(
+      `/lessons/${lessonId}/words#words-1`,
+    )
+    expect(entryPath(lessonId, outline, 'homework')).toBe(
+      `/lessons/${lessonId}/overview`,
+    )
+  })
+})
+
+describe('nextEntry', () => {
+  it('goes on to the next section after the last entry of a page', () => {
+    expect(nextEntry(outline, 'words')?.id).toBe('words-1')
+    expect(nextEntry(outline, 'words-1')?.id).toBe('grammar-1')
+    expect(nextEntry(outline, 'test')).toBeUndefined()
+  })
+})
+
+describe('entryStatus', () => {
+  it('marks an entry without tasks as done once it is opened', () => {
     const session = { ...EMPTY_SESSION, visited: ['words'] }
 
-    expect(pageStatus(pageById('words'), lessonFixture, session)).toBe('done')
-    expect(pageStatus(pageById('rule-1'), lessonFixture, session)).toBe('new')
+    expect(entryStatus(entryById('words'), lessonFixture, session)).toBe('done')
+    expect(entryStatus(entryById('rule-1'), lessonFixture, session)).toBe('new')
   })
 
   it.each([
@@ -78,7 +144,7 @@ describe('pageStatus', () => {
       },
     }
 
-    expect(pageStatus(pageById('words-1'), lessonFixture, session)).toBe(
+    expect(entryStatus(entryById('words-1'), lessonFixture, session)).toBe(
       expected,
     )
   })
@@ -104,28 +170,28 @@ describe('testScore', () => {
       percent,
       passed,
     })
-    expect(pageStatus(pageById('test'), lessonFixture, session)).toBe(
+    expect(entryStatus(entryById('test'), lessonFixture, session)).toBe(
       passed ? 'done' : 'mistakes',
     )
   })
 })
 
-describe('resumePage', () => {
+describe('resumeEntry', () => {
   it('opens the overview of a new lesson', () => {
-    expect(resumePage(outline, lessonFixture, EMPTY_SESSION).id).toBe(
+    expect(resumeEntry(outline, lessonFixture, EMPTY_SESSION).id).toBe(
       'overview',
     )
   })
 
-  it('opens the first page that is not done', () => {
+  it('opens the first entry that is not done', () => {
     const session = { ...EMPTY_SESSION, visited: ['overview', 'warm-up'] }
 
-    expect(resumePage(outline, lessonFixture, session).id).toBe('review-1')
+    expect(resumeEntry(outline, lessonFixture, session).id).toBe('review-1')
   })
 })
 
 describe('lessonProgress', () => {
-  it('counts the pages that are done', () => {
+  it('counts the entries that are done', () => {
     const session = {
       ...EMPTY_SESSION,
       visited: ['overview', 'words'],
@@ -134,7 +200,7 @@ describe('lessonProgress', () => {
 
     expect(lessonProgress(outline, lessonFixture, session)).toEqual({
       done: 3,
-      total: pages.length,
+      total: entries.length,
     })
   })
 })

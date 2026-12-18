@@ -1,34 +1,74 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useId, useMemo, useState } from 'react'
 import type { PublicLesson } from '@englishpath/domain'
 import { cn } from 'cn'
-import { Languages } from 'lucide-react'
+import { Eye, Languages } from 'lucide-react'
 import { Button } from '@/shared/ui/button'
 import { ListenButton, SpeakButton } from '@/shared/ui/speak-button'
 import { spokenLines } from '../../lib/text'
 import { lessonWords } from '../../model/answer-text'
+import { markVisited } from '../../model/lesson-session.store'
 import { MarkedLine } from '../MarkedText'
-import { PageHeader } from './PageHeader'
+import { Block } from './Block'
 
-interface DialoguePageProps {
+type Dialogue = NonNullable<PublicLesson['dialogue']>
+
+interface DialogueTextProps {
   lesson: PublicLesson
-  eyebrow: string
+  id: string
+  isListened: boolean
 }
 
-export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
-  const words = useMemo(() => lessonWords(lesson), [lesson])
-  const [isTranslated, setIsTranslated] = useState(false)
+export function DialogueText({ lesson, id, isListened }: DialogueTextProps) {
+  const [isOpened, setIsOpened] = useState(false)
   const { dialogue } = lesson
   if (!dialogue) return null
+
+  return (
+    <Block
+      id={id}
+      eyebrow="Текст діалогу"
+      title={dialogue.title}
+      titleLang="en"
+      intro={dialogue.situation}
+    >
+      {isListened || isOpened ? (
+        <DialogueScript lesson={lesson} dialogue={dialogue} id={id} />
+      ) : (
+        <div className="grid justify-items-start gap-3 border-l-2 border-sage py-1 pl-4">
+          <p className="max-w-[60ch]">
+            Текст відкриється, коли перевіриш відповіді на слух. Якщо не
+            виходить почути, відкрий його зараз.
+          </p>
+          <Button variant="outline" onClick={() => setIsOpened(true)}>
+            <Eye aria-hidden />
+            Показати текст діалогу
+          </Button>
+        </div>
+      )}
+    </Block>
+  )
+}
+
+interface DialogueScriptProps {
+  lesson: PublicLesson
+  dialogue: Dialogue
+  id: string
+}
+
+function DialogueScript({ lesson, dialogue, id }: DialogueScriptProps) {
+  const words = useMemo(() => lessonWords(lesson), [lesson])
+  const phrasesId = useId()
+  const [isTranslated, setIsTranslated] = useState(false)
+
+  useEffect(() => {
+    markVisited(lesson.id, id)
+  }, [lesson.id, id])
 
   const speakers = [...new Set(dialogue.lines.map(({ speaker }) => speaker))]
   const spoken = spokenLines(dialogue)
 
   return (
-    <div className="grid gap-8">
-      <PageHeader eyebrow={eyebrow} title={dialogue.title} titleLang="en">
-        {dialogue.situation}
-      </PageHeader>
-
+    <>
       <div className="flex flex-wrap gap-3">
         <ListenButton texts={spoken}>Прослухати весь діалог</ListenButton>
         <Button
@@ -78,10 +118,10 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
       </ol>
 
       {dialogue.phrases.length > 0 && (
-        <section aria-labelledby="phrases" className="grid gap-3">
-          <h2 id="phrases" className="heading text-xl">
+        <section aria-labelledby={phrasesId} className="grid gap-3">
+          <h3 id={phrasesId} className="heading text-xl">
             Корисні фрази
-          </h2>
+          </h3>
           <ul className="divide-y border-y">
             {dialogue.phrases.map((phrase) => (
               <li
@@ -101,6 +141,6 @@ export function DialoguePage({ lesson, eyebrow }: DialoguePageProps) {
           </ul>
         </section>
       )}
-    </div>
+    </>
   )
 }

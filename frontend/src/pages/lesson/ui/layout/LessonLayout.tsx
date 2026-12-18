@@ -11,7 +11,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '@/shared/ui/sheet'
-import type { OutlinePage, OutlineSection } from '../../model/lesson-outline'
+import type { LessonPage, OutlineSection } from '../../model/lesson-outline'
 import type { LessonSession } from '../../model/lesson-session.store'
 import { lessonProgress } from '../../model/page-status'
 import { LessonOutline } from './LessonOutline'
@@ -21,8 +21,8 @@ interface LessonLayoutProps {
   outline: OutlineSection[]
   session: LessonSession
   currentId: string
-  previous: OutlinePage | undefined
-  next: OutlinePage | undefined
+  previous: LessonPage | undefined
+  next: LessonPage | undefined
   children: ReactNode
 }
 
@@ -115,8 +115,8 @@ function Pager({
   next,
 }: {
   lessonId: string
-  previous: OutlinePage | undefined
-  next: OutlinePage | undefined
+  previous: LessonPage | undefined
+  next: LessonPage | undefined
 }) {
   const linkStyle = 'group grid content-start gap-1 rounded-md py-2'
   const titleStyle =

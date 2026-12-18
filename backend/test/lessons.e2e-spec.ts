@@ -43,9 +43,9 @@ describe('Lessons API (e2e)', () => {
         'a2-u01-l02',
       ])
       expect(lessons[0]).toMatchObject({
-        minutes: 85,
+        minutes: 75,
         wordCount: 20,
-        exerciseCount: 23,
+        exerciseCount: 17,
       })
     })
   })
@@ -62,7 +62,7 @@ describe('Lessons API (e2e)', () => {
           id: 'words-1',
           section: 'words',
           items: expect.arrayContaining([
-            expect.objectContaining({ id: '1', prompt: 'usually' }),
+            expect.objectContaining({ id: '1', left: 'take' }),
           ]),
         },
       ])
@@ -82,18 +82,16 @@ describe('Lessons API (e2e)', () => {
     it('does not send lines to put in order in their right order', async () => {
       const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
 
-      const frequency = PublicLesson.parse(body).exercises.find(
-        ({ id }) => id === 'grammar-4',
+      const dialogue = PublicLesson.parse(body).exercises.find(
+        ({ id }) => id === 'dialogue-1',
       )
-      expect(frequency).toMatchObject({ type: 'order' })
-      expect(frequency?.items[0]).not.toMatchObject({
+      expect(dialogue).toMatchObject({ type: 'order' })
+      expect(dialogue?.items[0]).not.toMatchObject({
         lines: [
-          'always',
-          'usually',
-          'often',
-          'sometimes',
-          'hardly ever',
-          'never',
+          'Do you cook in the evening?',
+          "Hardly ever. I'm not a good cook.",
+          'So who cooks in your family?',
+          'My wife. And I do the shopping.',
         ],
       })
     })
@@ -116,7 +114,7 @@ describe('Lessons API (e2e)', () => {
 
   describe('POST /api/lessons/:lessonId/answers', () => {
     const negation = {
-      setId: 'grammar-6',
+      setId: 'grammar-5',
       itemId: '1',
       answer: { type: 'write_sentence', text: 'She does not  cook dinner' },
     }
@@ -133,7 +131,7 @@ describe('Lessons API (e2e)', () => {
 
       expect(CheckAnswersResult.parse(response.body).results).toEqual([
         {
-          setId: 'grammar-6',
+          setId: 'grammar-5',
           itemId: '1',
           correct: true,
           correctAnswer: {

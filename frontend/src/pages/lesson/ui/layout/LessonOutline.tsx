@@ -2,10 +2,13 @@ import type { PublicLesson } from '@englishpath/domain'
 import { useEffect, useRef } from 'react'
 import { cn } from 'cn'
 import { Link } from 'react-router'
-import { paths } from '@/shared/config'
-import type { OutlinePage, OutlineSection } from '../../model/lesson-outline'
+import {
+  type OutlineEntry,
+  type OutlineSection,
+  entryPath,
+} from '../../model/lesson-outline'
 import type { LessonSession } from '../../model/lesson-session.store'
-import { pageStatus, testScore } from '../../model/page-status'
+import { entryStatus, testScore } from '../../model/page-status'
 import { StatusIcon } from './StatusIcon'
 
 interface LessonOutlineProps {
@@ -27,7 +30,7 @@ export function LessonOutline({
 
   useEffect(() => {
     navRef.current
-      ?.querySelector('[aria-current="page"]')
+      ?.querySelector('[aria-current]')
       ?.scrollIntoView({ block: 'nearest' })
   }, [currentId])
 
@@ -52,13 +55,14 @@ export function LessonOutline({
             )}
           </h2>
           <ul className="grid gap-0.5">
-            {section.pages.map((page) => {
-              const isCurrent = page.id === currentId
+            {section.entries.map((entry) => {
+              const isCurrent = entry.id === currentId
+              const current = section.isOnePage ? 'location' : 'page'
               return (
-                <li key={page.id}>
+                <li key={entry.id}>
                   <Link
-                    to={paths.lesson(lesson.id, page.id)}
-                    aria-current={isCurrent ? 'page' : undefined}
+                    to={entryPath(lesson.id, outline, entry.id)}
+                    aria-current={isCurrent ? current : undefined}
                     onClick={onNavigate}
                     className={cn(
                       'relative flex min-h-10 items-center gap-3 rounded-md px-3 py-2 transition-colors duration-150',
@@ -67,9 +71,13 @@ export function LessonOutline({
                         : 'hover:bg-muted/60',
                     )}
                   >
-                    <StatusIcon status={pageStatus(page, lesson, session)} />
-                    <span className="min-w-0 flex-1">{page.title}</span>
-                    <PageMeta page={page} lesson={lesson} session={session} />
+                    <StatusIcon status={entryStatus(entry, lesson, session)} />
+                    <span className="min-w-0 flex-1">{entry.title}</span>
+                    <EntryMeta
+                      entry={entry}
+                      lesson={lesson}
+                      session={session}
+                    />
                   </Link>
                 </li>
               )
@@ -81,16 +89,16 @@ export function LessonOutline({
   )
 }
 
-function PageMeta({
-  page,
+function EntryMeta({
+  entry,
   lesson,
   session,
 }: {
-  page: OutlinePage
+  entry: OutlineEntry
   lesson: PublicLesson
   session: LessonSession
 }) {
-  if (page.kind === 'test') {
+  if (entry.kind === 'test') {
     const score = testScore(lesson, session)
     return (
       score && (
@@ -100,11 +108,11 @@ function PageMeta({
       )
     )
   }
-  if (page.kind === 'exercise') {
+  if (entry.kind === 'exercise') {
     return (
       <span className="text-sm text-sage-strong tabular-nums">
         <span className="sr-only">пунктів: </span>
-        {page.set.items.length}
+        {entry.set.items.length}
       </span>
     )
   }
