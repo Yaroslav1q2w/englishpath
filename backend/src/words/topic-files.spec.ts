@@ -7,7 +7,6 @@ import { addLessonWords, checkTopicWords, readTopics } from './topic-files.js'
 function topic(id: string, ...wordIds: string[]): WordTopic {
   return {
     id,
-    position: 1,
     names: { A1: id },
     words: wordIds.map((wordId) => ({
       id: wordId,
@@ -45,6 +44,16 @@ describe('readTopics', () => {
   it('leaves out the list of excluded CEFR-J words', async () => {
     await writeFile(join(dir, 'food.json'), JSON.stringify(topic('food', 'a')))
     await writeFile(join(dir, 'cefr-j-excluded.json'), '{ "rare": ["b"] }')
+
+    const { topics, errors } = await readTopics(dir)
+
+    expect(errors).toEqual([])
+    expect(topics.map(({ id }) => id)).toEqual(['food'])
+  })
+
+  it('leaves out the order of topics', async () => {
+    await writeFile(join(dir, 'food.json'), JSON.stringify(topic('food', 'a')))
+    await writeFile(join(dir, 'topic-order.json'), '{ "A1": ["food"] }')
 
     const { topics, errors } = await readTopics(dir)
 

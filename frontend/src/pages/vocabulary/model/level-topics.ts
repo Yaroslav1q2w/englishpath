@@ -24,11 +24,13 @@ export function topicsOfLevel(
   topics: readonly TopicSummary[],
   level: Level,
 ): LevelTopic[] {
-  return topics.flatMap(({ id, levels }) => {
-    const current = levels.find((item) => item.level === level)
-    if (!current) return []
-    return [{ id, name: current.name, wordIds: current.wordIds }]
-  })
+  return topics
+    .flatMap(({ id, levels }) => {
+      const current = levels.find((item) => item.level === level)
+      return current ? [{ id, ...current }] : []
+    })
+    .toSorted((a, b) => a.position - b.position)
+    .map(({ id, name, wordIds }) => ({ id, name, wordIds }))
 }
 
 export function levelProgress(

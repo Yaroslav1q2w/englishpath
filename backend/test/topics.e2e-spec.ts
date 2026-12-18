@@ -16,25 +16,27 @@ describe('Topics API (e2e)', () => {
 
   beforeAll(async () => {
     db = await openFreshDatabase()
-    await publishTopics(db, [
-      {
-        id: 'food',
-        position: 2,
-        names: { A1: 'Їжа і напої', A2: 'Готуємо і замовляємо' },
-        words: [
-          word('pear', 'A2'),
-          word('tea', 'A1'),
-          word('pâté', 'A2'),
-          { ...word('garlic', 'A2'), note: 'Незлічуване: some garlic.' },
-        ],
-      },
-      {
-        id: 'place',
-        position: 1,
-        names: { A1: 'Де і куди' },
-        words: [word('abroad', 'A1')],
-      },
-    ])
+    await publishTopics(
+      db,
+      [
+        {
+          id: 'food',
+          names: { A1: 'Їжа і напої', A2: 'Готуємо і замовляємо' },
+          words: [
+            word('pear', 'A2'),
+            word('tea', 'A1'),
+            word('pâté', 'A2'),
+            { ...word('garlic', 'A2'), note: 'Незлічуване: some garlic.' },
+          ],
+        },
+        {
+          id: 'place',
+          names: { A1: 'Де і куди' },
+          words: [word('abroad', 'A1')],
+        },
+      ],
+      { A1: ['place', 'food'], A2: ['food'] },
+    )
     await insertDrafts(db, [
       { id: 'onion-noun', word: 'onion', partOfSpeech: 'noun', level: 'A2' },
     ])
@@ -58,24 +60,35 @@ describe('Topics API (e2e)', () => {
   const get = (path: string) => request(app.getHttpServer()).get(path)
 
   describe('GET /api/topics', () => {
-    it('lists the topics by position with the names of every level', async () => {
+    it('lists the topics with the name and place on every level', async () => {
       const response = await get('/api/topics').expect(200)
 
       expect(TopicSummary.array().parse(response.body)).toEqual([
         {
-          id: 'place',
-          levels: [
-            { level: 'A1', name: 'Де і куди', wordIds: ['abroad-noun'] },
-          ],
-        },
-        {
           id: 'food',
           levels: [
-            { level: 'A1', name: 'Їжа і напої', wordIds: ['tea-noun'] },
+            {
+              level: 'A1',
+              name: 'Їжа і напої',
+              position: 2,
+              wordIds: ['tea-noun'],
+            },
             {
               level: 'A2',
               name: 'Готуємо і замовляємо',
+              position: 1,
               wordIds: ['garlic-noun', 'pate-noun', 'pear-noun'],
+            },
+          ],
+        },
+        {
+          id: 'place',
+          levels: [
+            {
+              level: 'A1',
+              name: 'Де і куди',
+              position: 1,
+              wordIds: ['abroad-noun'],
             },
           ],
         },

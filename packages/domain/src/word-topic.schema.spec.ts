@@ -12,7 +12,6 @@ const garlic = {
 
 const food = {
   id: 'food',
-  position: 3,
   names: { A2: 'Готуємо і замовляємо' },
   words: [garlic],
 }

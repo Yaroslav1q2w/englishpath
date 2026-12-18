@@ -14,6 +14,14 @@ describe('topicsOfLevel', () => {
     ])
   })
 
+  it('puts the topics in their order on the level', () => {
+    expect(
+      topicsOfLevel([numbersSummary, foodSummary, homeSummary], 'A1').map(
+        ({ id }) => id,
+      ),
+    ).toEqual(['home', 'food', 'numbers'])
+  })
+
   it('skips the topics without words of the level', () => {
     expect(topicsOfLevel(topics, 'A2').map(({ id }) => id)).toEqual(['food'])
     expect(topicsOfLevel(topics, 'B1')).toEqual([])

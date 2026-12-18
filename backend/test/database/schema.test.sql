@@ -41,10 +41,10 @@ FROM units, (VALUES
 ) AS lesson (number, title, content)
 WHERE units.level = 'A2';
 
-INSERT INTO topics (id, position) VALUES ('food', 1), ('shopping', 2);
+INSERT INTO topics (id) VALUES ('food'), ('shopping');
 
-INSERT INTO topic_levels (topic_id, level, name) VALUES
-  ('food', 'A1', 'Їжа і напої'), ('food', 'A2', 'Готуємо і замовляємо');
+INSERT INTO topic_levels (topic_id, level, name, position) VALUES
+  ('food', 'A1', 'Їжа і напої', 1), ('food', 'A2', 'Готуємо і замовляємо', 1);
 
 INSERT INTO words (id, word, part_of_speech, level, translation, ipa, example_en, example_uk, is_published) VALUES
   ('cook-verb', 'cook', 'verb', 'A1', 'готувати', '/kʊk/', 'I cook.', 'Я готую.', true),
@@ -128,14 +128,17 @@ SELECT pg_temp.expect_rejected(
   'words_level_fkey');
 
 SELECT pg_temp.expect_rejected(
-  $$INSERT INTO topics (id, position) VALUES ('often', 0)$$,
-  'topics_position_check');
-SELECT pg_temp.expect_rejected(
-  $$INSERT INTO topic_levels (topic_id, level, name) VALUES ('food', 'A1', 'Продукти')$$,
+  $$INSERT INTO topic_levels (topic_id, level, name, position) VALUES ('food', 'A1', 'Продукти', 2)$$,
   'topic_levels_pkey');
 SELECT pg_temp.expect_rejected(
-  $$INSERT INTO topic_levels (topic_id, level, name) VALUES ('shopping', 'A1', 'Їжа і напої')$$,
+  $$INSERT INTO topic_levels (topic_id, level, name, position) VALUES ('shopping', 'A1', 'Їжа і напої', 2)$$,
   'topic_levels_level_name_key');
+SELECT pg_temp.expect_rejected(
+  $$INSERT INTO topic_levels (topic_id, level, name, position) VALUES ('shopping', 'A1', 'Покупки', 1)$$,
+  'topic_levels_level_position_key');
+SELECT pg_temp.expect_rejected(
+  $$INSERT INTO topic_levels (topic_id, level, name, position) VALUES ('shopping', 'A1', 'Покупки', 0)$$,
+  'topic_levels_position_check');
 
 INSERT INTO words (id, word, part_of_speech, translation) VALUES
   ('book-noun', 'book', 'noun', 'книга'),

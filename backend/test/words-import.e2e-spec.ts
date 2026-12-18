@@ -1,6 +1,7 @@
-import type { WordTopic } from '@englishpath/domain'
+import { Level, type WordTopic } from '@englishpath/domain'
 import type { Client } from 'pg'
 import type { DraftWord } from '../src/words/cefr-j.js'
+import type { TopicOrder } from '../src/words/topic-order.js'
 import { insertDrafts, publishTopics } from '../src/words/words.queries.js'
 import { openFreshDatabase } from './database/test-database.js'
 import { word } from './database/words.fixture.js'
@@ -14,7 +15,6 @@ const garlicDraft: DraftWord = {
 
 const food: WordTopic = {
   id: 'food',
-  position: 3,
   names: { A2: 'Готуємо і замовляємо' },
   words: [word('garlic', 'A2', 'часник')],
 }
@@ -30,6 +30,17 @@ describe('Words import (e2e)', () => {
     await db.end()
   })
 
+  // On every level the topics go in the order of the array.
+  const publish = (topics: WordTopic[]) => {
+    const order: TopicOrder = Object.fromEntries(
+      Level.options.map((level) => [
+        level,
+        topics.filter(({ names }) => level in names).map(({ id }) => id),
+      ]),
+    )
+    return publishTopics(db, topics, order)
+  }
+
   const findWord = async (id: string) => {
     const { rows } = await db.query(
       'SELECT level, translation, is_published FROM words WHERE id = $1',
@@ -40,9 +51,11 @@ describe('Words import (e2e)', () => {
 
   const savedTopics = async () => {
     const { rows } = await db.query(`
-      SELECT id, position,
+      SELECT id,
         (SELECT json_object_agg(level, name) FROM topic_levels
           WHERE topic_id = topics.id) AS names,
+        (SELECT json_object_agg(level, position) FROM topic_levels
+          WHERE topic_id = topics.id) AS places,
         (SELECT json_agg(word_id ORDER BY word_id) FROM word_topics
           WHERE topic_id = topics.id) AS words
       FROM topics ORDER BY id
@@ -64,7 +77,7 @@ describe('Words import (e2e)', () => {
   it('publishes a draft with the data of the topic', async () => {
     await insertDrafts(db, [garlicDraft])
 
-    await publishTopics(db, [food])
+    await publish([food])
 
     expect(await findWord('garlic-noun')).toEqual({
       level: 'A2',
@@ -74,7 +87,7 @@ describe('Words import (e2e)', () => {
   })
 
   it('does not turn a published word back into a draft', async () => {
-    await publishTopics(db, [food])
+    await publish([food])
 
     await insertDrafts(db, [garlicDraft])
 
@@ -85,7 +98,7 @@ describe('Words import (e2e)', () => {
   })
 
   it('saves what to watch out for in a word', async () => {
-    await publishTopics(db, [
+    await publish([
       { ...food, words: [{ ...word('garlic', 'A2'), note: 'Незлічуване.' }] },
     ])
 
@@ -96,7 +109,7 @@ describe('Words import (e2e)', () => {
   })
 
   it('turns a word that left every topic back into a draft', async () => {
-    await publishTopics(db, [
+    await publish([
       {
         ...food,
         names: { A1: 'Продукти', A2: 'Смаки' },
@@ -104,7 +117,7 @@ describe('Words import (e2e)', () => {
       },
     ])
 
-    await publishTopics(db, [
+    await publish([
       { ...food, names: { A1: 'Продукти' }, words: [word('salt', 'A1')] },
     ])
 
@@ -114,24 +127,21 @@ describe('Words import (e2e)', () => {
 
   it('keeps the topic the same as its file', async () => {
     const [garlic, salt] = [word('garlic', 'A2'), word('salt', 'A1')]
-    await publishTopics(db, [
+    await publish([
       {
         id: 'food',
-        position: 1,
         names: { A1: 'Продукти', A2: 'Смаки' },
         words: [garlic, salt],
       },
     ])
 
-    await publishTopics(db, [
-      { ...food, names: { A1: 'Їжа і напої' }, words: [salt] },
-    ])
+    await publish([{ ...food, names: { A1: 'Їжа і напої' }, words: [salt] }])
 
     expect(await savedTopics()).toEqual([
       {
         id: 'food',
-        position: 3,
         names: { A1: 'Їжа і напої' },
+        places: { A1: 1 },
         words: ['salt-noun'],
       },
     ])
@@ -140,13 +150,12 @@ describe('Words import (e2e)', () => {
   it('removes the topics that have no file any more', async () => {
     const taste: WordTopic = {
       id: 'taste',
-      position: 1,
       names: { A1: 'Смаки' },
       words: [word('salt', 'A1')],
     }
-    await publishTopics(db, [food, taste])
+    await publish([food, taste])
 
-    await publishTopics(db, [
+    await publish([
       {
         ...food,
         names: { A1: 'Продукти', A2: 'Готуємо і замовляємо' },
@@ -157,18 +166,52 @@ describe('Words import (e2e)', () => {
     expect(await savedTopics()).toEqual([
       {
         id: 'food',
-        position: 3,
         names: { A1: 'Продукти', A2: 'Готуємо і замовляємо' },
+        places: { A1: 1, A2: 1 },
         words: ['garlic-noun', 'salt-noun'],
       },
     ])
     expect(await findWord('salt-noun')).toMatchObject({ is_published: true })
   })
 
-  it('moves a name to a topic saved before its old owner', async () => {
-    await publishTopics(db, [food])
+  it('saves the place of a topic on each level', async () => {
+    const drinks: WordTopic = {
+      id: 'drinks',
+      names: { A1: 'Напої', A2: 'У кав’ярні' },
+      words: [word('tea', 'A1'), word('latte', 'A2')],
+    }
 
-    await publishTopics(db, [
+    await publishTopics(db, [food, drinks], {
+      A1: ['drinks'],
+      A2: ['food', 'drinks'],
+    })
+
+    expect(await savedTopics()).toMatchObject([
+      { id: 'drinks', places: { A1: 1, A2: 2 } },
+      { id: 'food', places: { A2: 1 } },
+    ])
+  })
+
+  it('moves a place to a topic saved before its old owner', async () => {
+    const drinks: WordTopic = {
+      id: 'drinks',
+      names: { A2: 'У кав’ярні' },
+      words: [word('latte', 'A2')],
+    }
+    await publishTopics(db, [drinks, food], { A2: ['food', 'drinks'] })
+
+    await publishTopics(db, [drinks, food], { A2: ['drinks', 'food'] })
+
+    expect(await savedTopics()).toMatchObject([
+      { id: 'drinks', places: { A2: 1 } },
+      { id: 'food', places: { A2: 2 } },
+    ])
+  })
+
+  it('moves a name to a topic saved before its old owner', async () => {
+    await publish([food])
+
+    await publish([
       { ...food, id: 'meals' },
       {
         ...food,
@@ -184,10 +227,10 @@ describe('Words import (e2e)', () => {
   })
 
   it('changes nothing when repeated', async () => {
-    await publishTopics(db, [food])
+    await publish([food])
     const before = await savedTopics()
 
-    await publishTopics(db, [food])
+    await publish([food])
 
     expect(await savedTopics()).toEqual(before)
   })

@@ -42,7 +42,9 @@ export const foodTopic: PublicTopic = {
 
 export const homeSummary: TopicSummary = {
   id: 'home',
-  levels: [{ level: 'A1', name: 'Мій дім', wordIds: ['bed-noun'] }],
+  levels: [
+    { level: 'A1', name: 'Мій дім', position: 1, wordIds: ['bed-noun'] },
+  ],
 }
 
 export const foodSummary: TopicSummary = {
@@ -51,9 +53,15 @@ export const foodSummary: TopicSummary = {
     {
       level: 'A1',
       name: 'Їжа і напої',
+      position: 2,
       wordIds: ['apple-noun', 'bread-noun'],
     },
-    { level: 'A2', name: 'Готуємо і замовляємо', wordIds: ['garlic-noun'] },
+    {
+      level: 'A2',
+      name: 'Готуємо і замовляємо',
+      position: 1,
+      wordIds: ['garlic-noun'],
+    },
   ],
 }
 
@@ -63,6 +71,7 @@ export const numbersSummary: TopicSummary = {
     {
       level: 'A1',
       name: 'Числа',
+      position: 3,
       wordIds: ['seven-num', 'ten-num', 'two-num'],
     },
   ],
