@@ -799,13 +799,13 @@
       "instruction": "Постав дієслово в Past Simple або Past Continuous.",
       "items": [
         {
-          "sentence": "Mum ___ a cake when her friends arrived.",
+          "sentence": "Mum ___ a cake when her phone rang.",
           "hint": "make",
           "accepted": ["was making"],
           "explanation": "Довга дія, яку перервали: was making."
         },
         {
-          "sentence": "While I was running, I ___ on the wet grass.",
+          "sentence": "While I was playing football, I ___ on the wet grass.",
           "hint": "slip",
           "accepted": ["slipped"],
           "explanation": "Коротка подія: slip → slipped, p подвоюємо."
@@ -874,11 +874,11 @@
       "promptLang": "en",
       "items": [
         {
-          "prompt": "They were having a picnic. The temperature fell.",
+          "prompt": "They were camping. The temperature fell.",
           "cue": "when",
           "accepted": [
-            "They were having a picnic when the temperature fell.",
-            "When the temperature fell, they were having a picnic."
+            "They were camping when the temperature fell.",
+            "When the temperature fell, they were camping."
           ],
           "explanation": "when — перед короткою подією: the temperature fell."
         },
@@ -898,9 +898,9 @@
           "explanation": "Were — на початок, а після when порядок не змінюється."
         },
         {
-          "prompt": "The boy fell over when he was running.",
+          "prompt": "The boy fell over when he was skating.",
           "cue": "питання",
-          "accepted": ["Did the boy fall over when he was running?"],
+          "accepted": ["Did the boy fall over when he was skating?"],
           "explanation": "fell over → Did … fall over."
         }
       ]
@@ -1060,10 +1060,7 @@
             "Suddenly he dropped his glass.",
             "He suddenly dropped a glass.",
             "He suddenly dropped the glass.",
-            "He suddenly dropped his glass.",
-            "Suddenly, he dropped a glass.",
-            "Suddenly, he dropped the glass.",
-            "Suddenly, he dropped his glass."
+            "He suddenly dropped his glass."
           ],
           "explanation": "Коротка подія — Past Simple: drop → dropped."
         },
@@ -1073,15 +1070,51 @@
             "She saw an accident when she was driving home.",
             "She saw an accident when she was going home.",
             "She saw an accident when she was travelling home.",
+            "She saw an accident when she was coming home.",
             "She saw an accident while she was driving home.",
             "She saw an accident while she was going home.",
             "She saw an accident while she was travelling home.",
+            "She saw an accident while she was coming home.",
+            "She saw the accident when she was driving home.",
+            "She saw the accident when she was going home.",
+            "She saw the accident when she was travelling home.",
+            "She saw the accident when she was coming home.",
+            "She saw the accident while she was driving home.",
+            "She saw the accident while she was going home.",
+            "She saw the accident while she was travelling home.",
+            "She saw the accident while she was coming home.",
+            "She saw a car accident when she was driving home.",
+            "She saw a car accident when she was going home.",
+            "She saw a car accident when she was travelling home.",
+            "She saw a car accident when she was coming home.",
+            "She saw a car accident while she was driving home.",
+            "She saw a car accident while she was going home.",
+            "She saw a car accident while she was travelling home.",
+            "She saw a car accident while she was coming home.",
             "When she was driving home, she saw an accident.",
+            "When she was driving home, she saw the accident.",
+            "When she was driving home, she saw a car accident.",
             "When she was going home, she saw an accident.",
+            "When she was going home, she saw the accident.",
+            "When she was going home, she saw a car accident.",
             "When she was travelling home, she saw an accident.",
+            "When she was travelling home, she saw the accident.",
+            "When she was travelling home, she saw a car accident.",
+            "When she was coming home, she saw an accident.",
+            "When she was coming home, she saw the accident.",
+            "When she was coming home, she saw a car accident.",
             "While she was driving home, she saw an accident.",
+            "While she was driving home, she saw the accident.",
+            "While she was driving home, she saw a car accident.",
             "While she was going home, she saw an accident.",
-            "While she was travelling home, she saw an accident."
+            "While she was going home, she saw the accident.",
+            "While she was going home, she saw a car accident.",
+            "While she was travelling home, she saw an accident.",
+            "While she was travelling home, she saw the accident.",
+            "While she was travelling home, she saw a car accident.",
+            "While she was coming home, she saw an accident.",
+            "While she was coming home, she saw the accident.",
+            "While she was coming home, she saw a car accident."
           ],
           "explanation": "Їхала — довга дія (was driving), побачила — подія (saw)."
         },
@@ -1103,7 +1136,17 @@
             "The temperature was 5 degrees at night.",
             "The temperature was 5 degrees in the night.",
             "The temperature was 5 degrees during the night.",
-            "The temperature was 5 degrees last night."
+            "The temperature was 5 degrees last night.",
+            "The temperature at night was five degrees.",
+            "It was five degrees at night.",
+            "At night it was five degrees.",
+            "It was five degrees last night.",
+            "Last night it was five degrees.",
+            "The temperature at night was 5 degrees.",
+            "It was 5 degrees at night.",
+            "At night it was 5 degrees.",
+            "It was 5 degrees last night.",
+            "Last night it was 5 degrees."
           ],
           "explanation": "temperature — it, тому was; five degrees — множина."
         },
@@ -1150,7 +1193,7 @@
           "explanation": "slippery — слизький."
         },
         {
-          "prompt": "I was having a bath ___ the doorbell rang.",
+          "prompt": "I was washing my hair ___ the doorbell rang.",
           "options": [
             {
               "id": "a",
@@ -1215,7 +1258,7 @@
       "instruction": "Постав дієслово в Past Simple або Past Continuous.",
       "items": [
         {
-          "sentence": "While they ___ in the park, somebody took their bikes.",
+          "sentence": "While they ___ in the forest, they lost their map.",
           "hint": "walk",
           "accepted": ["were walking"],
           "explanation": "Після while — довга дія: were walking."
@@ -1249,7 +1292,8 @@
             "Where were you when I called you?",
             "Where were you when I phoned you?",
             "Where were you when I rang you?",
-            "Where were you when I was calling?"
+            "Where were you when I was calling?",
+            "Where were you when I was calling you?"
           ],
           "explanation": "Питання з be: were — перед you. Після when порядок звичайний."
         },
@@ -1257,45 +1301,69 @@
           "prompt": "Коли я прийшов, вони вечеряли.",
           "accepted": [
             "When I came, they were having dinner.",
+            "When I came, they were having supper.",
             "When I came, they were eating dinner.",
+            "When I came, they were eating supper.",
             "When I arrived, they were having dinner.",
+            "When I arrived, they were having supper.",
             "When I arrived, they were eating dinner.",
+            "When I arrived, they were eating supper.",
             "When I came in, they were having dinner.",
+            "When I came in, they were having supper.",
             "When I came in, they were eating dinner.",
+            "When I came in, they were eating supper.",
             "When I got there, they were having dinner.",
+            "When I got there, they were having supper.",
             "When I got there, they were eating dinner.",
+            "When I got there, they were eating supper.",
             "When I came home, they were having dinner.",
+            "When I came home, they were having supper.",
             "When I came home, they were eating dinner.",
+            "When I came home, they were eating supper.",
             "When I got home, they were having dinner.",
+            "When I got home, they were having supper.",
             "When I got home, they were eating dinner.",
+            "When I got home, they were eating supper.",
             "They were having dinner when I came.",
             "They were having dinner when I arrived.",
             "They were having dinner when I came in.",
             "They were having dinner when I got there.",
             "They were having dinner when I came home.",
             "They were having dinner when I got home.",
+            "They were having supper when I came.",
+            "They were having supper when I arrived.",
+            "They were having supper when I came in.",
+            "They were having supper when I got there.",
+            "They were having supper when I came home.",
+            "They were having supper when I got home.",
             "They were eating dinner when I came.",
             "They were eating dinner when I arrived.",
             "They were eating dinner when I came in.",
             "They were eating dinner when I got there.",
             "They were eating dinner when I came home.",
-            "They were eating dinner when I got home."
+            "They were eating dinner when I got home.",
+            "They were eating supper when I came.",
+            "They were eating supper when I arrived.",
+            "They were eating supper when I came in.",
+            "They were eating supper when I got there.",
+            "They were eating supper when I came home.",
+            "They were eating supper when I got home."
           ],
           "explanation": "Вечеряли — процес, прийшов — подія."
         },
         {
-          "prompt": "Поки я працював, діти гралися.",
+          "prompt": "Поки ми чекали, вона говорила по телефону.",
           "accepted": [
-            "While I was working, the children were playing.",
-            "While I was working, the kids were playing.",
-            "While I was working, my children were playing.",
-            "While I was working, my kids were playing.",
-            "The children were playing while I was working.",
-            "The kids were playing while I was working.",
-            "My children were playing while I was working.",
-            "My kids were playing while I was working."
+            "While we were waiting, she was talking on the phone.",
+            "She was talking on the phone while we were waiting.",
+            "While we were waiting, she was talking on her phone.",
+            "She was talking on her phone while we were waiting.",
+            "While we were waiting, she was speaking on the phone.",
+            "She was speaking on the phone while we were waiting.",
+            "While we were waiting, she was speaking on her phone.",
+            "She was speaking on her phone while we were waiting."
           ],
-          "explanation": "Дві довгі дії одночасно: was working, were playing."
+          "explanation": "Дві довгі дії одночасно: were waiting, was talking."
         }
       ]
     },

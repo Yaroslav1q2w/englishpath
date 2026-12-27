@@ -442,7 +442,11 @@
                 "у, в",
                 "the longest bridge **in** Europe"
               ],
-              ["**of** + час, число", "", "the coldest month **of** the year"],
+              [
+                "**of** + час, число",
+                "родовий відмінок: року, з трьох",
+                "the coldest month **of** the year"
+              ],
               [
                 "**one of the** … + множина",
                 "один із най-",
@@ -678,7 +682,7 @@
           "explanation": "island — острів. Літеру s не вимовляємо."
         },
         {
-          "sentence": "It almost never rains in a ___.",
+          "sentence": "A ___ is a very dry place with a lot of sand.",
           "accepted": ["desert"],
           "explanation": "desert — пустеля."
         },
@@ -717,7 +721,7 @@
           "explanation": "Закінчується на -y: busy → the busiest."
         },
         {
-          "sentence": "They built the hotel in ___ place on the river.",
+          "sentence": "Don't swim across here: this is ___ part of the river.",
           "hint": "wide",
           "accepted": ["the widest"],
           "explanation": "Закінчується на -e: wide → the widest."
@@ -743,8 +747,8 @@
       "instruction": "З'єднай початок і кінець. Підказка: подумай, це гора, океан, пустеля чи країна?",
       "items": [
         {
-          "left": "Everest is",
-          "right": "the highest mountain in the world.",
+          "left": "Mont Blanc is",
+          "right": "the highest mountain in the Alps.",
           "explanation": "high → the highest."
         },
         {
@@ -1040,7 +1044,9 @@
           "accepted": [
             "There is a huge field behind the hill.",
             "Behind the hill there is a huge field.",
-            "Behind the hill is a huge field."
+            "Behind the hill is a huge field.",
+            "There is a huge field beyond the hill.",
+            "Beyond the hill there is a huge field."
           ],
           "explanation": "Що десь є — There is. huge — величезний."
         },
@@ -1048,10 +1054,8 @@
           "prompt": "Це найвідоміший водоспад на острові.",
           "accepted": [
             "It's the most famous waterfall on the island.",
-            "It is the most famous waterfall on the island.",
             "This is the most famous waterfall on the island.",
-            "That's the most famous waterfall on the island.",
-            "That is the most famous waterfall on the island."
+            "That's the most famous waterfall on the island."
           ],
           "explanation": "Довгий прикметник: the most famous."
         },
@@ -1194,18 +1198,12 @@
             "It's the worst restaurant in the city.",
             "It's the worst restaurant in the town.",
             "It's the worst restaurant in town.",
-            "It is the worst restaurant in the city.",
-            "It is the worst restaurant in the town.",
-            "It is the worst restaurant in town.",
             "This is the worst restaurant in the city.",
             "This is the worst restaurant in the town.",
             "This is the worst restaurant in town.",
             "That's the worst restaurant in the city.",
             "That's the worst restaurant in the town.",
-            "That's the worst restaurant in town.",
-            "That is the worst restaurant in the city.",
-            "That is the worst restaurant in the town.",
-            "That is the worst restaurant in town."
+            "That's the worst restaurant in town."
           ],
           "explanation": "bad → the worst."
         },

@@ -907,7 +907,10 @@
         {
           "prompt": "The blue bag is cheaper than the black one.",
           "cue": "The blue bag … not as expensive as",
-          "accepted": ["The blue bag isn't as expensive as the black one."],
+          "accepted": [
+            "The blue bag isn't as expensive as the black one.",
+            "The blue bag isn't as expensive as the black bag."
+          ],
           "explanation": "Синя дешевша → isn't as expensive as."
         },
         {
@@ -1086,78 +1089,30 @@
         {
           "prompt": "Я не можу позичити тобі грошей: я заощаджую на машину.",
           "accepted": [
-            "I can't lend you money I'm saving for a car.",
-            "I can't lend you money I'm saving up for a car.",
-            "I can't lend you money I'm saving money for a car.",
-            "I can't lend you money I am saving for a car.",
-            "I can't lend you money I am saving up for a car.",
-            "I can't lend you money I am saving money for a car.",
-            "I can't lend you moneybecause I'm saving for a car.",
-            "I can't lend you moneybecause I'm saving up for a car.",
-            "I can't lend you moneybecause I'm saving money for a car.",
-            "I can't lend you moneybecause I am saving for a car.",
-            "I can't lend you moneybecause I am saving up for a car.",
-            "I can't lend you moneybecause I am saving money for a car.",
-            "I can't lend you money, I'm saving for a car.",
-            "I can't lend you money, I'm saving up for a car.",
-            "I can't lend you money, I'm saving money for a car.",
-            "I can't lend you money, I am saving for a car.",
-            "I can't lend you money, I am saving up for a car.",
-            "I can't lend you money, I am saving money for a car.",
-            "I can't lend you any money I'm saving for a car.",
-            "I can't lend you any money I'm saving up for a car.",
-            "I can't lend you any money I'm saving money for a car.",
-            "I can't lend you any money I am saving for a car.",
-            "I can't lend you any money I am saving up for a car.",
-            "I can't lend you any money I am saving money for a car.",
-            "I can't lend you any moneybecause I'm saving for a car.",
-            "I can't lend you any moneybecause I'm saving up for a car.",
-            "I can't lend you any moneybecause I'm saving money for a car.",
-            "I can't lend you any moneybecause I am saving for a car.",
-            "I can't lend you any moneybecause I am saving up for a car.",
-            "I can't lend you any moneybecause I am saving money for a car.",
-            "I can't lend you any money, I'm saving for a car.",
-            "I can't lend you any money, I'm saving up for a car.",
-            "I can't lend you any money, I'm saving money for a car.",
-            "I can't lend you any money, I am saving for a car.",
-            "I can't lend you any money, I am saving up for a car.",
-            "I can't lend you any money, I am saving money for a car.",
-            "I can't lend you the money I'm saving for a car.",
-            "I can't lend you the money I'm saving up for a car.",
-            "I can't lend you the money I'm saving money for a car.",
-            "I can't lend you the money I am saving for a car.",
-            "I can't lend you the money I am saving up for a car.",
-            "I can't lend you the money I am saving money for a car.",
-            "I can't lend you the moneybecause I'm saving for a car.",
-            "I can't lend you the moneybecause I'm saving up for a car.",
-            "I can't lend you the moneybecause I'm saving money for a car.",
-            "I can't lend you the moneybecause I am saving for a car.",
-            "I can't lend you the moneybecause I am saving up for a car.",
-            "I can't lend you the moneybecause I am saving money for a car.",
-            "I can't lend you the money, I'm saving for a car.",
-            "I can't lend you the money, I'm saving up for a car.",
-            "I can't lend you the money, I'm saving money for a car.",
-            "I can't lend you the money, I am saving for a car.",
-            "I can't lend you the money, I am saving up for a car.",
-            "I can't lend you the money, I am saving money for a car.",
             "I can't lend you money: I'm saving for a car.",
-            "I can't lend you money: I'm saving up for a car.",
-            "I can't lend you money: I'm saving money for a car.",
-            "I can't lend you any money: I'm saving for a car.",
-            "I can't lend you any money: I'm saving up for a car.",
-            "I can't lend you any money: I'm saving money for a car.",
-            "I can't lend you the money: I'm saving for a car.",
-            "I can't lend you the money: I'm saving up for a car.",
-            "I can't lend you the money: I'm saving money for a car.",
             "I can't lend you money because I'm saving for a car.",
+            "I can't lend you money: I'm saving up for a car.",
             "I can't lend you money because I'm saving up for a car.",
+            "I can't lend you money: I'm saving money for a car.",
             "I can't lend you money because I'm saving money for a car.",
+            "I can't lend you any money: I'm saving for a car.",
             "I can't lend you any money because I'm saving for a car.",
+            "I can't lend you any money: I'm saving up for a car.",
             "I can't lend you any money because I'm saving up for a car.",
+            "I can't lend you any money: I'm saving money for a car.",
             "I can't lend you any money because I'm saving money for a car.",
+            "I can't lend you the money: I'm saving for a car.",
             "I can't lend you the money because I'm saving for a car.",
+            "I can't lend you the money: I'm saving up for a car.",
             "I can't lend you the money because I'm saving up for a car.",
-            "I can't lend you the money because I'm saving money for a car."
+            "I can't lend you the money: I'm saving money for a car.",
+            "I can't lend you the money because I'm saving money for a car.",
+            "I can't lend money to you: I'm saving for a car.",
+            "I can't lend money to you because I'm saving for a car.",
+            "I can't lend money to you: I'm saving up for a car.",
+            "I can't lend money to you because I'm saving up for a car.",
+            "I can't lend money to you: I'm saving money for a car.",
+            "I can't lend money to you because I'm saving money for a car."
           ],
           "explanation": "Позичити комусь — lend. saving for — заощаджувати на."
         },
@@ -1172,7 +1127,13 @@
             "She spends a lot more than I.",
             "She spends far more than me.",
             "She spends far more than I do.",
-            "She spends far more than I."
+            "She spends far more than I.",
+            "She spends much more money than me.",
+            "She spends much more money than I do.",
+            "She spends a lot more money than me.",
+            "She spends a lot more money than I do.",
+            "She spends far more money than me.",
+            "She spends far more money than I do."
           ],
           "explanation": "Набагато більше — much more. she → spends."
         },
@@ -1187,20 +1148,17 @@
           "explanation": "can't afford — не можемо дозволити собі."
         },
         {
-          "prompt": "Можна позичити в тебе десять євро?",
+          "prompt": "Можна позичити в тебе парасольку?",
           "accepted": [
-            "Can I borrow ten euros ?",
-            "Can I borrow ten euros from you?",
-            "Can I borrow 10 euros ?",
-            "Can I borrow 10 euros from you?",
-            "Could I borrow ten euros ?",
-            "Could I borrow ten euros from you?",
-            "Could I borrow 10 euros ?",
-            "Could I borrow 10 euros from you?",
-            "May I borrow ten euros ?",
-            "May I borrow ten euros from you?",
-            "May I borrow 10 euros ?",
-            "May I borrow 10 euros from you?"
+            "Can I borrow your umbrella?",
+            "Can I borrow an umbrella?",
+            "Can I borrow an umbrella from you?",
+            "Could I borrow your umbrella?",
+            "Could I borrow an umbrella?",
+            "Could I borrow an umbrella from you?",
+            "May I borrow your umbrella?",
+            "May I borrow an umbrella?",
+            "May I borrow an umbrella from you?"
           ],
           "explanation": "Позичити в когось — borrow."
         }
@@ -1270,7 +1228,7 @@
           "explanation": "Позичити в когось — borrow."
         },
         {
-          "prompt": "The bag was forty euros. I paid fifty, so my ___ was ten.",
+          "prompt": "Lunch was eighteen euros. I gave the waiter twenty, so my ___ was two.",
           "options": [
             {
               "id": "a",
@@ -1332,14 +1290,14 @@
           "explanation": "Набагато — much, a lot: much cheaper."
         },
         {
-          "prompt": "Я такий самий високий, як мій тато.",
+          "prompt": "Ця книжка така сама цікава, як фільм.",
           "accepted": [
-            "I am as tall as my dad.",
-            "I am as tall as my father.",
-            "I'm just as tall as my dad.",
-            "I'm just as tall as my father."
+            "This book is as interesting as the film.",
+            "This book is as interesting as the movie.",
+            "This book is just as interesting as the film.",
+            "This book is just as interesting as the movie."
           ],
-          "explanation": "Однаково → as tall as."
+          "explanation": "Однаково → as interesting as."
         },
         {
           "prompt": "У вас є ця сорочка в іншому кольорі?",
@@ -1349,7 +1307,9 @@
             "Do you have this shirt in another color?",
             "Do you have this shirt in a different color?",
             "Have you got this shirt in another colour?",
-            "Have you got this shirt in a different colour?"
+            "Have you got this shirt in a different colour?",
+            "Have you got this shirt in another color?",
+            "Have you got this shirt in a different color?"
           ],
           "explanation": "in another colour — в іншому кольорі."
         }

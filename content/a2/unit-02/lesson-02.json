@@ -893,9 +893,9 @@
           "explanation": "a slice of lemon — скибочка лимона."
         },
         {
-          "prompt": "There is jam on the table.",
+          "prompt": "My aunt gave me jam.",
           "cue": "a jar of",
-          "accepted": ["There is a jar of jam on the table."],
+          "accepted": ["My aunt gave me a jar of jam."],
           "explanation": "a jar of jam — банка варення."
         },
         {
@@ -969,7 +969,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Potatoes"
+              "text": "Carrots"
             },
             {
               "id": "b",
@@ -1086,7 +1086,43 @@
             "Mix the flour and the sugar then add a bit of milk.",
             "Mix the flour and the sugar and add a little milk.",
             "Mix the flour and the sugar and add some milk.",
-            "Mix the flour and the sugar and add a bit of milk."
+            "Mix the flour and the sugar and add a bit of milk.",
+            "Mix flour with sugar and then add a little milk.",
+            "Mix flour with sugar and then add some milk.",
+            "Mix flour with sugar and then add a bit of milk.",
+            "Mix flour with sugar then add a little milk.",
+            "Mix flour with sugar then add some milk.",
+            "Mix flour with sugar then add a bit of milk.",
+            "Mix flour with sugar and add a little milk.",
+            "Mix flour with sugar and add some milk.",
+            "Mix flour with sugar and add a bit of milk.",
+            "Mix flour with the sugar and then add a little milk.",
+            "Mix flour with the sugar and then add some milk.",
+            "Mix flour with the sugar and then add a bit of milk.",
+            "Mix flour with the sugar then add a little milk.",
+            "Mix flour with the sugar then add some milk.",
+            "Mix flour with the sugar then add a bit of milk.",
+            "Mix flour with the sugar and add a little milk.",
+            "Mix flour with the sugar and add some milk.",
+            "Mix flour with the sugar and add a bit of milk.",
+            "Mix the flour with sugar and then add a little milk.",
+            "Mix the flour with sugar and then add some milk.",
+            "Mix the flour with sugar and then add a bit of milk.",
+            "Mix the flour with sugar then add a little milk.",
+            "Mix the flour with sugar then add some milk.",
+            "Mix the flour with sugar then add a bit of milk.",
+            "Mix the flour with sugar and add a little milk.",
+            "Mix the flour with sugar and add some milk.",
+            "Mix the flour with sugar and add a bit of milk.",
+            "Mix the flour with the sugar and then add a little milk.",
+            "Mix the flour with the sugar and then add some milk.",
+            "Mix the flour with the sugar and then add a bit of milk.",
+            "Mix the flour with the sugar then add a little milk.",
+            "Mix the flour with the sugar then add some milk.",
+            "Mix the flour with the sugar then add a bit of milk.",
+            "Mix the flour with the sugar and add a little milk.",
+            "Mix the flour with the sugar and add some milk.",
+            "Mix the flour with the sugar and add a bit of milk."
           ],
           "explanation": "milk — незлічуване: a little або some milk."
         },
@@ -1109,7 +1145,13 @@
             "On the table there is a piece of cake and a packet of tea.",
             "On the table there is a slice of cake and a packet of tea.",
             "On the table there are a piece of cake and a packet of tea.",
-            "On the table there are a slice of cake and a packet of tea."
+            "On the table there are a slice of cake and a packet of tea.",
+            "There is a piece of cake and a pack of tea on the table.",
+            "On the table there is a piece of cake and a pack of tea.",
+            "A piece of cake and a packet of tea are on the table.",
+            "There is a slice of cake and a pack of tea on the table.",
+            "On the table there is a slice of cake and a pack of tea.",
+            "A slice of cake and a packet of tea are on the table."
           ],
           "explanation": "Що десь є — починаємо з There is. a piece of cake, a packet of tea."
         },
@@ -1118,22 +1160,16 @@
           "accepted": [
             "We have a jar of honey, but we don't have any bread.",
             "We have got a jar of honey, but we don't have any bread.",
-            "We 've got a jar of honey, but we don't have any bread.",
             "We have a jar of honey, but we haven't got any bread.",
             "We have got a jar of honey, but we haven't got any bread.",
-            "We 've got a jar of honey, but we haven't got any bread.",
             "We have a jar of honey but no bread.",
             "We have got a jar of honey but no bread.",
-            "We 've got a jar of honey but no bread.",
             "We have a jar of honey, but we have no bread.",
             "We have got a jar of honey, but we have no bread.",
-            "We 've got a jar of honey, but we have no bread.",
             "We have a jar of honey, but there isn't any bread.",
             "We have a jar of honey, but there is no bread.",
             "We have got a jar of honey, but there isn't any bread.",
             "We have got a jar of honey, but there is no bread.",
-            "We 've got a jar of honey, but there isn't any bread.",
-            "We 've got a jar of honey, but there is no bread.",
             "There is a jar of honey, but there isn't any bread.",
             "There is a jar of honey, but there is no bread.",
             "We have a jar of honey, but we don't have bread."
@@ -1239,10 +1275,10 @@
           "explanation": "apples — злічуване: a few."
         },
         {
-          "sentence": "Is there ___ coffee left?",
+          "sentence": "We can't sit down: there aren't ___ free chairs.",
           "hint": "some / any",
           "accepted": ["any"],
-          "explanation": "Звичайне питання, не пропозиція: any."
+          "explanation": "Заперечення: not any."
         },
         {
           "sentence": "The information on this page ___ very old.",
@@ -1280,7 +1316,8 @@
             "This recipe doesn't have any sugar.",
             "This recipe hasn't got any sugar.",
             "In this recipe there isn't any sugar.",
-            "In this recipe there is no sugar."
+            "In this recipe there is no sugar.",
+            "There isn't sugar in this recipe."
           ],
           "explanation": "sugar — незлічуване, тому There isn't any sugar."
         }

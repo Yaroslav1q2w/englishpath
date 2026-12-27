@@ -1071,9 +1071,9 @@
           "explanation": "didn't + початкова форма: got → didn't get."
         },
         {
-          "prompt": "She had an easy childhood.",
+          "prompt": "She had a quiet childhood.",
           "cue": "заперечення",
-          "accepted": ["She didn't have an easy childhood."],
+          "accepted": ["She didn't have a quiet childhood."],
           "explanation": "had → didn't have."
         },
         {
@@ -1298,7 +1298,7 @@
           "explanation": "retire — вийти на пенсію."
         },
         {
-          "prompt": "Where ___ your parents spend their holiday last year?",
+          "prompt": "Where ___ your parents live in 2010?",
           "options": [
             {
               "id": "a",
@@ -1314,10 +1314,10 @@
             }
           ],
           "answer": "c",
-          "explanation": "spend — звичайне дієслово, тому питання з did."
+          "explanation": "live — звичайне дієслово, тому питання з did."
         },
         {
-          "prompt": "The museum ___ open yesterday, so we went to a café.",
+          "prompt": "The museum ___ free yesterday: we paid ten euros.",
           "options": [
             {
               "id": "a",
@@ -1333,7 +1333,7 @@
             }
           ],
           "answer": "a",
-          "explanation": "open тут прикметник, тому потрібне be: it wasn't open."
+          "explanation": "free — прикметник, тому потрібне be: it wasn't free."
         },
         {
           "prompt": "— Did Emily write to you? — Yes, she ___.",
