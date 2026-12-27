@@ -6,18 +6,6 @@
   },
   "words": [
     {
-      "id": "aunt-noun",
-      "word": "aunt",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "тітка",
-      "ipa": "/ɑːnt/",
-      "example": {
-        "en": "My aunt lives in Lviv.",
-        "uk": "Моя тітка живе у Львові."
-      }
-    },
-    {
       "id": "baby-noun",
       "word": "baby",
       "partOfSpeech": "noun",
@@ -51,18 +39,6 @@
       "example": {
         "en": "They have one child.",
         "uk": "У них одна дитина."
-      }
-    },
-    {
-      "id": "cousin-noun",
-      "word": "cousin",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "двоюрідний брат, двоюрідна сестра",
-      "ipa": "/ˈkʌz.ən/",
-      "example": {
-        "en": "My cousin is ten years old.",
-        "uk": "Моїй двоюрідній сестрі десять років."
       }
     },
     {
@@ -162,30 +138,6 @@
       }
     },
     {
-      "id": "grandparent-noun",
-      "word": "grandparents",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "бабуся й дідусь",
-      "ipa": "/ˈɡrænˌpeə.rənts/",
-      "example": {
-        "en": "My grandparents live in a village.",
-        "uk": "Мої бабуся й дідусь живуть у селі."
-      }
-    },
-    {
-      "id": "husband-noun",
-      "word": "husband",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "чоловік (у шлюбі)",
-      "ipa": "/ˈhʌz.bənd/",
-      "example": {
-        "en": "This is my husband, Andrii.",
-        "uk": "Це мій чоловік Андрій."
-      }
-    },
-    {
       "id": "kid-noun",
       "word": "kid",
       "partOfSpeech": "noun",
@@ -259,30 +211,6 @@
       }
     },
     {
-      "id": "uncle-noun",
-      "word": "uncle",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "дядько",
-      "ipa": "/ˈʌŋ.kəl/",
-      "example": {
-        "en": "My uncle has a farm.",
-        "uk": "Мій дядько має ферму."
-      }
-    },
-    {
-      "id": "wife-noun",
-      "word": "wife",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "дружина",
-      "ipa": "/waɪf/",
-      "example": {
-        "en": "His wife is a nurse.",
-        "uk": "Його дружина — медсестра."
-      }
-    },
-    {
       "id": "adult-noun",
       "word": "adult",
       "partOfSpeech": "noun",
@@ -329,18 +257,6 @@
       "example": {
         "en": "The bride wore a white dress.",
         "uk": "Наречена була в білій сукні."
-      }
-    },
-    {
-      "id": "childhood-noun",
-      "word": "childhood",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "дитинство",
-      "ipa": "/ˈtʃaɪld.hʊd/",
-      "example": {
-        "en": "I had a happy childhood.",
-        "uk": "У мене було щасливе дитинство."
       }
     },
     {
@@ -449,18 +365,6 @@
       "example": {
         "en": "He plays chess with his grandson.",
         "uk": "Він грає в шахи з онуком."
-      }
-    },
-    {
-      "id": "grow-up-verb",
-      "word": "grow up",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "виростати, дорослішати",
-      "ipa": "/ˌɡrəʊ ˈʌp/",
-      "example": {
-        "en": "I grew up in a small town.",
-        "uk": "Я виріс у маленькому місті."
       }
     },
     {
@@ -609,5 +513,20 @@
         "uk": "На їхньому весіллі ми танцювали всю ніч."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "aunt-noun": "A1",
+    "uncle-noun": "A1",
+    "cousin-noun": "A1",
+    "nephew-noun": "A2",
+    "niece-noun": "A2",
+    "grandparent-noun": "A1",
+    "husband-noun": "A1",
+    "wife-noun": "A1",
+    "be-born-phrase": "A2",
+    "childhood-noun": "A2",
+    "grow-up-verb": "A2",
+    "fall-in-love-phrase": "A2",
+    "get-divorced-phrase": "A2"
+  }
 }

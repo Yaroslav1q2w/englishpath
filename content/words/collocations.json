@@ -207,19 +207,6 @@
       }
     },
     {
-      "id": "get-married-phrase",
-      "word": "get married",
-      "partOfSpeech": "phrase",
-      "level": "A2",
-      "translation": "одружуватися, виходити заміж",
-      "ipa": "/ˌɡet ˈmær.id/",
-      "example": {
-        "en": "They got married last summer.",
-        "uk": "Вони одружилися минулого літа."
-      },
-      "note": "З кимось — get married to someone, а не «with»."
-    },
-    {
       "id": "get-ready-phrase",
       "word": "get ready",
       "partOfSpeech": "phrase",
@@ -385,6 +372,7 @@
     "have-breakfast-phrase": "A1",
     "take-a-shower-phrase": "A1",
     "do-the-shopping-phrase": "A2",
-    "work-from-home-phrase": "A2"
+    "work-from-home-phrase": "A2",
+    "get-married-phrase": "A2"
   }
 }
