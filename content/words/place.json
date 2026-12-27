@@ -450,18 +450,6 @@
       }
     },
     {
-      "id": "abroad-adv",
-      "word": "abroad",
-      "partOfSpeech": "adv",
-      "level": "A2",
-      "translation": "за кордоном; за кордон",
-      "ipa": "/əˈbrɔːd/",
-      "example": {
-        "en": "They live abroad.",
-        "uk": "Вони живуть за кордоном."
-      }
-    },
-    {
       "id": "across-prep",
       "word": "across",
       "partOfSpeech": "prep",
@@ -701,5 +689,9 @@
         "uk": "Львів — на заході України."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "abroad-adv": "A2",
+    "famous-for-phrase": "A2"
+  }
 }

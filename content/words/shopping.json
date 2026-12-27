@@ -18,19 +18,6 @@
       }
     },
     {
-      "id": "borrow-verb",
-      "word": "borrow",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "позичати (у когось)",
-      "ipa": "/ˈbɒr.əʊ/",
-      "example": {
-        "en": "Can I borrow ten dollars?",
-        "uk": "Можна позичити в тебе десять доларів?"
-      },
-      "note": "Брати в борг. Давати в борг — lend."
-    },
-    {
       "id": "bring-verb",
       "word": "bring",
       "partOfSpeech": "verb",
@@ -142,18 +129,6 @@
       "note": "Платити за щось — pay for something."
     },
     {
-      "id": "price-noun",
-      "word": "price",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "ціна",
-      "ipa": "/praɪs/",
-      "example": {
-        "en": "What is the price of this lamp?",
-        "uk": "Яка ціна цієї лампи?"
-      }
-    },
-    {
       "id": "sale-noun",
       "word": "sale",
       "partOfSpeech": "noun",
@@ -163,18 +138,6 @@
       "example": {
         "en": "There is a big sale this week.",
         "uk": "Цього тижня великий розпродаж."
-      }
-    },
-    {
-      "id": "save-verb",
-      "word": "save",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "заощаджувати, відкладати",
-      "ipa": "/seɪv/",
-      "example": {
-        "en": "I save money every month.",
-        "uk": "Я щомісяця відкладаю гроші."
       }
     },
     {
@@ -223,18 +186,6 @@
       "example": {
         "en": "Can you show me that ring?",
         "uk": "Покажіть мені, будь ласка, ту каблучку."
-      }
-    },
-    {
-      "id": "spend-verb",
-      "word": "spend",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "витрачати",
-      "ipa": "/spend/",
-      "example": {
-        "en": "I spend a lot of money on books.",
-        "uk": "Я витрачаю на книжки багато грошей."
       }
     },
     {
@@ -299,18 +250,6 @@
       }
     },
     {
-      "id": "bargain-noun",
-      "word": "bargain",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "вигідна покупка",
-      "ipa": "/ˈbɑː.ɡɪn/",
-      "example": {
-        "en": "These boots were a real bargain.",
-        "uk": "Ці чоботи були справді вигідною покупкою."
-      }
-    },
-    {
       "id": "bookshop-noun",
       "word": "bookshop",
       "partOfSpeech": "noun",
@@ -347,18 +286,6 @@
       }
     },
     {
-      "id": "cash-noun",
-      "word": "cash",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "готівка",
-      "ipa": "/kæʃ/",
-      "example": {
-        "en": "You can only pay in cash here.",
-        "uk": "Тут можна заплатити лише готівкою."
-      }
-    },
-    {
       "id": "cent-noun",
       "word": "cent",
       "partOfSpeech": "noun",
@@ -368,30 +295,6 @@
       "example": {
         "en": "A pencil costs fifty cents.",
         "uk": "Олівець коштує п'ятдесят центів."
-      }
-    },
-    {
-      "id": "change-noun",
-      "word": "change",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "решта, дрібні гроші",
-      "ipa": "/tʃeɪndʒ/",
-      "example": {
-        "en": "Here's your change.",
-        "uk": "Ось ваша решта."
-      }
-    },
-    {
-      "id": "cheap-adj",
-      "word": "cheap",
-      "partOfSpeech": "adj",
-      "level": "A2",
-      "translation": "дешевий",
-      "ipa": "/tʃiːp/",
-      "example": {
-        "en": "The tickets were very cheap.",
-        "uk": "Квитки були дуже дешеві."
       }
     },
     {
@@ -416,18 +319,6 @@
       "example": {
         "en": "I found a coin in my pocket.",
         "uk": "Я знайшла в кишені монету."
-      }
-    },
-    {
-      "id": "cost-verb",
-      "word": "cost",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "коштувати",
-      "ipa": "/kɒst/",
-      "example": {
-        "en": "How much does this jacket cost?",
-        "uk": "Скільки коштує ця куртка?"
       }
     },
     {
@@ -501,19 +392,6 @@
         "en": "Two kilos of apples, please.",
         "uk": "Два кілограми яблук, будь ласка."
       }
-    },
-    {
-      "id": "lend-verb",
-      "word": "lend",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "позичати (комусь)",
-      "ipa": "/lend/",
-      "example": {
-        "en": "Could you lend me some money?",
-        "uk": "Можеш позичити мені трохи грошей?"
-      },
-      "note": "Давати в борг. Брати в борг — borrow."
     },
     {
       "id": "litre-noun",
@@ -637,19 +515,6 @@
       }
     },
     {
-      "id": "receipt-noun",
-      "word": "receipt",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "чек, квитанція",
-      "ipa": "/rɪˈsiːt/",
-      "example": {
-        "en": "Keep the receipt for your new phone.",
-        "uk": "Збережіть чек на новий телефон."
-      },
-      "note": "Літеру p не вимовляємо. Рецепт страви — recipe."
-    },
-    {
       "id": "shop-assistant-noun",
       "word": "shop assistant",
       "partOfSpeech": "noun",
@@ -660,18 +525,25 @@
         "en": "Ask the shop assistant for help.",
         "uk": "Попроси продавця допомогти."
       }
-    },
-    {
-      "id": "wallet-noun",
-      "word": "wallet",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "гаманець",
-      "ipa": "/ˈwɒl.ɪt/",
-      "example": {
-        "en": "I left my wallet at home.",
-        "uk": "Я забув гаманець удома."
-      }
     }
-  ]
+  ],
+  "lessonWords": {
+    "price-noun": "A1",
+    "cost-verb": "A2",
+    "cheap-adj": "A2",
+    "discount-noun": "A2",
+    "on-sale-phrase": "A2",
+    "bargain-noun": "A2",
+    "wallet-noun": "A2",
+    "cash-noun": "A2",
+    "pay-by-card-phrase": "A2",
+    "change-noun": "A2",
+    "receipt-noun": "A2",
+    "refund-noun": "A2",
+    "afford-verb": "A2",
+    "save-verb": "A1",
+    "spend-verb": "A1",
+    "borrow-verb": "A1",
+    "lend-verb": "A2"
+  }
 }

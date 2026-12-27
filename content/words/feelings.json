@@ -288,18 +288,6 @@
       }
     },
     {
-      "id": "lucky-adj",
-      "word": "lucky",
-      "partOfSpeech": "adj",
-      "level": "A1",
-      "translation": "щасливий, якому щастить",
-      "ipa": "/ˈlʌk.i/",
-      "example": {
-        "en": "You are lucky to have such good friends.",
-        "uk": "Тобі пощастило мати таких хороших друзів."
-      }
-    },
-    {
       "id": "miss-verb",
       "word": "miss",
       "partOfSpeech": "verb",
@@ -796,5 +784,9 @@
         "uk": "Не хвилюйся, усе буде добре."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "scared-adj": "A2",
+    "lucky-adj": "A1"
+  }
 }

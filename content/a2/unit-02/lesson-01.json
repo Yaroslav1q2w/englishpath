@@ -1,0 +1,1417 @@
+{
+  "id": "a2-u02-l01",
+  "level": "A2",
+  "unit": 2,
+  "lesson": 1,
+  "title": "Погода і випадки",
+  "intro": "Після уроку ти зможеш розповісти, що з тобою сталося: що ти робив, що раптом трапилося і чим усе закінчилося.",
+  "minutes": 55,
+  "goals": [
+    "Розповісти про погоду: It was freezing, there was a thunderstorm.",
+    "З'єднати довгу дію і коротку подію: I was walking when I slipped.",
+    "Правильно вибрати when, while чи during.",
+    "Відрізнити «ми обідали» від «ми сіли обідати»: we were having — we had.",
+    "Запитати What happened? і What were you doing when…?"
+  ],
+  "studyTip": "Розкажи вголос одну справжню історію за схемою: I was … when suddenly … Одна своя історія дає більше, ніж десять чужих речень.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "What's the weather like today?",
+        "uk": "Яка сьогодні погода?"
+      },
+      {
+        "en": "What weather do you like?",
+        "uk": "Яку погоду ти любиш?"
+      },
+      {
+        "en": "Are you afraid of thunderstorms?",
+        "uk": "Ти боїшся грози?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "weather-forecast-noun",
+      "word": "weather forecast",
+      "partOfSpeech": "noun",
+      "translation": "прогноз погоди",
+      "ipa": "/ˈweð.ə ˌfɔː.kɑːst/",
+      "example": {
+        "en": "The weather forecast for tomorrow is good.",
+        "uk": "Прогноз погоди на завтра хороший."
+      }
+    },
+    {
+      "id": "temperature-noun",
+      "word": "temperature",
+      "partOfSpeech": "noun",
+      "translation": "температура",
+      "ipa": "/ˈtem.prə.tʃə/",
+      "example": {
+        "en": "The temperature fell to minus ten.",
+        "uk": "Температура впала до мінус десяти."
+      }
+    },
+    {
+      "id": "degree-noun",
+      "word": "degree",
+      "partOfSpeech": "noun",
+      "translation": "градус",
+      "ipa": "/dɪˈɡriː/",
+      "example": {
+        "en": "It's thirty degrees today.",
+        "uk": "Сьогодні тридцять градусів."
+      },
+      "note": "Скільки градусів — з it is: It is five degrees."
+    },
+    {
+      "id": "thunderstorm-noun",
+      "word": "thunderstorm",
+      "partOfSpeech": "noun",
+      "translation": "гроза",
+      "ipa": "/ˈθʌn.də.stɔːm/",
+      "example": {
+        "en": "Our dog is afraid of thunderstorms.",
+        "uk": "Наш собака боїться грози."
+      }
+    },
+    {
+      "id": "lightning-noun",
+      "word": "lightning",
+      "partOfSpeech": "noun",
+      "translation": "блискавка",
+      "ipa": "/ˈlaɪt.nɪŋ/",
+      "example": {
+        "en": "We saw lightning over the sea.",
+        "uk": "Ми бачили блискавку над морем."
+      },
+      "note": "Незлічуване: без a і без -s."
+    },
+    {
+      "id": "shower-noun-2",
+      "word": "shower",
+      "partOfSpeech": "noun",
+      "translation": "злива, короткий дощ",
+      "ipa": "/ʃaʊə/",
+      "example": {
+        "en": "There were a few showers in the morning.",
+        "uk": "Уранці кілька разів ішов короткий дощ."
+      },
+      "note": "Те саме слово, що й «душ»."
+    },
+    {
+      "id": "flood-noun",
+      "word": "flood",
+      "partOfSpeech": "noun",
+      "translation": "повінь",
+      "ipa": "/flʌd/",
+      "example": {
+        "en": "The flood destroyed the old bridge.",
+        "uk": "Повінь зруйнувала старий міст."
+      }
+    },
+    {
+      "id": "ice-noun",
+      "word": "ice",
+      "partOfSpeech": "noun",
+      "translation": "лід",
+      "ipa": "/aɪs/",
+      "example": {
+        "en": "No ice, please.",
+        "uk": "Без льоду, будь ласка."
+      }
+    },
+    {
+      "id": "freezing-adj",
+      "word": "freezing",
+      "partOfSpeech": "adj",
+      "translation": "дуже холодний, морозний",
+      "ipa": "/ˈfriː.zɪŋ/",
+      "example": {
+        "en": "It's freezing outside. Take your gloves!",
+        "uk": "Надворі мороз. Візьми рукавички!"
+      }
+    },
+    {
+      "id": "wet-adj",
+      "word": "wet",
+      "partOfSpeech": "adj",
+      "translation": "мокрий, вологий",
+      "ipa": "/wet/",
+      "example": {
+        "en": "My shoes are wet after the rain.",
+        "uk": "Після дощу в мене мокре взуття."
+      }
+    },
+    {
+      "id": "dry-adj",
+      "word": "dry",
+      "partOfSpeech": "adj",
+      "translation": "сухий",
+      "ipa": "/draɪ/",
+      "example": {
+        "en": "The summer here is hot and dry.",
+        "uk": "Літо тут спекотне й сухе."
+      }
+    },
+    {
+      "id": "slippery-adj",
+      "word": "slippery",
+      "partOfSpeech": "adj",
+      "translation": "слизький",
+      "ipa": "/ˈslɪp.ər.i/",
+      "example": {
+        "en": "Be careful, the floor is slippery.",
+        "uk": "Обережно, підлога слизька."
+      }
+    },
+    {
+      "id": "slip-verb",
+      "word": "slip",
+      "partOfSpeech": "verb",
+      "translation": "посковзнутися",
+      "ipa": "/slɪp/",
+      "example": {
+        "en": "He slipped in the bathroom.",
+        "uk": "Він посковзнувся у ванній."
+      },
+      "note": "На чому — slip on: slip on the ice."
+    },
+    {
+      "id": "fall-over-verb",
+      "word": "fall over",
+      "partOfSpeech": "verb",
+      "translation": "впасти (стоячи чи на ходу)",
+      "ipa": "/ˌfɔːl ˈəʊ.və/",
+      "example": {
+        "en": "The little boy fell over in the garden.",
+        "uk": "Маленький хлопчик упав у саду."
+      },
+      "note": "Минула форма — fell over."
+    },
+    {
+      "id": "drop-verb",
+      "word": "drop",
+      "partOfSpeech": "verb",
+      "translation": "упускати; кидати",
+      "ipa": "/drɒp/",
+      "example": {
+        "en": "Don't drop your phone!",
+        "uk": "Не впусти телефон!"
+      }
+    },
+    {
+      "id": "happen-verb",
+      "word": "happen",
+      "partOfSpeech": "verb",
+      "translation": "траплятися, відбуватися",
+      "ipa": "/ˈhæp.ən/",
+      "example": {
+        "en": "What is happening here?",
+        "uk": "Що тут відбувається?"
+      }
+    },
+    {
+      "id": "accident-noun",
+      "word": "accident",
+      "partOfSpeech": "noun",
+      "translation": "нещасний випадок, аварія",
+      "ipa": "/ˈæk.sɪ.dənt/",
+      "example": {
+        "en": "He had a car accident last year.",
+        "uk": "Торік він потрапив в автомобільну аварію."
+      }
+    },
+    {
+      "id": "suddenly-adv",
+      "word": "suddenly",
+      "partOfSpeech": "adv",
+      "translation": "раптом",
+      "ipa": "/ˈsʌd.ən.li/",
+      "example": {
+        "en": "Suddenly the door opened.",
+        "uk": "Раптом двері відчинилися."
+      }
+    },
+    {
+      "id": "scared-adj",
+      "word": "scared",
+      "partOfSpeech": "adj",
+      "translation": "наляканий",
+      "ipa": "/skeəd/",
+      "example": {
+        "en": "The dog was scared of the noise.",
+        "uk": "Собака злякався шуму."
+      },
+      "note": "Боятися чогось — be scared of."
+    },
+    {
+      "id": "lucky-adj",
+      "word": "lucky",
+      "partOfSpeech": "adj",
+      "translation": "щасливий, якому щастить",
+      "ipa": "/ˈlʌk.i/",
+      "example": {
+        "en": "You are lucky to have such good friends.",
+        "uk": "Тобі пощастило мати таких хороших друзів."
+      }
+    }
+  ],
+  "reviewWords": ["patient-adj"],
+  "grammar": {
+    "topic": "Past Simple чи Past Continuous: when і while",
+    "summary": "Майже в кожній історії є дві дії: щось тривало, і раптом щось сталося. Навчишся з'єднувати їх словами when і while, вибирати правильний час для кожної частини й питати: «Що ти робив, коли…?»",
+    "points": [
+      {
+        "title": "Довга дія і коротка подія",
+        "explanation": [
+          "У минулому уроці ти навчився показувати процес, а раніше — подію. Тепер з'єднаємо їх в одному реченні.",
+          "Уяви довгу лінію і крапку на ній. Лінія — дія, яка **тривала**: I **was walking** home. Крапка — подія, яка **втрутилася**: it **started** to rain.",
+          "Довгу дію ставимо в **Past Continuous**, коротку — в **Past Simple**: I **was walking** home when it **started** to rain."
+        ],
+        "tables": [
+          {
+            "head": ["Довга дія (процес)", "Коротка подія"],
+            "rows": [
+              ["I **was sleeping**", "when the phone **rang**."],
+              ["They **were playing** chess", "when the lights **went** out."],
+              ["She **was cooking**", "when she **burned** her hand."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "We **were eating** when the bird **flew** into the room.",
+            "uk": "Ми їли, коли до кімнати залетів птах."
+          },
+          {
+            "en": "He **was cleaning** the car when he **found** a gold ring.",
+            "uk": "Він мив машину, коли знайшов золоту каблучку."
+          },
+          {
+            "en": "I **was reading** when I **heard** a noise.",
+            "uk": "Я читав, коли почув шум."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Допомагає вид дієслова: «я йшов» (що робив?) — Past Continuous, «почався» (що зробив?) — Past Simple."
+          },
+          {
+            "kind": "remember",
+            "text": "Довга дія → was / were + -ing. Коротка подія → Past Simple."
+          }
+        ]
+      },
+      {
+        "title": "when — перед короткою подією",
+        "explanation": [
+          "Слово **when** («коли») найчастіше стоїть перед **короткою** подією в Past Simple.",
+          "I was driving **when I saw** a horse on the road. Довга дія почалася раніше, а подія сталася посередині."
+        ],
+        "tables": [
+          {
+            "head": ["Past Continuous", "when", "Past Simple"],
+            "rows": [
+              ["We were having a picnic", "**when**", "a cow **came** to us."],
+              ["Was she working", "**when**", "you **called**?"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "I was looking for my glasses **when** my wife **found** them on my head.",
+            "uk": "Я шукав окуляри, коли дружина знайшла їх у мене на голові."
+          },
+          {
+            "en": "They were painting the house **when** we **arrived**.",
+            "uk": "Вони фарбували будинок, коли ми приїхали."
+          },
+          {
+            "en": "**When** he **called**, I was having a bath.",
+            "uk": "Коли він подзвонив, я приймав ванну."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "when може стояти й перед довгою дією: when I was walking — теж правильно. Але **while** перед короткою подією — ні: while the phone rang — помилка."
+          }
+        ]
+      },
+      {
+        "title": "while — перед довгою дією",
+        "explanation": [
+          "**while** означає «поки, у той час як». Воно стоїть перед дією, яка **тривала**, тому далі йде Past Continuous.",
+          "**While I was driving**, I saw a horse on the road. Сенс той самий, що й з when, але починаємо з довгої дії.",
+          "Не плутай while із **during**. Після while — речення (хто що робив), після during — іменник: **during** the lesson, **during** the night."
+        ],
+        "tables": [
+          {
+            "head": ["Слово", "Що далі", "Приклад"],
+            "rows": [
+              [
+                "**while**",
+                "хто + was / were + -ing",
+                "**while** we were eating"
+              ],
+              ["**when**", "хто + Past Simple", "**when** he came"],
+              ["**during**", "іменник", "**during** dinner"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "**While** she **was shopping**, somebody took her bike.",
+            "uk": "Поки вона робила покупки, хтось забрав її велосипед."
+          },
+          {
+            "en": "He cut his finger **while** he **was making** a salad.",
+            "uk": "Він порізав палець, поки робив салат."
+          },
+          {
+            "en": "I fell asleep **during** the film.",
+            "uk": "Я заснув під час фільму."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "«Поки» і «під час» — різні слова і в українській: поки ми їли (while), під час обіду (during)."
+          },
+          {
+            "kind": "remember",
+            "text": "while + was / were + -ing. when + Past Simple."
+          }
+        ]
+      },
+      {
+        "title": "Дві короткі або дві довгі дії",
+        "explanation": [
+          "Не завжди одна дія перериває іншу. Якщо події йдуть **одна за одною**, обидві в Past Simple: I **opened** the door and **saw** a cat.",
+          "Якщо дві довгі дії тривали **одночасно**, обидві в Past Continuous: I **was cooking** while he **was watching** TV."
+        ],
+        "tables": [
+          {
+            "head": ["Як пов'язані дії", "Час", "Приклад"],
+            "rows": [
+              [
+                "одна за одною",
+                "Past Simple + Past Simple",
+                "He **stood** up and **left**."
+              ],
+              [
+                "одночасно, обидві довгі",
+                "Past Continuous + Past Continuous",
+                "She **was singing** while he **was playing** the guitar."
+              ],
+              [
+                "довга + коротка",
+                "Past Continuous + Past Simple",
+                "He **was singing** when she **came** in."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "When the bus **came**, everybody **got** on.",
+            "uk": "Коли автобус приїхав, усі сіли."
+          },
+          {
+            "en": "While I **was working**, my son **was drawing**.",
+            "uk": "Поки я працював, син малював."
+          },
+          {
+            "en": "She **took** her umbrella and **went** out.",
+            "uk": "Вона взяла парасольку й вийшла."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Порівняй: When she came, we **ate** — прийшла, і ми сіли їсти. When she came, we **were eating** — ми вже їли, коли вона прийшла. Час дієслова змінює зміст!"
+          }
+        ]
+      },
+      {
+        "title": "Порядок, кома і питання",
+        "explanation": [
+          "Частини речення можна міняти місцями. Якщо when або while стоїть **на початку**, між частинами ставимо кому: **While** I was driving, I saw a horse.",
+          "Якщо when або while **посередині** — коми немає: I saw a horse **while** I was driving.",
+          "У питанні змінюється лише головна частина, а після when / while порядок звичайний: What **were you doing** when I called?"
+        ],
+        "tables": [
+          {
+            "head": ["Питання", "Про що питаємо"],
+            "rows": [
+              [
+                "What **were** you **doing** when it started?",
+                "що ти робив у ту мить"
+              ],
+              [
+                "What **did** you **do** when it started?",
+                "що ти зробив після цього"
+              ],
+              [
+                "**Were** you **sleeping** when I called?",
+                "чи був ти в процесі"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "What **were** you **doing** when I came in?",
+            "uk": "Що ти робив, коли я ввійшов?"
+          },
+          {
+            "en": "What **did** you **do** when you saw the bear?",
+            "uk": "Що ти зробив, коли побачив ведмедя?"
+          },
+          {
+            "en": "When I woke up, the sun was shining.",
+            "uk": "Коли я прокинувся, світило сонце."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській кома стоїть завжди: «Я побачив коня, коли їхав». В англійській посередині речення її немає."
+          },
+          {
+            "kind": "remember",
+            "text": "when / while на початку → кома. Посередині → без коми."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Дві дії в одному реченні",
+      "head": ["Ситуація", "Формула", "Приклад"],
+      "rows": [
+        [
+          "Довга дія + коротка подія",
+          "Past Continuous + **when** + Past Simple",
+          "I **was sleeping when** you **called**."
+        ],
+        [
+          "Те саме, починаємо з довгої",
+          "**While** + Past Continuous, + Past Simple",
+          "**While** I **was sleeping**, you **called**."
+        ],
+        [
+          "Одна за одною",
+          "Past Simple + Past Simple",
+          "I **got** up and **opened** the window."
+        ],
+        [
+          "Дві довгі одночасно",
+          "Past Continuous + **while** + Past Continuous",
+          "I **was reading while** she **was working**."
+        ],
+        [
+          "Питання про процес",
+          "What **were** you **doing** when…?",
+          "What **were** you **doing** when he came?"
+        ],
+        [
+          "Питання про реакцію",
+          "What **did** you **do** when…?",
+          "What **did** you **do** when he came?"
+        ],
+        ["Іменник замість дії", "**during** + іменник", "**during** the storm"]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "I walked home when it was starting to rain.",
+        "right": "I **was walking** home when it **started** to rain.",
+        "note": "Довга дія — walk, коротка — start."
+      },
+      {
+        "wrong": "While the phone rang, I was sleeping.",
+        "right": "**When** the phone rang, I was sleeping.",
+        "note": "Перед короткою подією — when."
+      },
+      {
+        "wrong": "During I was cooking, he came.",
+        "right": "**While** I was cooking, he came.",
+        "note": "during — лише перед іменником: during dinner."
+      },
+      {
+        "wrong": "He was opening the door and was leaving.",
+        "right": "He **opened** the door and **left**.",
+        "note": "Події одна за одною — Past Simple."
+      },
+      {
+        "wrong": "What did you doing when I called?",
+        "right": "What **were** you doing when I called?",
+        "note": "З -ing — was / were, а не did."
+      },
+      {
+        "wrong": "What were you doing when did he come?",
+        "right": "What were you doing when he **came**?",
+        "note": "Після when порядок слів звичайний, без did."
+      }
+    ],
+    "tip": "Знайди коротку подію: що «клацнуло»? Вона в Past Simple. Усе, що тривало навколо неї, — у Past Continuous."
+  },
+  "reading": {
+    "title": "Taras's bad Monday",
+    "text": "Last winter Taras had a very bad Monday. He didn't watch the [weather forecast](weather-forecast-noun), and that was a mistake. It was [freezing](freezing-adj): the [temperature](temperature-noun) was minus twelve [degrees](degree-noun). There was [ice](ice-noun) everywhere, and the roads were [slippery](slippery-adj).\n\nTaras was late. While he was running to the bus stop, he [slipped](slip-verb) and [fell over](fall-over-verb). He was OK, but he [dropped](drop-verb) his phone. The bus left while he was looking for it in the snow.\n\nSo Taras walked. He was crossing a bridge when he [suddenly](suddenly-adv) heard a loud noise. It was an [accident](accident-noun): a car hit a tree. Taras was [scared](scared-adj), but he ran to help. The driver wasn't hurt. \"You are [lucky](lucky-adj)!\" he told her. She was crying while he was calling the police.\n\nAt ten o'clock Taras finally arrived at work. His shoes were [wet](wet-adj), and his boss was waiting at the door. \"What [happened](happen-verb)?\" she asked. She was a [patient](patient-adj) woman, so she listened to the whole story while he was drinking hot tea. Then she smiled. \"Go home, Taras. You're a hero!\""
+  },
+  "dialogue": {
+    "title": "What's the weather like?",
+    "situation": "Пол відпочиває в Одесі й телефонує подрузі Вірі в Ужгород.",
+    "lines": [
+      {
+        "speaker": "Paul",
+        "text": "Hi, Vira! It's boiling here in Odesa! What's the weather like in Uzhhorod?",
+        "uk": "Привіт, Віро! В Одесі страшенна спека! А яка погода в Ужгороді?"
+      },
+      {
+        "speaker": "Vira",
+        "text": "It's pouring with rain! And there's a [flood](flood-noun) in our street.",
+        "uk": "Ллє як з відра! А на нашій вулиці повінь."
+      },
+      {
+        "speaker": "Paul",
+        "text": "A flood? What [happened](happen-verb)?",
+        "uk": "Повінь? Що сталося?"
+      },
+      {
+        "speaker": "Vira",
+        "text": "There was a big [thunderstorm](thunderstorm-noun) last night. We were having dinner when the lights went out.",
+        "uk": "Учора ввечері була сильна гроза. Ми вечеряли, коли зникло світло."
+      },
+      {
+        "speaker": "Paul",
+        "text": "Were you [scared](scared-adj)?",
+        "uk": "Ви злякалися?"
+      },
+      {
+        "speaker": "Vira",
+        "text": "A little. While my husband was looking for a candle, [lightning](lightning-noun) hit a tree near our house.",
+        "uk": "Трохи. Поки чоловік шукав свічку, у дерево біля нашого будинку влучила блискавка."
+      },
+      {
+        "speaker": "Paul",
+        "text": "Oh no! Was anybody outside?",
+        "uk": "Ой! Надворі хтось був?"
+      },
+      {
+        "speaker": "Vira",
+        "text": "Yes, our neighbour. He was walking his dog when the tree fell. Luckily, nobody was hurt.",
+        "uk": "Так, наш сусід. Він гуляв із собакою, коли дерево впало. На щастя, ніхто не постраждав."
+      },
+      {
+        "speaker": "Paul",
+        "text": "You were all very [lucky](lucky-adj)! Do you need any help?",
+        "uk": "Вам усім дуже пощастило! Вам потрібна допомога?"
+      },
+      {
+        "speaker": "Vira",
+        "text": "Thanks, but we're OK. The [weather forecast](weather-forecast-noun) for tomorrow is good: just a few [showers](shower-noun-2).",
+        "uk": "Дякую, у нас усе гаразд. Прогноз на завтра хороший: лише кілька коротких дощів."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "What's the weather like?",
+        "uk": "Яка погода?"
+      },
+      {
+        "en": "It's pouring with rain.",
+        "uk": "Ллє як з відра."
+      },
+      {
+        "en": "It's boiling today!",
+        "uk": "Сьогодні страшенна спека!"
+      },
+      {
+        "en": "What happened?",
+        "uk": "Що сталося?"
+      },
+      {
+        "en": "Luckily, nobody was hurt.",
+        "uk": "На щастя, ніхто не постраждав."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш минулий урок?",
+      "instruction": "Слова про подорожі й Past Continuous. Підказка — це переклад або дієслово, яке треба поставити в потрібну форму.",
+      "items": [
+        {
+          "sentence": "At ten yesterday morning I ___ to my boss.",
+          "hint": "talk",
+          "accepted": ["was talking"],
+          "explanation": "О десятій дія була в процесі: was talking."
+        },
+        {
+          "sentence": "— Were you sleeping? — No, I ___.",
+          "hint": "коротка відповідь",
+          "accepted": ["wasn't"],
+          "explanation": "I → was, тому No, I wasn't."
+        },
+        {
+          "sentence": "Our room had a beautiful ___ of the mountains.",
+          "hint": "краєвид",
+          "accepted": ["view"],
+          "explanation": "view of — краєвид на."
+        },
+        {
+          "sentence": "Don't forget your ___: you need it at the airport.",
+          "hint": "паспорт",
+          "accepted": ["passport"],
+          "explanation": "passport — паспорт."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "match",
+      "title": "Погода",
+      "instruction": "З'єднай слово з його поясненням.",
+      "items": [
+        {
+          "left": "lightning",
+          "right": "a bright light in the sky",
+          "explanation": "lightning — блискавка."
+        },
+        {
+          "left": "flood",
+          "right": "a lot of water in the streets",
+          "explanation": "flood — повінь."
+        },
+        {
+          "left": "ice",
+          "right": "hard water, below zero degrees",
+          "explanation": "ice — лід. below zero degrees — нижче нуля."
+        },
+        {
+          "left": "shower",
+          "right": "short rain",
+          "explanation": "shower — короткий дощ, а ще душ."
+        },
+        {
+          "left": "freezing",
+          "right": "very, very cold",
+          "explanation": "freezing — дуже холодний, морозний."
+        },
+        {
+          "left": "wet",
+          "right": "not dry",
+          "explanation": "wet — мокрий, dry — сухий."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "When, while чи during?",
+      "instruction": "Вибери правильне слово.",
+      "items": [
+        {
+          "prompt": "We were having lunch ___ we heard the thunderstorm.",
+          "options": [
+            {
+              "id": "a",
+              "text": "while"
+            },
+            {
+              "id": "b",
+              "text": "when"
+            },
+            {
+              "id": "c",
+              "text": "during"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Далі коротка подія (we heard), тому when."
+        },
+        {
+          "prompt": "___ we were driving home, there was a heavy shower.",
+          "options": [
+            {
+              "id": "a",
+              "text": "While"
+            },
+            {
+              "id": "b",
+              "text": "During"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Далі речення з довгою дією, тому while. During — лише перед іменником."
+        },
+        {
+          "prompt": "She dropped her phone ___ the concert.",
+          "options": [
+            {
+              "id": "a",
+              "text": "while"
+            },
+            {
+              "id": "b",
+              "text": "when"
+            },
+            {
+              "id": "c",
+              "text": "during"
+            }
+          ],
+          "answer": "c",
+          "explanation": "the concert — іменник, тому during."
+        },
+        {
+          "prompt": "He was cleaning the window ___ he fell.",
+          "options": [
+            {
+              "id": "a",
+              "text": "during"
+            },
+            {
+              "id": "b",
+              "text": "while"
+            },
+            {
+              "id": "c",
+              "text": "when"
+            }
+          ],
+          "answer": "c",
+          "explanation": "he fell — коротка подія, тому when."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "Процес чи подія?",
+      "instruction": "Постав дієслово в Past Simple або Past Continuous.",
+      "items": [
+        {
+          "sentence": "Mum ___ a cake when her friends arrived.",
+          "hint": "make",
+          "accepted": ["was making"],
+          "explanation": "Довга дія, яку перервали: was making."
+        },
+        {
+          "sentence": "While I was running, I ___ on the wet grass.",
+          "hint": "slip",
+          "accepted": ["slipped"],
+          "explanation": "Коротка подія: slip → slipped, p подвоюємо."
+        },
+        {
+          "sentence": "We were watching the weather forecast when somebody ___ on the door.",
+          "hint": "knock",
+          "accepted": ["knocked"],
+          "explanation": "Коротка подія: knocked."
+        },
+        {
+          "sentence": "The accident happened while he ___ to work.",
+          "hint": "drive",
+          "accepted": ["was driving"],
+          "explanation": "Після while — довга дія: was driving."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "categorize",
+      "title": "Як пов'язані дії?",
+      "instruction": "Розклади речення: одна дія перервала іншу, дії йдуть по черзі чи тривають одночасно?",
+      "groups": [
+        {
+          "id": "break",
+          "title": "Довга + коротка"
+        },
+        {
+          "id": "next",
+          "title": "Одна за одною"
+        },
+        {
+          "id": "same",
+          "title": "Одночасно"
+        }
+      ],
+      "items": [
+        {
+          "text": "She was crossing the road when she saw the ice.",
+          "group": "break",
+          "explanation": "Довга дія (was crossing) + коротка (saw)."
+        },
+        {
+          "text": "The dog saw the lightning and ran away.",
+          "group": "next",
+          "explanation": "Побачив і втік: дві події одна за одною."
+        },
+        {
+          "text": "I was reading while Lina was sleeping.",
+          "group": "same",
+          "explanation": "Дві довгі дії одночасно: обидві в Past Continuous."
+        },
+        {
+          "text": "He slipped and broke his arm.",
+          "group": "next",
+          "explanation": "Посковзнувся і зламав руку: одна за одною."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "З'єднай або запитай",
+      "instruction": "З'єднай два речення словом із підказки або зроби питання. Час дієслів не змінюй.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "They were having a picnic. The temperature fell.",
+          "cue": "when",
+          "accepted": [
+            "They were having a picnic when the temperature fell.",
+            "When the temperature fell, they were having a picnic."
+          ],
+          "explanation": "when — перед короткою подією: the temperature fell."
+        },
+        {
+          "prompt": "I was waiting for a taxi. I met an old friend.",
+          "cue": "while",
+          "accepted": [
+            "While I was waiting for a taxi, I met an old friend.",
+            "I met an old friend while I was waiting for a taxi."
+          ],
+          "explanation": "while — перед довгою дією: I was waiting."
+        },
+        {
+          "prompt": "You were working when the thunderstorm started.",
+          "cue": "питання",
+          "accepted": ["Were you working when the thunderstorm started?"],
+          "explanation": "Were — на початок, а після when порядок не змінюється."
+        },
+        {
+          "prompt": "The boy fell over when he was running.",
+          "cue": "питання",
+          "accepted": ["Did the boy fall over when he was running?"],
+          "explanation": "fell over → Did … fall over."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "fill_gap",
+      "title": "Знайди в тексті",
+      "instruction": "Знайди речення в тексті й впиши пропущене так, як там написано. Підказка — початкова форма.",
+      "items": [
+        {
+          "sentence": "There was ice everywhere, and the roads ___ slippery.",
+          "hint": "be",
+          "accepted": ["were"],
+          "explanation": "roads = they → were."
+        },
+        {
+          "sentence": "While he was running to the bus stop, he slipped and ___.",
+          "hint": "fall over",
+          "accepted": ["fell over"],
+          "explanation": "fall → fell. Дві події одна за одною."
+        },
+        {
+          "sentence": "The bus left while he ___ for it in the snow.",
+          "hint": "look",
+          "accepted": ["was looking"],
+          "explanation": "Після while — довга дія: was looking."
+        },
+        {
+          "sentence": "He was crossing a bridge when he suddenly ___ a loud noise.",
+          "hint": "hear",
+          "accepted": ["heard"],
+          "explanation": "Коротка подія: hear → heard."
+        },
+        {
+          "sentence": "Taras was scared, but he ___ to help.",
+          "hint": "run",
+          "accepted": ["ran"],
+          "explanation": "run → ran: неправильне дієслово."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: погода в Ужгороді",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "What's the weather like in Uzhhorod?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It's hot and dry."
+            },
+            {
+              "id": "b",
+              "text": "It's raining a lot."
+            },
+            {
+              "id": "c",
+              "text": "It's freezing."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Vira: It's pouring with rain!"
+        },
+        {
+          "prompt": "What was the family doing when the lights went out?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Watching the weather forecast"
+            },
+            {
+              "id": "b",
+              "text": "Sleeping"
+            },
+            {
+              "id": "c",
+              "text": "Having dinner"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Vira: We were having dinner when the lights went out."
+        },
+        {
+          "prompt": "What happened to the tree?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lightning hit it."
+            },
+            {
+              "id": "b",
+              "text": "A car hit it."
+            },
+            {
+              "id": "c",
+              "text": "The flood took it away."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Vira: lightning hit a tree near our house."
+        },
+        {
+          "prompt": "What was the neighbour doing when the tree fell?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Looking for a candle"
+            },
+            {
+              "id": "b",
+              "text": "Walking his dog"
+            },
+            {
+              "id": "c",
+              "text": "Driving home"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Vira: He was walking his dog when the tree fell."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "Що сталося?",
+      "instruction": "Це інша розмова: двоє друзів зустрілися після вихідних. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Oh no, what happened to your arm?",
+            "I fell over yesterday. The street was very slippery.",
+            "Were you running?",
+            "No, I wasn't. I was looking at my phone.",
+            "Did it hurt a lot?",
+            "Yes, it did. But I was lucky: a doctor was walking behind me!"
+          ],
+          "explanation": "На Were you…? відповідаємо I wasn't, а на Did it…? — it did."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Раптом він упустив склянку.",
+          "accepted": [
+            "Suddenly he dropped a glass.",
+            "Suddenly he dropped the glass.",
+            "Suddenly he dropped his glass.",
+            "He suddenly dropped a glass.",
+            "He suddenly dropped the glass.",
+            "He suddenly dropped his glass.",
+            "Suddenly, he dropped a glass.",
+            "Suddenly, he dropped the glass.",
+            "Suddenly, he dropped his glass."
+          ],
+          "explanation": "Коротка подія — Past Simple: drop → dropped."
+        },
+        {
+          "prompt": "Вона побачила аварію, коли їхала додому.",
+          "accepted": [
+            "She saw an accident when she was driving home.",
+            "She saw an accident when she was going home.",
+            "She saw an accident when she was travelling home.",
+            "She saw an accident while she was driving home.",
+            "She saw an accident while she was going home.",
+            "She saw an accident while she was travelling home.",
+            "When she was driving home, she saw an accident.",
+            "When she was going home, she saw an accident.",
+            "When she was travelling home, she saw an accident.",
+            "While she was driving home, she saw an accident.",
+            "While she was going home, she saw an accident.",
+            "While she was travelling home, she saw an accident."
+          ],
+          "explanation": "Їхала — довга дія (was driving), побачила — подія (saw)."
+        },
+        {
+          "prompt": "Уночі температура була п'ять градусів.",
+          "accepted": [
+            "At night the temperature was five degrees.",
+            "At night the temperature was 5 degrees.",
+            "In the night the temperature was five degrees.",
+            "In the night the temperature was 5 degrees.",
+            "During the night the temperature was five degrees.",
+            "During the night the temperature was 5 degrees.",
+            "Last night the temperature was five degrees.",
+            "Last night the temperature was 5 degrees.",
+            "The temperature was five degrees at night.",
+            "The temperature was five degrees in the night.",
+            "The temperature was five degrees during the night.",
+            "The temperature was five degrees last night.",
+            "The temperature was 5 degrees at night.",
+            "The temperature was 5 degrees in the night.",
+            "The temperature was 5 degrees during the night.",
+            "The temperature was 5 degrees last night."
+          ],
+          "explanation": "temperature — it, тому was; five degrees — множина."
+        },
+        {
+          "prompt": "Вона була налякана, але їй пощастило.",
+          "accepted": [
+            "She was scared, but she was lucky.",
+            "She was frightened, but she was lucky.",
+            "She was afraid, but she was lucky.",
+            "She was scared but lucky.",
+            "She was frightened but lucky.",
+            "She was afraid but lucky.",
+            "She was scared, but she got lucky.",
+            "She was frightened, but she got lucky.",
+            "She was afraid, but she got lucky."
+          ],
+          "explanation": "Їй пощастило — she was lucky: lucky — прикметник."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "Be careful! There is ice on the steps, and they are ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "dry"
+            },
+            {
+              "id": "b",
+              "text": "scared"
+            },
+            {
+              "id": "c",
+              "text": "slippery"
+            }
+          ],
+          "answer": "c",
+          "explanation": "slippery — слизький."
+        },
+        {
+          "prompt": "I was having a bath ___ the doorbell rang.",
+          "options": [
+            {
+              "id": "a",
+              "text": "when"
+            },
+            {
+              "id": "b",
+              "text": "while"
+            },
+            {
+              "id": "c",
+              "text": "during"
+            }
+          ],
+          "answer": "a",
+          "explanation": "the doorbell rang — коротка подія, тому when."
+        },
+        {
+          "prompt": "Ihor ___ his bag, took out his keys and left.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was opening"
+            },
+            {
+              "id": "b",
+              "text": "opened"
+            },
+            {
+              "id": "c",
+              "text": "opens"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Події одна за одною — Past Simple: opened, took, left."
+        },
+        {
+          "prompt": "What ___ Zoia doing when you arrived?",
+          "options": [
+            {
+              "id": "a",
+              "text": "did"
+            },
+            {
+              "id": "b",
+              "text": "were"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            }
+          ],
+          "answer": "c",
+          "explanation": "doing — процес, Zoia = she → was."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав форму",
+      "instruction": "Постав дієслово в Past Simple або Past Continuous.",
+      "items": [
+        {
+          "sentence": "While they ___ in the park, somebody took their bikes.",
+          "hint": "walk",
+          "accepted": ["were walking"],
+          "explanation": "Після while — довга дія: were walking."
+        },
+        {
+          "sentence": "He was swimming when he ___ a big fish.",
+          "hint": "see",
+          "accepted": ["saw"],
+          "explanation": "Коротка подія: see → saw."
+        },
+        {
+          "sentence": "It ___ when we woke up, so we stayed in bed.",
+          "hint": "snow",
+          "accepted": ["was snowing"],
+          "explanation": "Сніг уже йшов у ту мить: was snowing."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Де ти був, коли я дзвонив?",
+          "accepted": [
+            "Where were you when I called?",
+            "Where were you when I phoned?",
+            "Where were you when I rang?",
+            "Where were you when I called you?",
+            "Where were you when I phoned you?",
+            "Where were you when I rang you?",
+            "Where were you when I was calling?"
+          ],
+          "explanation": "Питання з be: were — перед you. Після when порядок звичайний."
+        },
+        {
+          "prompt": "Коли я прийшов, вони вечеряли.",
+          "accepted": [
+            "When I came, they were having dinner.",
+            "When I came, they were eating dinner.",
+            "When I arrived, they were having dinner.",
+            "When I arrived, they were eating dinner.",
+            "When I came in, they were having dinner.",
+            "When I came in, they were eating dinner.",
+            "When I got there, they were having dinner.",
+            "When I got there, they were eating dinner.",
+            "When I came home, they were having dinner.",
+            "When I came home, they were eating dinner.",
+            "When I got home, they were having dinner.",
+            "When I got home, they were eating dinner.",
+            "They were having dinner when I came.",
+            "They were having dinner when I arrived.",
+            "They were having dinner when I came in.",
+            "They were having dinner when I got there.",
+            "They were having dinner when I came home.",
+            "They were having dinner when I got home.",
+            "They were eating dinner when I came.",
+            "They were eating dinner when I arrived.",
+            "They were eating dinner when I came in.",
+            "They were eating dinner when I got there.",
+            "They were eating dinner when I came home.",
+            "They were eating dinner when I got home."
+          ],
+          "explanation": "Вечеряли — процес, прийшов — подія."
+        },
+        {
+          "prompt": "Поки я працював, діти гралися.",
+          "accepted": [
+            "While I was working, the children were playing.",
+            "While I was working, the kids were playing.",
+            "While I was working, my children were playing.",
+            "While I was working, my kids were playing.",
+            "The children were playing while I was working.",
+            "The kids were playing while I was working.",
+            "My children were playing while I was working.",
+            "My kids were playing while I was working."
+          ],
+          "explanation": "Дві довгі дії одночасно: was working, were playing."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Яка погода була вчора?",
+          "starter": "Yesterday it was …",
+          "sample": "Yesterday it was cold and wet. It was raining all day."
+        },
+        {
+          "prompt": "Що ти робив, коли почалася остання гроза?",
+          "starter": "When the thunderstorm started, I was …",
+          "sample": "When the thunderstorm started, I was cooking dinner.",
+          "explanation": "Процес у ту мить — was cooking."
+        },
+        {
+          "prompt": "Ти колись падав чи щось упускав? Що сталося?",
+          "starter": "I was … when I …",
+          "sample": "I was running for a bus when I slipped and fell over.",
+          "explanation": "Довга дія + коротка подія."
+        },
+        {
+          "prompt": "Коли тобі пощастило?",
+          "starter": "I was lucky when …",
+          "sample": "I was lucky when I found my wallet in the park."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "Одне речення — два змісти",
+      "instruction": "Що означає англійське речення? Дивись на час дієслова в другій частині.",
+      "optionsLang": "uk",
+      "items": [
+        {
+          "prompt": "When Lida arrived, we had lunch.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ми сіли обідати після того, як вона прийшла."
+            },
+            {
+              "id": "b",
+              "text": "Ми вже обідали, коли вона прийшла."
+            }
+          ],
+          "answer": "a",
+          "explanation": "had — подія після приходу Ліди."
+        },
+        {
+          "prompt": "When Lida arrived, we were having lunch.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ми сіли обідати після того, як вона прийшла."
+            },
+            {
+              "id": "b",
+              "text": "Ми вже обідали, коли вона прийшла."
+            }
+          ],
+          "answer": "b",
+          "explanation": "were having — обід уже тривав."
+        },
+        {
+          "prompt": "When it started to rain, they were running home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Вони побігли додому, бо почався дощ."
+            },
+            {
+              "id": "b",
+              "text": "Вони вже бігли додому, коли почався дощ."
+            }
+          ],
+          "answer": "b",
+          "explanation": "were running — бігли ще до дощу."
+        },
+        {
+          "prompt": "When it started to rain, they ran home.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Вони побігли додому, бо почався дощ."
+            },
+            {
+              "id": "b",
+              "text": "Вони вже бігли додому, коли почався дощ."
+            }
+          ],
+          "answer": "a",
+          "explanation": "ran — реакція на дощ."
+        },
+        {
+          "prompt": "What did you do when the alarm rang?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Чим ти був зайнятий у ту мить?"
+            },
+            {
+              "id": "b",
+              "text": "Що ти зробив після цього?"
+            }
+          ],
+          "answer": "b",
+          "explanation": "did you do — питання про реакцію, а не про процес."
+        }
+      ]
+    }
+  ]
+}

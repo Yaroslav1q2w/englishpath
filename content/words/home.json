@@ -479,18 +479,6 @@
       }
     },
     {
-      "id": "oven-noun",
-      "word": "oven",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "духовка",
-      "ipa": "/ˈʌv.ən/",
-      "example": {
-        "en": "The pizza is in the oven.",
-        "uk": "Піца в духовці."
-      }
-    },
-    {
       "id": "pan-noun",
       "word": "pan",
       "partOfSpeech": "noun",
@@ -671,5 +659,9 @@
         "uk": "Посуд миє мій брат."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "oven-noun": "A2",
+    "frying-pan-noun": "A2"
+  }
 }
