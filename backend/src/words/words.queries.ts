@@ -1,6 +1,7 @@
-import type { WordTopic } from '@englishpath/domain'
+import { Level, type WordTopic } from '@englishpath/domain'
 import type { ClientBase } from 'pg'
 import type { DraftWord } from './cefr-j.js'
+import { type TopicOrder, positionOf } from './topic-order.js'
 
 // Existing words stay untouched: they may already be translated and published.
 const INSERT_DRAFTS = `
@@ -12,7 +13,7 @@ const INSERT_DRAFTS = `
   ON CONFLICT DO NOTHING
 `
 
-const CLEAR_NAMES = 'DELETE FROM topic_levels'
+const CLEAR_LEVELS = 'DELETE FROM topic_levels'
 
 const CLEAR_WORDS = 'DELETE FROM word_topics'
 
@@ -21,14 +22,12 @@ const UNPUBLISH_WORDS =
 
 const DELETE_OLD_TOPICS = 'DELETE FROM topics WHERE id <> ALL($1::text[])'
 
-const SAVE_TOPIC = `
-  INSERT INTO topics (id, position) VALUES ($1, $2)
-  ON CONFLICT (id) DO UPDATE SET position = excluded.position
-`
+const SAVE_TOPIC = 'INSERT INTO topics (id) VALUES ($1) ON CONFLICT DO NOTHING'
 
-const SAVE_NAMES = `
-  INSERT INTO topic_levels (topic_id, level, name)
-  SELECT $1, key, value FROM jsonb_each_text($2)
+const SAVE_LEVELS = `
+  INSERT INTO topic_levels (topic_id, level, name, position)
+  SELECT $1, level, name, position
+  FROM jsonb_to_recordset($2) AS entry (level text, name text, position smallint)
 `
 
 const PUBLISH_WORDS = `
@@ -71,24 +70,33 @@ export async function insertDrafts(
 export async function publishTopics(
   db: ClientBase,
   topics: WordTopic[],
+  order: TopicOrder,
 ): Promise<void> {
-  // Names and words move between topics, so the old ones go before any new one.
+  // Names, places and words move between topics, so the old ones go before any new one.
   // A word that no topic keeps any more becomes a draft again.
-  await db.query(CLEAR_NAMES)
+  await db.query(CLEAR_LEVELS)
   await db.query(CLEAR_WORDS)
   await db.query(UNPUBLISH_WORDS)
   await db.query(DELETE_OLD_TOPICS, [topics.map(({ id }) => id)])
   for (const topic of topics) {
-    await publishTopic(db, topic)
+    await publishTopic(db, topic, order)
   }
 }
 
 async function publishTopic(
   db: ClientBase,
-  { id, position, names, words }: WordTopic,
+  { id, names, words }: WordTopic,
+  order: TopicOrder,
 ): Promise<void> {
-  await db.query(SAVE_TOPIC, [id, position])
-  await db.query(SAVE_NAMES, [id, JSON.stringify(names)])
+  const levels = Level.options
+    .filter((level) => names[level] !== undefined)
+    .map((level) => ({
+      level,
+      name: names[level],
+      position: positionOf(order, level, id),
+    }))
+  await db.query(SAVE_TOPIC, [id])
+  await db.query(SAVE_LEVELS, [id, JSON.stringify(levels)])
   await db.query(PUBLISH_WORDS, [JSON.stringify(words)])
   await db.query(FILL_TOPIC, [id, words.map((word) => word.id)])
 }

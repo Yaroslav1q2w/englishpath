@@ -1,6 +1,5 @@
 {
   "id": "nature",
-  "position": 24,
   "names": {
     "A1": "Погода і природа",
     "A2": "Природа і довкілля"
@@ -40,18 +39,6 @@
       "example": {
         "en": "It's cloudy today.",
         "uk": "Сьогодні хмарно."
-      }
-    },
-    {
-      "id": "field-noun",
-      "word": "field",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "поле",
-      "ipa": "/fiːld/",
-      "example": {
-        "en": "There are three horses in the field.",
-        "uk": "У полі троє коней."
       }
     },
     {
@@ -127,31 +114,6 @@
       }
     },
     {
-      "id": "hill-noun",
-      "word": "hill",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "пагорб",
-      "ipa": "/hɪl/",
-      "example": {
-        "en": "Their house is on a hill.",
-        "uk": "Їхній будинок стоїть на пагорбі."
-      }
-    },
-    {
-      "id": "island-noun",
-      "word": "island",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "острів",
-      "ipa": "/ˈaɪ.lənd/",
-      "example": {
-        "en": "They live on a small island.",
-        "uk": "Вони живуть на маленькому острові."
-      },
-      "note": "Літеру s не вимовляємо."
-    },
-    {
       "id": "leaf-noun",
       "word": "leaf",
       "partOfSpeech": "noun",
@@ -221,18 +183,6 @@
       "example": {
         "en": "I read a lot on rainy days.",
         "uk": "У дощові дні я багато читаю."
-      }
-    },
-    {
-      "id": "river-noun",
-      "word": "river",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "річка",
-      "ipa": "/ˈrɪv.ə/",
-      "example": {
-        "en": "The river is long and deep.",
-        "uk": "Річка довга й глибока."
       }
     },
     {
@@ -429,18 +379,6 @@
       }
     },
     {
-      "id": "coast-noun",
-      "word": "coast",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "узбережжя",
-      "ipa": "/kəʊst/",
-      "example": {
-        "en": "We drove along the coast.",
-        "uk": "Ми їхали вздовж узбережжя."
-      }
-    },
-    {
       "id": "continent-noun",
       "word": "continent",
       "partOfSpeech": "noun",
@@ -462,18 +400,6 @@
       "example": {
         "en": "I prefer the countryside to the city.",
         "uk": "Сільська місцевість мені більше до вподоби, ніж місто."
-      }
-    },
-    {
-      "id": "desert-noun",
-      "word": "desert",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "пустеля",
-      "ipa": "/ˈdez.ət/",
-      "example": {
-        "en": "It almost never rains in the desert.",
-        "uk": "У пустелі майже ніколи не буває дощу."
       }
     },
     {
@@ -525,18 +451,6 @@
       }
     },
     {
-      "id": "flood-noun",
-      "word": "flood",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "повінь",
-      "ipa": "/flʌd/",
-      "example": {
-        "en": "The flood destroyed the old bridge.",
-        "uk": "Повінь зруйнувала старий міст."
-      }
-    },
-    {
       "id": "fog-noun",
       "word": "fog",
       "partOfSpeech": "noun",
@@ -546,18 +460,6 @@
       "example": {
         "en": "We couldn't see the road in the fog.",
         "uk": "У тумані ми не бачили дороги."
-      }
-    },
-    {
-      "id": "forest-noun",
-      "word": "forest",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "ліс",
-      "ipa": "/ˈfɒr.ɪst/",
-      "example": {
-        "en": "They went for a walk in the forest.",
-        "uk": "Вони пішли на прогулянку до лісу."
       }
     },
     {
@@ -594,18 +496,6 @@
       "example": {
         "en": "Most insects have wings.",
         "uk": "Більшість комах має крила."
-      }
-    },
-    {
-      "id": "lake-noun",
-      "word": "lake",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "озеро",
-      "ipa": "/leɪk/",
-      "example": {
-        "en": "We swam in the lake.",
-        "uk": "Ми купалися в озері."
       }
     },
     {
@@ -778,54 +668,6 @@
       }
     },
     {
-      "id": "temperature-noun",
-      "word": "temperature",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "температура",
-      "ipa": "/ˈtem.prə.tʃə/",
-      "example": {
-        "en": "The temperature fell to minus ten.",
-        "uk": "Температура впала до мінус десяти."
-      }
-    },
-    {
-      "id": "thunderstorm-noun",
-      "word": "thunderstorm",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "гроза",
-      "ipa": "/ˈθʌn.də.stɔːm/",
-      "example": {
-        "en": "Our dog is afraid of thunderstorms.",
-        "uk": "Наш собака боїться грози."
-      }
-    },
-    {
-      "id": "valley-noun",
-      "word": "valley",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "долина",
-      "ipa": "/ˈvæl.i/",
-      "example": {
-        "en": "There is a small village in the valley.",
-        "uk": "У долині є маленьке село."
-      }
-    },
-    {
-      "id": "view-noun",
-      "word": "view",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "краєвид, вид",
-      "ipa": "/vjuː/",
-      "example": {
-        "en": "The view from the mountain was beautiful.",
-        "uk": "Краєвид із гори був чудовий."
-      }
-    },
-    {
       "id": "wave-noun",
       "word": "wave",
       "partOfSpeech": "noun",
@@ -835,18 +677,6 @@
       "example": {
         "en": "The waves are too big for swimming.",
         "uk": "Хвилі завеликі, щоб купатися."
-      }
-    },
-    {
-      "id": "wet-adj",
-      "word": "wet",
-      "partOfSpeech": "adj",
-      "level": "A2",
-      "translation": "мокрий, вологий",
-      "ipa": "/wet/",
-      "example": {
-        "en": "My shoes are wet after the rain.",
-        "uk": "Після дощу в мене мокре взуття."
       }
     },
     {
@@ -885,5 +715,30 @@
         "uk": "Цей стіл із дерева."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "view-noun": "A2",
+    "weather-forecast-noun": "A2",
+    "temperature-noun": "A2",
+    "degree-noun": "A2",
+    "thunderstorm-noun": "A2",
+    "lightning-noun": "A2",
+    "shower-noun-2": "A2",
+    "flood-noun": "A2",
+    "freezing-adj": "A2",
+    "wet-adj": "A2",
+    "slippery-adj": "A2",
+    "hill-noun": "A1",
+    "valley-noun": "A2",
+    "river-noun": "A1",
+    "lake-noun": "A2",
+    "ocean-noun": "A2",
+    "island-noun": "A1",
+    "desert-noun": "A2",
+    "forest-noun": "A2",
+    "coast-noun": "A2",
+    "waterfall-noun": "A2",
+    "field-noun": "A1",
+    "climate-noun": "A2"
+  }
 }

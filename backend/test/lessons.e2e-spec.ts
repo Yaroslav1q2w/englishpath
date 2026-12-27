@@ -43,9 +43,9 @@ describe('Lessons API (e2e)', () => {
         'a2-u01-l02',
       ])
       expect(lessons[0]).toMatchObject({
-        minutes: 85,
+        minutes: 55,
         wordCount: 20,
-        exerciseCount: 23,
+        exerciseCount: 12,
       })
     })
   })
@@ -62,7 +62,7 @@ describe('Lessons API (e2e)', () => {
           id: 'words-1',
           section: 'words',
           items: expect.arrayContaining([
-            expect.objectContaining({ id: '1', prompt: 'usually' }),
+            expect.objectContaining({ id: '1', left: 'take' }),
           ]),
         },
       ])
@@ -82,18 +82,16 @@ describe('Lessons API (e2e)', () => {
     it('does not send lines to put in order in their right order', async () => {
       const { body } = await get('/api/lessons/a2-u01-l01').expect(200)
 
-      const frequency = PublicLesson.parse(body).exercises.find(
-        ({ id }) => id === 'grammar-4',
+      const dialogue = PublicLesson.parse(body).exercises.find(
+        ({ id }) => id === 'dialogue-1',
       )
-      expect(frequency).toMatchObject({ type: 'order' })
-      expect(frequency?.items[0]).not.toMatchObject({
+      expect(dialogue).toMatchObject({ type: 'order' })
+      expect(dialogue?.items[0]).not.toMatchObject({
         lines: [
-          'always',
-          'usually',
-          'often',
-          'sometimes',
-          'hardly ever',
-          'never',
+          'Do you cook in the evening?',
+          "Hardly ever. I'm not a good cook.",
+          'So who cooks in your family?',
+          'My wife. And I do the shopping.',
         ],
       })
     })
@@ -116,12 +114,12 @@ describe('Lessons API (e2e)', () => {
 
   describe('POST /api/lessons/:lessonId/answers', () => {
     const negation = {
-      setId: 'grammar-6',
+      setId: 'grammar-4',
       itemId: '1',
       answer: { type: 'write_sentence', text: 'She does not  cook dinner' },
     }
     const wrongForm = {
-      setId: 'grammar-1',
+      setId: 'grammar-2',
       itemId: '1',
       answer: { type: 'choose', optionId: 'a' },
     }
@@ -133,7 +131,7 @@ describe('Lessons API (e2e)', () => {
 
       expect(CheckAnswersResult.parse(response.body).results).toEqual([
         {
-          setId: 'grammar-6',
+          setId: 'grammar-4',
           itemId: '1',
           correct: true,
           correctAnswer: {
@@ -143,11 +141,12 @@ describe('Lessons API (e2e)', () => {
           explanation: "she → doesn't + дієслово без -s.",
         },
         {
-          setId: 'grammar-1',
+          setId: 'grammar-2',
           itemId: '1',
           correct: false,
           correctAnswer: { type: 'choose', optionId: 'b' },
-          explanation: 'Після he / she / it додаємо -s: she works.',
+          explanation:
+            'At about six — це час, тому What time. Далі does + she + get, без -s.',
         },
       ])
     })
@@ -173,7 +172,7 @@ describe('Lessons API (e2e)', () => {
 
     it('is 400 when an answer has another type than the exercise', async () => {
       const { body } = await answer('a2-u01-l01', {
-        answers: [{ ...negation, setId: 'grammar-1' }],
+        answers: [{ ...negation, setId: 'grammar-2' }],
       }).expect(400)
 
       expect(body.errorCode).toBe('ANSWER_TYPE_MISMATCH')

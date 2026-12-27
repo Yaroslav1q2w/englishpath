@@ -1,6 +1,5 @@
 {
   "id": "phrasal-verbs",
-  "position": 5,
   "names": {
     "A1": "Дієслова з частками",
     "A2": "Ще дієслова з частками"
@@ -127,18 +126,6 @@
       "example": {
         "en": "Calm down, everything is OK.",
         "uk": "Заспокойся, усе гаразд."
-      }
-    },
-    {
-      "id": "check-in-verb",
-      "word": "check in",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "реєструватися (в аеропорту, готелі)",
-      "ipa": "/ˌtʃek ˈɪn/",
-      "example": {
-        "en": "We need to check in two hours before the flight.",
-        "uk": "Треба зареєструватися за дві години до рейсу."
       }
     },
     {
@@ -299,5 +286,10 @@
         "uk": "Запишіть нові слова."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "check-in-verb": "A2",
+    "check-out-verb": "A2",
+    "fall-over-verb": "A2"
+  }
 }

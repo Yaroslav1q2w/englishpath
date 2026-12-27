@@ -1,6 +1,5 @@
 {
   "id": "food",
-  "position": 16,
   "names": {
     "A1": "Продукти",
     "A2": "Що купити до столу"
@@ -344,18 +343,6 @@
       }
     },
     {
-      "id": "flour-noun",
-      "word": "flour",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "борошно",
-      "ipa": "/ˈflaʊ.ə/",
-      "example": {
-        "en": "You need flour, eggs and milk.",
-        "uk": "Потрібні борошно, яйця та молоко."
-      }
-    },
-    {
       "id": "fresh-adj",
       "word": "fresh",
       "partOfSpeech": "adj",
@@ -389,30 +376,6 @@
       "example": {
         "en": "She made a ham sandwich.",
         "uk": "Вона зробила бутерброд із шинкою."
-      }
-    },
-    {
-      "id": "honey-noun",
-      "word": "honey",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "мед",
-      "ipa": "/ˈhʌn.i/",
-      "example": {
-        "en": "She puts honey in her tea.",
-        "uk": "Вона додає в чай мед."
-      }
-    },
-    {
-      "id": "jam-noun",
-      "word": "jam",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "варення, джем",
-      "ipa": "/dʒæm/",
-      "example": {
-        "en": "My grandmother makes strawberry jam.",
-        "uk": "Моя бабуся варить полуничне варення."
       }
     },
     {
@@ -571,5 +534,16 @@
         "uk": "Він приготував друзям спагеті."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "a-loaf-of-phrase": "A2",
+    "a-slice-of-phrase": "A2",
+    "a-piece-of-phrase": "A2",
+    "a-jar-of-phrase": "A2",
+    "a-packet-of-phrase": "A2",
+    "flour-noun": "A2",
+    "jam-noun": "A2",
+    "honey-noun": "A2",
+    "raw-adj": "A2"
+  }
 }

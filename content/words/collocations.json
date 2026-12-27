@@ -1,6 +1,5 @@
 {
   "id": "collocations",
-  "position": 6,
   "names": {
     "A1": "Сталі вирази",
     "A2": "Ще сталі вирази"
@@ -122,19 +121,6 @@
       "note": "Транспортом — by: by bus, by car, by train."
     },
     {
-      "id": "take-a-photo-phrase",
-      "word": "take a photo",
-      "partOfSpeech": "phrase",
-      "level": "A1",
-      "translation": "фотографувати",
-      "ipa": "/ˌteɪk ə ˈfəʊ.təʊ/",
-      "example": {
-        "en": "Can you take a photo of us?",
-        "uk": "Можеш нас сфотографувати?"
-      },
-      "note": "Кажемо take a photo, а не «make a photo»."
-    },
-    {
       "id": "watch-tv-phrase",
       "word": "watch TV",
       "partOfSpeech": "phrase",
@@ -208,19 +194,6 @@
       }
     },
     {
-      "id": "get-married-phrase",
-      "word": "get married",
-      "partOfSpeech": "phrase",
-      "level": "A2",
-      "translation": "одружуватися, виходити заміж",
-      "ipa": "/ˌɡet ˈmær.id/",
-      "example": {
-        "en": "They got married last summer.",
-        "uk": "Вони одружилися минулого літа."
-      },
-      "note": "З кимось — get married to someone, а не «with»."
-    },
-    {
       "id": "get-ready-phrase",
       "word": "get ready",
       "partOfSpeech": "phrase",
@@ -242,18 +215,6 @@
       "example": {
         "en": "Let's go for a walk in the park.",
         "uk": "Ходімо прогуляємося в парку."
-      }
-    },
-    {
-      "id": "go-on-holiday-phrase",
-      "word": "go on holiday",
-      "partOfSpeech": "phrase",
-      "level": "A2",
-      "translation": "їхати у відпустку",
-      "ipa": "/ˌɡəʊ ɒn ˈhɒl.ə.deɪ/",
-      "example": {
-        "en": "We're going on holiday in July.",
-        "uk": "У липні ми їдемо у відпустку."
       }
     },
     {
@@ -386,6 +347,9 @@
     "have-breakfast-phrase": "A1",
     "take-a-shower-phrase": "A1",
     "do-the-shopping-phrase": "A2",
-    "work-from-home-phrase": "A2"
+    "work-from-home-phrase": "A2",
+    "get-married-phrase": "A2",
+    "go-on-holiday-phrase": "A2",
+    "take-a-photo-phrase": "A1"
   }
 }

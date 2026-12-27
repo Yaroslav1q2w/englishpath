@@ -1,6 +1,5 @@
 {
   "id": "adverbs",
-  "position": 34,
   "names": {
     "A1": "Скільки і як часто",
     "A2": "Як часто і наскільки"
@@ -759,6 +758,7 @@
     "usually-adv": "A1",
     "hardly-ever-adv": "A2",
     "once-a-week-phrase": "A2",
-    "twice-a-week-phrase": "A2"
+    "twice-a-week-phrase": "A2",
+    "suddenly-adv": "A2"
   }
 }

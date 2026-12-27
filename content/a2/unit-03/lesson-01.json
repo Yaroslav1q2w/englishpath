@@ -1,0 +1,1348 @@
+{
+  "id": "a2-u03-l01",
+  "level": "A2",
+  "unit": 3,
+  "lesson": 1,
+  "title": "Географія і природа",
+  "intro": "Після уроку ти зможеш розповісти про свою країну й назвати все «най-»: найдовшу річку, найвищу гору, найкраще місце.",
+  "minutes": 55,
+  "goals": [
+    "Описати природу: river, valley, coast, waterfall, desert.",
+    "Утворити найвищий ступінь: the highest, the most beautiful, the best.",
+    "Відрізнити порівняння двох речей від «най-»: bigger than — the biggest.",
+    "Правильно вибрати in чи of: in the world, of the year.",
+    "Розповісти, чим відоме місце: It is famous for its lakes."
+  ],
+  "studyTip": "Склади п'ять рекордів своєї родини чи офісу: the tallest, the funniest, the best cook… Смішні речення запам'ятовуються найкраще.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "Do you prefer the mountains or the sea?",
+        "uk": "Тобі більше подобаються гори чи море?"
+      },
+      {
+        "en": "Is there a river or a lake near your home?",
+        "uk": "Біля твого дому є річка чи озеро?"
+      },
+      {
+        "en": "Which country would you like to visit?",
+        "uk": "Яку країну ти хотів би відвідати?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "hill-noun",
+      "word": "hill",
+      "partOfSpeech": "noun",
+      "translation": "пагорб",
+      "ipa": "/hɪl/",
+      "example": {
+        "en": "Their house is on a hill.",
+        "uk": "Їхній будинок стоїть на пагорбі."
+      }
+    },
+    {
+      "id": "valley-noun",
+      "word": "valley",
+      "partOfSpeech": "noun",
+      "translation": "долина",
+      "ipa": "/ˈvæl.i/",
+      "example": {
+        "en": "There is a small village in the valley.",
+        "uk": "У долині є маленьке село."
+      }
+    },
+    {
+      "id": "river-noun",
+      "word": "river",
+      "partOfSpeech": "noun",
+      "translation": "річка",
+      "ipa": "/ˈrɪv.ə/",
+      "example": {
+        "en": "The river is long and deep.",
+        "uk": "Річка довга й глибока."
+      }
+    },
+    {
+      "id": "lake-noun",
+      "word": "lake",
+      "partOfSpeech": "noun",
+      "translation": "озеро",
+      "ipa": "/leɪk/",
+      "example": {
+        "en": "We swam in the lake.",
+        "uk": "Ми купалися в озері."
+      }
+    },
+    {
+      "id": "ocean-noun",
+      "word": "ocean",
+      "partOfSpeech": "noun",
+      "translation": "океан",
+      "ipa": "/ˈəʊ.ʃən/",
+      "example": {
+        "en": "The ocean is very cold here.",
+        "uk": "Океан тут дуже холодний."
+      },
+      "note": "Зі словом the: the Pacific Ocean, the Atlantic Ocean."
+    },
+    {
+      "id": "island-noun",
+      "word": "island",
+      "partOfSpeech": "noun",
+      "translation": "острів",
+      "ipa": "/ˈaɪ.lənd/",
+      "example": {
+        "en": "They live on a small island.",
+        "uk": "Вони живуть на маленькому острові."
+      },
+      "note": "Літеру s не вимовляємо."
+    },
+    {
+      "id": "desert-noun",
+      "word": "desert",
+      "partOfSpeech": "noun",
+      "translation": "пустеля",
+      "ipa": "/ˈdez.ət/",
+      "example": {
+        "en": "It almost never rains in the desert.",
+        "uk": "У пустелі майже ніколи не буває дощу."
+      },
+      "note": "Наголос на першому складі: DEsert. Не плутай із dessert — десерт."
+    },
+    {
+      "id": "forest-noun",
+      "word": "forest",
+      "partOfSpeech": "noun",
+      "translation": "ліс",
+      "ipa": "/ˈfɒr.ɪst/",
+      "example": {
+        "en": "They went for a walk in the forest.",
+        "uk": "Вони пішли на прогулянку до лісу."
+      }
+    },
+    {
+      "id": "coast-noun",
+      "word": "coast",
+      "partOfSpeech": "noun",
+      "translation": "узбережжя",
+      "ipa": "/kəʊst/",
+      "example": {
+        "en": "We drove along the coast.",
+        "uk": "Ми їхали вздовж узбережжя."
+      }
+    },
+    {
+      "id": "waterfall-noun",
+      "word": "waterfall",
+      "partOfSpeech": "noun",
+      "translation": "водоспад",
+      "ipa": "/ˈwɔː.tə.fɔːl/",
+      "example": {
+        "en": "We walked to a waterfall in the forest.",
+        "uk": "Ми пішли до водоспаду в лісі."
+      }
+    },
+    {
+      "id": "field-noun",
+      "word": "field",
+      "partOfSpeech": "noun",
+      "translation": "поле",
+      "ipa": "/fiːld/",
+      "example": {
+        "en": "There are three horses in the field.",
+        "uk": "У полі троє коней."
+      }
+    },
+    {
+      "id": "climate-noun",
+      "word": "climate",
+      "partOfSpeech": "noun",
+      "translation": "клімат",
+      "ipa": "/ˈklaɪ.mət/",
+      "example": {
+        "en": "I like the warm climate of Spain.",
+        "uk": "Мені подобається теплий клімат Іспанії."
+      },
+      "note": "climate — клімат узагалі, weather — погода зараз."
+    },
+    {
+      "id": "border-noun",
+      "word": "border",
+      "partOfSpeech": "noun",
+      "translation": "кордон",
+      "ipa": "/ˈbɔː.də/",
+      "example": {
+        "en": "We crossed the border at night.",
+        "uk": "Ми перетнули кордон уночі."
+      },
+      "note": "Їхати за кордон — go abroad."
+    },
+    {
+      "id": "capital-noun",
+      "word": "capital",
+      "partOfSpeech": "noun",
+      "translation": "столиця",
+      "ipa": "/ˈkæp.ɪ.təl/",
+      "example": {
+        "en": "Kyiv is the capital of Ukraine.",
+        "uk": "Київ — столиця України."
+      }
+    },
+    {
+      "id": "population-noun",
+      "word": "population",
+      "partOfSpeech": "noun",
+      "translation": "населення",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "example": {
+        "en": "The city has a population of two million.",
+        "uk": "Населення міста — два мільйони."
+      }
+    },
+    {
+      "id": "high-adj",
+      "word": "high",
+      "partOfSpeech": "adj",
+      "translation": "високий (не про людину)",
+      "ipa": "/haɪ/",
+      "example": {
+        "en": "These mountains are very high.",
+        "uk": "Ці гори дуже високі."
+      }
+    },
+    {
+      "id": "deep-adj",
+      "word": "deep",
+      "partOfSpeech": "adj",
+      "translation": "глибокий",
+      "ipa": "/diːp/",
+      "example": {
+        "en": "The lake is very deep.",
+        "uk": "Озеро дуже глибоке."
+      }
+    },
+    {
+      "id": "wide-adj",
+      "word": "wide",
+      "partOfSpeech": "adj",
+      "translation": "широкий",
+      "ipa": "/waɪd/",
+      "example": {
+        "en": "The river is very wide here.",
+        "uk": "Тут річка дуже широка."
+      }
+    },
+    {
+      "id": "huge-adj",
+      "word": "huge",
+      "partOfSpeech": "adj",
+      "translation": "величезний",
+      "ipa": "/hjuːdʒ/",
+      "example": {
+        "en": "They have a huge dog.",
+        "uk": "У них величезний собака."
+      },
+      "note": "Уже означає «дуже великий», тому very huge не кажемо."
+    },
+    {
+      "id": "famous-for-phrase",
+      "word": "famous for",
+      "partOfSpeech": "phrase",
+      "translation": "відомий (чимось)",
+      "ipa": "/ˈfeɪ.məs fɔː/",
+      "example": {
+        "en": "Italy is famous for its food.",
+        "uk": "Італія відома своєю кухнею."
+      },
+      "note": "Після for — іменник або -ing."
+    }
+  ],
+  "reviewWords": ["freezing-adj", "view-noun"],
+  "grammar": {
+    "topic": "Найвищий ступінь: the highest, the most beautiful",
+    "summary": "Найдовша річка, найкращий день, найгірша погода: щоб назвати щось «най-», потрібне the і особлива форма прикметника. Якщо ти вже вмієш казати cheaper і more expensive, лишився один крок.",
+    "points": [
+      {
+        "title": "Порівняння і найвищий ступінь: у чому різниця",
+        "explanation": [
+          "У минулому уроці ти порівнював **дві** речі: The Alps are high**er than** the Carpathians. Тепер навчишся казати, що щось «най-»: найвище, найкраще серед **усієї групи**.",
+          "Перед такою формою майже завжди стоїть **the**, бо найвищий — лише один: Everest is **the highest** mountain in the world.",
+          "Тобто дві речі → -er / more + than. Одна проти всіх → **the** + -est / most."
+        ],
+        "tables": [
+          {
+            "head": ["Скільки порівнюємо", "Форма", "Приклад"],
+            "rows": [
+              [
+                "дві речі",
+                "-er / more + than",
+                "My bag is heavi**er than** yours."
+              ],
+              [
+                "одна з групи",
+                "**the** + -est / most",
+                "My bag is **the** heavi**est**."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Lviv is old, but Kyiv is old**er**.",
+            "uk": "Львів старий, але Київ старіший."
+          },
+          {
+            "en": "This is **the** quiet**est** street in the city.",
+            "uk": "Це найтихіша вулиця в місті."
+          },
+          {
+            "en": "Who is **the** young**est** in your team?",
+            "uk": "Хто наймолодший у твоїй команді?"
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "«Най-» в українській — префікс, а в англійській його роль грають одразу дві частини: **the** попереду і **-est** (або most). Не губи the!"
+          },
+          {
+            "kind": "attention",
+            "text": "Якщо є my, your, his — the не потрібне: **my best** friend, **her oldest** son."
+          }
+        ]
+      },
+      {
+        "title": "Короткі прикметники: the highest, the biggest",
+        "explanation": [
+          "Короткі прикметники й ті, що закінчуються на -y, отримують **-est**. Правопис такий самий, як для -er: просто міняємо -er на -est."
+        ],
+        "tables": [
+          {
+            "head": ["Прикметник", "Порівняння", "Найвищий ступінь"],
+            "rows": [
+              ["old", "old**er**", "**the** old**est**"],
+              ["nice", "nice**r**", "**the** nice**st**"],
+              ["big", "bi**gger**", "**the** bi**ggest**"],
+              ["easy", "eas**ier**", "**the** eas**iest**"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Summer is **the** warm**est** season.",
+            "uk": "Літо — найтепліша пора року."
+          },
+          {
+            "en": "It was **the** happ**iest** day of her life.",
+            "uk": "Це був найщасливіший день у її житті."
+          },
+          {
+            "en": "He lives in **the** large**st** flat in the house.",
+            "uk": "Він живе в найбільшій квартирі в будинку."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "remember",
+            "text": "Знаєш форму на -er — знаєш і на -est: bi**gg**er → the bi**gg**est, bus**i**er → the bus**i**est."
+          }
+        ]
+      },
+      {
+        "title": "Довгі прикметники: the most beautiful",
+        "explanation": [
+          "Довгі прикметники беруть **the most**: **the most** beautiful, **the most** expensive.",
+          "Протилежне — **the least** («найменш»): **the least** expensive ticket — найдешевший квиток.",
+          "Або -est, або most — **ніколи разом**: the most biggest — помилка."
+        ],
+        "tables": [
+          {
+            "head": ["Прикметник", "Порівняння", "Найвищий ступінь"],
+            "rows": [
+              ["important", "**more** important", "**the most** important"],
+              ["difficult", "**more** difficult", "**the most** difficult"],
+              ["«менш, найменш»", "**less** popular", "**the least** popular"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "It was **the most** interesting lesson of the week.",
+            "uk": "Це був найцікавіший урок тижня."
+          },
+          {
+            "en": "She chose **the least** expensive dress.",
+            "uk": "Вона вибрала найдешевшу сукню."
+          },
+          {
+            "en": "What is **the most** useful word in English?",
+            "uk": "Яке слово в англійській найкорисніше?"
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "most без the означає «більшість»: **Most** people like music — більшість людей любить музику."
+          }
+        ]
+      },
+      {
+        "title": "Винятки: the best, the worst, the furthest",
+        "explanation": [
+          "Ті самі слова, що мали власні форми в порівнянні, мають їх і тут. Їх лише кілька, і трапляються вони щодня."
+        ],
+        "tables": [
+          {
+            "head": ["Прикметник", "Порівняння", "Найвищий ступінь"],
+            "rows": [
+              ["good", "better", "**the best**"],
+              ["bad", "worse", "**the worst**"],
+              ["far", "further", "**the furthest**"],
+              ["much, many", "more", "**the most**"],
+              ["little", "less", "**the least**"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Our teacher is **the best**!",
+            "uk": "Наш учитель найкращий!"
+          },
+          {
+            "en": "That was **the worst** coffee in town.",
+            "uk": "Це була найгірша кава в місті."
+          },
+          {
+            "en": "He lives **the furthest** from the office.",
+            "uk": "Він живе найдалі від офісу."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "remember",
+            "text": "good — better — **the best**. bad — worse — **the worst**. Вивчи як віршик, трійками."
+          }
+        ]
+      },
+      {
+        "title": "in чи of? One of the…, second, ever",
+        "explanation": [
+          "Після найвищого ступеня часто кажемо, серед кого чи де. З місцем і групою — **in**: the tallest **in** the world, **in** my family. З часом і числом — **of**: the best day **of** the year, the oldest **of** the three.",
+          "«Один із найкращих» — **one of the best**, а далі іменник у **множині**: one of the best film**s**.",
+          "«Другий за величиною» — **the second biggest**."
+        ],
+        "tables": [
+          {
+            "head": ["Вираз", "Переклад", "Приклад"],
+            "rows": [
+              [
+                "**in** + місце, група",
+                "у, в",
+                "the longest bridge **in** Europe"
+              ],
+              [
+                "**of** + час, число",
+                "родовий відмінок: року, з трьох",
+                "the coldest month **of** the year"
+              ],
+              [
+                "**one of the** … + множина",
+                "один із най-",
+                "**one of the** oldest cit**ies**"
+              ],
+              [
+                "**the second** …",
+                "другий за …",
+                "**the second** biggest city"
+              ],
+              [
+                "… I've **ever** seen",
+                "… який я коли-небудь бачив",
+                "the best film **I've ever seen**"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Odesa is **one of the** most popular cit**ies** in Ukraine.",
+            "uk": "Одеса — одне з найпопулярніших міст України."
+          },
+          {
+            "en": "Sunday is the quietest day **of** the week.",
+            "uk": "Неділя — найтихіший день тижня."
+          },
+          {
+            "en": "It's the funniest book **I've ever read**.",
+            "uk": "Це найсмішніша книжка, яку я коли-небудь читав."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "I've ever seen — поки що вчи як готовий вираз. Цей час (Present Perfect) розберемо в окремому уроці."
+          },
+          {
+            "kind": "ukrainian",
+            "text": "Українською «найвища гора **у** світі» і «найкращий день **року**». Є «у» — бери in, немає — of."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Три ступені поруч",
+      "head": ["Прикметник", "Дві речі", "Одна з усіх"],
+      "rows": [
+        ["high", "high**er than**", "**the** high**est**"],
+        ["big", "bi**gger than**", "**the** bi**ggest**"],
+        ["happy", "happ**ier than**", "**the** happ**iest**"],
+        ["beautiful", "**more** beautiful **than**", "**the most** beautiful"],
+        ["good", "**better than**", "**the best**"],
+        ["bad", "**worse than**", "**the worst**"],
+        ["far", "**further than**", "**the furthest**"],
+        ["Де? Серед кого?", "—", "**in** the world, **of** the year"]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "the most biggest",
+        "right": "the big**gest**",
+        "note": "Або -est, або most — не разом."
+      },
+      {
+        "wrong": "It is highest mountain.",
+        "right": "It is **the** highest mountain.",
+        "note": "Перед найвищим ступенем — the."
+      },
+      {
+        "wrong": "the goodest",
+        "right": "**the best**",
+        "note": "good має власну форму."
+      },
+      {
+        "wrong": "the best in the year",
+        "right": "the best **of** the year",
+        "note": "З часом — of."
+      },
+      {
+        "wrong": "the biggest city of the world",
+        "right": "the biggest city **in** the world",
+        "note": "З місцем — in."
+      },
+      {
+        "wrong": "one of the best film",
+        "right": "one of the best film**s**",
+        "note": "Після one of the — множина."
+      },
+      {
+        "wrong": "He is the older of all.",
+        "right": "He is the old**est** of all.",
+        "note": "Одна з групи → -est, а не -er."
+      }
+    ],
+    "tip": "Бачиш than — дві речі, бери -er / more. Можеш додати «в усьому світі» чи «з усіх» — бери the … -est / the most."
+  },
+  "reading": {
+    "title": "A geography teacher's favourites",
+    "text": "My name is Stepan, and I teach geography. My students always ask about Ukraine, so here are my favourite facts.\n\nUkraine is [huge](huge-adj), and it has [borders](border-noun) with seven countries. Kyiv is the [capital](capital-noun) and the biggest city, with a [population](population-noun) of about three million. The longest [river](river-noun) in the country, the Dnipro, goes through the city. It is very [wide](wide-adj) there.\n\nThe west is [famous for](famous-for-phrase) the Carpathians, with their green [valleys](valley-noun), old [forests](forest-noun) and [waterfalls](waterfall-noun). The [highest](high-adj) mountain is Hoverla: 2,061 metres. I climbed it last year. It was [freezing](freezing-adj) at the top, but the [view](view-noun) was the best of the whole trip!\n\nIn the north-west you can swim in Svitiaz, the [deepest](deep-adj) [lake](lake-noun) in Ukraine. The south is different: the [climate](climate-noun) is warmer and drier. You can see endless [fields](field-noun) of sunflowers, a long sea [coast](coast-noun) and even a small [desert](desert-noun).\n\nAnd my favourite place? It's a little [hill](hill-noun) behind my village. It isn't the highest or the most famous place in the country, but for me it's the most beautiful."
+  },
+  "dialogue": {
+    "title": "The most beautiful place",
+    "situation": "Ганна шукає ідеї для подорожі й розпитує Кріса, який багато їздить світом.",
+    "lines": [
+      {
+        "speaker": "Hanna",
+        "text": "Chris, you travel a lot. What's the most beautiful place in the world?",
+        "uk": "Крісе, ти багато подорожуєш. Яке найгарніше місце у світі?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "For me, it's Iceland. Have you heard of Skógafoss?",
+        "uk": "Для мене — Ісландія. Ти чула про Скоугафосс?"
+      },
+      {
+        "speaker": "Hanna",
+        "text": "No. What is it?",
+        "uk": "Ні. Що це?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "It's one of the biggest [waterfalls](waterfall-noun) on the [island](island-noun). It's sixty metres [high](high-adj)!",
+        "uk": "Це один із найбільших водоспадів на острові. Він шістдесят метрів заввишки!"
+      },
+      {
+        "speaker": "Hanna",
+        "text": "Wow! And what's the [climate](climate-noun) like? Isn't it freezing there?",
+        "uk": "Ого! А який там клімат? Хіба там не страшенно холодно?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "Not in summer. And the [ocean](ocean-noun) makes the winters warmer.",
+        "uk": "Улітку ні. А взимку там тепліше завдяки океану."
+      },
+      {
+        "speaker": "Hanna",
+        "text": "Are there a lot of [forests](forest-noun)?",
+        "uk": "Там багато лісів?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "No, very few. Iceland is [famous for](famous-for-phrase) its volcanoes. As far as I know, there are more than a hundred!",
+        "uk": "Ні, дуже мало. Ісландія відома вулканами. Наскільки я знаю, їх понад сто!"
+      },
+      {
+        "speaker": "Hanna",
+        "text": "I've always wanted to see a volcano! Is it expensive there?",
+        "uk": "Я завжди хотіла побачити вулкан! Там дорого?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "Very! It's one of the most expensive countries in Europe. But camping is much cheaper than a hotel.",
+        "uk": "Дуже! Це одна з найдорожчих країн Європи. Але кемпінг набагато дешевший за готель."
+      },
+      {
+        "speaker": "Hanna",
+        "text": "And what's the best time to go?",
+        "uk": "А коли найкраще їхати?"
+      },
+      {
+        "speaker": "Chris",
+        "text": "June. The days are the longest of the year, so you can walk all night!",
+        "uk": "У червні. Дні тоді найдовші в році, тож можна гуляти всю ніч!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It's the biggest … in the world.",
+        "uk": "Це найбільший … у світі."
+      },
+      {
+        "en": "Have you heard of…?",
+        "uk": "Ти чув про…?"
+      },
+      {
+        "en": "As far as I know, …",
+        "uk": "Наскільки я знаю, …"
+      },
+      {
+        "en": "It's famous for…",
+        "uk": "Воно відоме своїми…"
+      },
+      {
+        "en": "I've always wanted to see…",
+        "uk": "Я завжди хотів побачити…"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш минулий урок?",
+      "instruction": "Порівняння й слова про гроші. Підказка — це прикметник, вибір або переклад.",
+      "items": [
+        {
+          "sentence": "Buses are ___ than trains here.",
+          "hint": "cheap",
+          "accepted": ["cheaper"],
+          "explanation": "Один склад: cheaper than."
+        },
+        {
+          "sentence": "My bag isn't as heavy ___ yours.",
+          "hint": "as / than",
+          "accepted": ["as"],
+          "explanation": "not as … as — не такий, як."
+        },
+        {
+          "sentence": "Can I see the ___, please? Then you can get a refund.",
+          "hint": "чек",
+          "accepted": ["receipt"],
+          "explanation": "receipt — чек. Літеру p не вимовляємо."
+        },
+        {
+          "sentence": "Tea is good, but coffee is even ___!",
+          "hint": "good",
+          "accepted": ["better"],
+          "explanation": "good → better."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "fill_gap",
+      "title": "Що це?",
+      "instruction": "Встав слово з банку. Кожне потрібне один раз.",
+      "bank": true,
+      "items": [
+        {
+          "sentence": "There is water on all sides of an ___.",
+          "accepted": ["island"],
+          "explanation": "island — острів. Літеру s не вимовляємо."
+        },
+        {
+          "sentence": "A ___ is a very dry place with a lot of sand.",
+          "accepted": ["desert"],
+          "explanation": "desert — пустеля."
+        },
+        {
+          "sentence": "The ___ is the main city of a country.",
+          "accepted": ["capital"],
+          "explanation": "capital — столиця."
+        },
+        {
+          "sentence": "A ___ is a low place between two mountains.",
+          "accepted": ["valley"],
+          "explanation": "valley — долина."
+        },
+        {
+          "sentence": "You show your passport at the ___.",
+          "accepted": ["border"],
+          "explanation": "border — кордон."
+        },
+        {
+          "sentence": "There are thousands of trees in a ___.",
+          "accepted": ["forest"],
+          "explanation": "forest — ліс."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "Утвори форму «най-»",
+      "instruction": "Постав прикметник у найвищий ступінь. Не забудь the.",
+      "items": [
+        {
+          "sentence": "For our shop, Saturday is ___ day.",
+          "hint": "busy",
+          "accepted": ["the busiest"],
+          "explanation": "Закінчується на -y: busy → the busiest."
+        },
+        {
+          "sentence": "Don't swim across here: this is ___ part of the river.",
+          "hint": "wide",
+          "accepted": ["the widest"],
+          "explanation": "Закінчується на -e: wide → the widest."
+        },
+        {
+          "sentence": "Many artists come here to paint: it is ___ valley in the region.",
+          "hint": "beautiful",
+          "accepted": ["the most beautiful"],
+          "explanation": "Довгий прикметник: the most beautiful."
+        },
+        {
+          "sentence": "It was ___ day of my holiday: it rained, and I lost my passport.",
+          "hint": "bad",
+          "accepted": ["the worst"],
+          "explanation": "bad → the worst."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "match",
+      "title": "Склади факт",
+      "instruction": "З'єднай початок і кінець. Підказка: подумай, це гора, океан, пустеля чи країна?",
+      "items": [
+        {
+          "left": "Mont Blanc is",
+          "right": "the highest mountain in the Alps.",
+          "explanation": "high → the highest."
+        },
+        {
+          "left": "The Pacific is",
+          "right": "the deepest ocean in the world.",
+          "explanation": "deep → the deepest."
+        },
+        {
+          "left": "The Sahara is",
+          "right": "the biggest hot desert in the world.",
+          "explanation": "big → the biggest."
+        },
+        {
+          "left": "India is",
+          "right": "the country with the largest population.",
+          "explanation": "large → the largest."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Дві речі чи вся група?",
+      "instruction": "Вибери правильне слово.",
+      "items": [
+        {
+          "prompt": "Which climate is ___ for you, hot or cold?",
+          "options": [
+            {
+              "id": "a",
+              "text": "the best"
+            },
+            {
+              "id": "b",
+              "text": "better"
+            },
+            {
+              "id": "c",
+              "text": "good"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Порівнюємо дві речі: better."
+        },
+        {
+          "prompt": "This is the oldest bridge ___ the country.",
+          "options": [
+            {
+              "id": "a",
+              "text": "of"
+            },
+            {
+              "id": "b",
+              "text": "than"
+            },
+            {
+              "id": "c",
+              "text": "in"
+            }
+          ],
+          "answer": "c",
+          "explanation": "the country — місце, тому in."
+        },
+        {
+          "prompt": "February is the shortest month ___ the year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "of"
+            },
+            {
+              "id": "b",
+              "text": "than"
+            },
+            {
+              "id": "c",
+              "text": "from"
+            }
+          ],
+          "answer": "a",
+          "explanation": "the year — час, тому of."
+        },
+        {
+          "prompt": "The first field is big, the second is bigger, and the third is ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bigger"
+            },
+            {
+              "id": "b",
+              "text": "the most big"
+            },
+            {
+              "id": "c",
+              "text": "the biggest"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Одне з трьох: the biggest."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Зроби «най-»",
+      "instruction": "Перепиши речення: постав прикметник у найвищий ступінь і додай наприкінці слова з підказки.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "It's a popular beach.",
+          "cue": "on the island",
+          "accepted": ["It's the most popular beach on the island."],
+          "explanation": "Довгий прикметник: the most popular."
+        },
+        {
+          "prompt": "It's an expensive hotel.",
+          "cue": "on the coast",
+          "accepted": ["It's the most expensive hotel on the coast."],
+          "explanation": "an зникає, бо є the: the most expensive."
+        },
+        {
+          "prompt": "It was a good trip.",
+          "cue": "of my life",
+          "accepted": ["It was the best trip of my life."],
+          "explanation": "good → the best."
+        },
+        {
+          "prompt": "Ivan is a tall boy.",
+          "cue": "in the class",
+          "accepted": ["Ivan is the tallest boy in the class."],
+          "explanation": "Один склад: the tallest."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "true_false",
+      "title": "Правда чи неправда?",
+      "instruction": "Прочитай текст і вибери: правда чи неправда.",
+      "items": [
+        {
+          "statement": "Ukraine has borders with five countries.",
+          "answer": false,
+          "explanation": "У тексті: it has borders with seven countries."
+        },
+        {
+          "statement": "The population of the capital is about three million.",
+          "answer": true,
+          "explanation": "У тексті: Kyiv is the capital…, with a population of about three million."
+        },
+        {
+          "statement": "Svitiaz is the deepest lake in Ukraine.",
+          "answer": true,
+          "explanation": "У тексті: Svitiaz, the deepest lake in Ukraine."
+        },
+        {
+          "statement": "The climate in the south is colder and wetter.",
+          "answer": false,
+          "explanation": "Навпаки: the climate is warmer and drier."
+        },
+        {
+          "statement": "Stepan's favourite place is a hill behind his village.",
+          "answer": true,
+          "explanation": "У тексті: It's a little hill behind my village."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: куди поїхати?",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "What is Skógafoss?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A volcano"
+            },
+            {
+              "id": "b",
+              "text": "A lake"
+            },
+            {
+              "id": "c",
+              "text": "A waterfall"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Chris: It's one of the biggest waterfalls on the island."
+        },
+        {
+          "prompt": "How high is it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sixty metres"
+            },
+            {
+              "id": "b",
+              "text": "Sixteen metres"
+            },
+            {
+              "id": "c",
+              "text": "Six hundred metres"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Chris: It's sixty metres high!"
+        },
+        {
+          "prompt": "What is Iceland famous for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Its forests"
+            },
+            {
+              "id": "b",
+              "text": "Its volcanoes"
+            },
+            {
+              "id": "c",
+              "text": "Its cheap hotels"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Chris: Iceland is famous for its volcanoes."
+        },
+        {
+          "prompt": "What's the best time to go there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "April"
+            },
+            {
+              "id": "b",
+              "text": "August"
+            },
+            {
+              "id": "c",
+              "text": "June"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Chris: June. The days are the longest of the year."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "Твоя країна",
+      "instruction": "Це інша розмова: двоє туристів знайомляться в поїзді. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "What is your country famous for?",
+            "It's famous for its long coast and warm ocean.",
+            "Can you swim there in winter?",
+            "No, it's too cold then. The best time is July.",
+            "And are there a lot of people in July?",
+            "Yes! The beaches are huge, but they are always crowded."
+          ],
+          "explanation": "Кожне питання чіпляється за попередню відповідь: ocean → swim, July → in July."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Яка річка найглибша?",
+          "accepted": [
+            "Which river is the deepest?",
+            "What river is the deepest?",
+            "Which is the deepest river?",
+            "What is the deepest river?",
+            "Which river is deepest?",
+            "What river is deepest?"
+          ],
+          "explanation": "deep → the deepest."
+        },
+        {
+          "prompt": "За пагорбом є величезне поле.",
+          "accepted": [
+            "There is a huge field behind the hill.",
+            "Behind the hill there is a huge field.",
+            "Behind the hill is a huge field.",
+            "There is a huge field beyond the hill.",
+            "Beyond the hill there is a huge field."
+          ],
+          "explanation": "Що десь є — There is. huge — величезний."
+        },
+        {
+          "prompt": "Це найвідоміший водоспад на острові.",
+          "accepted": [
+            "It's the most famous waterfall on the island.",
+            "This is the most famous waterfall on the island.",
+            "That's the most famous waterfall on the island."
+          ],
+          "explanation": "Довгий прикметник: the most famous."
+        },
+        {
+          "prompt": "Наша вулиця найширша в місті.",
+          "accepted": [
+            "Our street is the widest in the city.",
+            "Our street is the widest in the town.",
+            "Our street is the widest in town.",
+            "Our street is the widest street in the city.",
+            "Our street is the widest street in the town.",
+            "Our street is the widest street in town.",
+            "Our street is the widest one in the city.",
+            "Our street is the widest one in the town.",
+            "Our street is the widest one in town."
+          ],
+          "explanation": "wide → the widest; місце — in."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "Don't miss this film! It's ___ comedy of the year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "funnier"
+            },
+            {
+              "id": "b",
+              "text": "the funniest"
+            },
+            {
+              "id": "c",
+              "text": "the most funniest"
+            }
+          ],
+          "answer": "b",
+          "explanation": "На -y: funny → the funniest."
+        },
+        {
+          "prompt": "She is the fastest runner ___ our school.",
+          "options": [
+            {
+              "id": "a",
+              "text": "of"
+            },
+            {
+              "id": "b",
+              "text": "than"
+            },
+            {
+              "id": "c",
+              "text": "in"
+            }
+          ],
+          "answer": "c",
+          "explanation": "our school — місце, група: in."
+        },
+        {
+          "prompt": "There was a long queue of cars at the ___ between the two countries.",
+          "options": [
+            {
+              "id": "a",
+              "text": "border"
+            },
+            {
+              "id": "b",
+              "text": "field"
+            },
+            {
+              "id": "c",
+              "text": "valley"
+            }
+          ],
+          "answer": "a",
+          "explanation": "border — кордон."
+        },
+        {
+          "prompt": "Is your brother ___ than you?",
+          "options": [
+            {
+              "id": "a",
+              "text": "the oldest"
+            },
+            {
+              "id": "b",
+              "text": "oldest"
+            },
+            {
+              "id": "c",
+              "text": "older"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Є than, двоє людей: older."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав форму",
+      "instruction": "Постав прикметник у найвищий ступінь. Не забудь the.",
+      "items": [
+        {
+          "sentence": "What is ___ animal in the world?",
+          "hint": "fast",
+          "accepted": ["the fastest"],
+          "explanation": "Один склад: the fastest."
+        },
+        {
+          "sentence": "This was ___ question in the test.",
+          "hint": "difficult",
+          "accepted": ["the most difficult"],
+          "explanation": "Довгий прикметник: the most difficult."
+        },
+        {
+          "sentence": "August is usually ___ month here.",
+          "hint": "hot",
+          "accepted": ["the hottest"],
+          "explanation": "hot → the hottest: t подвоюємо."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Це найгірший ресторан у місті.",
+          "accepted": [
+            "It's the worst restaurant in the city.",
+            "It's the worst restaurant in the town.",
+            "It's the worst restaurant in town.",
+            "This is the worst restaurant in the city.",
+            "This is the worst restaurant in the town.",
+            "This is the worst restaurant in town.",
+            "That's the worst restaurant in the city.",
+            "That's the worst restaurant in the town.",
+            "That's the worst restaurant in town."
+          ],
+          "explanation": "bad → the worst."
+        },
+        {
+          "prompt": "Хто найвищий у твоїй родині?",
+          "accepted": [
+            "Who is the tallest in your family?",
+            "Who is the tallest person in your family?",
+            "Who is the tallest one in your family?"
+          ],
+          "explanation": "Про людину — tall: the tallest."
+        },
+        {
+          "prompt": "Озеро глибоке, але не дуже широке.",
+          "accepted": [
+            "The lake is deep, but it isn't very wide.",
+            "The lake is deep, but not very wide.",
+            "The lake is deep but is not very wide."
+          ],
+          "explanation": "Тут немає порівняння, тому звичайні deep і wide."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Яке найгарніше місце у твоїй країні?",
+          "starter": "The most beautiful place in … is …",
+          "sample": "The most beautiful place in Ukraine is the Carpathians.",
+          "explanation": "Довгий прикметник: the most beautiful."
+        },
+        {
+          "prompt": "Чим відоме твоє місто чи село?",
+          "starter": "My town is famous for …",
+          "sample": "My town is famous for its old castle and good cheese."
+        },
+        {
+          "prompt": "Який був найкращий день цього року?",
+          "starter": "The best day of the year was …",
+          "sample": "The best day of the year was my sister's wedding.",
+          "explanation": "З часом — of the year."
+        },
+        {
+          "prompt": "Хто у твоїй родині най-…? Назви двох людей.",
+          "starter": "My … is the … in my family.",
+          "sample": "My dad is the tallest in my family, and my niece is the funniest."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "One of the, least, second, ever",
+      "instruction": "Складніші вирази з найвищим ступенем. Вибери правильне слово.",
+      "items": [
+        {
+          "prompt": "London is one of the most popular ___ in Europe.",
+          "options": [
+            {
+              "id": "a",
+              "text": "city"
+            },
+            {
+              "id": "b",
+              "text": "cities"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Після one of the — множина: cities."
+        },
+        {
+          "prompt": "This is the ___ expensive ticket: only two euros.",
+          "options": [
+            {
+              "id": "a",
+              "text": "least"
+            },
+            {
+              "id": "b",
+              "text": "most"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Найдешевший — the least expensive."
+        },
+        {
+          "prompt": "It's the best pizza I've ___ eaten.",
+          "options": [
+            {
+              "id": "a",
+              "text": "never"
+            },
+            {
+              "id": "b",
+              "text": "ever"
+            }
+          ],
+          "answer": "b",
+          "explanation": "the best … I've ever eaten — найкраща, яку я коли-небудь їв."
+        },
+        {
+          "prompt": "Kharkiv is the second ___ city in Ukraine.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bigger"
+            },
+            {
+              "id": "b",
+              "text": "big"
+            },
+            {
+              "id": "c",
+              "text": "biggest"
+            }
+          ],
+          "answer": "c",
+          "explanation": "the second biggest — друге за величиною."
+        },
+        {
+          "prompt": "___ people in my office drink coffee, but I prefer tea.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The most"
+            },
+            {
+              "id": "b",
+              "text": "Most"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Most без the — більшість."
+        }
+      ]
+    }
+  ]
+}

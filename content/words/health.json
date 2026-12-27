@@ -1,6 +1,5 @@
 {
   "id": "health",
-  "position": 19,
   "names": {
     "A1": "Тіло і здоров’я",
     "A2": "Самопочуття і лікування"
@@ -377,18 +376,6 @@
       "example": {
         "en": "The baby has two teeth.",
         "uk": "У малюка два зуби."
-      }
-    },
-    {
-      "id": "accident-noun",
-      "word": "accident",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "нещасний випадок, аварія",
-      "ipa": "/ˈæk.sɪ.dənt/",
-      "example": {
-        "en": "He had a car accident last year.",
-        "uk": "Торік він потрапив в автомобільну аварію."
       }
     },
     {
@@ -898,5 +885,8 @@
         "uk": "У готелі є номери для людей на візках."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "accident-noun": "A2"
+  }
 }

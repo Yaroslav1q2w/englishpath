@@ -1,0 +1,1553 @@
+{
+  "id": "a2-u01-l03",
+  "level": "A2",
+  "unit": 1,
+  "lesson": 3,
+  "title": "Сім'я та історії життя",
+  "intro": "Після уроку ти зможеш розповісти історію свого життя чи своєї родини: хто де народився, виріс, працював і як усі познайомилися.",
+  "minutes": 55,
+  "goals": [
+    "Назвати родичів: cousin, nephew, niece, aunt, uncle.",
+    "Розповісти про головні події життя: be born, grow up, get married, retire.",
+    "Утворювати Past Simple правильних і неправильних дієслів: moved, studied, went, got.",
+    "Вживати was / were і didn't: I was born, we weren't, she didn't go.",
+    "Розпитати про минуле — When were you born? Where did you grow up? — і коротко відповісти: Yes, I did."
+  ],
+  "studyTip": "Неправильні дієслова вчи парами вголос: go — went, get — got. А потім одразу склади з кожним одне речення про свою родину.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "Do you have a big family?",
+        "uk": "У тебе велика родина?"
+      },
+      {
+        "en": "Who tells the best stories in your family?",
+        "uk": "Хто у твоїй родині найкраще розповідає історії?"
+      },
+      {
+        "en": "Where are your parents from?",
+        "uk": "Звідки твої батьки?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "aunt-noun",
+      "word": "aunt",
+      "partOfSpeech": "noun",
+      "translation": "тітка",
+      "ipa": "/ɑːnt/",
+      "example": {
+        "en": "My aunt lives in Lviv.",
+        "uk": "Моя тітка живе у Львові."
+      }
+    },
+    {
+      "id": "uncle-noun",
+      "word": "uncle",
+      "partOfSpeech": "noun",
+      "translation": "дядько",
+      "ipa": "/ˈʌŋ.kəl/",
+      "example": {
+        "en": "My uncle has a farm.",
+        "uk": "Мій дядько має ферму."
+      }
+    },
+    {
+      "id": "cousin-noun",
+      "word": "cousin",
+      "partOfSpeech": "noun",
+      "translation": "двоюрідний брат, двоюрідна сестра",
+      "ipa": "/ˈkʌz.ən/",
+      "example": {
+        "en": "My cousin is ten years old.",
+        "uk": "Моїй двоюрідній сестрі десять років."
+      }
+    },
+    {
+      "id": "nephew-noun",
+      "word": "nephew",
+      "partOfSpeech": "noun",
+      "translation": "племінник",
+      "ipa": "/ˈnef.juː/",
+      "example": {
+        "en": "My nephew is five years old.",
+        "uk": "Моєму племіннику п'ять років."
+      }
+    },
+    {
+      "id": "niece-noun",
+      "word": "niece",
+      "partOfSpeech": "noun",
+      "translation": "племінниця",
+      "ipa": "/niːs/",
+      "example": {
+        "en": "My niece studies in Lviv.",
+        "uk": "Моя племінниця навчається у Львові."
+      },
+      "note": "Не плутай із nice: niece вимовляємо з довгим «і» — /niːs/."
+    },
+    {
+      "id": "grandparent-noun",
+      "word": "grandparents",
+      "partOfSpeech": "noun",
+      "translation": "бабуся й дідусь",
+      "ipa": "/ˈɡrænˌpeə.rənts/",
+      "example": {
+        "en": "My grandparents live in a village.",
+        "uk": "Мої бабуся й дідусь живуть у селі."
+      }
+    },
+    {
+      "id": "husband-noun",
+      "word": "husband",
+      "partOfSpeech": "noun",
+      "translation": "чоловік (у шлюбі)",
+      "ipa": "/ˈhʌz.bənd/",
+      "example": {
+        "en": "This is my husband, Andrii.",
+        "uk": "Це мій чоловік Андрій."
+      }
+    },
+    {
+      "id": "wife-noun",
+      "word": "wife",
+      "partOfSpeech": "noun",
+      "translation": "дружина",
+      "ipa": "/waɪf/",
+      "example": {
+        "en": "His wife is a nurse.",
+        "uk": "Його дружина — медсестра."
+      }
+    },
+    {
+      "id": "be-born-phrase",
+      "word": "be born",
+      "partOfSpeech": "phrase",
+      "translation": "народитися",
+      "ipa": "/bi ˈbɔːn/",
+      "example": {
+        "en": "I was born in May.",
+        "uk": "Я народився в травні."
+      },
+      "note": "Завжди з was / were: I was born, а не «I born»."
+    },
+    {
+      "id": "childhood-noun",
+      "word": "childhood",
+      "partOfSpeech": "noun",
+      "translation": "дитинство",
+      "ipa": "/ˈtʃaɪld.hʊd/",
+      "example": {
+        "en": "I had a happy childhood.",
+        "uk": "У мене було щасливе дитинство."
+      }
+    },
+    {
+      "id": "grow-up-verb",
+      "word": "grow up",
+      "partOfSpeech": "verb",
+      "translation": "виростати, дорослішати",
+      "ipa": "/ˌɡrəʊ ˈʌp/",
+      "example": {
+        "en": "I grew up in a small town.",
+        "uk": "Я виріс у маленькому місті."
+      }
+    },
+    {
+      "id": "leave-school-phrase",
+      "word": "leave school",
+      "partOfSpeech": "phrase",
+      "translation": "закінчити школу",
+      "ipa": "/ˌliːv ˈskuːl/",
+      "example": {
+        "en": "He left school last year.",
+        "uk": "Він закінчив школу торік."
+      },
+      "note": "Дослівно «залишити школу», але зазвичай це означає просто закінчити її."
+    },
+    {
+      "id": "get-a-job-phrase",
+      "word": "get a job",
+      "partOfSpeech": "phrase",
+      "translation": "влаштуватися на роботу",
+      "ipa": "/ˌɡet ə ˈdʒɒb/",
+      "example": {
+        "en": "She got a job in a hotel.",
+        "uk": "Вона влаштувалася на роботу в готель."
+      }
+    },
+    {
+      "id": "career-noun",
+      "word": "career",
+      "partOfSpeech": "noun",
+      "translation": "кар'єра",
+      "ipa": "/kəˈrɪə/",
+      "example": {
+        "en": "She has a great career in IT.",
+        "uk": "У неї чудова кар'єра в IT."
+      },
+      "note": "Наголос на другому складі: caREER."
+    },
+    {
+      "id": "successful-adj",
+      "word": "successful",
+      "partOfSpeech": "adj",
+      "translation": "успішний",
+      "ipa": "/səkˈses.fəl/",
+      "example": {
+        "en": "He is a successful writer.",
+        "uk": "Він успішний письменник."
+      }
+    },
+    {
+      "id": "retire-verb",
+      "word": "retire",
+      "partOfSpeech": "verb",
+      "translation": "вийти на пенсію",
+      "ipa": "/rɪˈtaɪə/",
+      "example": {
+        "en": "My dad wants to retire at sixty.",
+        "uk": "Мій тато хоче вийти на пенсію в шістдесят."
+      }
+    },
+    {
+      "id": "fall-in-love-phrase",
+      "word": "fall in love",
+      "partOfSpeech": "phrase",
+      "translation": "закохатися",
+      "ipa": "/ˌfɔːl ɪn ˈlʌv/",
+      "example": {
+        "en": "They fell in love at university.",
+        "uk": "Вони закохалися в університеті."
+      },
+      "note": "У когось — fall in love with someone: She fell in love with him."
+    },
+    {
+      "id": "get-married-phrase",
+      "word": "get married",
+      "partOfSpeech": "phrase",
+      "translation": "одружуватися, виходити заміж",
+      "ipa": "/ˌɡet ˈmær.id/",
+      "example": {
+        "en": "They got married last summer.",
+        "uk": "Вони одружилися минулого літа."
+      },
+      "note": "З кимось — get married to someone, а не «with»."
+    },
+    {
+      "id": "get-divorced-phrase",
+      "word": "get divorced",
+      "partOfSpeech": "phrase",
+      "translation": "розлучитися",
+      "ipa": "/ˌɡet dɪˈvɔːst/",
+      "example": {
+        "en": "They got divorced two years ago.",
+        "uk": "Вони розлучилися два роки тому."
+      }
+    },
+    {
+      "id": "move-house-phrase",
+      "word": "move house",
+      "partOfSpeech": "phrase",
+      "translation": "переїжджати (в інше житло)",
+      "ipa": "/ˌmuːv ˈhaʊs/",
+      "example": {
+        "en": "We moved house in June.",
+        "uk": "Ми переїхали в червні."
+      },
+      "note": "Без артикля й без to: move house. Куди саме — move to: We moved to Lviv."
+    }
+  ],
+  "reviewWords": [
+    "friendly-adj",
+    "patient-adj",
+    "hard-working-adj",
+    "clever-adj",
+    "confident-adj",
+    "shy-adj"
+  ],
+  "grammar": {
+    "topic": "Past Simple: розповідаємо про минуле",
+    "summary": "Past Simple потрібен щоразу, коли розповідаєш, що сталося: учора, торік чи в дитинстві. Розберемо, як утворюються правильні й неправильні дієслова, як поводиться be і як ставити питання й заперечення з did. Форма майже завжди одна для всіх осіб, тож це легше, ніж здається.",
+    "points": [
+      {
+        "title": "Коли вживаємо Past Simple",
+        "explanation": [
+          "Past Simple — це час для історій. Він описує дію, яка **відбулася й завершилася** в минулому: переїхали, одружилися, купили.",
+          "Зазвичай зрозуміло, коли це було: **yesterday**, **last year**, **in 2010**. Навіть якщо часу не назвали, ми говоримо про минуле, яке вже закінчилося.",
+          "Неважливо, чи дія сталася один раз, чи повторювалася роками, чи була давно, чи годину тому. Якщо вона в минулому й закінчена — бери Past Simple."
+        ],
+        "tables": [
+          {
+            "head": ["Слова-підказки", "Переклад", "Приклад"],
+            "rows": [
+              ["**yesterday**", "учора", "I called my aunt **yesterday**."],
+              [
+                "**last** week / month / year",
+                "минулого тижня / місяця / року",
+                "We met **last week**."
+              ],
+              [
+                "two days / ten years **ago**",
+                "два дні / десять років тому",
+                "He came home an hour **ago**."
+              ],
+              [
+                "**in** 2010, **in** May",
+                "у 2010 році, у травні",
+                "She changed jobs **in 2010**."
+              ],
+              [
+                "**when** I was a child",
+                "коли я був дитиною",
+                "I loved snow **when I was a child**."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My aunt **visited** us last Sunday.",
+            "uk": "Моя тітка приїздила до нас минулої неділі."
+          },
+          {
+            "en": "We **bought** this flat ten years **ago**.",
+            "uk": "Ми купили цю квартиру десять років тому."
+          },
+          {
+            "en": "My cousin **worked** in a bank in 2015.",
+            "uk": "Мій двоюрідний брат працював у банку у 2015 році."
+          },
+          {
+            "en": "I **played** football every day when I was a child.",
+            "uk": "У дитинстві я грав у футбол щодня."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській є «робив» і «зробив». Past Simple підходить для обох: I **cooked** — і «я готував», і «я приготував». Окремої форми для кожного вивчати не треба."
+          },
+          {
+            "kind": "attention",
+            "text": "ago стоїть **після** часу: two years **ago**, а не ago two years. А з last не потрібні ні in, ні the: **last** year."
+          }
+        ]
+      },
+      {
+        "title": "Правильні дієслова: worked, moved, studied",
+        "explanation": [
+          "Більшість дієслів у Past Simple просто отримують закінчення **-ed**: work → work**ed**. Такі дієслова називають правильними.",
+          "Хороша новина: форма **одна для всіх**. Ніякого -s для he чи she: I worked, she worked, they worked.",
+          "Стеж за правописом: він схожий на правила для -ing з минулого уроку. А ще -ed по-різному вимовляється."
+        ],
+        "tables": [
+          {
+            "caption": "Правопис",
+            "head": ["Дієслово", "Що робимо", "Приклади"],
+            "rows": [
+              [
+                "більшість дієслів",
+                "додаємо -ed",
+                "work → work**ed**, visit → visit**ed**"
+              ],
+              [
+                "закінчується на -e",
+                "додаємо лише -d",
+                "move → move**d**, live → live**d**"
+              ],
+              [
+                "приголосна + y",
+                "y змінюємо на -ied",
+                "study → stud**ied**, try → tr**ied**"
+              ],
+              [
+                "голосна + y",
+                "просто -ed",
+                "stay → stay**ed**, enjoy → enjoy**ed**"
+              ],
+              [
+                "коротке: голосна + приголосна в кінці",
+                "останню літеру подвоюємо",
+                "plan → pla**nned**, shop → sho**pped**"
+              ]
+            ]
+          },
+          {
+            "caption": "Вимова -ed",
+            "head": ["Після чого", "Як звучить", "Приклади"],
+            "rows": [
+              [
+                "після t і d",
+                "/ɪd/ — окремий склад",
+                "want**ed**, need**ed**, visit**ed**"
+              ],
+              [
+                "після глухих звуків: k, p, s, f, sh, ch",
+                "/t/",
+                "work**ed**, help**ed**, watch**ed**"
+              ],
+              ["після решти звуків", "/d/", "move**d**, call**ed**, play**ed**"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "They **lived** with my grandparents for a year.",
+            "uk": "Вони рік жили з моїми бабусею й дідусем."
+          },
+          {
+            "en": "My nephew **tried** to cook dinner yesterday.",
+            "uk": "Мій племінник учора спробував приготувати вечерю."
+          },
+          {
+            "en": "We **planned** everything together.",
+            "uk": "Ми все планували разом."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Не читай -ed як окремий склад у кожному слові. worked — це /wɜːkt/, один склад, а не «воркед»."
+          },
+          {
+            "kind": "ukrainian",
+            "text": "В українській форма залежить від роду й числа: працював, працювала, працювали. В англійській усе це — одне слово **worked**."
+          }
+        ]
+      },
+      {
+        "title": "Неправильні дієслова: go → went",
+        "explanation": [
+          "Частина дієслів не бере -ed, а має **власну форму** минулого часу: go → **went**, have → **had**. Її ще називають другою формою, або V2.",
+          "Правила тут немає, ці форми треба запам'ятати. Зате саме вони найуживаніші, тож ти бачитимеш їх у кожній історії.",
+          "Форма теж **одна для всіх**: I went, she went, they went. Єдиний виняток — be, про нього наступна частина."
+        ],
+        "tables": [
+          {
+            "caption": "Для розповіді про життя",
+            "head": ["Дієслово", "Past Simple", "Приклад"],
+            "rows": [
+              ["grow up", "**grew** up", "My wife **grew up** in Odesa."],
+              ["leave", "**left**", "I **left** home at 8."],
+              ["get", "**got**", "We **got** a letter from my uncle."],
+              ["fall", "**fell**", "He **fell** in love with the city."],
+              ["become", "**became**", "She **became** a doctor."],
+              ["have", "**had**", "They **had** three children."],
+              ["go", "**went**", "I **went** to my cousin's party."],
+              ["do", "**did**", "We **did** everything together."]
+            ]
+          },
+          {
+            "caption": "Ще 19 частих дієслів: учи групами",
+            "head": ["Що змінюється", "Дієслова"],
+            "rows": [
+              ["нічого", "cost → **cost**, cut → **cut**"],
+              [
+                "голосна стає a",
+                "begin → beg**a**n, come → c**a**me, drink → dr**a**nk, give → g**a**ve"
+              ],
+              [
+                "голосна стає o",
+                "break → br**o**ke, choose → ch**o**se, drive → dr**o**ve, forget → forg**o**t"
+              ],
+              ["закінчення -ew, як у grew", "fly → fl**ew**, draw → dr**ew**"],
+              [
+                "закінчення -ought / -aught",
+                "bring → br**ought**, buy → b**ought**, catch → c**aught**"
+              ],
+              [
+                "інші",
+                "eat → **ate**, feel → **felt**, find → **found**, build → **built**"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My uncle **became** a pilot at twenty-five.",
+            "uk": "Мій дядько став пілотом у двадцять п'ять."
+          },
+          {
+            "en": "We **went** to my grandparents' house every summer.",
+            "uk": "Щоліта ми їздили до бабусі й дідуся."
+          },
+          {
+            "en": "She **found** an old letter from her husband.",
+            "uk": "Вона знайшла старого листа від чоловіка."
+          },
+          {
+            "en": "I **forgot** my niece's birthday.",
+            "uk": "Я забув про день народження племінниці."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Не додавай -ed до неправильних дієслів: не goed і не growed, а **went** і **grew**."
+          },
+          {
+            "kind": "remember",
+            "text": "Вчи дієслово одразу парою, вголос: go — went, leave — left, get — got. По 5 пар на день — і за тиждень знатимеш найпотрібніші."
+          }
+        ]
+      },
+      {
+        "title": "Дієслово be: was і were",
+        "explanation": [
+          "be — єдине дієслово, яке в минулому має **дві** форми: **was** для I, he, she, it і **were** для you, we, they.",
+          "Заперечення й питання be утворює само, без допоміжних слів: додаємо **not** (wasn't, weren't) або ставимо was / were **на початок**. Усе так само, як з am / is / are.",
+          "Про народження теж говоримо з was / were: I **was born** in May. Питаємо так: When **were** you **born**?"
+        ],
+        "tables": [
+          {
+            "head": ["Хто", "Ствердження", "Заперечення", "Питання"],
+            "rows": [
+              [
+                "I / he / she / it",
+                "She **was** happy.",
+                "She **wasn't** happy.",
+                "**Was** she happy?"
+              ],
+              [
+                "you / we / they",
+                "They **were** happy.",
+                "They **weren't** happy.",
+                "**Were** they happy?"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My grandparents **were** teachers.",
+            "uk": "Мої бабуся й дідусь були вчителями."
+          },
+          {
+            "en": "Where **was** your husband **born**? — In Dnipro.",
+            "uk": "Де народився твій чоловік? — У Дніпрі."
+          },
+          {
+            "en": "I **wasn't** a quiet child.",
+            "uk": "Я не був тихою дитиною."
+          },
+          {
+            "en": "**Were** you tired yesterday? — No, I **wasn't**.",
+            "uk": "Ти вчора був утомлений? — Ні."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "«Я народився» — в українській звичайне дієслово, тому хочеться сказати I born. В англійській тут обов'язкове was / were: I **was** born."
+          },
+          {
+            "kind": "attention",
+            "text": "З you завжди **were**, навіть коли говориш до однієї людини: Where **were** you?"
+          }
+        ]
+      },
+      {
+        "title": "Заперечення: didn't + дієслово",
+        "explanation": [
+          "Щоб сказати «не зробив», ставимо перед дієсловом **didn't** (did not). Воно однакове для всіх: I didn't, she didn't, they didn't.",
+          "Минулий час уже показує didn't, тому саме дієслово повертається в **початкову форму**: She didn't **go**, а не She didn't went.",
+          "Це схоже на doesn't з першого уроку: doesn't забирає в дієслова -s, а didn't забирає минулу форму."
+        ],
+        "tables": [
+          {
+            "head": ["Ствердження", "Заперечення"],
+            "rows": [
+              ["I work**ed** on Friday.", "I **didn't work** on Friday."],
+              [
+                "She **went** to university.",
+                "She **didn't go** to university."
+              ],
+              ["We **had** a car.", "We **didn't have** a car."],
+              ["He **was** angry. (be)", "He **wasn't** angry."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My cousin **didn't come** to the party.",
+            "uk": "Мій двоюрідний брат не прийшов на вечірку."
+          },
+          {
+            "en": "We **didn't see** our aunt last summer.",
+            "uk": "Минулого літа ми не бачилися з тіткою."
+          },
+          {
+            "en": "I **didn't know** his wife.",
+            "uk": "Я не знав його дружини."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "З be didn't не потрібне: He **wasn't** at home, а не He didn't be at home."
+          },
+          {
+            "kind": "remember",
+            "text": "Минулий час показуємо **один раз**: або у дієслові (went), або в didn't (didn't go)."
+          }
+        ]
+      },
+      {
+        "title": "Питання: Did you…? When did you…?",
+        "explanation": [
+          "Питання починаємо з **Did**, а дієслово знову в **початковій формі**: You moved → **Did** you **move**?",
+          "Питальне слово (when, where, why, how) ставимо перед did: **When did** you move?",
+          "Відповідаємо коротко, тим самим did: Yes, I **did**. / No, I **didn't**. Повторювати дієслово не треба."
+        ],
+        "tables": [
+          {
+            "head": ["Питальне слово", "did", "Хто", "Дієслово + решта"],
+            "rows": [
+              ["—", "**Did**", "you", "**like** school?"],
+              ["Where", "**did**", "they", "**meet**?"],
+              ["Why", "**did**", "he", "**change** jobs?"],
+              ["When (be)", "**were**", "you", "born?"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "**Did** your nephew **pass** the exam? — Yes, he **did**.",
+            "uk": "Твій племінник склав іспит? — Так."
+          },
+          {
+            "en": "Where **did** you **buy** this lamp? — In a small shop near my office.",
+            "uk": "Де ти купив цю лампу? — У маленькій крамниці біля роботи."
+          },
+          {
+            "en": "What **did** your uncle **say**?",
+            "uk": "Що сказав твій дядько?"
+          },
+          {
+            "en": "**Did** they **call** you? — No, they **didn't**.",
+            "uk": "Вони тобі дзвонили? — Ні."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській досить інтонації: «Ти дзвонив?». В англійській без Did не обійтися: **Did** you call?"
+          },
+          {
+            "kind": "attention",
+            "text": "Did you went? — найчастіша помилка в цій темі. Після did дієслово завжди в початковій формі: Did you **go**?"
+          },
+          {
+            "kind": "remember",
+            "text": "Є be — питаємо з was / were. Будь-яке інше дієслово — з did."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Past Simple: усі форми поруч",
+      "head": ["Що", "Правильні: work", "Неправильні: go", "be"],
+      "rows": [
+        [
+          "Ствердження",
+          "She work**ed**.",
+          "She **went**.",
+          "She **was** / They **were**"
+        ],
+        [
+          "Заперечення",
+          "She **didn't work**.",
+          "She **didn't go**.",
+          "She **wasn't** / They **weren't**"
+        ],
+        [
+          "Питання",
+          "**Did** she **work**?",
+          "**Did** she **go**?",
+          "**Was** she…? / **Were** they…?"
+        ],
+        [
+          "Питання зі словом",
+          "Where **did** she **work**?",
+          "Where **did** she **go**?",
+          "Where **was** she?"
+        ],
+        [
+          "Коротка відповідь",
+          "Yes, she **did**. / No, she **didn't**.",
+          "Yes, she **did**. / No, she **didn't**.",
+          "Yes, she **was**. / No, she **wasn't**."
+        ],
+        [
+          "Слова-підказки",
+          "yesterday, last year",
+          "two years ago, in 2010",
+          "when I was a child"
+        ]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "Did you went there?",
+        "right": "Did you **go** there?",
+        "note": "Після did дієслово в початковій формі."
+      },
+      {
+        "wrong": "I didn't saw him.",
+        "right": "I didn't **see** him.",
+        "note": "Минулий час уже показує didn't."
+      },
+      {
+        "wrong": "I born in 1995.",
+        "right": "I **was** born in 1995.",
+        "note": "be born завжди з was / were."
+      },
+      {
+        "wrong": "You was late.",
+        "right": "You **were** late.",
+        "note": "З you, we, they — were."
+      },
+      {
+        "wrong": "She didn't be happy.",
+        "right": "She **wasn't** happy.",
+        "note": "З be не потрібне didn't."
+      },
+      {
+        "wrong": "We goed home.",
+        "right": "We **went** home.",
+        "note": "go — неправильне дієслово."
+      },
+      {
+        "wrong": "I saw her ago two days.",
+        "right": "I saw her two days **ago**.",
+        "note": "ago стоїть після часу."
+      },
+      {
+        "wrong": "He married with Anna.",
+        "right": "He **married** Anna.",
+        "note": "Після marry немає with. Або: He got married **to** Anna."
+      }
+    ],
+    "tip": "Шукай did: якщо в реченні є did або didn't, дієслово поруч у початковій формі. Якщо did немає — постав минулу форму: worked, went."
+  },
+  "reading": {
+    "title": "My aunt's story",
+    "text": "My [aunt](aunt-noun) Rose is sixty-eight, and I love her stories.\n\nShe [was born](be-born-phrase) in a small town by the sea. Her [childhood](childhood-noun) wasn't easy because her family didn't have much money. Rose [grew up](grow-up-verb) with three brothers. One of them is my dad.\n\nShe [left school](leave-school-phrase) at sixteen and [got a job](get-a-job-phrase) in a bakery. Peter came in every morning and bought the same bread. They [fell in love](fall-in-love-phrase) and [got married](get-married-phrase) a year later. Soon they [moved house](move-house-phrase) because they wanted to live in a big city.\n\nBut they weren't happy there. They [got divorced](get-divorced-phrase) when Rose was thirty. She didn't cry for long! She studied in the evenings and opened her own café. She was very [hard-working](hard-working-adj), and her [career](career-noun) was [successful](successful-adj): in ten years she had four cafés.\n\nThen she met George, a [friendly](friendly-adj) and [patient](patient-adj) cook. Now he is her [husband](husband-noun) and my favourite [uncle](uncle-noun).\n\nRose [retired](retire-verb) three years ago. Who works in her cafés now? Her [niece](niece-noun) (that's me!) and her two [nephews](nephew-noun)."
+  },
+  "dialogue": {
+    "title": "An old photo",
+    "situation": "Ніна в гостях у дідуся. Вона знайшла старе фото й розпитує про нього.",
+    "lines": [
+      {
+        "speaker": "Nina",
+        "text": "Grandpa, who is the girl in this photo?",
+        "uk": "Дідусю, хто ця дівчина на фото?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "That's your grandma! It was a long time ago.",
+        "uk": "Це твоя бабуся! Це було давно."
+      },
+      {
+        "speaker": "Nina",
+        "text": "Wow! Where did you meet?",
+        "uk": "Ого! А де ви познайомилися?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "At my [cousin's](cousin-noun) wedding. I [fell in love](fall-in-love-phrase) in five minutes!",
+        "uk": "На весіллі мого двоюрідного брата. Я закохався за п'ять хвилин!"
+      },
+      {
+        "speaker": "Nina",
+        "text": "Really? What was she like?",
+        "uk": "Справді? А якою вона була?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "She was [clever](clever-adj) and very [confident](confident-adj). I was the [shy](shy-adj) one!",
+        "uk": "Вона була розумна й дуже впевнена. Це я був сором'язливий!"
+      },
+      {
+        "speaker": "Nina",
+        "text": "What happened next?",
+        "uk": "Що було далі?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "I [got a job](get-a-job-phrase) in her town, and a year later she was my [wife](wife-noun).",
+        "uk": "Я влаштувався на роботу в її місті, а за рік вона стала моєю дружиною."
+      },
+      {
+        "speaker": "Nina",
+        "text": "Did you live in this house then?",
+        "uk": "Ви тоді жили в цьому будинку?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "No, we didn't. We [moved house](move-house-phrase) four times because of my [career](career-noun).",
+        "uk": "Ні. Ми чотири рази переїжджали через мою кар'єру."
+      },
+      {
+        "speaker": "Nina",
+        "text": "And when did you buy this house?",
+        "uk": "А коли ви купили цей будинок?"
+      },
+      {
+        "speaker": "Grandpa",
+        "text": "I don't remember exactly. Ask your grandma. She remembers everything!",
+        "uk": "Я точно не пам'ятаю. Спитай бабусю. Вона пам'ятає все!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "When were you born?",
+        "uk": "Коли ти народився?"
+      },
+      {
+        "en": "Where did you grow up?",
+        "uk": "Де ти виріс?"
+      },
+      {
+        "en": "It was a long time ago.",
+        "uk": "Це було давно."
+      },
+      {
+        "en": "What happened next?",
+        "uk": "Що було далі?"
+      },
+      {
+        "en": "I don't remember exactly.",
+        "uk": "Я точно не пам'ятаю."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш урок 2?",
+      "instruction": "Слова й граматика з минулого уроку. Підказка — це переклад або дієслово, яке треба поставити в потрібну форму.",
+      "items": [
+        {
+          "sentence": "Shh! The children ___.",
+          "hint": "sleep",
+          "accepted": ["are sleeping"],
+          "explanation": "Shh! — дія відбувається зараз: Present Continuous, are sleeping."
+        },
+        {
+          "sentence": "My neighbour is very ___: he always says “please” and “thank you”.",
+          "hint": "ввічливий",
+          "accepted": ["polite"],
+          "explanation": "polite — ввічливий."
+        },
+        {
+          "sentence": "What ___ your new teacher like? — She's clever, but not very patient.",
+          "hint": "is / does",
+          "accepted": ["is"],
+          "explanation": "Відповідь про характер, тому What is she like?"
+        },
+        {
+          "sentence": "Sorry, I ___ this word. What does it mean?",
+          "hint": "not / understand",
+          "accepted": ["don't understand"],
+          "explanation": "understand — дієслово стану, тому Present Simple: don't understand."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "fill_gap",
+      "title": "Хто це в родині?",
+      "instruction": "Встав слово з банку. Кожне слово потрібне один раз.",
+      "bank": true,
+      "items": [
+        {
+          "sentence": "My mum's sister is my ___.",
+          "accepted": ["aunt"],
+          "explanation": "Сестра мами чи тата — aunt, тітка."
+        },
+        {
+          "sentence": "My aunt's husband is my ___.",
+          "accepted": ["uncle"],
+          "explanation": "Чоловік тітки — uncle, дядько."
+        },
+        {
+          "sentence": "My uncle's daughter is my ___.",
+          "accepted": ["cousin"],
+          "explanation": "cousin — і двоюрідна сестра, і двоюрідний брат."
+        },
+        {
+          "sentence": "My brother's son is my ___.",
+          "accepted": ["nephew"],
+          "explanation": "Син брата чи сестри — nephew, племінник."
+        },
+        {
+          "sentence": "My sister's daughter is my ___.",
+          "accepted": ["niece"],
+          "explanation": "Донька брата чи сестри — niece, племінниця."
+        },
+        {
+          "sentence": "My mum's parents are my ___.",
+          "accepted": ["grandparents"],
+          "explanation": "grandparents — бабуся й дідусь разом."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "categorize",
+      "title": "Як додати -ed?",
+      "instruction": "Розклади дієслова за тим, як вони утворюють Past Simple.",
+      "groups": [
+        {
+          "id": "ed",
+          "title": "Просто -ed / -d: worked, moved"
+        },
+        {
+          "id": "ied",
+          "title": "y → -ied: studied"
+        },
+        {
+          "id": "double",
+          "title": "Подвоєння: planned"
+        }
+      ],
+      "items": [
+        {
+          "text": "retire",
+          "group": "ed",
+          "explanation": "Закінчується на -e, тому додаємо лише -d: retired."
+        },
+        {
+          "text": "marry",
+          "group": "ied",
+          "explanation": "Приголосна + y: marry → married."
+        },
+        {
+          "text": "stop",
+          "group": "double",
+          "explanation": "Коротке, голосна + приголосна в кінці: stop → stopped."
+        },
+        {
+          "text": "play",
+          "group": "ed",
+          "explanation": "Перед y стоїть голосна, тому просто -ed: played."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "Неправильні дієслова",
+      "instruction": "Постав вираз із підказки в Past Simple.",
+      "items": [
+        {
+          "sentence": "I ___ in a village, but now I live in Kyiv.",
+          "hint": "grow up",
+          "accepted": ["grew up"],
+          "explanation": "grow → grew: I grew up."
+        },
+        {
+          "sentence": "My niece ___ in a bank two weeks ago.",
+          "hint": "get a job",
+          "accepted": ["got a job"],
+          "explanation": "get → got. two weeks ago — Past Simple."
+        },
+        {
+          "sentence": "They ___ on holiday in Spain last summer.",
+          "hint": "fall in love",
+          "accepted": ["fell in love"],
+          "explanation": "fall → fell. last summer — Past Simple."
+        },
+        {
+          "sentence": "My husband's brother ___ in 2012.",
+          "hint": "leave school",
+          "accepted": ["left school"],
+          "explanation": "leave → left. in 2012 — Past Simple."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Was, were чи did?",
+      "instruction": "Вибери правильне слово. Спершу подивись, чи є в реченні інше дієслово.",
+      "items": [
+        {
+          "prompt": "— When ___ your nephew born? — In March.",
+          "options": [
+            {
+              "id": "a",
+              "text": "did"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "were"
+            }
+          ],
+          "answer": "b",
+          "explanation": "be born — з was / were. your nephew = he, тому was."
+        },
+        {
+          "prompt": "My grandparents ___ at the party: they were ill.",
+          "options": [
+            {
+              "id": "a",
+              "text": "didn't"
+            },
+            {
+              "id": "b",
+              "text": "wasn't"
+            },
+            {
+              "id": "c",
+              "text": "weren't"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Іншого дієслова немає, отже це be. They → weren't."
+        },
+        {
+          "prompt": "My uncle ___ like his first job, so he left after a month.",
+          "options": [
+            {
+              "id": "a",
+              "text": "didn't"
+            },
+            {
+              "id": "b",
+              "text": "wasn't"
+            },
+            {
+              "id": "c",
+              "text": "weren't"
+            }
+          ],
+          "answer": "a",
+          "explanation": "like — звичайне дієслово, тому заперечення з didn't."
+        },
+        {
+          "prompt": "How old ___ you when your family came to Canada?",
+          "options": [
+            {
+              "id": "a",
+              "text": "did"
+            },
+            {
+              "id": "b",
+              "text": "were"
+            },
+            {
+              "id": "c",
+              "text": "was"
+            }
+          ],
+          "answer": "b",
+          "explanation": "How old… — це питання з be. З you — were."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Заперечення й питання",
+      "instruction": "Перепиши речення: зроби з нього заперечення або питання.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "They got divorced last year.",
+          "cue": "заперечення",
+          "accepted": [
+            "They didn't get divorced last year.",
+            "Last year they didn't get divorced."
+          ],
+          "explanation": "didn't + початкова форма: got → didn't get."
+        },
+        {
+          "prompt": "She had a quiet childhood.",
+          "cue": "заперечення",
+          "accepted": ["She didn't have a quiet childhood."],
+          "explanation": "had → didn't have."
+        },
+        {
+          "prompt": "He retired at sixty.",
+          "cue": "питання",
+          "accepted": ["Did he retire at sixty?", "Did he retire at 60?"],
+          "explanation": "Did + he + початкова форма: retired → retire."
+        },
+        {
+          "prompt": "Your boss was born in Lviv.",
+          "cue": "питання",
+          "accepted": ["Was your boss born in Lviv?"],
+          "explanation": "З be питання без did: was ставимо на початок."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "fill_gap",
+      "title": "Знайди в тексті",
+      "instruction": "Знайди речення в тексті й впиши пропущене так, як там написано. Підказка — початкова форма.",
+      "items": [
+        {
+          "sentence": "Rose ___ with three brothers.",
+          "hint": "grow up",
+          "accepted": ["grew up"],
+          "explanation": "grow → grew: неправильне дієслово."
+        },
+        {
+          "sentence": "They ___ and got married a year later.",
+          "hint": "fall in love",
+          "accepted": ["fell in love"],
+          "explanation": "fall → fell: неправильне дієслово."
+        },
+        {
+          "sentence": "Soon they ___ because they wanted to live in a big city.",
+          "hint": "move house",
+          "accepted": ["moved house"],
+          "explanation": "move закінчується на -e, тому додаємо лише -d."
+        },
+        {
+          "sentence": "They ___ when Rose was thirty.",
+          "hint": "get divorced",
+          "accepted": ["got divorced"],
+          "explanation": "get → got: неправильне дієслово."
+        },
+        {
+          "sentence": "She was very hard-working, and her career ___ successful.",
+          "hint": "be",
+          "accepted": ["was"],
+          "explanation": "her career = it, тому was."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: старе фото",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "Where did Grandpa meet his wife?",
+          "options": [
+            {
+              "id": "a",
+              "text": "At school"
+            },
+            {
+              "id": "b",
+              "text": "At his cousin's wedding"
+            },
+            {
+              "id": "c",
+              "text": "At work"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Grandpa: At my cousin's wedding."
+        },
+        {
+          "prompt": "What was Grandma like?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Shy and quiet"
+            },
+            {
+              "id": "b",
+              "text": "Friendly but lazy"
+            },
+            {
+              "id": "c",
+              "text": "Clever and confident"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Grandpa: She was clever and very confident. Сором'язливим був він сам."
+        },
+        {
+          "prompt": "What did Grandpa do in her town?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He got a job."
+            },
+            {
+              "id": "b",
+              "text": "He left school."
+            },
+            {
+              "id": "c",
+              "text": "He bought a café."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Grandpa: I got a job in her town."
+        },
+        {
+          "prompt": "How many times did they move house?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Two"
+            },
+            {
+              "id": "b",
+              "text": "Three"
+            },
+            {
+              "id": "c",
+              "text": "Four"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Grandpa: We moved house four times."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "Склади розмову",
+      "instruction": "Це інша розмова: двоє колег знайомляться ближче. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Where did you grow up?",
+            "In a small town near Lutsk. I had a happy childhood there.",
+            "And what happened next?",
+            "I left school and moved to Kharkiv.",
+            "Did you like Kharkiv?",
+            "Yes, I did. I loved it!"
+          ],
+          "explanation": "Відповідь на Where…? — місце, а на Did you…? — Yes, I did."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Моя дружина народилася в Польщі.",
+          "accepted": ["My wife was born in Poland."],
+          "explanation": "be born: my wife = she → was born."
+        },
+        {
+          "prompt": "Вони одружилися два роки тому.",
+          "accepted": [
+            "They got married two years ago.",
+            "They married two years ago.",
+            "They got married 2 years ago.",
+            "They married 2 years ago.",
+            "Two years ago they got married.",
+            "Two years ago they married."
+          ],
+          "explanation": "get → got; ago стоїть після часу: two years ago."
+        },
+        {
+          "prompt": "Коли ти закінчив школу?",
+          "accepted": [
+            "When did you leave school?",
+            "When did you finish school?"
+          ],
+          "explanation": "When + did + you + початкова форма: leave."
+        },
+        {
+          "prompt": "У нього не було успішної кар'єри.",
+          "accepted": [
+            "He didn't have a successful career.",
+            "His career wasn't successful."
+          ],
+          "explanation": "have → didn't have; career — злічуване, тому a successful career."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "Dana's father ___ last month. Now he doesn't work and has a lot of free time.",
+          "options": [
+            {
+              "id": "a",
+              "text": "got a job"
+            },
+            {
+              "id": "b",
+              "text": "retired"
+            },
+            {
+              "id": "c",
+              "text": "left school"
+            }
+          ],
+          "answer": "b",
+          "explanation": "retire — вийти на пенсію."
+        },
+        {
+          "prompt": "Where ___ your parents live in 2010?",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            }
+          ],
+          "answer": "c",
+          "explanation": "live — звичайне дієслово, тому питання з did."
+        },
+        {
+          "prompt": "The museum ___ free yesterday: we paid ten euros.",
+          "options": [
+            {
+              "id": "a",
+              "text": "wasn't"
+            },
+            {
+              "id": "b",
+              "text": "didn't"
+            },
+            {
+              "id": "c",
+              "text": "weren't"
+            }
+          ],
+          "answer": "a",
+          "explanation": "free — прикметник, тому потрібне be: it wasn't free."
+        },
+        {
+          "prompt": "— Did Emily write to you? — Yes, she ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "wrote"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            }
+          ],
+          "answer": "c",
+          "explanation": "На питання з Did коротко відповідаємо з did."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав форму",
+      "instruction": "Постав дієслово в Past Simple.",
+      "items": [
+        {
+          "sentence": "Oleh ___ his phone on the train yesterday.",
+          "hint": "leave",
+          "accepted": ["left"],
+          "explanation": "leave → left."
+        },
+        {
+          "sentence": "Her bags were heavy, so I ___ them to the taxi.",
+          "hint": "carry",
+          "accepted": ["carried"],
+          "explanation": "Приголосна + y: carry → carried."
+        },
+        {
+          "sentence": "My parents ___ me a bike when I was ten.",
+          "hint": "buy",
+          "accepted": ["bought"],
+          "explanation": "buy → bought."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Ти вчора працював?",
+          "accepted": [
+            "Did you work yesterday?",
+            "Were you working yesterday?"
+          ],
+          "explanation": "Did + you + початкова форма: work."
+        },
+        {
+          "prompt": "Торік вони не переїжджали.",
+          "accepted": [
+            "They didn't move house last year.",
+            "Last year they didn't move house.",
+            "They didn't move last year.",
+            "Last year they didn't move."
+          ],
+          "explanation": "didn't + початкова форма: move house."
+        },
+        {
+          "prompt": "Минулого тижня мої двоюрідні сестри були в Італії.",
+          "accepted": [
+            "My cousins were in Italy last week.",
+            "Last week my cousins were in Italy."
+          ],
+          "explanation": "cousins = they → were."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе й свою родину кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Де ти народився і де виріс?",
+          "starter": "I was born in … and I grew up in …",
+          "sample": "I was born in Chernihiv and I grew up in Kyiv.",
+          "explanation": "born — з was, grow up → grew up."
+        },
+        {
+          "prompt": "Яким було твоє дитинство?",
+          "starter": "My childhood was …",
+          "sample": "My childhood was happy. We had a big garden and two dogs."
+        },
+        {
+          "prompt": "Яка була твоя перша робота?",
+          "starter": "My first job was …",
+          "sample": "My first job was in a small shop. I didn't like it."
+        },
+        {
+          "prompt": "Як познайомилися твої батьки чи друзі?",
+          "starter": "They met …",
+          "sample": "They met at university and got married three years later.",
+          "explanation": "meet → met."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "Зараз, зазвичай чи тоді?",
+      "instruction": "Три часи разом: Present Simple, Present Continuous і Past Simple. Шукай слова-підказки.",
+      "items": [
+        {
+          "prompt": "When I was a child, I ___ carrots. Now I love them.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hate"
+            },
+            {
+              "id": "b",
+              "text": "hated"
+            },
+            {
+              "id": "c",
+              "text": "'m hating"
+            }
+          ],
+          "answer": "b",
+          "explanation": "when I was a child — минуле: hated."
+        },
+        {
+          "prompt": "I can't talk now. I ___ dinner.",
+          "options": [
+            {
+              "id": "a",
+              "text": "'m making"
+            },
+            {
+              "id": "b",
+              "text": "made"
+            },
+            {
+              "id": "c",
+              "text": "make"
+            }
+          ],
+          "answer": "a",
+          "explanation": "now — дія відбувається зараз: Present Continuous."
+        },
+        {
+          "prompt": "___ you see Ira at the gym yesterday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "text": "Are"
+            },
+            {
+              "id": "c",
+              "text": "Did"
+            }
+          ],
+          "answer": "c",
+          "explanation": "yesterday — Past Simple: Did you see…?"
+        },
+        {
+          "prompt": "We usually ___ on Fridays, but last week we ___ on Saturday.",
+          "options": [
+            {
+              "id": "a",
+              "text": "met / meet"
+            },
+            {
+              "id": "b",
+              "text": "are meeting / met"
+            },
+            {
+              "id": "c",
+              "text": "meet / met"
+            }
+          ],
+          "answer": "c",
+          "explanation": "usually — Present Simple (meet), last week — Past Simple (met)."
+        },
+        {
+          "prompt": "Why ___ at work last Monday?",
+          "options": [
+            {
+              "id": "a",
+              "text": "aren't you"
+            },
+            {
+              "id": "b",
+              "text": "weren't you"
+            },
+            {
+              "id": "c",
+              "text": "didn't you"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Іншого дієслова немає, тому be. last Monday — минуле: weren't you."
+        }
+      ]
+    }
+  ]
+}

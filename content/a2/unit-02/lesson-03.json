@@ -1,0 +1,1442 @@
+{
+  "id": "a2-u02-l03",
+  "level": "A2",
+  "unit": 2,
+  "lesson": 3,
+  "title": "Покупки і гроші",
+  "intro": "Після уроку ти зможеш порівняти дві речі, вибрати кращу, купити її та, якщо треба, повернути.",
+  "minutes": 55,
+  "goals": [
+    "Порівняти дві речі: cheaper, more expensive, better.",
+    "Показати різницю: much cheaper, a bit bigger.",
+    "Сказати, що речі однакові чи ні: as good as, not as cheap as.",
+    "Говорити про гроші: spend, save, borrow, lend, afford.",
+    "Купити й повернути товар: Can I pay by card? Can I get a refund?"
+  ],
+  "studyTip": "У крамниці порівнюй усе, що бачиш: this milk is cheaper, that bread is better. Дві речі — одне речення.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "Do you like shopping?",
+        "uk": "Ти любиш ходити по магазинах?"
+      },
+      {
+        "en": "Do you usually pay by card or in cash?",
+        "uk": "Ти зазвичай платиш карткою чи готівкою?"
+      },
+      {
+        "en": "What was your last bargain?",
+        "uk": "Яка була твоя остання вигідна покупка?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "price-noun",
+      "word": "price",
+      "partOfSpeech": "noun",
+      "translation": "ціна",
+      "ipa": "/praɪs/",
+      "example": {
+        "en": "What is the price of this lamp?",
+        "uk": "Яка ціна цієї лампи?"
+      }
+    },
+    {
+      "id": "cost-verb",
+      "word": "cost",
+      "partOfSpeech": "verb",
+      "translation": "коштувати",
+      "ipa": "/kɒst/",
+      "example": {
+        "en": "How much does this jacket cost?",
+        "uk": "Скільки коштує ця куртка?"
+      },
+      "note": "Минула форма така сама: cost. It cost ten euros yesterday."
+    },
+    {
+      "id": "cheap-adj",
+      "word": "cheap",
+      "partOfSpeech": "adj",
+      "translation": "дешевий",
+      "ipa": "/tʃiːp/",
+      "example": {
+        "en": "The tickets were very cheap.",
+        "uk": "Квитки були дуже дешеві."
+      }
+    },
+    {
+      "id": "expensive-adj",
+      "word": "expensive",
+      "partOfSpeech": "adj",
+      "translation": "дорогий",
+      "ipa": "/ɪkˈspen.sɪv/",
+      "example": {
+        "en": "That watch is too expensive.",
+        "uk": "Той годинник задорогий."
+      }
+    },
+    {
+      "id": "discount-noun",
+      "word": "discount",
+      "partOfSpeech": "noun",
+      "translation": "знижка",
+      "ipa": "/ˈdɪs.kaʊnt/",
+      "example": {
+        "en": "Students get a discount here.",
+        "uk": "Студенти отримують тут знижку."
+      },
+      "note": "Знижка на щось — a discount on: a discount on shoes."
+    },
+    {
+      "id": "on-sale-phrase",
+      "word": "on sale",
+      "partOfSpeech": "phrase",
+      "translation": "зі знижкою, на розпродажі",
+      "ipa": "/ˌɒn ˈseɪl/",
+      "example": {
+        "en": "These trousers are on sale.",
+        "uk": "Ці штани зі знижкою."
+      },
+      "note": "У Британії on sale — ще й просто «у продажу»."
+    },
+    {
+      "id": "bargain-noun",
+      "word": "bargain",
+      "partOfSpeech": "noun",
+      "translation": "вигідна покупка",
+      "ipa": "/ˈbɑː.ɡɪn/",
+      "example": {
+        "en": "These boots were a real bargain.",
+        "uk": "Ці чоботи були справді вигідною покупкою."
+      }
+    },
+    {
+      "id": "queue-noun",
+      "word": "queue",
+      "partOfSpeech": "noun",
+      "translation": "черга",
+      "ipa": "/kjuː/",
+      "example": {
+        "en": "There was a long queue at the post office.",
+        "uk": "На пошті була довга черга."
+      },
+      "note": "Американською — line."
+    },
+    {
+      "id": "wallet-noun",
+      "word": "wallet",
+      "partOfSpeech": "noun",
+      "translation": "гаманець",
+      "ipa": "/ˈwɒl.ɪt/",
+      "example": {
+        "en": "I left my wallet at home.",
+        "uk": "Я забув гаманець удома."
+      }
+    },
+    {
+      "id": "cash-noun",
+      "word": "cash",
+      "partOfSpeech": "noun",
+      "translation": "готівка",
+      "ipa": "/kæʃ/",
+      "example": {
+        "en": "You can only pay in cash here.",
+        "uk": "Тут можна заплатити лише готівкою."
+      }
+    },
+    {
+      "id": "pay-by-card-phrase",
+      "word": "pay by card",
+      "partOfSpeech": "phrase",
+      "translation": "платити карткою",
+      "ipa": "/ˌpeɪ baɪ ˈkɑːd/",
+      "example": {
+        "en": "You can pay by card here.",
+        "uk": "Тут можна платити карткою."
+      },
+      "note": "Карткою — by card, але готівкою — in cash."
+    },
+    {
+      "id": "change-noun",
+      "word": "change",
+      "partOfSpeech": "noun",
+      "translation": "решта, дрібні гроші",
+      "ipa": "/tʃeɪndʒ/",
+      "example": {
+        "en": "Here's your change.",
+        "uk": "Ось ваша решта."
+      }
+    },
+    {
+      "id": "receipt-noun",
+      "word": "receipt",
+      "partOfSpeech": "noun",
+      "translation": "чек, квитанція",
+      "ipa": "/rɪˈsiːt/",
+      "example": {
+        "en": "Keep the receipt for your new phone.",
+        "uk": "Збережіть чек на новий телефон."
+      },
+      "note": "Літеру p не вимовляємо. Рецепт страви — recipe."
+    },
+    {
+      "id": "return-verb",
+      "word": "return",
+      "partOfSpeech": "verb",
+      "translation": "повертати (товар); повертатися",
+      "ipa": "/rɪˈtɜːn/",
+      "example": {
+        "en": "I want to return these shoes.",
+        "uk": "Я хочу повернути ці туфлі."
+      }
+    },
+    {
+      "id": "refund-noun",
+      "word": "refund",
+      "partOfSpeech": "noun",
+      "translation": "повернення грошей",
+      "ipa": "/ˈriː.fʌnd/",
+      "example": {
+        "en": "They gave me a full refund.",
+        "uk": "Мені повернули всі гроші."
+      },
+      "note": "Отримати гроші назад — get a refund."
+    },
+    {
+      "id": "afford-verb",
+      "word": "afford",
+      "partOfSpeech": "verb",
+      "translation": "дозволити собі (купити)",
+      "ipa": "/əˈfɔːd/",
+      "example": {
+        "en": "I can't afford a new car.",
+        "uk": "Я не можу дозволити собі нову машину."
+      },
+      "note": "Майже завжди з can: can afford, can't afford."
+    },
+    {
+      "id": "save-verb",
+      "word": "save",
+      "partOfSpeech": "verb",
+      "translation": "заощаджувати, відкладати",
+      "ipa": "/seɪv/",
+      "example": {
+        "en": "I save money every month.",
+        "uk": "Я щомісяця відкладаю гроші."
+      }
+    },
+    {
+      "id": "spend-verb",
+      "word": "spend",
+      "partOfSpeech": "verb",
+      "translation": "витрачати",
+      "ipa": "/spend/",
+      "example": {
+        "en": "I spend a lot of money on books.",
+        "uk": "Я витрачаю на книжки багато грошей."
+      }
+    },
+    {
+      "id": "borrow-verb",
+      "word": "borrow",
+      "partOfSpeech": "verb",
+      "translation": "позичати (у когось)",
+      "ipa": "/ˈbɒr.əʊ/",
+      "example": {
+        "en": "Can I borrow ten dollars?",
+        "uk": "Можна позичити в тебе десять доларів?"
+      },
+      "note": "Брати в борг. Давати в борг — lend."
+    },
+    {
+      "id": "lend-verb",
+      "word": "lend",
+      "partOfSpeech": "verb",
+      "translation": "позичати (комусь)",
+      "ipa": "/lend/",
+      "example": {
+        "en": "Could you lend me some money?",
+        "uk": "Можеш позичити мені трохи грошей?"
+      },
+      "note": "Давати в борг. Брати в борг — borrow."
+    }
+  ],
+  "reviewWords": ["lucky-adj"],
+  "grammar": {
+    "topic": "Порівняння: cheaper, more expensive, as … as",
+    "summary": "Коли вибираємо, що купити, ми порівнюємо: дешевше, краще, набагато дорожче, не таке гарне. Навчишся порівнювати дві речі, показувати, велика різниця чи мала, і казати, що речі однакові.",
+    "points": [
+      {
+        "title": "Короткі прикметники: cheap → cheaper",
+        "explanation": [
+          "Щоб порівняти дві речі, українською кажемо «дешевший, ніж». В англійській короткий прикметник отримує закінчення **-er**, а «ніж» — це **than**.",
+          "This bag is cheap**er than** that one — ця сумка дешевша, ніж та.",
+          "Короткі — це слова на один склад (cheap, old), а також двоскладові на **-y** (easy, happy)."
+        ],
+        "tables": [
+          {
+            "caption": "Правопис",
+            "head": ["Прикметник", "Що робимо", "Приклади"],
+            "rows": [
+              [
+                "більшість коротких",
+                "додаємо -er",
+                "old → old**er**, cheap → cheap**er**"
+              ],
+              [
+                "закінчується на -e",
+                "додаємо лише -r",
+                "nice → nice**r**, large → large**r**"
+              ],
+              [
+                "голосна + приголосна в кінці",
+                "останню літеру подвоюємо",
+                "big → bi**gger**, hot → ho**tter**"
+              ],
+              [
+                "закінчується на -y",
+                "y → -ier",
+                "easy → eas**ier**, busy → bus**ier**"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My brother is tall**er than** me.",
+            "uk": "Мій брат вищий за мене."
+          },
+          {
+            "en": "The kitchen is small**er than** the bedroom.",
+            "uk": "Кухня менша, ніж спальня."
+          },
+          {
+            "en": "Saturdays are bus**ier than** Mondays in our shop.",
+            "uk": "Суботи в нашій крамниці завантаженіші за понеділки."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Після than — than **me** або than **I am**. Сказати than I без дієслова звучить дивно."
+          },
+          {
+            "kind": "ukrainian",
+            "text": "В українській можна «дешевший за» чи «дешевший від». В англійській варіант один: **than**."
+          }
+        ]
+      },
+      {
+        "title": "Довгі прикметники: more expensive",
+        "explanation": [
+          "До довгих прикметників (два склади й більше) закінчення не додаємо. Замість нього ставимо попереду **more**: **more** expensive, **more** comfortable.",
+          "Протилежне — **less** («менш»): This hotel is **less** expensive.",
+          "Або -er, або more — **ніколи разом**: more cheaper — помилка."
+        ],
+        "tables": [
+          {
+            "head": ["Довжина", "Як порівнюємо", "Приклад"],
+            "rows": [
+              ["короткий", "-er + than", "cheap**er than**"],
+              ["довгий", "**more** … than", "**more** important **than**"],
+              ["«менш»", "**less** … than", "**less** popular **than**"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "This sofa is **more** comfortable **than** the old one.",
+            "uk": "Цей диван зручніший за старий."
+          },
+          {
+            "en": "Health is **more** important **than** money.",
+            "uk": "Здоров'я важливіше за гроші."
+          },
+          {
+            "en": "The second film was **less** interesting.",
+            "uk": "Другий фільм був менш цікавий."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Українською теж є два способи: «дорожчий» і «більш дорогий». В англійській способу не вибираєш: його визначає довжина слова."
+          },
+          {
+            "kind": "remember",
+            "text": "Короткий або на -y → -er. Довгий → more."
+          }
+        ]
+      },
+      {
+        "title": "Винятки: better, worse, further",
+        "explanation": [
+          "Кілька найуживаніших прикметників мають власні форми, їх треба запам'ятати: good → **better**, bad → **worse**, far → **further**.",
+          "Кількість теж порівнюємо особливо: much / many / a lot → **more**, little → **less**."
+        ],
+        "tables": [
+          {
+            "head": ["Слово", "Порівняння", "Приклад"],
+            "rows": [
+              ["good", "**better**", "Your coffee is **better** than mine."],
+              ["bad", "**worse**", "The traffic is **worse** today."],
+              [
+                "far",
+                "**further** / farther",
+                "The station is **further** than the park."
+              ],
+              ["much, many, a lot", "**more**", "She earns **more** than me."],
+              ["little", "**less**", "I sleep **less** in summer."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "The food here is **better** than in the hotel.",
+            "uk": "Їжа тут краща, ніж у готелі."
+          },
+          {
+            "en": "My cold is **worse** than yesterday.",
+            "uk": "Моя застуда гірша, ніж учора."
+          },
+          {
+            "en": "We live **further** from the centre now.",
+            "uk": "Тепер ми живемо далі від центру."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "gooder, badder, more good — таких форм немає. Лише **better** і **worse**."
+          }
+        ]
+      },
+      {
+        "title": "Наскільки: much cheaper, a bit cheaper",
+        "explanation": [
+          "Різниця буває велика й мала. Велику показуємо словами **much**, **a lot** або **far**: **much** cheaper — набагато дешевший.",
+          "Малу — **a bit** або **a little**: **a bit** cheaper — трохи дешевший. Ці слова стоять **перед** порівнянням."
+        ],
+        "tables": [
+          {
+            "head": ["Різниця", "Слова", "Приклад"],
+            "rows": [
+              [
+                "велика: «набагато»",
+                "**much**, **a lot**, **far**",
+                "This way is **much** shorter."
+              ],
+              [
+                "мала: «трохи»",
+                "**a bit**, **a little**",
+                "I feel **a bit** better."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Tickets are **a lot** cheaper online.",
+            "uk": "В інтернеті квитки набагато дешевші."
+          },
+          {
+            "en": "This room is **a bit** darker than the other one.",
+            "uk": "Ця кімната трохи темніша за іншу."
+          },
+          {
+            "en": "His new job is **far** more interesting.",
+            "uk": "Його нова робота набагато цікавіша."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "**very** з порівнянням не вживаємо: very cheap — так, але **much** cheaper, а не very cheaper."
+          },
+          {
+            "kind": "remember",
+            "text": "very + cheap. much + cheaper."
+          }
+        ]
+      },
+      {
+        "title": "Однаково чи ні: as … as, not as … as",
+        "explanation": [
+          "Якщо речі однакові, беремо **as … as**, а між ними — звичайний прикметник без -er: Anna is **as tall as** her mum — Анна така сама висока, як мама.",
+          "З **not** отримуємо «не такий, як»: This bag is**n't as nice as** that one. Це ввічливий спосіб сказати, що щось гірше.",
+          "Зверни увагу: A is cheaper than B = B is**n't as cheap as** A."
+        ],
+        "tables": [
+          {
+            "head": ["Зміст", "Формула", "Приклад"],
+            "rows": [
+              [
+                "такий самий",
+                "**as** + прикметник + **as**",
+                "He is **as** old **as** me."
+              ],
+              [
+                "не такий",
+                "**not as** + прикметник + **as**",
+                "Tea isn't **as** strong **as** coffee."
+              ],
+              [
+                "різні",
+                "прикметник-er / more … **than**",
+                "Coffee is strong**er than** tea."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Our flat is **as** big **as** yours.",
+            "uk": "Наша квартира така сама велика, як ваша."
+          },
+          {
+            "en": "This pizza isn't **as** good **as** yours.",
+            "uk": "Ця піца не така смачна, як твоя."
+          },
+          {
+            "en": "It isn't **as** cold **as** yesterday.",
+            "uk": "Сьогодні не так холодно, як учора."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Між as і as прикметник **не змінюємо**: as cheap as, а не as cheaper as. І після другого as не ставимо than."
+          },
+          {
+            "kind": "remember",
+            "text": "Різні → than. Однакові → as … as."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Як порівняти дві речі",
+      "head": ["Що", "Формула", "Приклад"],
+      "rows": [
+        ["Короткий прикметник", "-er + **than**", "cheap**er than**"],
+        ["На -y", "-ier + **than**", "eas**ier than**"],
+        [
+          "Довгий прикметник",
+          "**more** … **than**",
+          "**more** expensive **than**"
+        ],
+        ["Винятки", "good, bad, far", "**better**, **worse**, **further**"],
+        ["Набагато", "**much / a lot / far** + порівняння", "**much** cheaper"],
+        [
+          "Трохи",
+          "**a bit / a little** + порівняння",
+          "**a bit** more expensive"
+        ],
+        ["Такий самий", "**as** … **as**", "**as** good **as**"],
+        ["Не такий", "**not as** … **as**", "**not as** cheap **as**"]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "more cheaper",
+        "right": "cheap**er**",
+        "note": "Або -er, або more — не разом."
+      },
+      {
+        "wrong": "more good",
+        "right": "**better**",
+        "note": "good має власну форму."
+      },
+      {
+        "wrong": "cheaper that this one",
+        "right": "cheaper **than** this one",
+        "note": "«Ніж» — than, а не that."
+      },
+      {
+        "wrong": "He is very taller than me.",
+        "right": "He is **much** taller than me.",
+        "note": "Перед порівнянням — much, а не very."
+      },
+      {
+        "wrong": "as cheaper as",
+        "right": "as **cheap** as",
+        "note": "Між as і as — звичайний прикметник."
+      },
+      {
+        "wrong": "It isn't as big than yours.",
+        "right": "It isn't as big **as** yours.",
+        "note": "Після as … — знову as."
+      },
+      {
+        "wrong": "expensiver",
+        "right": "**more** expensive",
+        "note": "Довгий прикметник — з more."
+      }
+    ],
+    "tip": "Порахуй склади. Один або на -y — додавай -er. Більше — став more. А good, bad і far просто пам'ятай."
+  },
+  "reading": {
+    "title": "The green coat",
+    "text": "Alina needed a new winter coat, but she didn't want to [spend](spend-verb) a lot. On Friday she went shopping with her sister Rita.\n\nIn the first shop Alina found a lovely green coat. It [cost](cost-verb) 200 euros. \"I can't [afford](afford-verb) it,\" she said. \"It's much more [expensive](expensive-adj) than my old one.\"\n\nIn the second shop everything was [on sale](on-sale-phrase). A grey coat there was much [cheaper](cheap-adj): only 80 euros with a [discount](discount-noun). It wasn't as beautiful as the green one, but it was warmer. \"What a [bargain](bargain-noun)!\" said Rita. The [queue](queue-noun) was very long, but Alina waited and paid in [cash](cash-noun).\n\nAt home she tried on the coat again. It was a bit bigger than she thought, and there was a hole in the pocket! The next morning she [returned](return-verb) it. [Luckily](lucky-adj), she had the [receipt](receipt-noun) in her [wallet](wallet-noun), so she got a [refund](refund-noun).\n\nThen Rita called. \"The green coat is on sale too! Now it's only 90 euros, and I can [lend](lend-verb) you ten!\" Alina ran to the shop. There was only one green coat left, and it was her size!"
+  },
+  "dialogue": {
+    "title": "I'm just looking",
+    "situation": "Роман заходить у крамницю світильників.",
+    "lines": [
+      {
+        "speaker": "Assistant",
+        "text": "Hello! Can I help you?",
+        "uk": "Добрий день! Вам допомогти?"
+      },
+      {
+        "speaker": "Roman",
+        "text": "I'm just looking, thanks. Actually, how much is this lamp?",
+        "uk": "Я просто дивлюся, дякую. Хоча… скільки коштує ця лампа?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "It's forty euros.",
+        "uk": "Сорок євро."
+      },
+      {
+        "speaker": "Roman",
+        "text": "Hmm. And the white one?",
+        "uk": "Хм. А біла?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "That one is a bit [cheaper](cheap-adj), but it isn't as bright.",
+        "uk": "Та трохи дешевша, але не така яскрава."
+      },
+      {
+        "speaker": "Roman",
+        "text": "I like the first one more. Do you have it in another colour?",
+        "uk": "Перша мені подобається більше. Є в іншому кольорі?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "Yes, in blue. And the blue one is [on sale](on-sale-phrase): it [costs](cost-verb) only thirty!",
+        "uk": "Так, синя. І синя зі знижкою: коштує лише тридцять!"
+      },
+      {
+        "speaker": "Roman",
+        "text": "That's a [bargain](bargain-noun)! Can I [pay by card](pay-by-card-phrase)?",
+        "uk": "Це вигідна покупка! Можна оплатити карткою?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "Sorry, the card machine isn't working today. Only [cash](cash-noun).",
+        "uk": "Вибачте, термінал сьогодні не працює. Лише готівка."
+      },
+      {
+        "speaker": "Roman",
+        "text": "OK, here's fifty. Can I [return](return-verb) it if my wife doesn't like it?",
+        "uk": "Добре, ось п'ятдесят. Можна її повернути, якщо дружині не сподобається?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "Of course, but keep the [receipt](receipt-noun). And here's your [change](change-noun): twenty euros.",
+        "uk": "Звісно, але збережіть чек. А ось ваша решта: двадцять євро."
+      },
+      {
+        "speaker": "Roman",
+        "text": "Thank you. Have a nice day!",
+        "uk": "Дякую. Гарного дня!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "How much is it?",
+        "uk": "Скільки це коштує?"
+      },
+      {
+        "en": "I'm just looking, thanks.",
+        "uk": "Я просто дивлюся, дякую."
+      },
+      {
+        "en": "Can I pay by card?",
+        "uk": "Можна оплатити карткою?"
+      },
+      {
+        "en": "Do you have it in another colour?",
+        "uk": "Є в іншому кольорі?"
+      },
+      {
+        "en": "That's a bargain!",
+        "uk": "Це вигідна покупка!"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш минулий урок?",
+      "instruction": "Слова про їжу й кількість. Підказка — це вибір або переклад.",
+      "items": [
+        {
+          "sentence": "How ___ milk do you need for the pancakes?",
+          "hint": "much / many",
+          "accepted": ["much"],
+          "explanation": "milk — незлічуване: How much."
+        },
+        {
+          "sentence": "There are only ___ biscuits left.",
+          "hint": "a few / a little",
+          "accepted": ["a few"],
+          "explanation": "biscuits — злічуване: a few."
+        },
+        {
+          "sentence": "Don't ___ the potatoes, boil them.",
+          "hint": "смажити",
+          "accepted": ["fry"],
+          "explanation": "fry — смажити, boil — варити."
+        },
+        {
+          "sentence": "I bought a ___ of bread.",
+          "hint": "буханка",
+          "accepted": ["loaf"],
+          "explanation": "a loaf of bread — буханка хліба."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "match",
+      "title": "Протилежності",
+      "instruction": "З'єднай слова з протилежними за значенням.",
+      "items": [
+        {
+          "left": "cheap",
+          "right": "expensive",
+          "explanation": "cheap — дешевий, expensive — дорогий."
+        },
+        {
+          "left": "borrow",
+          "right": "lend",
+          "explanation": "borrow — позичати в когось, lend — позичати комусь."
+        },
+        {
+          "left": "save",
+          "right": "spend",
+          "explanation": "save — заощаджувати, spend — витрачати."
+        },
+        {
+          "left": "pay by card",
+          "right": "pay in cash",
+          "explanation": "by card — карткою, in cash — готівкою."
+        },
+        {
+          "left": "return",
+          "right": "keep",
+          "explanation": "return — повернути, keep — залишити собі."
+        },
+        {
+          "left": "a high price",
+          "right": "a low price",
+          "explanation": "Ціна буває висока (high) і низька (low)."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "categorize",
+      "title": "-er, more чи своя форма?",
+      "instruction": "Розклади прикметники за тим, як вони утворюють порівняння.",
+      "groups": [
+        {
+          "id": "er",
+          "title": "-er: older"
+        },
+        {
+          "id": "more",
+          "title": "more: more important"
+        },
+        {
+          "id": "own",
+          "title": "Своя форма: worse"
+        }
+      ],
+      "items": [
+        {
+          "text": "cheap",
+          "group": "er",
+          "explanation": "Один склад: cheaper."
+        },
+        {
+          "text": "expensive",
+          "group": "more",
+          "explanation": "Довгий прикметник: more expensive."
+        },
+        {
+          "text": "good",
+          "group": "own",
+          "explanation": "good → better."
+        },
+        {
+          "text": "easy",
+          "group": "er",
+          "explanation": "Закінчується на -y: easier."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "Порівняй",
+      "instruction": "Постав прикметник у форму порівняння. than уже є в реченні.",
+      "items": [
+        {
+          "sentence": "The queue here is ___ than at the post office.",
+          "hint": "long",
+          "accepted": ["longer"],
+          "explanation": "Один склад: long → longer."
+        },
+        {
+          "sentence": "My new wallet is ___ than my old one: now I have a place for change.",
+          "hint": "big",
+          "accepted": ["bigger"],
+          "explanation": "big → bigger: g подвоюємо."
+        },
+        {
+          "sentence": "These trainers are ___ than my boots.",
+          "hint": "comfortable",
+          "accepted": ["more comfortable"],
+          "explanation": "Довгий прикметник: more comfortable."
+        },
+        {
+          "sentence": "The weather today is ___ than yesterday: it's pouring with rain.",
+          "hint": "bad",
+          "accepted": ["worse"],
+          "explanation": "bad → worse."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Набагато, трохи чи однаково?",
+      "instruction": "Вибери правильне слово.",
+      "items": [
+        {
+          "prompt": "This phone costs 900 euros, and that one costs 300. The first one is ___ more expensive.",
+          "options": [
+            {
+              "id": "a",
+              "text": "a bit"
+            },
+            {
+              "id": "b",
+              "text": "much"
+            },
+            {
+              "id": "c",
+              "text": "very"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Різниця велика: much more expensive. very з порівнянням не вживаємо."
+        },
+        {
+          "prompt": "The discount is small, so the shoes are only ___ cheaper.",
+          "options": [
+            {
+              "id": "a",
+              "text": "more"
+            },
+            {
+              "id": "b",
+              "text": "much"
+            },
+            {
+              "id": "c",
+              "text": "a bit"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Різниця мала: a bit cheaper."
+        },
+        {
+          "prompt": "The market isn't ___ expensive as the supermarket, and it has some great bargains.",
+          "options": [
+            {
+              "id": "a",
+              "text": "as"
+            },
+            {
+              "id": "b",
+              "text": "more"
+            },
+            {
+              "id": "c",
+              "text": "than"
+            }
+          ],
+          "answer": "a",
+          "explanation": "not as … as — не такий, як."
+        },
+        {
+          "prompt": "We can't afford this hotel: the prices are ___ higher than last year.",
+          "options": [
+            {
+              "id": "a",
+              "text": "very"
+            },
+            {
+              "id": "b",
+              "text": "a lot"
+            },
+            {
+              "id": "c",
+              "text": "more"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Перед higher — a lot. very і more тут не підходять."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Скажи інакше",
+      "instruction": "Скажи те саме з виразом із підказки або порівняй дві речі.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "The blue bag is cheaper than the black one.",
+          "cue": "The blue bag … not as expensive as",
+          "accepted": [
+            "The blue bag isn't as expensive as the black one.",
+            "The blue bag isn't as expensive as the black bag."
+          ],
+          "explanation": "Синя дешевша → isn't as expensive as."
+        },
+        {
+          "prompt": "Your idea is better than my idea.",
+          "cue": "My idea … not as good as",
+          "accepted": [
+            "My idea isn't as good as your idea.",
+            "My idea isn't as good as yours."
+          ],
+          "explanation": "Твоя краща → моя isn't as good as."
+        },
+        {
+          "prompt": "Cash is fast. Cards are very fast.",
+          "cue": "Cards … than",
+          "accepted": ["Cards are faster than cash."],
+          "explanation": "fast — один склад: faster than."
+        },
+        {
+          "prompt": "The train is cheap. The bus is cheap too.",
+          "cue": "as … as",
+          "accepted": [
+            "The train is as cheap as the bus.",
+            "The bus is as cheap as the train."
+          ],
+          "explanation": "Однаково дешеві → as cheap as."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "fill_gap",
+      "title": "Знайди в тексті",
+      "instruction": "Знайди речення в тексті й впиши пропущене так, як там написано. Підказка — початкова форма або переклад.",
+      "items": [
+        {
+          "sentence": "A grey coat there was much ___: only 80 euros with a discount.",
+          "hint": "cheap",
+          "accepted": ["cheaper"],
+          "explanation": "cheap → cheaper, much — набагато."
+        },
+        {
+          "sentence": "It wasn't ___ the green one, but it was warmer.",
+          "hint": "beautiful",
+          "accepted": ["as beautiful as"],
+          "explanation": "not as beautiful as — не таке гарне, як."
+        },
+        {
+          "sentence": "In the second shop everything was ___.",
+          "hint": "зі знижкою",
+          "accepted": ["on sale"],
+          "explanation": "on sale — зі знижкою."
+        },
+        {
+          "sentence": "The ___ was very long, but Alina waited.",
+          "hint": "черга",
+          "accepted": ["queue"],
+          "explanation": "queue — черга."
+        },
+        {
+          "sentence": "She ___ the receipt in her wallet, so she got a refund.",
+          "hint": "have",
+          "accepted": ["had"],
+          "explanation": "have → had."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: лампа для Романа",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "What does Roman say about the blue lamp?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It's too expensive."
+            },
+            {
+              "id": "b",
+              "text": "It's a bargain."
+            },
+            {
+              "id": "c",
+              "text": "It isn't on sale."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Roman: That's a bargain!"
+        },
+        {
+          "prompt": "How much does the blue lamp cost?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thirty euros"
+            },
+            {
+              "id": "b",
+              "text": "Forty euros"
+            },
+            {
+              "id": "c",
+              "text": "Fifty euros"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Assistant: it costs only thirty!"
+        },
+        {
+          "prompt": "Why can't he pay by card?",
+          "options": [
+            {
+              "id": "a",
+              "text": "He doesn't have a card."
+            },
+            {
+              "id": "b",
+              "text": "The shop doesn't take cards at all."
+            },
+            {
+              "id": "c",
+              "text": "The card machine isn't working."
+            }
+          ],
+          "answer": "c",
+          "explanation": "Assistant: the card machine isn't working today."
+        },
+        {
+          "prompt": "How much change does he get?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ten euros"
+            },
+            {
+              "id": "b",
+              "text": "Twenty euros"
+            },
+            {
+              "id": "c",
+              "text": "Thirty euros"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Assistant: here's your change: twenty euros."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "Повернення товару",
+      "instruction": "Це інша розмова: покупець повертає чайник. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Good morning. I'd like to return this kettle.",
+            "What is wrong with it?",
+            "It doesn't work. Can I get a refund?",
+            "Do you have the receipt?",
+            "Yes, here it is.",
+            "Thank you. Here is your money."
+          ],
+          "explanation": "Спершу проблема, потім чек, а гроші — наприкінці."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Я не можу позичити тобі грошей: я заощаджую на машину.",
+          "accepted": [
+            "I can't lend you money: I'm saving for a car.",
+            "I can't lend you money because I'm saving for a car.",
+            "I can't lend you money: I'm saving up for a car.",
+            "I can't lend you money because I'm saving up for a car.",
+            "I can't lend you money: I'm saving money for a car.",
+            "I can't lend you money because I'm saving money for a car.",
+            "I can't lend you any money: I'm saving for a car.",
+            "I can't lend you any money because I'm saving for a car.",
+            "I can't lend you any money: I'm saving up for a car.",
+            "I can't lend you any money because I'm saving up for a car.",
+            "I can't lend you any money: I'm saving money for a car.",
+            "I can't lend you any money because I'm saving money for a car.",
+            "I can't lend you the money: I'm saving for a car.",
+            "I can't lend you the money because I'm saving for a car.",
+            "I can't lend you the money: I'm saving up for a car.",
+            "I can't lend you the money because I'm saving up for a car.",
+            "I can't lend you the money: I'm saving money for a car.",
+            "I can't lend you the money because I'm saving money for a car.",
+            "I can't lend money to you: I'm saving for a car.",
+            "I can't lend money to you because I'm saving for a car.",
+            "I can't lend money to you: I'm saving up for a car.",
+            "I can't lend money to you because I'm saving up for a car.",
+            "I can't lend money to you: I'm saving money for a car.",
+            "I can't lend money to you because I'm saving money for a car."
+          ],
+          "explanation": "Позичити комусь — lend. saving for — заощаджувати на."
+        },
+        {
+          "prompt": "Вона витрачає набагато більше, ніж я.",
+          "accepted": [
+            "She spends much more than me.",
+            "She spends much more than I do.",
+            "She spends much more than I.",
+            "She spends a lot more than me.",
+            "She spends a lot more than I do.",
+            "She spends a lot more than I.",
+            "She spends far more than me.",
+            "She spends far more than I do.",
+            "She spends far more than I.",
+            "She spends much more money than me.",
+            "She spends much more money than I do.",
+            "She spends a lot more money than me.",
+            "She spends a lot more money than I do.",
+            "She spends far more money than me.",
+            "She spends far more money than I do."
+          ],
+          "explanation": "Набагато більше — much more. she → spends."
+        },
+        {
+          "prompt": "Ми не можемо дозволити собі цю квартиру.",
+          "accepted": [
+            "We can't afford this flat.",
+            "We can't afford this apartment.",
+            "We can't afford to buy this flat.",
+            "We can't afford to buy this apartment."
+          ],
+          "explanation": "can't afford — не можемо дозволити собі."
+        },
+        {
+          "prompt": "Можна позичити в тебе парасольку?",
+          "accepted": [
+            "Can I borrow your umbrella?",
+            "Can I borrow an umbrella?",
+            "Can I borrow an umbrella from you?",
+            "Could I borrow your umbrella?",
+            "Could I borrow an umbrella?",
+            "Could I borrow an umbrella from you?",
+            "May I borrow your umbrella?",
+            "May I borrow an umbrella?",
+            "May I borrow an umbrella from you?"
+          ],
+          "explanation": "Позичити в когось — borrow."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "My room is ___ than yours.",
+          "options": [
+            {
+              "id": "a",
+              "text": "more small"
+            },
+            {
+              "id": "b",
+              "text": "smaller"
+            },
+            {
+              "id": "c",
+              "text": "small"
+            }
+          ],
+          "answer": "b",
+          "explanation": "small — один склад: smaller."
+        },
+        {
+          "prompt": "The new café isn't as good ___ the old one.",
+          "options": [
+            {
+              "id": "a",
+              "text": "than"
+            },
+            {
+              "id": "b",
+              "text": "like"
+            },
+            {
+              "id": "c",
+              "text": "as"
+            }
+          ],
+          "answer": "c",
+          "explanation": "not as good as."
+        },
+        {
+          "prompt": "Can I ___ your pen for a minute?",
+          "options": [
+            {
+              "id": "a",
+              "text": "borrow"
+            },
+            {
+              "id": "b",
+              "text": "lend"
+            },
+            {
+              "id": "c",
+              "text": "save"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Позичити в когось — borrow."
+        },
+        {
+          "prompt": "Lunch was eighteen euros. I gave the waiter twenty, so my ___ was two.",
+          "options": [
+            {
+              "id": "a",
+              "text": "price"
+            },
+            {
+              "id": "b",
+              "text": "receipt"
+            },
+            {
+              "id": "c",
+              "text": "change"
+            }
+          ],
+          "answer": "c",
+          "explanation": "change — решта."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Порівняй",
+      "instruction": "Постав прикметник у форму порівняння.",
+      "items": [
+        {
+          "sentence": "This exercise is ___ than the last one.",
+          "hint": "easy",
+          "accepted": ["easier"],
+          "explanation": "Закінчується на -y: easier."
+        },
+        {
+          "sentence": "Motorbikes are ___ than cars.",
+          "hint": "dangerous",
+          "accepted": ["more dangerous"],
+          "explanation": "Довгий прикметник: more dangerous."
+        },
+        {
+          "sentence": "My English is ___ than a year ago.",
+          "hint": "good",
+          "accepted": ["better"],
+          "explanation": "good → better."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Ця сукня набагато дешевша.",
+          "accepted": [
+            "This dress is much cheaper.",
+            "This dress is a lot cheaper.",
+            "This dress is far cheaper."
+          ],
+          "explanation": "Набагато — much, a lot: much cheaper."
+        },
+        {
+          "prompt": "Ця книжка така сама цікава, як фільм.",
+          "accepted": [
+            "This book is as interesting as the film.",
+            "This book is as interesting as the movie.",
+            "This book is just as interesting as the film.",
+            "This book is just as interesting as the movie."
+          ],
+          "explanation": "Однаково → as interesting as."
+        },
+        {
+          "prompt": "У вас є ця сорочка в іншому кольорі?",
+          "accepted": [
+            "Do you have this shirt in another colour?",
+            "Do you have this shirt in a different colour?",
+            "Do you have this shirt in another color?",
+            "Do you have this shirt in a different color?",
+            "Have you got this shirt in another colour?",
+            "Have you got this shirt in a different colour?",
+            "Have you got this shirt in another color?",
+            "Have you got this shirt in a different color?"
+          ],
+          "explanation": "in another colour — в іншому кольорі."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Порівняй дві крамниці, куди ти ходиш.",
+          "starter": "… is cheaper than …, but …",
+          "sample": "The market is cheaper than the supermarket, but the supermarket is closer."
+        },
+        {
+          "prompt": "Ти більше заощаджуєш чи витрачаєш? На що?",
+          "starter": "I spend a lot on …",
+          "sample": "I spend a lot on food, but I save some money every month."
+        },
+        {
+          "prompt": "Порівняй себе з другом чи родичем.",
+          "starter": "I am … than … / I am as … as …",
+          "sample": "I'm taller than my sister, but I'm not as patient as her."
+        },
+        {
+          "prompt": "Чого ти зараз не можеш собі дозволити?",
+          "starter": "I can't afford …",
+          "sample": "I can't afford a new laptop. It's much more expensive than I thought."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "Гроші: яке дієслово?",
+      "instruction": "lend — дати в борг, borrow — взяти в борг. Людина pays for something і spends money on something, а річ costs. Вибери слово.",
+      "items": [
+        {
+          "prompt": "My brother ___ me 100 euros, and I gave it back in a week.",
+          "options": [
+            {
+              "id": "a",
+              "text": "borrowed"
+            },
+            {
+              "id": "b",
+              "text": "lent"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Брат дав мені в борг: lend → lent."
+        },
+        {
+          "prompt": "We ___ a tent from our neighbours for the weekend.",
+          "options": [
+            {
+              "id": "a",
+              "text": "borrowed"
+            },
+            {
+              "id": "b",
+              "text": "lent"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Ми взяли на час: borrow from."
+        },
+        {
+          "prompt": "How much did you ___ for these shoes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cost"
+            },
+            {
+              "id": "b",
+              "text": "spend"
+            },
+            {
+              "id": "c",
+              "text": "pay"
+            }
+          ],
+          "answer": "c",
+          "explanation": "pay for — платити за."
+        },
+        {
+          "prompt": "How much did those boots ___?",
+          "options": [
+            {
+              "id": "a",
+              "text": "pay"
+            },
+            {
+              "id": "b",
+              "text": "cost"
+            },
+            {
+              "id": "c",
+              "text": "spend"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Річ коштує: cost."
+        },
+        {
+          "prompt": "He ___ a lot of money on taxis.",
+          "options": [
+            {
+              "id": "a",
+              "text": "spends"
+            },
+            {
+              "id": "b",
+              "text": "pays"
+            },
+            {
+              "id": "c",
+              "text": "costs"
+            }
+          ],
+          "answer": "a",
+          "explanation": "spend money on — витрачати на."
+        }
+      ]
+    }
+  ]
+}

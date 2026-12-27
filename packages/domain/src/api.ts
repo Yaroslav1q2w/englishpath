@@ -183,6 +183,7 @@ export const TopicSummary = z.object({
     z.object({
       level: Level,
       name: z.string(),
+      position: z.int().positive(),
       wordIds: z.array(WordId),
     }),
   ),

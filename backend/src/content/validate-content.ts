@@ -10,6 +10,11 @@ import {
 import { CEFR_J_FILE, parseCefrJ } from '../words/cefr-j.js'
 import { checkTopicWords, readTopics } from '../words/topic-files.js'
 import {
+  TOPIC_ORDER_FILE,
+  TopicOrder,
+  checkTopicOrder,
+} from '../words/topic-order.js'
+import {
   EXCLUDED_WORDS_FILE,
   ExcludedWords,
   checkWordCoverage,
@@ -51,6 +56,7 @@ async function main(): Promise<number> {
   ]
   const drafts = parseCefrJ(await readFile(CEFR_J_FILE, 'utf-8'))
   const excluded = await readJsonFile(EXCLUDED_WORDS_FILE, ExcludedWords)
+  const order = await readJsonFile(TOPIC_ORDER_FILE, TopicOrder)
   const crossErrors = [
     ...checkWordReferences(lessons),
     ...lessons.flatMap(checkWordPractice),
@@ -60,6 +66,11 @@ async function main(): Promise<number> {
       ? checkWordCoverage(drafts, publishedIds, excluded.data)
       : excluded.errors.map(
           (error) => `${relative(CONTENT_DIR, EXCLUDED_WORDS_FILE)}: ${error}`,
+        )),
+    ...(order.ok
+      ? checkTopicOrder(topics, order.data)
+      : order.errors.map(
+          (error) => `${relative(CONTENT_DIR, TOPIC_ORDER_FILE)}: ${error}`,
         )),
   ]
   for (const error of crossErrors) {

@@ -3,16 +3,21 @@ import { basename, join } from 'node:path'
 import { TopicWord, type Word, WordTopic } from '@englishpath/domain'
 import { readJsonFile } from '../content/json-file.js'
 import { CONTENT_DIR } from '../content/lesson-files.js'
+import { TOPIC_ORDER_FILE } from './topic-order.js'
 import { EXCLUDED_WORDS_FILE } from './word-coverage.js'
 
 const TOPICS_DIR = join(CONTENT_DIR, 'words')
+
+const NOT_TOPICS = new Set(
+  [EXCLUDED_WORDS_FILE, TOPIC_ORDER_FILE].map((file) => basename(file)),
+)
 
 export async function readTopics(
   dir = TOPICS_DIR,
 ): Promise<{ topics: WordTopic[]; errors: string[] }> {
   const files: string[] = []
   for await (const file of glob('*.json', { cwd: dir })) {
-    if (file !== basename(EXCLUDED_WORDS_FILE)) files.push(file)
+    if (!NOT_TOPICS.has(file)) files.push(file)
   }
 
   const topics: WordTopic[] = []

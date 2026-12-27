@@ -1,6 +1,5 @@
 {
   "id": "meals",
-  "position": 17,
   "names": {
     "A1": "Страви й напої",
     "A2": "Готуємо і замовляємо"
@@ -248,18 +247,6 @@
       }
     },
     {
-      "id": "ice-noun",
-      "word": "ice",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "лід",
-      "ipa": "/aɪs/",
-      "example": {
-        "en": "No ice, please.",
-        "uk": "Без льоду, будь ласка."
-      }
-    },
-    {
       "id": "ice-cream-noun",
       "word": "ice cream",
       "partOfSpeech": "noun",
@@ -441,18 +428,6 @@
       }
     },
     {
-      "id": "bake-verb",
-      "word": "bake",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "пекти",
-      "ipa": "/beɪk/",
-      "example": {
-        "en": "My mum bakes bread at the weekend.",
-        "uk": "Моя мама пече хліб на вихідних."
-      }
-    },
-    {
       "id": "beer-noun",
       "word": "beer",
       "partOfSpeech": "noun",
@@ -476,18 +451,6 @@
         "uk": "Можна нам рахунок, будь ласка?"
       },
       "note": "Рахунок у ресторані. Американською — check."
-    },
-    {
-      "id": "boil-verb",
-      "word": "boil",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "варити, кип'ятити",
-      "ipa": "/bɔɪl/",
-      "example": {
-        "en": "Boil the eggs for eight minutes.",
-        "uk": "Вари яйця вісім хвилин."
-      }
     },
     {
       "id": "cafeteria-noun",
@@ -697,18 +660,6 @@
       }
     },
     {
-      "id": "mix-verb",
-      "word": "mix",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "змішувати",
-      "ipa": "/mɪks/",
-      "example": {
-        "en": "Mix the flour and the milk.",
-        "uk": "Змішай борошно з молоком."
-      }
-    },
-    {
       "id": "omelette-noun",
       "word": "omelette",
       "partOfSpeech": "noun",
@@ -743,31 +694,6 @@
         "en": "Put the plates on the table.",
         "uk": "Постав тарілки на стіл."
       }
-    },
-    {
-      "id": "pour-verb",
-      "word": "pour",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "наливати",
-      "ipa": "/pɔː/",
-      "example": {
-        "en": "Can you pour me some water?",
-        "uk": "Наллєш мені води?"
-      }
-    },
-    {
-      "id": "recipe-noun",
-      "word": "recipe",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "рецепт (страви)",
-      "ipa": "/ˈres.ɪ.pi/",
-      "example": {
-        "en": "Can you give me the recipe for this cake?",
-        "uk": "Даси мені рецепт цього торта?"
-      },
-      "note": "Рецепт від лікаря — prescription."
     },
     {
       "id": "sauce-noun",
@@ -903,6 +829,15 @@
     }
   ],
   "lessonWords": {
-    "cook-verb": "A1"
+    "cook-verb": "A1",
+    "ice-noun": "A1",
+    "ingredient-noun": "A2",
+    "recipe-noun": "A2",
+    "boil-verb": "A2",
+    "fry-verb": "A2",
+    "bake-verb": "A2",
+    "chop-verb": "A2",
+    "mix-verb": "A2",
+    "pour-verb": "A2"
   }
 }

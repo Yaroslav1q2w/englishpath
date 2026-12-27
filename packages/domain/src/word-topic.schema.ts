@@ -9,7 +9,6 @@ export type TopicWord = z.infer<typeof TopicWord>
 export const WordTopic = z
   .strictObject({
     id: WordId,
-    position: z.int().positive(),
     names: z.partialRecord(Level, z.string().min(1)),
     words: z
       .array(TopicWord)

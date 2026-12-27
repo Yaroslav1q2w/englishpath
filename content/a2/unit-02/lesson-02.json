@@ -1,0 +1,1439 @@
+{
+  "id": "a2-u02-l02",
+  "level": "A2",
+  "unit": 2,
+  "lesson": 2,
+  "title": "Їжа і готування",
+  "intro": "Після уроку ти зможеш пояснити рецепт англійською, скласти список покупок і сказати, чого вдома багато, а чого майже немає.",
+  "minutes": 55,
+  "goals": [
+    "Пояснити, як готувати: chop, fry, boil, mix, bake.",
+    "Розрізняти злічувані й незлічувані: an egg — flour.",
+    "Питати про кількість: How much…? How many…?",
+    "Сказати «трохи» і «мало»: a few eggs, very little milk.",
+    "Рахувати продукти: a loaf of bread, a jar of honey."
+  ],
+  "studyTip": "Відчини холодильник і назви все, що бачиш, із кількістю: some cheese, a few eggs, a jar of jam. П'ять хвилин — і правило запам'яталося.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "Do you like cooking?",
+        "uk": "Ти любиш готувати?"
+      },
+      {
+        "en": "What did you eat yesterday?",
+        "uk": "Що ти їв учора?"
+      },
+      {
+        "en": "Who usually cooks in your family?",
+        "uk": "Хто у твоїй родині зазвичай готує?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "a-loaf-of-phrase",
+      "word": "a loaf of",
+      "partOfSpeech": "phrase",
+      "translation": "буханка, хлібина",
+      "ipa": "/ə ˈləʊf əv/",
+      "example": {
+        "en": "We need a loaf of bread for dinner.",
+        "uk": "Нам потрібна буханка хліба на вечерю."
+      },
+      "note": "Множина неправильна: one loaf — two loaves."
+    },
+    {
+      "id": "a-slice-of-phrase",
+      "word": "a slice of",
+      "partOfSpeech": "phrase",
+      "translation": "скибочка",
+      "ipa": "/ə ˈslaɪs əv/",
+      "example": {
+        "en": "Would you like a slice of cheese?",
+        "uk": "Хочеш скибочку сиру?"
+      }
+    },
+    {
+      "id": "a-piece-of-phrase",
+      "word": "a piece of",
+      "partOfSpeech": "phrase",
+      "translation": "шматок",
+      "ipa": "/ə ˈpiːs əv/",
+      "example": {
+        "en": "She ate a piece of cake.",
+        "uk": "Вона з'їла шматок торта."
+      },
+      "note": "Підходить і для поради: a piece of advice."
+    },
+    {
+      "id": "a-jar-of-phrase",
+      "word": "a jar of",
+      "partOfSpeech": "phrase",
+      "translation": "банка (скляна)",
+      "ipa": "/ə ˈdʒɑːr əv/",
+      "example": {
+        "en": "There is a jar of jam in the cupboard.",
+        "uk": "У шафі є банка варення."
+      },
+      "note": "jar — скляна банка, а бляшанка — can: a can of cola."
+    },
+    {
+      "id": "a-packet-of-phrase",
+      "word": "a packet of",
+      "partOfSpeech": "phrase",
+      "translation": "пачка",
+      "ipa": "/ə ˈpæk.ɪt əv/",
+      "example": {
+        "en": "Buy a packet of rice, please.",
+        "uk": "Купи, будь ласка, пачку рису."
+      }
+    },
+    {
+      "id": "flour-noun",
+      "word": "flour",
+      "partOfSpeech": "noun",
+      "translation": "борошно",
+      "ipa": "/ˈflaʊ.ə/",
+      "example": {
+        "en": "You need flour, eggs and milk.",
+        "uk": "Потрібні борошно, яйця та молоко."
+      }
+    },
+    {
+      "id": "jam-noun",
+      "word": "jam",
+      "partOfSpeech": "noun",
+      "translation": "варення, джем",
+      "ipa": "/dʒæm/",
+      "example": {
+        "en": "My grandmother makes strawberry jam.",
+        "uk": "Моя бабуся варить полуничне варення."
+      }
+    },
+    {
+      "id": "honey-noun",
+      "word": "honey",
+      "partOfSpeech": "noun",
+      "translation": "мед",
+      "ipa": "/ˈhʌn.i/",
+      "example": {
+        "en": "She puts honey in her tea.",
+        "uk": "Вона додає в чай мед."
+      }
+    },
+    {
+      "id": "ingredient-noun",
+      "word": "ingredient",
+      "partOfSpeech": "noun",
+      "translation": "інгредієнт",
+      "ipa": "/ɪnˈɡriː.di.ənt/",
+      "example": {
+        "en": "Put all the ingredients on the table.",
+        "uk": "Поклади всі інгредієнти на стіл."
+      }
+    },
+    {
+      "id": "recipe-noun",
+      "word": "recipe",
+      "partOfSpeech": "noun",
+      "translation": "рецепт (страви)",
+      "ipa": "/ˈres.ɪ.pi/",
+      "example": {
+        "en": "Can you give me the recipe for this cake?",
+        "uk": "Даси мені рецепт цього торта?"
+      },
+      "note": "Рецепт від лікаря — prescription."
+    },
+    {
+      "id": "boil-verb",
+      "word": "boil",
+      "partOfSpeech": "verb",
+      "translation": "варити, кип'ятити",
+      "ipa": "/bɔɪl/",
+      "example": {
+        "en": "Boil the eggs for eight minutes.",
+        "uk": "Вари яйця вісім хвилин."
+      }
+    },
+    {
+      "id": "fry-verb",
+      "word": "fry",
+      "partOfSpeech": "verb",
+      "translation": "смажити",
+      "ipa": "/fraɪ/",
+      "example": {
+        "en": "Fry the potatoes for ten minutes.",
+        "uk": "Смаж картоплю десять хвилин."
+      }
+    },
+    {
+      "id": "bake-verb",
+      "word": "bake",
+      "partOfSpeech": "verb",
+      "translation": "пекти",
+      "ipa": "/beɪk/",
+      "example": {
+        "en": "My mum bakes bread at the weekend.",
+        "uk": "Моя мама пече хліб на вихідних."
+      }
+    },
+    {
+      "id": "chop-verb",
+      "word": "chop",
+      "partOfSpeech": "verb",
+      "translation": "нарізати (шматочками)",
+      "ipa": "/tʃɒp/",
+      "example": {
+        "en": "He is chopping the carrots.",
+        "uk": "Він нарізає моркву."
+      }
+    },
+    {
+      "id": "mix-verb",
+      "word": "mix",
+      "partOfSpeech": "verb",
+      "translation": "змішувати",
+      "ipa": "/mɪks/",
+      "example": {
+        "en": "Mix the flour and the milk.",
+        "uk": "Змішай борошно з молоком."
+      }
+    },
+    {
+      "id": "add-verb",
+      "word": "add",
+      "partOfSpeech": "verb",
+      "translation": "додавати",
+      "ipa": "/æd/",
+      "example": {
+        "en": "Add some salt to the soup.",
+        "uk": "Додай трохи солі в суп."
+      }
+    },
+    {
+      "id": "pour-verb",
+      "word": "pour",
+      "partOfSpeech": "verb",
+      "translation": "наливати",
+      "ipa": "/pɔː/",
+      "example": {
+        "en": "Can you pour me some water?",
+        "uk": "Наллєш мені води?"
+      }
+    },
+    {
+      "id": "oven-noun",
+      "word": "oven",
+      "partOfSpeech": "noun",
+      "translation": "духовка",
+      "ipa": "/ˈʌv.ən/",
+      "example": {
+        "en": "The pizza is in the oven.",
+        "uk": "Піца в духовці."
+      }
+    },
+    {
+      "id": "frying-pan-noun",
+      "word": "frying pan",
+      "partOfSpeech": "noun",
+      "translation": "сковорідка",
+      "ipa": "/ˈfraɪ.ɪŋ ˌpæn/",
+      "example": {
+        "en": "The frying pan is very hot.",
+        "uk": "Сковорідка дуже гаряча."
+      }
+    },
+    {
+      "id": "raw-adj",
+      "word": "raw",
+      "partOfSpeech": "adj",
+      "translation": "сирий (не приготований)",
+      "ipa": "/rɔː/",
+      "example": {
+        "en": "I eat raw carrots every day.",
+        "uk": "Я щодня їм сиру моркву."
+      }
+    }
+  ],
+  "reviewWords": ["hardly-ever-adv", "cook-verb"],
+  "grammar": {
+    "topic": "Скільки? much, many, a few, a little",
+    "summary": "Щоб сказати «багато», «трохи» чи «скільки», в англійській треба знати одне: чи можна це порахувати. Навчишся ділити продукти на злічувані й незлічувані та вибирати до них правильне слово кількості.",
+    "points": [
+      {
+        "title": "Злічувані й незлічувані: an egg, flour",
+        "explanation": [
+          "Іменники в англійській діляться на дві групи. **Злічувані** можна порахувати: one egg, two eggs. **Незлічувані** — ні: це рідина, порошок, маса чи ідея: water, flour, advice.",
+          "Незлічувані не мають множини, тож **без -s** і **без a / an**: bread, а не a bread чи breads.",
+          "Дієслово з ними — в **однині**: The honey **is** on the table."
+        ],
+        "tables": [
+          {
+            "head": ["Злічувані", "Незлічувані"],
+            "rows": [
+              ["**an** apple — two apple**s**", "rice, sugar, salt, butter"],
+              ["**a** potato — five potato**es**", "water, milk, coffee, oil"],
+              ["**a** recipe — many recipe**s**", "bread, meat, cheese"],
+              ["The apples **are** fresh.", "The bread **is** fresh."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "The rice **is** ready.",
+            "uk": "Рис готовий."
+          },
+          {
+            "en": "I need **a** lemon and two tomato**es**.",
+            "uk": "Мені потрібні лимон і два помідори."
+          },
+          {
+            "en": "Your advice **was** very useful.",
+            "uk": "Твої поради були дуже корисні."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Українською можна сказати «гроші є» і «поради були» — у множині. В англійській money, advice, information, news, hair — **незлічувані**: The money **is** here."
+          },
+          {
+            "kind": "attention",
+            "text": "Слово може бути і таким, і таким: **coffee** — напій, а **a coffee** — одна чашка; **chicken** — м'ясо, а **a chicken** — курка."
+          }
+        ]
+      },
+      {
+        "title": "some, any, a lot of",
+        "explanation": [
+          "Коли точної кількості не називаємо, беремо **some** («трохи, кілька») або **any**. Обидва підходять і до злічуваних у множині, і до незлічуваних.",
+          "**some** — у ствердженнях: We have **some** eggs. **any** — у запереченнях і питаннях: We don't have **any** eggs. Do we have **any** eggs?",
+          "**a lot of** («багато») теж працює з усім: a lot of eggs, a lot of milk."
+        ],
+        "tables": [
+          {
+            "head": ["Слово", "Де вживаємо", "Приклад"],
+            "rows": [
+              ["**some**", "ствердження", "There is **some** soup in the pot."],
+              [
+                "**any**",
+                "заперечення, питання",
+                "There isn't **any** soup. Is there **any** soup?"
+              ],
+              [
+                "**some** у питанні",
+                "пропонуємо або просимо",
+                "Would you like **some** tea? Can I have **some** water?"
+              ],
+              [
+                "**a lot of**",
+                "багато, з усіма іменниками",
+                "She eats **a lot of** vegetables."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "We bought **some** pears at the market.",
+            "uk": "Ми купили на ринку груш."
+          },
+          {
+            "en": "I don't have **any** plans for today.",
+            "uk": "У мене немає жодних планів на сьогодні."
+          },
+          {
+            "en": "He puts **a lot of** pepper in his soup.",
+            "uk": "Він кладе в суп багато перцю."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "В одному реченні вистачає одного «ні»: I **don't** have **any** time або I have **no** time. I don't have no time — помилка."
+          },
+          {
+            "kind": "remember",
+            "text": "Є → some. Немає або питаємо → any. Пропонуємо гостю → some."
+          }
+        ]
+      },
+      {
+        "title": "much чи many: How much? How many?",
+        "explanation": [
+          "«Багато» і «скільки» залежать від іменника. **many** — зі злічуваними: many eggs. **much** — з незлічуваними: much milk.",
+          "Так само в питаннях: **How many** eggs…? **How much** milk…?",
+          "У ствердженнях much і many звучать книжно, там кажемо **a lot of**. А в питаннях і запереченнях much і many — звичайна річ."
+        ],
+        "tables": [
+          {
+            "head": ["Речення", "Злічувані", "Незлічувані"],
+            "rows": [
+              [
+                "Питання",
+                "How **many** plates do we need?",
+                "How **much** rice do we need?"
+              ],
+              [
+                "Заперечення",
+                "There aren't **many** plates.",
+                "There isn't **much** rice."
+              ],
+              [
+                "Ствердження",
+                "There are **a lot of** plates.",
+                "There is **a lot of** rice."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "**How many** people are coming?",
+            "uk": "Скільки людей прийде?"
+          },
+          {
+            "en": "**How much** time do we have?",
+            "uk": "Скільки в нас часу?"
+          },
+          {
+            "en": "I don't eat **much** meat.",
+            "uk": "Я їм небагато м'яса."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "Українське «багато» однакове для яблук і молока. В англійській спершу спитай себе: чи можна порахувати? Можна → many."
+          },
+          {
+            "kind": "attention",
+            "text": "money — незлічуване, хоч гроші й рахують: How **much** money, а не How many money."
+          }
+        ]
+      },
+      {
+        "title": "a few, a little — і few, little",
+        "explanation": [
+          "«Трохи» теж буває двох видів. **a few** — зі злічуваними: a few apples (кілька). **a little** — з незлічуваними: a little sugar (трохи).",
+          "А тепер тонкість: без **a** зміст стає негативним. **a few** friends — кілька друзів є, і це добре. **few** friends — друзів мало, майже немає.",
+          "Так само **a little** time — трохи часу є, а **little** time — часу обмаль. Часто перед few і little стоїть **very**."
+        ],
+        "tables": [
+          {
+            "head": ["Зміст", "Злічувані", "Незлічувані"],
+            "rows": [
+              ["трохи є, вистачить", "**a few** potatoes", "**a little** oil"],
+              [
+                "мало, бракує",
+                "(very) **few** potatoes",
+                "(very) **little** oil"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "We have **a little** time, so sit down.",
+            "uk": "У нас є трохи часу, тож сідай."
+          },
+          {
+            "en": "There is very **little** time. Hurry up!",
+            "uk": "Часу обмаль. Швидше!"
+          },
+          {
+            "en": "**A few** people came early.",
+            "uk": "Кілька людей прийшли рано."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "only завжди з a: only **a few** minutes, only **a little** salt."
+          },
+          {
+            "kind": "remember",
+            "text": "З **a** — є трохи. Без **a** — майже немає."
+          }
+        ]
+      },
+      {
+        "title": "Як порахувати незлічуване: a slice of bread",
+        "explanation": [
+          "Сказати «два хліби» не можна, але можна порахувати шматки, банки й пачки. Для цього є слова-міри: **a slice of** bread, **a jar of** honey.",
+          "Між мірою та продуктом завжди стоїть **of**. Множина — у міри, а не в продукту: two slice**s** of bread."
+        ],
+        "tables": [
+          {
+            "head": ["Міра", "Переклад", "З чим"],
+            "rows": [
+              ["**a loaf of**", "буханка", "bread"],
+              ["**a slice of**", "скибочка", "bread, cheese, lemon"],
+              ["**a piece of**", "шматок", "cake, meat, fruit, advice"],
+              ["**a jar of**", "скляна банка", "jam, honey"],
+              ["**a packet of**", "пачка", "tea, rice, biscuits"],
+              [
+                "a cup / a glass / a bottle **of**",
+                "чашка / склянка / пляшка",
+                "tea / water / oil"
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "Two slice**s** of lemon, please.",
+            "uk": "Дві скибочки лимона, будь ласка."
+          },
+          {
+            "en": "She gave me **a piece of** good advice.",
+            "uk": "Вона дала мені хорошу пораду."
+          },
+          {
+            "en": "He drinks three cup**s** of tea every morning.",
+            "uk": "Щоранку він випиває три чашки чаю."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській після міри — родовий відмінок: «банка меду». В англійській цю роль грає **of**: a jar **of** honey. Не губи його."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Слова кількості",
+      "head": ["Зміст", "Злічувані: eggs", "Незлічувані: milk"],
+      "rows": [
+        ["скільки?", "How **many** eggs?", "How **much** milk?"],
+        ["багато (ствердження)", "**a lot of** eggs", "**a lot of** milk"],
+        ["небагато (заперечення)", "not **many** eggs", "not **much** milk"],
+        ["трохи, є", "**a few** eggs", "**a little** milk"],
+        ["мало, бракує", "(very) **few** eggs", "(very) **little** milk"],
+        ["трохи, кілька", "**some** eggs", "**some** milk"],
+        ["зовсім немає", "not **any** eggs", "not **any** milk"]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "I need an information.",
+        "right": "I need **some** information.",
+        "note": "information — незлічуване: без a / an і без -s."
+      },
+      {
+        "wrong": "How many money do you have?",
+        "right": "How **much** money do you have?",
+        "note": "money — незлічуване."
+      },
+      {
+        "wrong": "The news are good.",
+        "right": "The news **is** good.",
+        "note": "news — незлічуване, хоч і закінчується на -s."
+      },
+      {
+        "wrong": "There are much apples.",
+        "right": "There are **a lot of** apples.",
+        "note": "У ствердженні — a lot of."
+      },
+      {
+        "wrong": "I don't have no milk.",
+        "right": "I don't have **any** milk.",
+        "note": "Двох заперечень в одному реченні не буває."
+      },
+      {
+        "wrong": "a packet tea",
+        "right": "a packet **of** tea",
+        "note": "Між мірою і продуктом стоїть of."
+      },
+      {
+        "wrong": "two breads",
+        "right": "two loaves **of** bread",
+        "note": "bread рахуємо буханками або скибочками."
+      }
+    ],
+    "tip": "Постав перед словом «один» і «два». Звучить природно (одне яйце, два яйця) — many і a few. Ні (одне борошно?) — much і a little."
+  },
+  "reading": {
+    "title": "Harry's first cake",
+    "text": "Harry is from England, but he lives in Lviv. He loves Ukrainian food, but he [hardly ever](hardly-ever-adv) [cooks](cook-verb). Last Saturday he decided to [bake](bake-verb) a honey cake for his girlfriend, Daria.\n\nHe found a [recipe](recipe-noun) on the internet. \"Only a few [ingredients](ingredient-noun),\" he thought. \"Easy!\" He had [a jar of](a-jar-of-phrase) [honey](honey-noun) and a lot of [flour](flour-noun), but there weren't any eggs. So he went to the shop and bought six eggs, [a packet of](a-packet-of-phrase) butter and [a loaf of](a-loaf-of-phrase) bread.\n\nFirst, Harry [mixed](mix-verb) the honey and the butter. Then he [added](add-verb) the eggs and the flour. He [poured](pour-verb) everything into a [frying pan](frying-pan-noun), put it in the [oven](oven-noun) and sat down with a book.\n\nHe was reading when he smelled something strange. The cake was black outside and [raw](raw-adj) inside!\n\nDaria arrived at seven. She looked at the cake and laughed. Then they [fried](fry-verb) some eggs, ate them with [a slice of](a-slice-of-phrase) bread and had a great evening. Now Harry buys his cakes in a café."
+  },
+  "dialogue": {
+    "title": "Soup for six",
+    "situation": "Леся готує вечерю для друзів. На кухню заходить Бен.",
+    "lines": [
+      {
+        "speaker": "Ben",
+        "text": "It smells delicious! What are you [cooking](cook-verb)?",
+        "uk": "Пахне смачно! Що ти готуєш?"
+      },
+      {
+        "speaker": "Lesia",
+        "text": "Fish soup. Do you want to help me?",
+        "uk": "Рибний суп. Хочеш мені допомогти?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "Sure! What can I do?",
+        "uk": "Звісно! Що мені робити?"
+      },
+      {
+        "speaker": "Lesia",
+        "text": "[Chop](chop-verb) the onions, please. And then [boil](boil-verb) some water.",
+        "uk": "Наріж, будь ласка, цибулю. А потім закип'яти води."
+      },
+      {
+        "speaker": "Ben",
+        "text": "OK. How many onions do we need?",
+        "uk": "Добре. Скільки цибулин нам потрібно?"
+      },
+      {
+        "speaker": "Lesia",
+        "text": "Just two. And a few potatoes.",
+        "uk": "Лише дві. І кілька картоплин."
+      },
+      {
+        "speaker": "Ben",
+        "text": "And the fish? Do we [fry](fry-verb) it first?",
+        "uk": "А риба? Спершу її смажимо?"
+      },
+      {
+        "speaker": "Lesia",
+        "text": "No, we put it in the soup [raw](raw-adj). Is there any cream left?",
+        "uk": "Ні, кладемо в суп сирою. Вершки ще залишилися?"
+      },
+      {
+        "speaker": "Ben",
+        "text": "Yes, but only a little.",
+        "uk": "Так, але зовсім трохи."
+      },
+      {
+        "speaker": "Lesia",
+        "text": "That's OK. Could you pass me the salt?",
+        "uk": "Нічого. Передай, будь ласка, сіль."
+      },
+      {
+        "speaker": "Ben",
+        "text": "Here you are. I'm so hungry! Can I try the soup now?",
+        "uk": "Тримай. Я такий голодний! Можна вже скуштувати суп?"
+      },
+      {
+        "speaker": "Lesia",
+        "text": "Not yet! But there are some sandwiches on the table. Help yourself!",
+        "uk": "Ще ні! Але на столі є бутерброди. Пригощайся!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "How much … do we need?",
+        "uk": "Скільки … нам потрібно?"
+      },
+      {
+        "en": "Is there any … left?",
+        "uk": "Ще залишилося …?"
+      },
+      {
+        "en": "Could you pass me the salt?",
+        "uk": "Передай, будь ласка, сіль."
+      },
+      {
+        "en": "It smells delicious!",
+        "uk": "Пахне смачно!"
+      },
+      {
+        "en": "Help yourself!",
+        "uk": "Пригощайся!"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш минулий урок?",
+      "instruction": "Слова про погоду, when і while. Підказка — це вибір, переклад або дієслово, яке треба поставити в потрібну форму.",
+      "items": [
+        {
+          "sentence": "I was reading ___ the phone rang.",
+          "hint": "when / while",
+          "accepted": ["when"],
+          "explanation": "the phone rang — коротка подія, тому when."
+        },
+        {
+          "sentence": "She ___ while she was dancing.",
+          "hint": "fall over",
+          "accepted": ["fell over"],
+          "explanation": "Коротка подія: fall over → fell over."
+        },
+        {
+          "sentence": "My shoes were ___ after the rain.",
+          "hint": "мокрий",
+          "accepted": ["wet"],
+          "explanation": "wet — мокрий, dry — сухий."
+        },
+        {
+          "sentence": "We ___ the garden when you called.",
+          "hint": "clean",
+          "accepted": ["were cleaning"],
+          "explanation": "Довга дія, яку перервав дзвінок: were cleaning."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "fill_gap",
+      "title": "На кухні",
+      "instruction": "Встав дієслово з банку. Кожне потрібне один раз.",
+      "bank": true,
+      "items": [
+        {
+          "sentence": "___ the onion into small pieces with a knife.",
+          "accepted": ["Chop"],
+          "explanation": "chop — нарізати шматочками."
+        },
+        {
+          "sentence": "___ the pasta in hot water for ten minutes.",
+          "accepted": ["Boil"],
+          "explanation": "boil — варити у воді."
+        },
+        {
+          "sentence": "___ the cake in the oven for half an hour.",
+          "accepted": ["Bake"],
+          "explanation": "bake — пекти в духовці."
+        },
+        {
+          "sentence": "___ the fish in a frying pan with some oil.",
+          "accepted": ["Fry"],
+          "explanation": "fry — смажити на сковорідці."
+        },
+        {
+          "sentence": "___ the milk slowly into a glass.",
+          "accepted": ["Pour"],
+          "explanation": "pour — наливати."
+        },
+        {
+          "sentence": "___ the eggs and sugar together.",
+          "accepted": ["Mix"],
+          "explanation": "mix — змішувати."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "categorize",
+      "title": "Чи можна порахувати?",
+      "instruction": "Розклади слова: злічувані чи незлічувані?",
+      "groups": [
+        {
+          "id": "c",
+          "title": "Злічувані: an egg"
+        },
+        {
+          "id": "un",
+          "title": "Незлічувані: milk"
+        }
+      ],
+      "items": [
+        {
+          "text": "flour",
+          "group": "un",
+          "explanation": "Борошно не рахуємо: some flour, a lot of flour."
+        },
+        {
+          "text": "ingredient",
+          "group": "c",
+          "explanation": "one ingredient, two ingredients."
+        },
+        {
+          "text": "honey",
+          "group": "un",
+          "explanation": "Мед не рахуємо. Рахуємо банки: two jars of honey."
+        },
+        {
+          "text": "recipe",
+          "group": "c",
+          "explanation": "one recipe, two recipes."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Much, many, some чи any?",
+      "instruction": "Вибери правильне слово.",
+      "items": [
+        {
+          "prompt": "How ___ sugar do you take in your tea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "much"
+            },
+            {
+              "id": "c",
+              "text": "few"
+            }
+          ],
+          "answer": "b",
+          "explanation": "sugar — незлічуване: How much."
+        },
+        {
+          "prompt": "There aren't ___ chairs in the kitchen: only two.",
+          "options": [
+            {
+              "id": "a",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            }
+          ],
+          "answer": "c",
+          "explanation": "chairs — злічуване, заперечення: not many."
+        },
+        {
+          "prompt": "There isn't ___ jam in this cake, only honey.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Заперечення: not any."
+        },
+        {
+          "prompt": "For breakfast I have a slice of toast with ___ butter.",
+          "options": [
+            {
+              "id": "a",
+              "text": "many"
+            },
+            {
+              "id": "b",
+              "text": "a lot of"
+            },
+            {
+              "id": "c",
+              "text": "any"
+            }
+          ],
+          "answer": "b",
+          "explanation": "butter — незлічуване, ствердження: a lot of."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "A few, a little, few чи little?",
+      "instruction": "Вибери слово з підказки й упиши його.",
+      "items": [
+        {
+          "sentence": "Add ___ salt, but not too much.",
+          "hint": "a few / a little",
+          "accepted": ["a little"],
+          "explanation": "salt — незлічуване: a little."
+        },
+        {
+          "sentence": "The soup is almost ready. Wait ___ more minutes.",
+          "hint": "a few / a little",
+          "accepted": ["a few"],
+          "explanation": "minutes — злічуване: a few."
+        },
+        {
+          "sentence": "There is very ___ milk left, so we can't make pancakes.",
+          "hint": "few / little",
+          "accepted": ["little"],
+          "explanation": "Молока майже немає, milk — незлічуване: very little."
+        },
+        {
+          "sentence": "The café was empty: very ___ people go there in winter.",
+          "hint": "few / little",
+          "accepted": ["few"],
+          "explanation": "Людей мало, people — злічуване: very few."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Додай кількість",
+      "instruction": "Перепиши речення зі словом із підказки.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "Can you buy bread?",
+          "cue": "a loaf of",
+          "accepted": ["Can you buy a loaf of bread?"],
+          "explanation": "a loaf of bread — буханка хліба."
+        },
+        {
+          "prompt": "I'd like lemon in my tea.",
+          "cue": "a slice of",
+          "accepted": ["I'd like a slice of lemon in my tea."],
+          "explanation": "a slice of lemon — скибочка лимона."
+        },
+        {
+          "prompt": "My aunt gave me jam.",
+          "cue": "a jar of",
+          "accepted": ["My aunt gave me a jar of jam."],
+          "explanation": "a jar of jam — банка варення."
+        },
+        {
+          "prompt": "She doesn't have sugar at home.",
+          "cue": "any",
+          "accepted": ["She doesn't have any sugar at home."],
+          "explanation": "Заперечення: not any."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "true_false",
+      "title": "Правда чи неправда?",
+      "instruction": "Прочитай текст і вибери: правда чи неправда.",
+      "items": [
+        {
+          "statement": "Harry often bakes cakes at home.",
+          "answer": false,
+          "explanation": "У тексті: he hardly ever cooks."
+        },
+        {
+          "statement": "The recipe had a lot of ingredients.",
+          "answer": false,
+          "explanation": "У тексті: Only a few ingredients."
+        },
+        {
+          "statement": "Harry had some honey, but he had no eggs.",
+          "answer": true,
+          "explanation": "У тексті: He had a jar of honey…, but there weren't any eggs."
+        },
+        {
+          "statement": "He put the frying pan in the oven.",
+          "answer": true,
+          "explanation": "У тексті: He poured everything into a frying pan, put it in the oven."
+        },
+        {
+          "statement": "The cake was raw outside and black inside.",
+          "answer": false,
+          "explanation": "Навпаки: black outside and raw inside."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: на кухні в Лесі",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "What is Lesia cooking?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Onion soup"
+            },
+            {
+              "id": "b",
+              "text": "Fish soup"
+            },
+            {
+              "id": "c",
+              "text": "Fried fish"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Lesia: Fish soup."
+        },
+        {
+          "prompt": "What does Ben chop?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Carrots"
+            },
+            {
+              "id": "b",
+              "text": "Fish"
+            },
+            {
+              "id": "c",
+              "text": "Onions"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Lesia: Chop the onions, please."
+        },
+        {
+          "prompt": "What do they do with the fish?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They put it in the soup raw."
+            },
+            {
+              "id": "b",
+              "text": "They fry it first."
+            },
+            {
+              "id": "c",
+              "text": "They boil it in milk."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Lesia: we put it in the soup raw."
+        },
+        {
+          "prompt": "How much cream is there?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A lot"
+            },
+            {
+              "id": "b",
+              "text": "Only a little"
+            },
+            {
+              "id": "c",
+              "text": "There isn't any."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Ben: Yes, but only a little."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "У крамниці",
+      "instruction": "Це інша розмова: покупець і продавець. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Hello! Can I help you?",
+            "Yes, please. I'd like a loaf of bread and a packet of tea.",
+            "Of course. Anything else?",
+            "Yes, a piece of cheese, please.",
+            "How much would you like?",
+            "Just a little, for two sandwiches."
+          ],
+          "explanation": "cheese — незлічуване, тому How much, а у відповіді — a little."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Змішай борошно й цукор, а потім додай трохи молока.",
+          "accepted": [
+            "Mix flour and sugar and then add a little milk.",
+            "Mix flour and sugar and then add some milk.",
+            "Mix flour and sugar and then add a bit of milk.",
+            "Mix flour and sugar then add a little milk.",
+            "Mix flour and sugar then add some milk.",
+            "Mix flour and sugar then add a bit of milk.",
+            "Mix flour and sugar and add a little milk.",
+            "Mix flour and sugar and add some milk.",
+            "Mix flour and sugar and add a bit of milk.",
+            "Mix flour and the sugar and then add a little milk.",
+            "Mix flour and the sugar and then add some milk.",
+            "Mix flour and the sugar and then add a bit of milk.",
+            "Mix flour and the sugar then add a little milk.",
+            "Mix flour and the sugar then add some milk.",
+            "Mix flour and the sugar then add a bit of milk.",
+            "Mix flour and the sugar and add a little milk.",
+            "Mix flour and the sugar and add some milk.",
+            "Mix flour and the sugar and add a bit of milk.",
+            "Mix the flour and sugar and then add a little milk.",
+            "Mix the flour and sugar and then add some milk.",
+            "Mix the flour and sugar and then add a bit of milk.",
+            "Mix the flour and sugar then add a little milk.",
+            "Mix the flour and sugar then add some milk.",
+            "Mix the flour and sugar then add a bit of milk.",
+            "Mix the flour and sugar and add a little milk.",
+            "Mix the flour and sugar and add some milk.",
+            "Mix the flour and sugar and add a bit of milk.",
+            "Mix the flour and the sugar and then add a little milk.",
+            "Mix the flour and the sugar and then add some milk.",
+            "Mix the flour and the sugar and then add a bit of milk.",
+            "Mix the flour and the sugar then add a little milk.",
+            "Mix the flour and the sugar then add some milk.",
+            "Mix the flour and the sugar then add a bit of milk.",
+            "Mix the flour and the sugar and add a little milk.",
+            "Mix the flour and the sugar and add some milk.",
+            "Mix the flour and the sugar and add a bit of milk.",
+            "Mix flour with sugar and then add a little milk.",
+            "Mix flour with sugar and then add some milk.",
+            "Mix flour with sugar and then add a bit of milk.",
+            "Mix flour with sugar then add a little milk.",
+            "Mix flour with sugar then add some milk.",
+            "Mix flour with sugar then add a bit of milk.",
+            "Mix flour with sugar and add a little milk.",
+            "Mix flour with sugar and add some milk.",
+            "Mix flour with sugar and add a bit of milk.",
+            "Mix flour with the sugar and then add a little milk.",
+            "Mix flour with the sugar and then add some milk.",
+            "Mix flour with the sugar and then add a bit of milk.",
+            "Mix flour with the sugar then add a little milk.",
+            "Mix flour with the sugar then add some milk.",
+            "Mix flour with the sugar then add a bit of milk.",
+            "Mix flour with the sugar and add a little milk.",
+            "Mix flour with the sugar and add some milk.",
+            "Mix flour with the sugar and add a bit of milk.",
+            "Mix the flour with sugar and then add a little milk.",
+            "Mix the flour with sugar and then add some milk.",
+            "Mix the flour with sugar and then add a bit of milk.",
+            "Mix the flour with sugar then add a little milk.",
+            "Mix the flour with sugar then add some milk.",
+            "Mix the flour with sugar then add a bit of milk.",
+            "Mix the flour with sugar and add a little milk.",
+            "Mix the flour with sugar and add some milk.",
+            "Mix the flour with sugar and add a bit of milk.",
+            "Mix the flour with the sugar and then add a little milk.",
+            "Mix the flour with the sugar and then add some milk.",
+            "Mix the flour with the sugar and then add a bit of milk.",
+            "Mix the flour with the sugar then add a little milk.",
+            "Mix the flour with the sugar then add some milk.",
+            "Mix the flour with the sugar then add a bit of milk.",
+            "Mix the flour with the sugar and add a little milk.",
+            "Mix the flour with the sugar and add some milk.",
+            "Mix the flour with the sugar and add a bit of milk."
+          ],
+          "explanation": "milk — незлічуване: a little або some milk."
+        },
+        {
+          "prompt": "Налий мені склянку води, будь ласка.",
+          "accepted": [
+            "Pour me a glass of water, please.",
+            "Please pour me a glass of water.",
+            "Pour a glass of water for me, please."
+          ],
+          "explanation": "Між мірою і напоєм — of: a glass of water."
+        },
+        {
+          "prompt": "На столі шматок торта й пачка чаю.",
+          "accepted": [
+            "There is a piece of cake and a packet of tea on the table.",
+            "There is a slice of cake and a packet of tea on the table.",
+            "There are a piece of cake and a packet of tea on the table.",
+            "There are a slice of cake and a packet of tea on the table.",
+            "On the table there is a piece of cake and a packet of tea.",
+            "On the table there is a slice of cake and a packet of tea.",
+            "On the table there are a piece of cake and a packet of tea.",
+            "On the table there are a slice of cake and a packet of tea.",
+            "There is a piece of cake and a pack of tea on the table.",
+            "On the table there is a piece of cake and a pack of tea.",
+            "A piece of cake and a packet of tea are on the table.",
+            "There is a slice of cake and a pack of tea on the table.",
+            "On the table there is a slice of cake and a pack of tea.",
+            "A slice of cake and a packet of tea are on the table."
+          ],
+          "explanation": "Що десь є — починаємо з There is. a piece of cake, a packet of tea."
+        },
+        {
+          "prompt": "У нас є банка меду, але немає хліба.",
+          "accepted": [
+            "We have a jar of honey, but we don't have any bread.",
+            "We have got a jar of honey, but we don't have any bread.",
+            "We have a jar of honey, but we haven't got any bread.",
+            "We have got a jar of honey, but we haven't got any bread.",
+            "We have a jar of honey but no bread.",
+            "We have got a jar of honey but no bread.",
+            "We have a jar of honey, but we have no bread.",
+            "We have got a jar of honey, but we have no bread.",
+            "We have a jar of honey, but there isn't any bread.",
+            "We have a jar of honey, but there is no bread.",
+            "We have got a jar of honey, but there isn't any bread.",
+            "We have got a jar of honey, but there is no bread.",
+            "There is a jar of honey, but there isn't any bread.",
+            "There is a jar of honey, but there is no bread.",
+            "We have a jar of honey, but we don't have bread."
+          ],
+          "explanation": "Є — a jar of honey, немає — not any bread."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "I'm hungry, but there is very ___ food in the fridge.",
+          "options": [
+            {
+              "id": "a",
+              "text": "few"
+            },
+            {
+              "id": "b",
+              "text": "little"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            }
+          ],
+          "answer": "b",
+          "explanation": "food — незлічуване, їжі майже немає: very little."
+        },
+        {
+          "prompt": "Don't eat that chicken! It's still ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "raw"
+            },
+            {
+              "id": "b",
+              "text": "ready"
+            },
+            {
+              "id": "c",
+              "text": "baked"
+            }
+          ],
+          "answer": "a",
+          "explanation": "raw — сирий, не приготований."
+        },
+        {
+          "prompt": "How ___ spoons do we need for six people?",
+          "options": [
+            {
+              "id": "a",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "text": "little"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            }
+          ],
+          "answer": "c",
+          "explanation": "spoons — злічуване: How many."
+        },
+        {
+          "prompt": "Could you give me ___ advice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "an"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "text": "many"
+            }
+          ],
+          "answer": "b",
+          "explanation": "advice — незлічуване, а в проханні беремо some."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав слово",
+      "instruction": "Упиши слово з підказки в правильній формі.",
+      "items": [
+        {
+          "sentence": "We have ___ apples, so we can make a pie.",
+          "hint": "a few / a little",
+          "accepted": ["a few"],
+          "explanation": "apples — злічуване: a few."
+        },
+        {
+          "sentence": "We can't sit down: there aren't ___ free chairs.",
+          "hint": "some / any",
+          "accepted": ["any"],
+          "explanation": "Заперечення: not any."
+        },
+        {
+          "sentence": "The information on this page ___ very old.",
+          "hint": "be, теперішній час",
+          "accepted": ["is"],
+          "explanation": "information — незлічуване, тому is."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Скільки в тебе грошей?",
+          "accepted": [
+            "How much money do you have?",
+            "How much money have you got?"
+          ],
+          "explanation": "money — незлічуване: How much."
+        },
+        {
+          "prompt": "Я п'ю багато води.",
+          "accepted": ["I drink a lot of water.", "I drink lots of water."],
+          "explanation": "Ствердження: a lot of water."
+        },
+        {
+          "prompt": "У цьому рецепті немає цукру.",
+          "accepted": [
+            "There isn't any sugar in this recipe.",
+            "There is no sugar in this recipe.",
+            "This recipe has no sugar.",
+            "This recipe doesn't have any sugar.",
+            "This recipe hasn't got any sugar.",
+            "In this recipe there isn't any sugar.",
+            "In this recipe there is no sugar.",
+            "There isn't sugar in this recipe."
+          ],
+          "explanation": "sugar — незлічуване, тому There isn't any sugar."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Що є у твоєму холодильнику?",
+          "starter": "In my fridge there is some … and there are a few …",
+          "sample": "In my fridge there is some cheese and there are a few eggs.",
+          "explanation": "some cheese — незлічуване, a few eggs — злічуване."
+        },
+        {
+          "prompt": "Чого ти їси багато, а чого мало?",
+          "starter": "I eat a lot of …, but I don't eat much …",
+          "sample": "I eat a lot of vegetables, but I don't eat much meat."
+        },
+        {
+          "prompt": "Скільки чашок чаю чи кави ти п'єш на день?",
+          "starter": "I drink … cups of …",
+          "sample": "I drink three cups of coffee a day."
+        },
+        {
+          "prompt": "Як ти готуєш свою улюблену страву? Назви 2–3 кроки.",
+          "starter": "First, I … Then I …",
+          "sample": "First, I chop some tomatoes and an onion. Then I fry them with a few eggs."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "Some чи any у розмові",
+      "instruction": "Пропонуємо або просимо — some. Дізнаємося, чи є, — any. Після hardly і without — теж any.",
+      "items": [
+        {
+          "prompt": "Would you like ___ cake with your tea?",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Пропонуємо гостю: some."
+        },
+        {
+          "prompt": "Do you have ___ brothers or sisters?",
+          "options": [
+            {
+              "id": "a",
+              "text": "any"
+            },
+            {
+              "id": "b",
+              "text": "some"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Дізнаємося, чи є: any."
+        },
+        {
+          "prompt": "A black coffee without ___ sugar, please.",
+          "options": [
+            {
+              "id": "a",
+              "text": "some"
+            },
+            {
+              "id": "b",
+              "text": "any"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Після without — any."
+        },
+        {
+          "prompt": "Can I have ___ water, please?",
+          "options": [
+            {
+              "id": "a",
+              "text": "some"
+            },
+            {
+              "id": "b",
+              "text": "any"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Просимо: some."
+        },
+        {
+          "prompt": "It's very quiet here: there is hardly ___ noise.",
+          "options": [
+            {
+              "id": "a",
+              "text": "some"
+            },
+            {
+              "id": "b",
+              "text": "any"
+            }
+          ],
+          "answer": "b",
+          "explanation": "hardly any — майже немає."
+        }
+      ]
+    }
+  ]
+}

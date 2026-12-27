@@ -1,0 +1,1549 @@
+{
+  "id": "a2-u01-l04",
+  "level": "A2",
+  "unit": 1,
+  "lesson": 4,
+  "title": "Подорожі та відпустка",
+  "intro": "Після уроку ти зможеш розповісти про поїздку: де зупинявся, що бачив і що саме відбувалося в певний момент.",
+  "minutes": 55,
+  "goals": [
+    "Розповісти про відпустку: book a room, pack, check in, go sightseeing.",
+    "Сказати, що відбувалося в певний момент: At eight I was packing.",
+    "Поставити питання й заперечення: What were you doing? I wasn't sleeping.",
+    "Описати тло історії: The sun was shining.",
+    "Відрізнити процес від результату: I was packing — I packed."
+  ],
+  "studyTip": "Згадай учорашній день і назви три моменти: At nine I was…, at two I was…, at eight I was… Це найшвидший спосіб звикнути до Past Continuous.",
+  "warmUp": {
+    "questions": [
+      {
+        "en": "Do you like travelling?",
+        "uk": "Ти любиш подорожувати?"
+      },
+      {
+        "en": "Where did you go last summer?",
+        "uk": "Куди ти їздив минулого літа?"
+      },
+      {
+        "en": "What do you always take with you?",
+        "uk": "Що ти завжди береш із собою?"
+      }
+    ]
+  },
+  "newWords": [
+    {
+      "id": "go-on-holiday-phrase",
+      "word": "go on holiday",
+      "partOfSpeech": "phrase",
+      "translation": "їхати у відпустку",
+      "ipa": "/ˌɡəʊ ɒn ˈhɒl.ə.deɪ/",
+      "example": {
+        "en": "We're going on holiday in July.",
+        "uk": "У липні ми їдемо у відпустку."
+      }
+    },
+    {
+      "id": "abroad-adv",
+      "word": "abroad",
+      "partOfSpeech": "adv",
+      "translation": "за кордоном; за кордон",
+      "ipa": "/əˈbrɔːd/",
+      "example": {
+        "en": "They live abroad.",
+        "uk": "Вони живуть за кордоном."
+      }
+    },
+    {
+      "id": "trip-noun",
+      "word": "trip",
+      "partOfSpeech": "noun",
+      "translation": "поїздка",
+      "ipa": "/trɪp/",
+      "example": {
+        "en": "Have a good trip!",
+        "uk": "Гарної поїздки!"
+      }
+    },
+    {
+      "id": "journey-noun",
+      "word": "journey",
+      "partOfSpeech": "noun",
+      "translation": "подорож, поїздка",
+      "ipa": "/ˈdʒɜː.ni/",
+      "example": {
+        "en": "The journey took five hours.",
+        "uk": "Поїздка тривала п'ять годин."
+      }
+    },
+    {
+      "id": "flight-noun",
+      "word": "flight",
+      "partOfSpeech": "noun",
+      "translation": "рейс, політ",
+      "ipa": "/flaɪt/",
+      "example": {
+        "en": "Our flight is at ten in the evening.",
+        "uk": "Наш рейс о десятій вечора."
+      }
+    },
+    {
+      "id": "passport-noun",
+      "word": "passport",
+      "partOfSpeech": "noun",
+      "translation": "паспорт",
+      "ipa": "/ˈpɑːs.pɔːt/",
+      "example": {
+        "en": "I keep my passport in my bag.",
+        "uk": "Я тримаю паспорт у сумці."
+      }
+    },
+    {
+      "id": "suitcase-noun",
+      "word": "suitcase",
+      "partOfSpeech": "noun",
+      "translation": "валіза",
+      "ipa": "/ˈsuːt.keɪs/",
+      "example": {
+        "en": "My suitcase is too heavy.",
+        "uk": "Моя валіза заважка."
+      }
+    },
+    {
+      "id": "pack-verb",
+      "word": "pack",
+      "partOfSpeech": "verb",
+      "translation": "пакувати, складати речі",
+      "ipa": "/pæk/",
+      "example": {
+        "en": "I always pack my bag in the morning.",
+        "uk": "Я завжди складаю сумку вранці."
+      }
+    },
+    {
+      "id": "book-verb",
+      "word": "book",
+      "partOfSpeech": "verb",
+      "translation": "бронювати",
+      "ipa": "/bʊk/",
+      "example": {
+        "en": "I booked a room for two nights.",
+        "uk": "Я забронював номер на дві ночі."
+      }
+    },
+    {
+      "id": "reception-noun",
+      "word": "reception",
+      "partOfSpeech": "noun",
+      "translation": "рецепція",
+      "ipa": "/rɪˈsep.ʃən/",
+      "example": {
+        "en": "Leave your key at reception.",
+        "uk": "Залиш ключ на рецепції."
+      }
+    },
+    {
+      "id": "check-in-verb",
+      "word": "check in",
+      "partOfSpeech": "verb",
+      "translation": "реєструватися (на рейс), заселятися (в готель)",
+      "ipa": "/ˌtʃek ˈɪn/",
+      "example": {
+        "en": "We need to check in two hours before the flight.",
+        "uk": "Треба зареєструватися за дві години до рейсу."
+      }
+    },
+    {
+      "id": "check-out-verb",
+      "word": "check out",
+      "partOfSpeech": "verb",
+      "translation": "виселятися (з готелю)",
+      "ipa": "/ˌtʃek ˈaʊt/",
+      "example": {
+        "en": "We checked out at ten.",
+        "uk": "Ми виселилися о десятій."
+      },
+      "note": "Звідки — з of: check out of the hotel."
+    },
+    {
+      "id": "tourist-noun",
+      "word": "tourist",
+      "partOfSpeech": "noun",
+      "translation": "турист, туристка",
+      "ipa": "/ˈtʊə.rɪst/",
+      "example": {
+        "en": "There are too many tourists in August.",
+        "uk": "У серпні забагато туристів."
+      }
+    },
+    {
+      "id": "go-sightseeing-phrase",
+      "word": "go sightseeing",
+      "partOfSpeech": "phrase",
+      "translation": "оглядати визначні місця",
+      "ipa": "/ˌɡəʊ ˈsaɪtˌsiː.ɪŋ/",
+      "example": {
+        "en": "We went sightseeing on the first day.",
+        "uk": "Першого дня ми оглядали визначні місця."
+      }
+    },
+    {
+      "id": "take-a-photo-phrase",
+      "word": "take a photo",
+      "partOfSpeech": "phrase",
+      "translation": "фотографувати",
+      "ipa": "/ˌteɪk ə ˈfəʊ.təʊ/",
+      "example": {
+        "en": "Can you take a photo of us?",
+        "uk": "Можеш нас сфотографувати?"
+      },
+      "note": "Кажемо take a photo, а не «make a photo»."
+    },
+    {
+      "id": "view-noun",
+      "word": "view",
+      "partOfSpeech": "noun",
+      "translation": "краєвид, вид",
+      "ipa": "/vjuː/",
+      "example": {
+        "en": "The view from the mountain was beautiful.",
+        "uk": "Краєвид із гори був чудовий."
+      }
+    },
+    {
+      "id": "souvenir-noun",
+      "word": "souvenir",
+      "partOfSpeech": "noun",
+      "translation": "сувенір",
+      "ipa": "/ˌsuː.vənˈɪə/",
+      "example": {
+        "en": "I bought a small souvenir for my mum.",
+        "uk": "Я купив маленький сувенір для мами."
+      },
+      "note": "Наголос на останньому складі: souveNIR."
+    },
+    {
+      "id": "sunbathe-verb",
+      "word": "sunbathe",
+      "partOfSpeech": "verb",
+      "translation": "засмагати",
+      "ipa": "/ˈsʌn.beɪð/",
+      "example": {
+        "en": "She loves to sunbathe by the pool.",
+        "uk": "Вона любить засмагати біля басейну."
+      }
+    },
+    {
+      "id": "local-adj",
+      "word": "local",
+      "partOfSpeech": "adj",
+      "translation": "місцевий",
+      "ipa": "/ˈləʊ.kəl/",
+      "example": {
+        "en": "We buy bread at the local bakery.",
+        "uk": "Ми купуємо хліб у місцевій пекарні."
+      }
+    },
+    {
+      "id": "crowded-adj",
+      "word": "crowded",
+      "partOfSpeech": "adj",
+      "translation": "переповнений, людний",
+      "ipa": "/ˈkraʊ.dɪd/",
+      "example": {
+        "en": "The buses are crowded in the morning.",
+        "uk": "Уранці автобуси переповнені."
+      }
+    }
+  ],
+  "reviewWords": ["friendly-adj", "honest-adj"],
+  "grammar": {
+    "topic": "Past Continuous: що відбувалося в той момент",
+    "summary": "Past Simple розповідає, що сталося. Past Continuous показує, що саме відбувалося в певний момент: о восьмій, опівночі, коли світило сонце. Нового тут мало: was / were ти знаєш з минулого уроку, а -ing — з Present Continuous.",
+    "points": [
+      {
+        "title": "Коли вживаємо Past Continuous",
+        "explanation": [
+          "Past Continuous показує дію **в процесі** в певний момент минулого. Уяви, що ти поставив відео на паузу: що саме відбувалося в цю секунду?",
+          "At eight o'clock I **was having** dinner — о восьмій я саме вечеряв. Почав раніше, закінчив пізніше, а о восьмій був посеред вечері.",
+          "Момент зазвичай названо: **at eight o'clock**, **at that moment**, **this time last year**."
+        ],
+        "tables": [
+          {
+            "head": ["Слова-підказки", "Переклад", "Приклад"],
+            "rows": [
+              [
+                "**at** six o'clock yesterday",
+                "учора о шостій",
+                "**At six** yesterday I was driving home."
+              ],
+              [
+                "at midnight, at noon",
+                "опівночі, опівдні",
+                "At noon we were still working."
+              ],
+              [
+                "**at that moment**",
+                "у той момент",
+                "At that moment he was talking to me."
+              ],
+              [
+                "**this time** last week",
+                "минулого тижня в цей час",
+                "This time last week we were flying to Rome."
+              ],
+              [
+                "all morning, all day",
+                "весь ранок, весь день",
+                "She was reading all day."
+              ]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "At ten last night I **was reading** in bed.",
+            "uk": "Учора о десятій вечора я читав у ліжку."
+          },
+          {
+            "en": "This time last summer they **were travelling** around Italy.",
+            "uk": "Торік улітку в цей час вони подорожували Італією."
+          },
+          {
+            "en": "We **were waiting** for a taxi at that moment.",
+            "uk": "У той момент ми чекали на таксі."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській це часто слово «саме»: «я саме вечеряв», «ми саме пакувалися». Якщо «саме» пасує — швидше за все, потрібен Past Continuous."
+          },
+          {
+            "kind": "remember",
+            "text": "Момент у минулому + дія посередині → was / were + -ing."
+          }
+        ]
+      },
+      {
+        "title": "Ствердження: was / were + -ing",
+        "explanation": [
+          "Обидві частини ти вже знаєш. Перша — **was** або **were**, як в уроці про минуле. Друга — дієслово з **-ing**, як у Present Continuous.",
+          "Тобто беремо I **am** working і переносимо am у минуле: I **was** working.",
+          "Правопис -ing такий самий: make → mak**ing**, sit → si**tting**, lie → l**ying**."
+        ],
+        "tables": [
+          {
+            "head": ["Хто", "was / were", "Дієслово + -ing"],
+            "rows": [
+              ["I / he / she / it", "**was**", "She **was working**."],
+              ["you / we / they", "**were**", "They **were working**."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "My son **was making** a sandwich.",
+            "uk": "Мій син робив бутерброд."
+          },
+          {
+            "en": "We **were sitting** near the window.",
+            "uk": "Ми сиділи біля вікна."
+          },
+          {
+            "en": "It **was raining** all morning.",
+            "uk": "Увесь ранок ішов дощ."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Не губи was / were: She working at six — помилка. Правильно: She **was** working at six."
+          },
+          {
+            "kind": "remember",
+            "text": "people — це «вони», тому people **were** waiting. А everybody — «він», тому everybody **was** waiting."
+          }
+        ]
+      },
+      {
+        "title": "Заперечення й питання: wasn't, Were you…?",
+        "explanation": [
+          "Допоміжне слово вже є — це was / were. Тому did тут **не потрібне**.",
+          "Заперечення: додаємо not — **wasn't**, **weren't**. Питання: ставимо **Was** / **Were** на початок.",
+          "Коротка відповідь — теж з was / were: Yes, I **was**. / No, they **weren't**."
+        ],
+        "tables": [
+          {
+            "head": ["Хто", "Заперечення", "Питання"],
+            "rows": [
+              [
+                "I / he / she / it",
+                "He **wasn't** listening.",
+                "**Was** he listening?"
+              ],
+              [
+                "you / we / they",
+                "They **weren't** listening.",
+                "**Were** they listening?"
+              ],
+              ["з питальним словом", "—", "What **were** you doing?"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "I **wasn't driving** fast.",
+            "uk": "Я не їхав швидко."
+          },
+          {
+            "en": "**Were** you **working** at seven? — No, I **wasn't**.",
+            "uk": "Ти працював о сьомій? — Ні."
+          },
+          {
+            "en": "Where **was** she **going** with that big bag?",
+            "uk": "Куди вона йшла з тією великою сумкою?"
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Did you working? — помилка. З -ing потрібне was / were: **Were** you work**ing**?"
+          },
+          {
+            "kind": "remember",
+            "text": "What **were** you doing? — найкорисніше питання цього уроку. Вивчи його цілком."
+          }
+        ]
+      },
+      {
+        "title": "Тло для історії",
+        "explanation": [
+          "Коли розповідаємо історію, спершу малюємо картину: яка була погода, хто що робив. Для цього теж беремо Past Continuous.",
+          "The sun **was shining**. Children **were playing**. Це ще не події, а **тло**: слухач бачить місце й настрій.",
+          "А потім подія рухає історію вперед — і вона вже в Past Simple: Then a dog **ran** out of the house."
+        ],
+        "tables": [
+          {
+            "head": ["Частина історії", "Час", "Приклад"],
+            "rows": [
+              [
+                "тло: що було навколо",
+                "Past Continuous",
+                "It **was snowing**. Music **was playing**."
+              ],
+              ["події: що сталося", "Past Simple", "Then the door **opened**."]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "The wind **was blowing**, and nobody **was walking** in the park.",
+            "uk": "Дув вітер, і в парку ніхто не гуляв."
+          },
+          {
+            "en": "People **were laughing** and dancing. Then the music **stopped**.",
+            "uk": "Люди сміялися й танцювали. Потім музика стихла."
+          },
+          {
+            "en": "A woman **was singing** in the kitchen.",
+            "uk": "На кухні співала жінка."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "ukrainian",
+            "text": "В українській тло і події теж різні: «світило сонце» (недоконаний вид) і «собака вибіг» (доконаний). Що світило, грало, йшло — Past Continuous."
+          }
+        ]
+      },
+      {
+        "title": "Процес чи результат: I was packing чи I packed",
+        "explanation": [
+          "Порівняй: I **was packing** at nine — я був у процесі, може, й не закінчив. I **packed** my things — я все склав, справу зроблено.",
+          "Кілька подій одна за одною — завжди Past Simple: I **got** up, **had** coffee and **left**.",
+          "І правило з другого уроку працює й тут: дієслова стану (know, like, want, need) **не вживаємо** з -ing. I **knew** him, а не I was knowing him."
+        ],
+        "tables": [
+          {
+            "head": ["Питання", "Past Simple", "Past Continuous"],
+            "rows": [
+              ["Що показує?", "завершену дію", "дію в процесі"],
+              [
+                "Приклад",
+                "I **wrote** the letter. (готово)",
+                "I **was writing** the letter. (ще писав)"
+              ],
+              [
+                "Коли?",
+                "yesterday, last week",
+                "at six yesterday, at that moment"
+              ],
+              ["Дієслова стану", "I **wanted** tea.", "не вживаємо"]
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "en": "She **was painting** the door all day.",
+            "uk": "Вона цілий день фарбувала двері."
+          },
+          {
+            "en": "She **painted** the door and went home.",
+            "uk": "Вона пофарбувала двері й пішла додому."
+          },
+          {
+            "en": "We **needed** a break at that moment.",
+            "uk": "У той момент нам потрібна була перерва."
+          }
+        ],
+        "notes": [
+          {
+            "kind": "attention",
+            "text": "Українське «я писав листа» може бути і I was writing, і I wrote. Дивись, що важливо: процес у певний момент чи просто факт, що це було."
+          },
+          {
+            "kind": "remember",
+            "text": "Процес → was / were + -ing. Готово або факт → Past Simple. know, want, need → лише Past Simple."
+          }
+        ]
+      }
+    ],
+    "cheatSheet": {
+      "caption": "Past Simple і Past Continuous поруч",
+      "head": ["Що", "Past Simple", "Past Continuous"],
+      "rows": [
+        ["Коли", "завершена дія, події по черзі", "дія в процесі, тло історії"],
+        [
+          "Ствердження",
+          "She work**ed**. / She **went**.",
+          "She **was working**."
+        ],
+        ["Заперечення", "She **didn't work**.", "She **wasn't working**."],
+        ["Питання", "**Did** she **work**?", "**Was** she **working**?"],
+        [
+          "Коротка відповідь",
+          "Yes, she **did**. / No, she **didn't**.",
+          "Yes, she **was**. / No, she **wasn't**."
+        ],
+        [
+          "Слова-підказки",
+          "yesterday, last week, ago",
+          "at six yesterday, at that moment, this time last year"
+        ],
+        ["Дієслова стану", "I **knew**, I **wanted**", "не вживаємо з -ing"]
+      ]
+    },
+    "commonMistakes": [
+      {
+        "wrong": "I working at six yesterday.",
+        "right": "I **was** working at six yesterday.",
+        "note": "Без was / were речення не працює."
+      },
+      {
+        "wrong": "They was waiting.",
+        "right": "They **were** waiting.",
+        "note": "they, we, you → were."
+      },
+      {
+        "wrong": "Did you sleeping?",
+        "right": "**Were** you sleeping?",
+        "note": "З -ing питаємо через was / were."
+      },
+      {
+        "wrong": "He didn't listening.",
+        "right": "He **wasn't** listening.",
+        "note": "Заперечення з -ing — wasn't / weren't."
+      },
+      {
+        "wrong": "I was knowing the way.",
+        "right": "I **knew** the way.",
+        "note": "know — дієслово стану, тому без -ing."
+      },
+      {
+        "wrong": "She was siting on a bench.",
+        "right": "She was si**tting** on a bench.",
+        "note": "sit → sitting: t подвоюємо."
+      },
+      {
+        "wrong": "I was getting up, was having breakfast and was going out.",
+        "right": "I **got** up, **had** breakfast and **went** out.",
+        "note": "Події одна за одною — Past Simple."
+      }
+    ],
+    "tip": "Спитай себе: дія на той момент ще тривала чи вже закінчилася? Тривала — was / were + -ing. Закінчилася — Past Simple."
+  },
+  "reading": {
+    "title": "A story from Lisbon",
+    "text": "Last September my friend Marta and I [went on holiday](go-on-holiday-phrase) to Portugal. It was our first [trip](trip-noun) [abroad](abroad-adv) together.\n\nOur [flight](flight-noun) was at six in the morning, so at four o'clock we were already standing in the airport. I was looking for my [passport](passport-noun), and Marta was sleeping on her [suitcase](suitcase-noun)!\n\nWe stayed in a small hotel near the beach. The [view](view-noun) from our window was beautiful: the sun was shining and children were playing in the sand.\n\nOn the second day we [went sightseeing](go-sightseeing-phrase) in the old town. It was [crowded](crowded-adj): [tourists](tourist-noun) were eating ice cream, and a [local](local-adj) musician was singing. We stopped to [take a photo](take-a-photo-phrase).\n\nThen I looked at my bag. It was open, and my money wasn't there! But an old man was standing behind us. He was holding my money and smiling. \"Is this yours?\" he asked. What an [honest](honest-adj) man!\n\nWe [checked out](check-out-verb) on Sunday. I didn't buy any [souvenirs](souvenir-noun), but I came home with a great story."
+  },
+  "dialogue": {
+    "title": "Back from holiday",
+    "situation": "Люсі зустрічає колегу Дмитра в офісі. Він щойно повернувся з відпустки.",
+    "lines": [
+      {
+        "speaker": "Lucy",
+        "text": "Hi, Dmytro! I called you on Friday evening. What were you doing?",
+        "uk": "Привіт, Дмитре! Я дзвонила тобі в п'ятницю ввечері. Що ти робив?"
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "Sorry! At that time we were flying home from Croatia.",
+        "uk": "Вибач! У той час ми летіли додому з Хорватії."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "Oh, nice! Where did you stay?",
+        "uk": "О, чудово! Де ви зупинялися?"
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "In a small family hotel by the sea. The owners were [local](local-adj) people, very [friendly](friendly-adj).",
+        "uk": "У маленькому сімейному готелі біля моря. Власники — місцеві, дуже привітні."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "And were you [sunbathing](sunbathe-verb) all day?",
+        "uk": "І ви цілими днями засмагали?"
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "No, we weren't! It was raining for the first two days, so we were playing cards in the hotel.",
+        "uk": "Ні! Перші два дні йшов дощ, тож ми грали в карти в готелі."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "Oh no! And then?",
+        "uk": "Ой! А потім?"
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "Then the sun came out. We took a boat [trip](trip-noun) to an island.",
+        "uk": "Потім вийшло сонце. Ми поїхали човном на острів."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "Was it expensive?",
+        "uk": "Це було дорого?"
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "A bit, but it was worth it. What a beautiful [view](view-noun)!",
+        "uk": "Трохи, але воно було того варте. Який гарний краєвид!"
+      },
+      {
+        "speaker": "Lucy",
+        "text": "So you had a great time.",
+        "uk": "Отже, ви чудово провели час."
+      },
+      {
+        "speaker": "Dmytro",
+        "text": "We did. But the [journey](journey-noun) home was terrible: we waited at the airport for seven hours!",
+        "uk": "Так. Але дорога додому була жахлива: ми сім годин чекали в аеропорту!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Where did you stay?",
+        "uk": "Де ви зупинялися?"
+      },
+      {
+        "en": "We had a great time.",
+        "uk": "Ми чудово провели час."
+      },
+      {
+        "en": "It was worth it.",
+        "uk": "Воно було того варте."
+      },
+      {
+        "en": "I'd like to check in, please.",
+        "uk": "Я б хотів заселитися."
+      },
+      {
+        "en": "What a beautiful view!",
+        "uk": "Який гарний краєвид!"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "section": "review",
+      "type": "fill_gap",
+      "title": "Пам'ятаєш урок 3?",
+      "instruction": "Слова й Past Simple з минулого уроку. Підказка — це переклад або дієслово, яке треба поставити в потрібну форму.",
+      "items": [
+        {
+          "sentence": "My grandmother ___ in Odesa.",
+          "hint": "be born",
+          "accepted": ["was born"],
+          "explanation": "be born — з was / were: she was born."
+        },
+        {
+          "sentence": "I ___ your keys under the sofa yesterday.",
+          "hint": "find",
+          "accepted": ["found"],
+          "explanation": "find → found: неправильне дієслово."
+        },
+        {
+          "sentence": "They ___ to the meeting last Friday.",
+          "hint": "not / come",
+          "accepted": ["didn't come"],
+          "explanation": "didn't + початкова форма: come."
+        },
+        {
+          "sentence": "My sister's son is my ___.",
+          "hint": "племінник",
+          "accepted": ["nephew"],
+          "explanation": "nephew — племінник, niece — племінниця."
+        }
+      ]
+    },
+    {
+      "section": "words",
+      "type": "match",
+      "title": "У відпустці",
+      "instruction": "З'єднай початок і кінець виразу.",
+      "items": [
+        {
+          "left": "pack",
+          "right": "my suitcase",
+          "explanation": "pack — складати речі: pack a suitcase."
+        },
+        {
+          "left": "book",
+          "right": "a hotel room",
+          "explanation": "book — бронювати: book a room, book a table."
+        },
+        {
+          "left": "sunbathe",
+          "right": "on the beach",
+          "explanation": "sunbathe — засмагати."
+        },
+        {
+          "left": "check out",
+          "right": "of the hotel",
+          "explanation": "check out of — виселятися з готелю."
+        },
+        {
+          "left": "enjoy",
+          "right": "the view",
+          "explanation": "enjoy the view — милуватися краєвидом."
+        },
+        {
+          "left": "buy",
+          "right": "souvenirs for my friends",
+          "explanation": "souvenir — сувенір."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "fill_gap",
+      "title": "Що відбувалося?",
+      "instruction": "Постав дієслово в Past Continuous: was / were + -ing.",
+      "items": [
+        {
+          "sentence": "At eight yesterday evening we ___ at the hotel.",
+          "hint": "check in",
+          "accepted": ["were checking in"],
+          "explanation": "we → were. О восьмій дія була в процесі."
+        },
+        {
+          "sentence": "This time last year I ___ on a beach in Spain.",
+          "hint": "sunbathe",
+          "accepted": ["was sunbathing"],
+          "explanation": "I → was. sunbathe → sunbathing: німе -e відкидаємо."
+        },
+        {
+          "sentence": "It was a pleasant journey: the sun ___, and everyone was in a good mood.",
+          "hint": "shine",
+          "accepted": ["was shining"],
+          "explanation": "the sun = it → was. Це тло історії. shine → shining."
+        },
+        {
+          "sentence": "The airport was crowded, and people ___ to their gates.",
+          "hint": "run",
+          "accepted": ["were running"],
+          "explanation": "people = they → were. run → running: n подвоюємо."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "categorize",
+      "title": "Процес чи результат?",
+      "instruction": "Що показує речення: дія тривала чи її завершили?",
+      "groups": [
+        {
+          "id": "process",
+          "title": "Процес: ще тривало"
+        },
+        {
+          "id": "done",
+          "title": "Результат: зроблено"
+        }
+      ],
+      "items": [
+        {
+          "text": "I was packing at ten last night.",
+          "group": "process",
+          "explanation": "was packing — о десятій я був посеред справи."
+        },
+        {
+          "text": "I packed and closed the suitcase.",
+          "group": "done",
+          "explanation": "packed — речі складено, справу зроблено."
+        },
+        {
+          "text": "She booked a flight yesterday.",
+          "group": "done",
+          "explanation": "booked — квиток уже заброньовано."
+        },
+        {
+          "text": "We were booking a room at that moment.",
+          "group": "process",
+          "explanation": "were booking — у той момент саме бронювали."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "write_sentence",
+      "title": "Заперечення й питання",
+      "instruction": "Перепиши речення: зроби з нього заперечення або питання.",
+      "promptLang": "en",
+      "items": [
+        {
+          "prompt": "Dad was working yesterday morning.",
+          "cue": "заперечення",
+          "accepted": [
+            "Dad wasn't working yesterday morning.",
+            "Yesterday morning Dad wasn't working."
+          ],
+          "explanation": "was → wasn't. did тут не потрібне."
+        },
+        {
+          "prompt": "The tourist was taking a photo.",
+          "cue": "питання",
+          "accepted": ["Was the tourist taking a photo?"],
+          "explanation": "Was ставимо на початок."
+        },
+        {
+          "prompt": "You were talking about the trip.",
+          "cue": "питання",
+          "accepted": ["Were you talking about the trip?"],
+          "explanation": "Were ставимо на початок."
+        },
+        {
+          "prompt": "They were living abroad in 2020.",
+          "cue": "заперечення",
+          "accepted": [
+            "They weren't living abroad in 2020.",
+            "In 2020 they weren't living abroad."
+          ],
+          "explanation": "were → weren't."
+        }
+      ]
+    },
+    {
+      "section": "grammar",
+      "type": "choose",
+      "title": "Яка форма підходить?",
+      "instruction": "Вибери правильну форму. Подумай: це тло, подія чи стан?",
+      "items": [
+        {
+          "prompt": "At seven this morning I ___ a shower, so I didn't hear the phone.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "was having"
+            },
+            {
+              "id": "c",
+              "text": "were having"
+            }
+          ],
+          "answer": "b",
+          "explanation": "О сьомій дія була в процесі: was having."
+        },
+        {
+          "prompt": "We ___ three souvenirs and went back to the hotel.",
+          "options": [
+            {
+              "id": "a",
+              "text": "bought"
+            },
+            {
+              "id": "b",
+              "text": "were buying"
+            },
+            {
+              "id": "c",
+              "text": "buy"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Дві події одна за одною — Past Simple: bought, went."
+        },
+        {
+          "prompt": "I ___ the answer, but I didn't say it.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was knowing"
+            },
+            {
+              "id": "b",
+              "text": "am knowing"
+            },
+            {
+              "id": "c",
+              "text": "knew"
+            }
+          ],
+          "answer": "c",
+          "explanation": "know — дієслово стану, тому Past Simple: knew."
+        },
+        {
+          "prompt": "It was busy at reception: two people ___ in, and the phone was ringing.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was checking"
+            },
+            {
+              "id": "b",
+              "text": "are checking"
+            },
+            {
+              "id": "c",
+              "text": "were checking"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Тло історії в минулому, two people = they → were checking."
+        }
+      ]
+    },
+    {
+      "section": "reading",
+      "type": "true_false",
+      "title": "Правда чи неправда?",
+      "instruction": "Прочитай текст і вибери: правда чи неправда.",
+      "items": [
+        {
+          "statement": "The flight was early in the morning.",
+          "answer": true,
+          "explanation": "У тексті: Our flight was at six in the morning."
+        },
+        {
+          "statement": "Marta was looking for her passport.",
+          "answer": false,
+          "explanation": "Паспорт шукала авторка, а Marta was sleeping on her suitcase."
+        },
+        {
+          "statement": "They went sightseeing on the first day.",
+          "answer": false,
+          "explanation": "У тексті: On the second day we went sightseeing."
+        },
+        {
+          "statement": "The old town was crowded that day.",
+          "answer": true,
+          "explanation": "У тексті: It was crowded: tourists were eating ice cream…"
+        },
+        {
+          "statement": "A tourist was singing in the street.",
+          "answer": false,
+          "explanation": "Співав місцевий музикант: a local musician was singing."
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "type": "choose",
+      "title": "Послухай: після відпустки",
+      "instruction": "Послухай діалог без тексту й вибери правильну відповідь.",
+      "items": [
+        {
+          "prompt": "What was Dmytro doing on Friday evening?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Working in the office"
+            },
+            {
+              "id": "b",
+              "text": "Packing his suitcase"
+            },
+            {
+              "id": "c",
+              "text": "Flying home"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Dmytro: At that time we were flying home."
+        },
+        {
+          "prompt": "Who were the owners of the hotel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "His friends"
+            },
+            {
+              "id": "b",
+              "text": "Local people"
+            },
+            {
+              "id": "c",
+              "text": "Tourists from Lviv"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Dmytro: The owners were local people."
+        },
+        {
+          "prompt": "What were they doing on the first two days?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Playing cards"
+            },
+            {
+              "id": "b",
+              "text": "Sunbathing"
+            },
+            {
+              "id": "c",
+              "text": "Going sightseeing"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Ішов дощ, тож we were playing cards in the hotel."
+        },
+        {
+          "prompt": "What was terrible?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The hotel"
+            },
+            {
+              "id": "b",
+              "text": "The journey home"
+            },
+            {
+              "id": "c",
+              "text": "The boat trip"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Dmytro: the journey home was terrible."
+        }
+      ]
+    },
+    {
+      "section": "dialogue",
+      "type": "order",
+      "title": "На рецепції",
+      "instruction": "Це інша розмова: гість заселяється в готель. Розстав репліки в правильному порядку.",
+      "items": [
+        {
+          "lines": [
+            "Good evening. I'd like to check in, please.",
+            "Of course. Can I see your passport?",
+            "Here you are. Does my room have a sea view?",
+            "Yes, it does. You can see the beach from your window.",
+            "Great! And what time do I check out?",
+            "At eleven. Enjoy your stay!"
+          ],
+          "explanation": "Спершу заселення й паспорт, потім кімната, наприкінці — коли виселятися."
+        }
+      ]
+    },
+    {
+      "section": "practice",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Учора о п'ятій вона фотографувала місцевий ринок.",
+          "accepted": [
+            "She was taking a photo of the local market at five yesterday.",
+            "She was taking a photo of the local market yesterday at five.",
+            "She was taking a photo of the local market at 5 yesterday.",
+            "She was taking a photo of the local market yesterday at 5.",
+            "She was taking a photo of the local market at five o'clock yesterday.",
+            "She was taking a photo of the local market yesterday at five o'clock.",
+            "She was taking a photo of a local market at five yesterday.",
+            "She was taking a photo of a local market yesterday at five.",
+            "She was taking a photo of a local market at 5 yesterday.",
+            "She was taking a photo of a local market yesterday at 5.",
+            "She was taking a photo of a local market at five o'clock yesterday.",
+            "She was taking a photo of a local market yesterday at five o'clock.",
+            "She was taking photos of the local market at five yesterday.",
+            "She was taking photos of the local market yesterday at five.",
+            "She was taking photos of the local market at 5 yesterday.",
+            "She was taking photos of the local market yesterday at 5.",
+            "She was taking photos of the local market at five o'clock yesterday.",
+            "She was taking photos of the local market yesterday at five o'clock.",
+            "She was taking photos of a local market at five yesterday.",
+            "She was taking photos of a local market yesterday at five.",
+            "She was taking photos of a local market at 5 yesterday.",
+            "She was taking photos of a local market yesterday at 5.",
+            "She was taking photos of a local market at five o'clock yesterday.",
+            "She was taking photos of a local market yesterday at five o'clock.",
+            "She was taking pictures of the local market at five yesterday.",
+            "She was taking pictures of the local market yesterday at five.",
+            "She was taking pictures of the local market at 5 yesterday.",
+            "She was taking pictures of the local market yesterday at 5.",
+            "She was taking pictures of the local market at five o'clock yesterday.",
+            "She was taking pictures of the local market yesterday at five o'clock.",
+            "She was taking pictures of a local market at five yesterday.",
+            "She was taking pictures of a local market yesterday at five.",
+            "She was taking pictures of a local market at 5 yesterday.",
+            "She was taking pictures of a local market yesterday at 5.",
+            "She was taking pictures of a local market at five o'clock yesterday.",
+            "She was taking pictures of a local market yesterday at five o'clock.",
+            "She was taking a picture of the local market at five yesterday.",
+            "She was taking a picture of the local market yesterday at five.",
+            "She was taking a picture of the local market at 5 yesterday.",
+            "She was taking a picture of the local market yesterday at 5.",
+            "She was taking a picture of the local market at five o'clock yesterday.",
+            "She was taking a picture of the local market yesterday at five o'clock.",
+            "She was taking a picture of a local market at five yesterday.",
+            "She was taking a picture of a local market yesterday at five.",
+            "She was taking a picture of a local market at 5 yesterday.",
+            "She was taking a picture of a local market yesterday at 5.",
+            "She was taking a picture of a local market at five o'clock yesterday.",
+            "She was taking a picture of a local market yesterday at five o'clock.",
+            "She was photographing the local market at five yesterday.",
+            "She was photographing the local market yesterday at five.",
+            "She was photographing the local market at 5 yesterday.",
+            "She was photographing the local market yesterday at 5.",
+            "She was photographing the local market at five o'clock yesterday.",
+            "She was photographing the local market yesterday at five o'clock.",
+            "She was photographing a local market at five yesterday.",
+            "She was photographing a local market yesterday at five.",
+            "She was photographing a local market at 5 yesterday.",
+            "She was photographing a local market yesterday at 5.",
+            "She was photographing a local market at five o'clock yesterday.",
+            "She was photographing a local market yesterday at five o'clock.",
+            "Yesterday at five she was taking a photo of the local market.",
+            "Yesterday at five she was taking a photo of a local market.",
+            "Yesterday at five she was taking photos of the local market.",
+            "Yesterday at five she was taking photos of a local market.",
+            "Yesterday at five she was taking pictures of the local market.",
+            "Yesterday at five she was taking pictures of a local market.",
+            "Yesterday at five she was taking a picture of the local market.",
+            "Yesterday at five she was taking a picture of a local market.",
+            "Yesterday at five she was photographing the local market.",
+            "Yesterday at five she was photographing a local market.",
+            "At five yesterday she was taking a photo of the local market.",
+            "At five yesterday she was taking a photo of a local market.",
+            "At five yesterday she was taking photos of the local market.",
+            "At five yesterday she was taking photos of a local market.",
+            "At five yesterday she was taking pictures of the local market.",
+            "At five yesterday she was taking pictures of a local market.",
+            "At five yesterday she was taking a picture of the local market.",
+            "At five yesterday she was taking a picture of a local market.",
+            "At five yesterday she was photographing the local market.",
+            "At five yesterday she was photographing a local market.",
+            "Yesterday at 5 she was taking a photo of the local market.",
+            "Yesterday at 5 she was taking a photo of a local market.",
+            "Yesterday at 5 she was taking photos of the local market.",
+            "Yesterday at 5 she was taking photos of a local market.",
+            "Yesterday at 5 she was taking pictures of the local market.",
+            "Yesterday at 5 she was taking pictures of a local market.",
+            "Yesterday at 5 she was taking a picture of the local market.",
+            "Yesterday at 5 she was taking a picture of a local market.",
+            "Yesterday at 5 she was photographing the local market.",
+            "Yesterday at 5 she was photographing a local market.",
+            "At 5 yesterday she was taking a photo of the local market.",
+            "At 5 yesterday she was taking a photo of a local market.",
+            "At 5 yesterday she was taking photos of the local market.",
+            "At 5 yesterday she was taking photos of a local market.",
+            "At 5 yesterday she was taking pictures of the local market.",
+            "At 5 yesterday she was taking pictures of a local market.",
+            "At 5 yesterday she was taking a picture of the local market.",
+            "At 5 yesterday she was taking a picture of a local market.",
+            "At 5 yesterday she was photographing the local market.",
+            "At 5 yesterday she was photographing a local market.",
+            "Yesterday at five o'clock she was taking a photo of the local market.",
+            "Yesterday at five o'clock she was taking a photo of a local market.",
+            "Yesterday at five o'clock she was taking photos of the local market.",
+            "Yesterday at five o'clock she was taking photos of a local market.",
+            "Yesterday at five o'clock she was taking pictures of the local market.",
+            "Yesterday at five o'clock she was taking pictures of a local market.",
+            "Yesterday at five o'clock she was taking a picture of the local market.",
+            "Yesterday at five o'clock she was taking a picture of a local market.",
+            "Yesterday at five o'clock she was photographing the local market.",
+            "Yesterday at five o'clock she was photographing a local market.",
+            "At five o'clock yesterday she was taking a photo of the local market.",
+            "At five o'clock yesterday she was taking a photo of a local market.",
+            "At five o'clock yesterday she was taking photos of the local market.",
+            "At five o'clock yesterday she was taking photos of a local market.",
+            "At five o'clock yesterday she was taking pictures of the local market.",
+            "At five o'clock yesterday she was taking pictures of a local market.",
+            "At five o'clock yesterday she was taking a picture of the local market.",
+            "At five o'clock yesterday she was taking a picture of a local market.",
+            "At five o'clock yesterday she was photographing the local market.",
+            "At five o'clock yesterday she was photographing a local market."
+          ],
+          "explanation": "О п'ятій дія була в процесі: she was taking."
+        },
+        {
+          "prompt": "У той момент ми чекали на рецепції.",
+          "accepted": [
+            "At that moment we were waiting at reception.",
+            "At that moment we were waiting at the reception.",
+            "We were waiting at reception at that moment.",
+            "We were waiting at the reception at that moment.",
+            "At that moment we were waiting in reception.",
+            "We were waiting in reception at that moment.",
+            "At that moment we were waiting at the reception desk.",
+            "We were waiting at the reception desk at that moment."
+          ],
+          "explanation": "У той момент — Past Continuous: we were waiting."
+        },
+        {
+          "prompt": "Коли ви поїхали у відпустку?",
+          "accepted": [
+            "When did you go on holiday?",
+            "When did you go on vacation?"
+          ],
+          "explanation": "Поїхали — завершена дія, тому Past Simple: did you go."
+        },
+        {
+          "prompt": "Торік ми не їздили у відпустку за кордон.",
+          "accepted": [
+            "We didn't go on holiday abroad last year.",
+            "Last year we didn't go on holiday abroad.",
+            "We didn't go abroad on holiday last year.",
+            "Last year we didn't go abroad on holiday.",
+            "We didn't go on vacation abroad last year.",
+            "Last year we didn't go on vacation abroad.",
+            "We didn't go abroad on vacation last year.",
+            "Last year we didn't go abroad on vacation.",
+            "We didn't go abroad for a holiday last year.",
+            "Last year we didn't go abroad for a holiday."
+          ],
+          "explanation": "Факт про минулий рік — Past Simple: we didn't go."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "choose",
+      "title": "Слова і граматика",
+      "instruction": "Вибери правильний варіант.",
+      "items": [
+        {
+          "prompt": "Our ___ was at seven, so we arrived at the airport at five.",
+          "options": [
+            {
+              "id": "a",
+              "text": "reception"
+            },
+            {
+              "id": "b",
+              "text": "souvenir"
+            },
+            {
+              "id": "c",
+              "text": "flight"
+            }
+          ],
+          "answer": "c",
+          "explanation": "flight — рейс, переліт."
+        },
+        {
+          "prompt": "At midnight the children ___ still watching TV.",
+          "options": [
+            {
+              "id": "a",
+              "text": "were"
+            },
+            {
+              "id": "b",
+              "text": "was"
+            },
+            {
+              "id": "c",
+              "text": "did"
+            }
+          ],
+          "answer": "a",
+          "explanation": "children = they, далі watching → were."
+        },
+        {
+          "prompt": "— Were they waiting for us? — No, they ___.",
+          "options": [
+            {
+              "id": "a",
+              "text": "didn't"
+            },
+            {
+              "id": "b",
+              "text": "weren't"
+            },
+            {
+              "id": "c",
+              "text": "wasn't"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Питання з Were, тому відповідь No, they weren't."
+        },
+        {
+          "prompt": "Yesterday I ___ ten emails and went home early.",
+          "options": [
+            {
+              "id": "a",
+              "text": "was writing"
+            },
+            {
+              "id": "b",
+              "text": "write"
+            },
+            {
+              "id": "c",
+              "text": "wrote"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Завершені події одна за одною — Past Simple: wrote."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "fill_gap",
+      "title": "Встав форму",
+      "instruction": "Постав дієслово в Past Continuous.",
+      "items": [
+        {
+          "sentence": "At three o'clock the cat ___ on my keyboard.",
+          "hint": "sit",
+          "accepted": ["was sitting"],
+          "explanation": "the cat = it → was. sit → sitting."
+        },
+        {
+          "sentence": "What ___ at nine last night?",
+          "hint": "you / do",
+          "accepted": ["were you doing"],
+          "explanation": "У питанні were стоїть перед you."
+        },
+        {
+          "sentence": "It was cold, but Danylo ___ a coat.",
+          "hint": "not / wear",
+          "accepted": ["wasn't wearing"],
+          "explanation": "Danylo = he → wasn't wearing."
+        }
+      ]
+    },
+    {
+      "section": "test",
+      "type": "write_sentence",
+      "title": "Переклади",
+      "instruction": "Переклади речення англійською.",
+      "items": [
+        {
+          "prompt": "Учора о шостій я готував вечерю.",
+          "accepted": [
+            "I was cooking dinner at six yesterday.",
+            "I was cooking dinner at 6 yesterday.",
+            "I was cooking dinner at six o'clock yesterday.",
+            "I was making dinner at six yesterday.",
+            "I was making dinner at 6 yesterday.",
+            "I was making dinner at six o'clock yesterday.",
+            "I was preparing dinner at six yesterday.",
+            "I was preparing dinner at 6 yesterday.",
+            "I was preparing dinner at six o'clock yesterday.",
+            "Yesterday at six I was cooking dinner.",
+            "Yesterday at six I was making dinner.",
+            "Yesterday at six I was preparing dinner.",
+            "Yesterday at 6 I was cooking dinner.",
+            "Yesterday at 6 I was making dinner.",
+            "Yesterday at 6 I was preparing dinner.",
+            "Yesterday at six o'clock I was cooking dinner.",
+            "Yesterday at six o'clock I was making dinner.",
+            "Yesterday at six o'clock I was preparing dinner.",
+            "At six yesterday I was cooking dinner.",
+            "At six yesterday I was making dinner.",
+            "At six yesterday I was preparing dinner.",
+            "At 6 yesterday I was cooking dinner.",
+            "At 6 yesterday I was making dinner.",
+            "At 6 yesterday I was preparing dinner.",
+            "At six o'clock yesterday I was cooking dinner.",
+            "At six o'clock yesterday I was making dinner.",
+            "At six o'clock yesterday I was preparing dinner.",
+            "I was cooking dinner yesterday at six.",
+            "I was cooking dinner yesterday at 6.",
+            "I was cooking dinner yesterday at six o'clock.",
+            "I was making dinner yesterday at six.",
+            "I was making dinner yesterday at 6.",
+            "I was making dinner yesterday at six o'clock.",
+            "I was preparing dinner yesterday at six.",
+            "I was preparing dinner yesterday at 6.",
+            "I was preparing dinner yesterday at six o'clock."
+          ],
+          "explanation": "О шостій дія була в процесі: I was cooking."
+        },
+        {
+          "prompt": "Де ви зупинялися?",
+          "accepted": ["Where did you stay?", "Where were you staying?"],
+          "explanation": "stay — зупинятися (в готелі): Where did you stay?"
+        },
+        {
+          "prompt": "О сьомій ранку дощ не йшов.",
+          "accepted": [
+            "It wasn't raining at seven in the morning.",
+            "It wasn't raining at 7 in the morning.",
+            "It wasn't raining at seven o'clock in the morning.",
+            "At seven in the morning it wasn't raining.",
+            "At 7 in the morning it wasn't raining.",
+            "At seven o'clock in the morning it wasn't raining.",
+            "It wasn't raining at 7 am.",
+            "It wasn't raining at seven am.",
+            "At 7 am it wasn't raining.",
+            "At seven am it wasn't raining.",
+            "It wasn't raining at 7 a.m.",
+            "At 7 a.m. it wasn't raining.",
+            "It wasn't raining at seven a.m.",
+            "At seven a.m. it wasn't raining.",
+            "It wasn't raining at 7am",
+            "At 7am it wasn't raining."
+          ],
+          "explanation": "Про дощ — з it: it wasn't raining."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Розкажи про себе кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Що ти робив учора о восьмій вечора?",
+          "starter": "At eight yesterday evening I was …",
+          "sample": "At eight yesterday evening I was watching a film with my sister.",
+          "explanation": "О восьмій — дія в процесі: was watching."
+        },
+        {
+          "prompt": "Що ти робив торік у цей час?",
+          "starter": "This time last year I was …",
+          "sample": "This time last year I was looking for a new job."
+        },
+        {
+          "prompt": "Куди ти їздив у відпустку востаннє?",
+          "starter": "I went to …",
+          "sample": "I went to the Carpathians with my friends.",
+          "explanation": "Факт у минулому — Past Simple: I went."
+        },
+        {
+          "prompt": "Опиши той день: погода, люди навколо.",
+          "starter": "The sun was … People were …",
+          "sample": "The sun was shining. People were walking and taking photos.",
+          "explanation": "Тло історії — Past Continuous."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "choose",
+      "title": "Trip, journey чи travel?",
+      "instruction": "Trip — поїздка туди й назад. Journey — сама дорога, шлях. Travel — дієслово «подорожувати». Вибери слово.",
+      "items": [
+        {
+          "prompt": "I love to ___ by train.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trip"
+            },
+            {
+              "id": "b",
+              "text": "travel"
+            },
+            {
+              "id": "c",
+              "text": "journey"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Після to потрібне дієслово: travel."
+        },
+        {
+          "prompt": "Our class went on a ___ to a chocolate factory.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trip"
+            },
+            {
+              "id": "b",
+              "text": "travel"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Поїздка туди й назад — trip."
+        },
+        {
+          "prompt": "The ___ took nine hours, and there was no coffee on the train!",
+          "options": [
+            {
+              "id": "a",
+              "text": "travel"
+            },
+            {
+              "id": "b",
+              "text": "journey"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Ідеться про дорогу — journey."
+        },
+        {
+          "prompt": "She ___ to work by bus every day.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trips"
+            },
+            {
+              "id": "b",
+              "text": "journeys"
+            },
+            {
+              "id": "c",
+              "text": "travels"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Потрібне дієслово: she travels."
+        },
+        {
+          "prompt": "He was on a business ___ to Warsaw last week.",
+          "options": [
+            {
+              "id": "a",
+              "text": "travel"
+            },
+            {
+              "id": "b",
+              "text": "trip"
+            }
+          ],
+          "answer": "b",
+          "explanation": "Відрядження — business trip."
+        }
+      ]
+    }
+  ]
+}

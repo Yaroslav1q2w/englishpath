@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import type { PublicLesson, Word } from '@englishpath/domain'
 import { cn } from 'cn'
 import { Eye, EyeOff } from 'lucide-react'
@@ -7,14 +7,15 @@ import { Button } from '@/shared/ui/button'
 import { SpeakButton } from '@/shared/ui/speak-button'
 import { WordNote } from '@/shared/ui/word-note'
 import { PART_OF_SPEECH } from '../../lib/text'
-import { PageHeader } from './PageHeader'
+import { Block } from './Block'
 
-interface WordsPageProps {
+interface WordListProps {
   lesson: PublicLesson
-  eyebrow: string
+  id: string
 }
 
-export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
+export function WordList({ lesson, id }: WordListProps) {
+  const reviewId = useId()
   const [isHidden, setIsHidden] = useState(false)
   const [revealed, setRevealed] = useState<ReadonlySet<string>>(new Set())
 
@@ -24,12 +25,11 @@ export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
   }
 
   return (
-    <div className="grid gap-8">
-      <PageHeader eyebrow={eyebrow} title="Нові слова">
-        Прослухай кожне слово й прочитай приклад. Потім сховай переклад і
-        перевір себе: натисни на розмитий переклад, щоб побачити відповідь.
-      </PageHeader>
-
+    <Block
+      id={id}
+      title="Нові слова"
+      intro="Прослухай кожне слово й прочитай приклад. Потім сховай переклад і перевір себе: натисни на розмитий переклад, щоб побачити відповідь."
+    >
       <div className="grid">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-foreground pb-3">
           <p className="font-semibold">
@@ -57,10 +57,10 @@ export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
       </div>
 
       {lesson.reviewWords.length > 0 && (
-        <section aria-labelledby="review" className="grid gap-3">
-          <h2 id="review" className="heading text-xl">
+        <section aria-labelledby={reviewId} className="grid gap-3">
+          <h3 id={reviewId} className="heading text-xl">
             Повторення з попередніх уроків
-          </h2>
+          </h3>
           <ul className="divide-y border-y">
             {lesson.reviewWords.map((word) => (
               <li key={word.id} className="flex items-center gap-4 py-2">
@@ -77,7 +77,7 @@ export function WordsPage({ lesson, eyebrow }: WordsPageProps) {
           </ul>
         </section>
       )}
-    </div>
+    </Block>
   )
 }
 

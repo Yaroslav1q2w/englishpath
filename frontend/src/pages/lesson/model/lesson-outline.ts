@@ -4,8 +4,9 @@ import type {
   PublicLesson,
   Section,
 } from '@englishpath/domain'
+import { paths } from '@/shared/config'
 
-export type OutlinePage =
+export type OutlineEntry =
   | {
       kind:
         | 'overview'
@@ -27,38 +28,54 @@ export type OutlinePage =
     }
   | { kind: 'exercise'; id: string; title: string; set: PublicExerciseSet }
 
-export type PageKind = OutlinePage['kind']
+export type EntryKind = OutlineEntry['kind']
+export type ExerciseEntry = Extract<OutlineEntry, { kind: 'exercise' }>
 
 export interface OutlineSection {
   id: string
   title: string
-  // Optional pages don't count towards the progress of the lesson.
+  // Optional sections don't count towards the progress of the lesson.
   isOptional: boolean
-  pages: OutlinePage[]
+  // The rule is read part by part, while the exercises of a section follow
+  // one another on a single page.
+  isOnePage: boolean
+  entries: OutlineEntry[]
+}
+
+export interface LessonPage {
+  id: string
+  title: string
+  section: OutlineSection
+  entries: OutlineEntry[]
+}
+
+export interface EntryAddress {
+  pageId: string
+  hash?: string
 }
 
 export const rulePageId = (number: number) => `rule-${number}`
 
 // The rule comes before the words: its examples are short and translated, while
 // the grammar exercises already use the new words. Listening comes before the
-// dialogue page: first by ear, then with the text.
+// text of the dialogue: first by ear, then with the text.
 export function lessonOutline(lesson: PublicLesson): OutlineSection[] {
-  const exercisesOf = (section: Section): OutlinePage[] =>
+  const exercisesOf = (section: Section): OutlineEntry[] =>
     lesson.exercises
       .filter((set) => set.section === section)
       .map((set) => ({ kind: 'exercise', id: set.id, title: set.title, set }))
-  const info = (kind: PageKind, title: string): OutlinePage[] => [
-    { kind, id: kind, title } as OutlinePage,
+  const info = (kind: EntryKind, title: string): OutlineEntry[] => [
+    { kind, id: kind, title } as OutlineEntry,
   ]
 
   const sections: OutlineSection[] = [
-    section('start', 'Початок', [
+    pagesSection('start', 'Початок', [
       ...info('overview', 'Огляд уроку'),
       ...(lesson.warmUp ? info('warm-up', 'Розминка') : []),
     ]),
-    section('review', 'Повторення', exercisesOf('review')),
-    section('grammar', 'Граматика', [
-      ...lesson.grammar.points.map((point, index): OutlinePage => ({
+    onePageSection('review', 'Повторення', exercisesOf('review')),
+    pagesSection('grammar', 'Граматика', [
+      ...lesson.grammar.points.map((point, index): OutlineEntry => ({
         kind: 'rule',
         id: rulePageId(index + 1),
         title: point.title,
@@ -67,55 +84,116 @@ export function lessonOutline(lesson: PublicLesson): OutlineSection[] {
       })),
       ...info('cheat-sheet', 'Шпаргалка'),
     ]),
-    section('words', 'Слова', [
+    onePageSection('words', 'Слова', [
       ...info('words', 'Нові слова'),
       ...exercisesOf('words'),
     ]),
-    section(
+    onePageSection(
       'grammar-practice',
       'Граматика на практиці',
       exercisesOf('grammar'),
     ),
-    section('reading', 'Читання', [
+    onePageSection('reading', 'Читання', [
       ...info('reading', 'Текст'),
       ...exercisesOf('reading'),
     ]),
-    section('dialogue', 'Діалог', [
+    onePageSection('dialogue', 'Діалог', [
       ...exercisesOf('listening'),
       ...(lesson.dialogue ? info('dialogue', 'Текст діалогу') : []),
       ...exercisesOf('dialogue'),
     ]),
-    section('practice', 'Практика', exercisesOf('practice')),
-    section('test', 'Перевір себе', info('test', 'Тест')),
+    onePageSection('practice', 'Практика', exercisesOf('practice')),
+    pagesSection('test', 'Перевір себе', info('test', 'Тест')),
     {
-      ...section('extra', 'Додатково', exercisesOf('extra')),
+      ...onePageSection('extra', 'Додатково', exercisesOf('extra')),
       isOptional: true,
     },
   ]
-  return sections.filter(({ pages }) => pages.length > 0)
+  return sections.filter(({ entries }) => entries.length > 0)
 }
 
-export function outlinePages(outline: OutlineSection[]): OutlinePage[] {
-  return outline.flatMap(({ pages }) => pages)
+export function lessonPages(outline: OutlineSection[]): LessonPage[] {
+  return outline.flatMap((section) =>
+    section.isOnePage
+      ? [
+          {
+            id: section.id,
+            title: section.title,
+            section,
+            entries: section.entries,
+          },
+        ]
+      : section.entries.map((entry) => ({
+          id: entry.id,
+          title: entry.title,
+          section,
+          entries: [entry],
+        })),
+  )
 }
 
-export function requiredPages(outline: OutlineSection[]): OutlinePage[] {
+export function outlineEntries(outline: OutlineSection[]): OutlineEntry[] {
+  return outline.flatMap(({ entries }) => entries)
+}
+
+export function requiredEntries(outline: OutlineSection[]): OutlineEntry[] {
   return outline
     .filter(({ isOptional }) => !isOptional)
-    .flatMap(({ pages }) => pages)
+    .flatMap(({ entries }) => entries)
 }
 
 export function sectionOf(
   outline: OutlineSection[],
-  pageId: string,
+  entryId: string,
 ): OutlineSection | undefined {
-  return outline.find(({ pages }) => pages.some(({ id }) => id === pageId))
+  return outline.find(({ entries }) => entries.some(({ id }) => id === entryId))
 }
 
-function section(
+// The first entry of a page opens with the page; the others need an anchor.
+export function entryAddress(
+  outline: OutlineSection[],
+  entryId: string,
+): EntryAddress | undefined {
+  const section = sectionOf(outline, entryId)
+  if (!section) return undefined
+  if (!section.isOnePage) return { pageId: entryId }
+  return section.entries[0].id === entryId
+    ? { pageId: section.id }
+    : { pageId: section.id, hash: entryId }
+}
+
+// An unknown entry leads to the overview.
+export function entryPath(
+  lessonId: string,
+  outline: OutlineSection[],
+  entryId: string,
+): string {
+  const address = entryAddress(outline, entryId) ?? { pageId: 'overview' }
+  const path = paths.lesson(lessonId, address.pageId)
+  return address.hash ? `${path}#${address.hash}` : path
+}
+
+export function nextEntry(
+  outline: OutlineSection[],
+  entryId: string,
+): OutlineEntry | undefined {
+  const entries = outlineEntries(outline)
+  const index = entries.findIndex(({ id }) => id === entryId)
+  return index === -1 ? undefined : entries[index + 1]
+}
+
+function pagesSection(
   id: string,
   title: string,
-  pages: OutlinePage[],
+  entries: OutlineEntry[],
 ): OutlineSection {
-  return { id, title, isOptional: false, pages }
+  return { id, title, isOptional: false, isOnePage: false, entries }
+}
+
+function onePageSection(
+  id: string,
+  title: string,
+  entries: OutlineEntry[],
+): OutlineSection {
+  return { id, title, isOptional: false, isOnePage: true, entries }
 }

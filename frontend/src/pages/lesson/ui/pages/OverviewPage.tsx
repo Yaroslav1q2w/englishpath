@@ -1,14 +1,16 @@
 import type { PublicLesson } from '@englishpath/domain'
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router'
-import { paths } from '@/shared/config'
 import { formatDuration } from '@/shared/lib/duration'
 import { plural } from '@/shared/lib/plural'
 import { Button } from '@/shared/ui/button'
-import type { OutlineSection } from '../../model/lesson-outline'
-import { outlinePages } from '../../model/lesson-outline'
+import {
+  type OutlineSection,
+  entryPath,
+  outlineEntries,
+} from '../../model/lesson-outline'
 import { useSession } from '../../model/lesson-session.store'
-import { lessonProgress, resumePage, testSets } from '../../model/page-status'
+import { lessonProgress, resumeEntry, testSets } from '../../model/page-status'
 import { PAGE_TITLE_ID } from './PageHeader'
 
 interface OverviewPageProps {
@@ -21,8 +23,8 @@ export function OverviewPage({ lesson, outline }: OverviewPageProps) {
   const { done } = lessonProgress(outline, lesson, session)
   const isStarted = done > 1
   const target = isStarted
-    ? resumePage(outline, lesson, session)
-    : outlinePages(outline)[1]
+    ? resumeEntry(outline, lesson, session)
+    : outlineEntries(outline)[1]
   const exerciseCount = lesson.exercises.filter(
     ({ section }) => section !== 'test',
   ).length
@@ -86,7 +88,7 @@ export function OverviewPage({ lesson, outline }: OverviewPageProps) {
 
       {target && (
         <Button asChild className="w-fit">
-          <Link to={paths.lesson(lesson.id, target.id)}>
+          <Link to={entryPath(lesson.id, outline, target.id)}>
             {isStarted ? `Продовжити: ${target.title}` : 'Почати урок'}
             <ArrowRight aria-hidden />
           </Link>

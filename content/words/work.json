@@ -1,6 +1,5 @@
 {
   "id": "work",
-  "position": 32,
   "names": {
     "A1": "Професії й робота",
     "A2": "Професії й кар’єра"
@@ -827,18 +826,6 @@
       }
     },
     {
-      "id": "successful-adj",
-      "word": "successful",
-      "partOfSpeech": "adj",
-      "level": "A2",
-      "translation": "успішний",
-      "ipa": "/səkˈses.fəl/",
-      "example": {
-        "en": "He is a successful writer.",
-        "uk": "Він успішний письменник."
-      }
-    },
-    {
       "id": "task-noun",
       "word": "task",
       "partOfSpeech": "noun",
@@ -862,5 +849,11 @@
         "uk": "Нові працівники проходять двотижневе навчання."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "get-a-job-phrase": "A2",
+    "career-noun": "A2",
+    "successful-adj": "A2",
+    "retire-verb": "A2"
+  }
 }

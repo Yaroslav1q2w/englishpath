@@ -1,23 +1,10 @@
 {
   "id": "verbs",
-  "position": 4,
   "names": {
     "A1": "Головні дієслова",
     "A2": "Ще важливі дієслова"
   },
   "words": [
-    {
-      "id": "add-verb",
-      "word": "add",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "додавати",
-      "ipa": "/æd/",
-      "example": {
-        "en": "Add some salt to the soup.",
-        "uk": "Додай трохи солі в суп."
-      }
-    },
     {
       "id": "agree-verb",
       "word": "agree",
@@ -225,18 +212,6 @@
       "example": {
         "en": "Guess how old I am!",
         "uk": "Вгадай, скільки мені років!"
-      }
-    },
-    {
-      "id": "happen-verb",
-      "word": "happen",
-      "partOfSpeech": "verb",
-      "level": "A1",
-      "translation": "траплятися, відбуватися",
-      "ipa": "/ˈhæp.ən/",
-      "example": {
-        "en": "What is happening here?",
-        "uk": "Що тут відбувається?"
       }
     },
     {
@@ -642,18 +617,6 @@
       }
     },
     {
-      "id": "drop-verb",
-      "word": "drop",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "упускати; кидати",
-      "ipa": "/drɒp/",
-      "example": {
-        "en": "Don't drop your phone!",
-        "uk": "Не впусти телефон!"
-      }
-    },
-    {
       "id": "fall-verb",
       "word": "fall",
       "partOfSpeech": "verb",
@@ -782,6 +745,10 @@
     }
   ],
   "lessonWords": {
-    "get-up-verb": "A1"
+    "get-up-verb": "A1",
+    "slip-verb": "A2",
+    "drop-verb": "A2",
+    "happen-verb": "A1",
+    "add-verb": "A1"
   }
 }

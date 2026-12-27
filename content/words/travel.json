@@ -1,6 +1,5 @@
 {
   "id": "travel",
-  "position": 29,
   "names": {
     "A1": "Подорожі",
     "A2": "Подорож за кордон"
@@ -142,18 +141,6 @@
       }
     },
     {
-      "id": "trip-noun",
-      "word": "trip",
-      "partOfSpeech": "noun",
-      "level": "A1",
-      "translation": "поїздка",
-      "ipa": "/trɪp/",
-      "example": {
-        "en": "Have a good trip!",
-        "uk": "Гарної поїздки!"
-      }
-    },
-    {
       "id": "way-noun",
       "word": "way",
       "partOfSpeech": "noun",
@@ -187,18 +174,6 @@
       "example": {
         "en": "I'd like an aisle seat, please.",
         "uk": "Мені, будь ласка, місце біля проходу."
-      }
-    },
-    {
-      "id": "book-verb",
-      "word": "book",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "бронювати",
-      "ipa": "/bʊk/",
-      "example": {
-        "en": "I booked a room for two nights.",
-        "uk": "Я забронював номер на дві ночі."
       }
     },
     {
@@ -334,18 +309,6 @@
       }
     },
     {
-      "id": "flight-noun",
-      "word": "flight",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "рейс, політ",
-      "ipa": "/flaɪt/",
-      "example": {
-        "en": "Our flight is at ten in the evening.",
-        "uk": "Наш рейс о десятій вечора."
-      }
-    },
-    {
       "id": "guidebook-noun",
       "word": "guidebook",
       "partOfSpeech": "noun",
@@ -403,18 +366,6 @@
       "example": {
         "en": "This is an international airport.",
         "uk": "Це міжнародний аеропорт."
-      }
-    },
-    {
-      "id": "journey-noun",
-      "word": "journey",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "подорож, поїздка",
-      "ipa": "/ˈdʒɜː.ni/",
-      "example": {
-        "en": "The journey took five hours.",
-        "uk": "Поїздка тривала п'ять годин."
       }
     },
     {
@@ -481,18 +432,6 @@
       "note": "Американською — highway."
     },
     {
-      "id": "pack-verb",
-      "word": "pack",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "пакувати, складати речі",
-      "ipa": "/pæk/",
-      "example": {
-        "en": "Have you packed your suitcase?",
-        "uk": "Ти вже спакував валізу?"
-      }
-    },
-    {
       "id": "passenger-noun",
       "word": "passenger",
       "partOfSpeech": "noun",
@@ -502,18 +441,6 @@
       "example": {
         "en": "All passengers must show their tickets.",
         "uk": "Усі пасажири мають показати квитки."
-      }
-    },
-    {
-      "id": "passport-noun",
-      "word": "passport",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "паспорт",
-      "ipa": "/ˈpɑːs.pɔːt/",
-      "example": {
-        "en": "I keep my passport in my bag.",
-        "uk": "Я тримаю паспорт у сумці."
       }
     },
     {
@@ -539,18 +466,6 @@
       "example": {
         "en": "Is there a petrol station near here?",
         "uk": "Тут поблизу є автозаправка?"
-      }
-    },
-    {
-      "id": "return-verb",
-      "word": "return",
-      "partOfSpeech": "verb",
-      "level": "A2",
-      "translation": "повертатися",
-      "ipa": "/rɪˈtɜːn/",
-      "example": {
-        "en": "They returned home on Sunday.",
-        "uk": "Вони повернулися додому в неділю."
       }
     },
     {
@@ -602,18 +517,6 @@
       }
     },
     {
-      "id": "suitcase-noun",
-      "word": "suitcase",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "валіза",
-      "ipa": "/ˈsuːt.keɪs/",
-      "example": {
-        "en": "My suitcase is too heavy.",
-        "uk": "Моя валіза заважка."
-      }
-    },
-    {
       "id": "timetable-noun",
       "word": "timetable",
       "partOfSpeech": "noun",
@@ -648,18 +551,6 @@
       "example": {
         "en": "Our tour guide spoke four languages.",
         "uk": "Наш екскурсовод розмовляв чотирма мовами."
-      }
-    },
-    {
-      "id": "tourist-noun",
-      "word": "tourist",
-      "partOfSpeech": "noun",
-      "level": "A2",
-      "translation": "турист, туристка",
-      "ipa": "/ˈtʊə.rɪst/",
-      "example": {
-        "en": "There are too many tourists in August.",
-        "uk": "У серпні забагато туристів."
       }
     },
     {
@@ -722,5 +613,21 @@
         "uk": "Улітку в музеї багато відвідувачів."
       }
     }
-  ]
+  ],
+  "lessonWords": {
+    "trip-noun": "A1",
+    "journey-noun": "A2",
+    "flight-noun": "A2",
+    "passport-noun": "A2",
+    "suitcase-noun": "A2",
+    "pack-verb": "A2",
+    "book-verb": "A2",
+    "reception-noun": "A2",
+    "tourist-noun": "A2",
+    "go-sightseeing-phrase": "A2",
+    "souvenir-noun": "A2",
+    "sunbathe-verb": "A2",
+    "return-verb": "A2",
+    "border-noun": "A2"
+  }
 }
