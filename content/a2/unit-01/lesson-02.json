@@ -5,7 +5,7 @@
   "lesson": 2,
   "title": "Зовнішність і характер",
   "intro": "Після уроку ти зможеш описати людину: як вона виглядає, який у неї характер і що вона робить зараз.",
-  "minutes": 70,
+  "minutes": 55,
   "goals": [
     "Описати зовнішність людини: зріст, статура, волосся.",
     "Описати характер і назвати протилежні риси: polite — rude, lazy — hard-working.",
@@ -728,16 +728,10 @@
       "instruction": "Слова й Present Simple з минулого уроку. Підказка — це переклад або дієслово, яке треба поставити в потрібну форму.",
       "items": [
         {
-          "sentence": "Max ___ at six on weekdays.",
+          "sentence": "My dad ___ at half past five on weekdays.",
           "hint": "get up",
           "accepted": ["gets up"],
-          "explanation": "Max = he, тому gets up. Звичка — Present Simple."
-        },
-        {
-          "sentence": "I ___ cook dinner, but today my husband is cooking.",
-          "hint": "зазвичай",
-          "accepted": ["usually"],
-          "explanation": "usually — зазвичай, стоїть перед дієсловом: I usually cook."
+          "explanation": "My dad = he, тому gets up. Звичка — Present Simple."
         },
         {
           "sentence": "She ___ watches TV. She thinks it's boring.",
@@ -756,12 +750,6 @@
           "hint": "do / does",
           "accepted": ["Does"],
           "explanation": "your brother = he, тому питання з Does, а дієслово без -s: relax."
-        },
-        {
-          "sentence": "We start work at seven, so we get up ___.",
-          "hint": "рано",
-          "accepted": ["early"],
-          "explanation": "early — рано."
         }
       ]
     },
@@ -804,45 +792,6 @@
       ]
     },
     {
-      "section": "words",
-      "type": "fill_gap",
-      "title": "Встав слово",
-      "instruction": "Встав слово з банку. Кожне слово — один раз.",
-      "bank": true,
-      "items": [
-        {
-          "sentence": "He could be a model. He is very ___.",
-          "accepted": ["good-looking"],
-          "explanation": "good-looking — привабливий: це про зовнішність."
-        },
-        {
-          "sentence": "She often buys presents for her friends. She is ___.",
-          "accepted": ["generous"],
-          "explanation": "generous — щедрий."
-        },
-        {
-          "sentence": "Tom never helps at home. He is a bit ___.",
-          "accepted": ["lazy"],
-          "explanation": "lazy — лінивий."
-        },
-        {
-          "sentence": "My sister ___ our mum: they have the same eyes.",
-          "accepted": ["looks like"],
-          "explanation": "look like — бути схожим. Після she — looks like."
-        },
-        {
-          "sentence": "He never tells lies. He is ___.",
-          "accepted": ["honest"],
-          "explanation": "honest — чесний: не каже неправди."
-        },
-        {
-          "sentence": "My dad has a big black ___.",
-          "accepted": ["beard"],
-          "explanation": "beard — борода."
-        }
-      ]
-    },
-    {
       "section": "grammar",
       "type": "fill_gap",
       "title": "Що відбувається зараз?",
@@ -859,12 +808,6 @@
           "hint": "make",
           "accepted": ["am making"],
           "explanation": "I → am. make → making: німе -e відкидаємо."
-        },
-        {
-          "sentence": "Anna ___ next to the window.",
-          "hint": "sit",
-          "accepted": ["is sitting"],
-          "explanation": "Anna = she → is. sit → sitting: t подвоюємо."
         },
         {
           "sentence": "Mark ___ a tie today.",
@@ -917,64 +860,34 @@
           "explanation": "Look! — дія відбувається зараз: Present Continuous."
         },
         {
-          "prompt": "This week Julia ___ from home.",
+          "prompt": "These days my brother ___ a lot: he has exams.",
           "options": [
             {
               "id": "a",
-              "text": "works"
+              "text": "studies"
             },
             {
               "id": "b",
-              "text": "is working"
+              "text": "is studying"
             }
           ],
           "answer": "b",
-          "explanation": "this week — тимчасова ситуація: Present Continuous."
+          "explanation": "these days — тимчасова ситуація: Present Continuous."
         },
         {
-          "prompt": "Max ___ up at six every day.",
+          "prompt": "My sister ___ to the gym twice a week.",
           "options": [
             {
               "id": "a",
-              "text": "gets"
+              "text": "goes"
             },
             {
               "id": "b",
-              "text": "is getting"
+              "text": "is going"
             }
           ],
           "answer": "a",
-          "explanation": "every day — звичка: Present Simple, he gets."
-        },
-        {
-          "prompt": "— What ___? — I'm looking for my glasses.",
-          "options": [
-            {
-              "id": "a",
-              "text": "do you do"
-            },
-            {
-              "id": "b",
-              "text": "are you doing"
-            }
-          ],
-          "answer": "b",
-          "explanation": "Відповідь I'm looking — про зараз, тому питаємо What are you doing?"
-        },
-        {
-          "prompt": "My brother ___ in a bank. He's a manager.",
-          "options": [
-            {
-              "id": "a",
-              "text": "works"
-            },
-            {
-              "id": "b",
-              "text": "is working"
-            }
-          ],
-          "answer": "a",
-          "explanation": "Робота — постійний факт про людину: Present Simple, he works."
+          "explanation": "twice a week — звичка: Present Simple, she goes."
         }
       ]
     },
@@ -1013,11 +926,6 @@
           "text": "cook",
           "group": "action",
           "explanation": "cook — готувати: дія."
-        },
-        {
-          "text": "need",
-          "group": "state",
-          "explanation": "need — потребувати: стан."
         }
       ]
     },
@@ -1028,7 +936,7 @@
       "instruction": "Про зовнішність питаємо What does … look like?, про характер — What is … like? Вибери правильний варіант.",
       "items": [
         {
-          "prompt": "— What ___ your new neighbour like? — He's very polite.",
+          "prompt": "— What ___ your new neighbour like? — He's generous and very polite.",
           "options": [
             {
               "id": "a",
@@ -1040,18 +948,18 @@
             }
           ],
           "answer": "a",
-          "explanation": "Відповідь про характер (polite), тому питання What is he like?"
+          "explanation": "Відповідь про характер (generous, polite), тому питання What is he like?"
         },
         {
           "prompt": "— What does your sister look like? — ___",
           "options": [
             {
-              "id": "a",
-              "text": "She's slim and has straight hair."
-            },
-            {
               "id": "b",
               "text": "She's patient and honest."
+            },
+            {
+              "id": "a",
+              "text": "She's slim and has straight hair."
             }
           ],
           "answer": "a",
@@ -1073,34 +981,19 @@
           "explanation": "What is he like? — питання про характер."
         },
         {
-          "prompt": "___ does your brother look like?",
+          "prompt": "Everybody says the baby ___ his dad: the same eyes, the same smile.",
           "options": [
             {
-              "id": "a",
-              "text": "What"
+              "id": "b",
+              "text": "is like"
             },
             {
-              "id": "b",
-              "text": "How"
+              "id": "a",
+              "text": "looks like"
             }
           ],
           "answer": "a",
-          "explanation": "Кажемо What does he look like?, а не How: like уже означає «як»."
-        },
-        {
-          "prompt": "I ___ my dad: we both have curly hair.",
-          "options": [
-            {
-              "id": "a",
-              "text": "look like"
-            },
-            {
-              "id": "b",
-              "text": "am like"
-            }
-          ],
-          "answer": "a",
-          "explanation": "Схожі зовні (curly hair) — look like. I'm like my dad — схожі характером."
+          "explanation": "Схожі зовні (eyes, smile) — look like. He is like his dad — схожі характером."
         }
       ]
     },
@@ -1111,9 +1004,9 @@
       "instruction": "Прочитай текст і вибери: правда чи неправда.",
       "items": [
         {
-          "statement": "Max has curly hair.",
+          "statement": "Max has curly hair and a beard.",
           "answer": false,
-          "explanation": "У тексті: Max has straight hair and a beard."
+          "explanation": "У Макса пряме волосся і борода: straight hair and a beard."
         },
         {
           "statement": "Max usually gets up early.",
@@ -1126,47 +1019,14 @@
           "explanation": "Квартиру прибирають Max і Julia, а Tom is relaxing on the sofa."
         },
         {
-          "statement": "Tom often buys dinner for his flatmates.",
+          "statement": "Tom is generous: he often buys dinner for his flatmates.",
           "answer": true,
-          "explanation": "У тексті: he often buys dinner for us."
+          "explanation": "Tom is clever and generous: he often buys dinner for us."
         },
         {
           "statement": "The writer is angry with Tom.",
           "answer": false,
           "explanation": "У тексті: I am not angry with him."
-        }
-      ]
-    },
-    {
-      "section": "reading",
-      "type": "fill_gap",
-      "title": "Знайди в тексті",
-      "instruction": "Знайди речення в тексті й впиши дієслово так, як там написано. Зверни увагу, де Present Simple, а де Present Continuous.",
-      "items": [
-        {
-          "sentence": "He usually ___ early, at six!",
-          "accepted": ["gets up"],
-          "explanation": "usually — звичка, тому Present Simple: gets up."
-        },
-        {
-          "sentence": "This week she ___ from home.",
-          "accepted": ["is working"],
-          "explanation": "this week — тимчасово, тому Present Continuous: is working."
-        },
-        {
-          "sentence": "She ___ her mum.",
-          "accepted": ["looks like"],
-          "explanation": "look like — стан, тому Present Simple: she looks like."
-        },
-        {
-          "sentence": "Max and Julia ___ the flat.",
-          "accepted": ["are cleaning"],
-          "explanation": "Відбувається сьогодні, просто зараз — Present Continuous."
-        },
-        {
-          "sentence": "He often ___ dinner for us.",
-          "accepted": ["buys"],
-          "explanation": "often — звичка, тому Present Simple: he buys."
         }
       ]
     },
@@ -1274,123 +1134,6 @@
       ]
     },
     {
-      "section": "dialogue",
-      "type": "choose",
-      "title": "Яка відповідь підходить?",
-      "instruction": "Вибери репліку, яка підходить у розмові.",
-      "items": [
-        {
-          "prompt": "— Do you look like your mum? — ___",
-          "options": [
-            {
-              "id": "a",
-              "text": "Yes, I do. We both have curly hair."
-            },
-            {
-              "id": "b",
-              "text": "Yes, I am."
-            },
-            {
-              "id": "c",
-              "text": "Yes, I look."
-            }
-          ],
-          "answer": "a",
-          "explanation": "На питання з Do відповідаємо Yes, I do / No, I don't."
-        },
-        {
-          "prompt": "— Is he shy? — ___",
-          "options": [
-            {
-              "id": "a",
-              "text": "No, he doesn't."
-            },
-            {
-              "id": "b",
-              "text": "No, not at all! He's very confident."
-            },
-            {
-              "id": "c",
-              "text": "No, he isn't rude."
-            }
-          ],
-          "answer": "b",
-          "explanation": "Not at all — зовсім ні. На питання з Is відповідаємо через is: No, he isn't."
-        },
-        {
-          "prompt": "— Your manager is a bit rude. — ___ he's just very busy.",
-          "options": [
-            {
-              "id": "a",
-              "text": "To be honest,"
-            },
-            {
-              "id": "b",
-              "text": "What is he like?"
-            },
-            {
-              "id": "c",
-              "text": "He looks like"
-            }
-          ],
-          "answer": "a",
-          "explanation": "To be honest — чесно кажучи: так м'яко не погоджуємося."
-        },
-        {
-          "prompt": "— What are you doing? — ___",
-          "options": [
-            {
-              "id": "a",
-              "text": "I'm looking for my glasses."
-            },
-            {
-              "id": "b",
-              "text": "I look for my glasses."
-            },
-            {
-              "id": "c",
-              "text": "I usually look for my glasses."
-            }
-          ],
-          "answer": "a",
-          "explanation": "Питання в Continuous — і відповідь у Continuous: I'm looking."
-        }
-      ]
-    },
-    {
-      "section": "practice",
-      "type": "build_sentence",
-      "title": "Склади речення",
-      "instruction": "Натискай на слова по порядку, щоб скласти речення.",
-      "items": [
-        {
-          "uk": "Він зазвичай носить окуляри.",
-          "answer": "He usually wears glasses",
-          "explanation": "usually стоїть перед дієсловом."
-        },
-        {
-          "uk": "Цього тижня вона працює з дому.",
-          "answer": "This week she is working from home",
-          "alternatives": ["She is working from home this week"],
-          "explanation": "this week — тимчасово: Present Continuous."
-        },
-        {
-          "uk": "Я не розумію, чому він такий грубий.",
-          "answer": "I don't understand why he is so rude",
-          "explanation": "understand — дієслово стану: I don't understand."
-        },
-        {
-          "uk": "Яка вона за характером?",
-          "answer": "What is she like",
-          "explanation": "What is she like? — питання про характер."
-        },
-        {
-          "uk": "У нього кучеряве волосся і борода.",
-          "answer": "He has curly hair and a beard"
-        }
-      ]
-    },
-    {
       "section": "practice",
       "type": "write_sentence",
       "title": "Переклади",
@@ -1405,11 +1148,6 @@
           "explanation": "lazy — лінивий, hard-working — працьовитий."
         },
         {
-          "prompt": "Ти знаєш мого брата?",
-          "accepted": ["Do you know my brother?"],
-          "explanation": "know — дієслово стану: Do you know…?"
-        },
-        {
           "prompt": "Зараз вони прибирають квартиру.",
           "accepted": [
             "They are cleaning the flat now.",
@@ -1420,9 +1158,12 @@
           "explanation": "now — Present Continuous: they are cleaning."
         },
         {
-          "prompt": "Як виглядає твій друг?",
-          "accepted": ["What does your friend look like?"],
-          "explanation": "Про зовнішність: What does … look like?"
+          "prompt": "Мій брат вродливий і дуже чесний.",
+          "accepted": [
+            "My brother is good-looking and very honest.",
+            "My brother is handsome and very honest."
+          ],
+          "explanation": "Прикметник іде після is: is good-looking, is honest."
         },
         {
           "prompt": "Мій дідусь лисий, і в нього довга борода.",
@@ -1432,36 +1173,6 @@
             "My grandfather is bald and he has a long beard.",
             "My grandfather is bald and has a long beard."
           ]
-        }
-      ]
-    },
-    {
-      "section": "practice",
-      "type": "personal",
-      "title": "Про себе",
-      "instruction": "Опиши близьку людину кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
-      "items": [
-        {
-          "prompt": "Як виглядає твій найкращий друг чи подруга?",
-          "starter": "My best friend is …",
-          "sample": "My best friend is tall and slim, and she has curly hair."
-        },
-        {
-          "prompt": "Який він чи вона за характером?",
-          "starter": "She is very … / He is very …",
-          "sample": "She is very friendly and generous, but a bit shy."
-        },
-        {
-          "prompt": "Що ця людина зазвичай робить на вихідних?",
-          "starter": "At the weekend she usually … / he usually …",
-          "sample": "At the weekend she usually cooks for her family.",
-          "explanation": "Звичка — Present Simple: she cooks."
-        },
-        {
-          "prompt": "Як ти думаєш, що вона чи він робить просто зараз?",
-          "starter": "Right now she is … / he is …",
-          "sample": "Right now she is working in her office.",
-          "explanation": "Просто зараз — Present Continuous: she is working."
         }
       ]
     },
@@ -1491,25 +1202,6 @@
           "explanation": "bald — лисий."
         },
         {
-          "prompt": "She never says \"thank you\". She is ___.",
-          "options": [
-            {
-              "id": "a",
-              "text": "rude"
-            },
-            {
-              "id": "b",
-              "text": "polite"
-            },
-            {
-              "id": "c",
-              "text": "patient"
-            }
-          ],
-          "answer": "a",
-          "explanation": "rude — грубий, нечемний."
-        },
-        {
           "prompt": "Listen! Somebody ___ at the door.",
           "options": [
             {
@@ -1525,57 +1217,42 @@
           "explanation": "Listen! — дія зараз: Present Continuous."
         },
         {
-          "prompt": "I ___ what you mean.",
+          "prompt": "— What is your cousin like? — ___",
           "options": [
             {
-              "id": "a",
-              "text": "understand"
+              "id": "b",
+              "text": "She's tall and has curly hair."
             },
             {
-              "id": "b",
-              "text": "am understanding"
-            }
-          ],
-          "answer": "a",
-          "explanation": "understand — дієслово стану."
-        },
-        {
-          "prompt": "— What is your boss like? — ___",
-          "options": [
-            {
               "id": "a",
-              "text": "He's friendly but a bit shy."
-            },
-            {
-              "id": "b",
-              "text": "He's tall and has a beard."
+              "text": "She's honest and very generous."
             },
             {
               "id": "c",
-              "text": "He is working."
+              "text": "She is working."
             }
           ],
           "answer": "a",
-          "explanation": "What is he like? — про характер."
+          "explanation": "What is she like? — про характер."
         },
         {
-          "prompt": "Anna usually ___ to work, but today she ___ from home.",
+          "prompt": "Kate usually ___ tea, but today she ___ coffee.",
           "options": [
             {
-              "id": "a",
-              "text": "goes / is working"
-            },
-            {
               "id": "b",
-              "text": "is going / works"
+              "text": "is drinking / drinks"
             },
             {
               "id": "c",
-              "text": "go / working"
+              "text": "drink / drinking"
+            },
+            {
+              "id": "a",
+              "text": "drinks / is drinking"
             }
           ],
           "answer": "a",
-          "explanation": "usually — Simple (goes), today — Continuous (is working)."
+          "explanation": "usually — Simple (drinks), today — Continuous (is drinking)."
         }
       ]
     },
@@ -1592,10 +1269,10 @@
           "explanation": "today — тимчасово: is wearing."
         },
         {
-          "sentence": "My sister ___ like our dad.",
+          "sentence": "Your new colleague ___ like a film star!",
           "hint": "look",
           "accepted": ["looks"],
-          "explanation": "look like — стан, Simple: she looks."
+          "explanation": "look like — стан, тому Simple: he / she looks."
         },
         {
           "sentence": "___ your brother work in IT?",
@@ -1629,6 +1306,36 @@
           "prompt": "Я не знаю його сестру.",
           "accepted": ["I don't know his sister."],
           "explanation": "know — дієслово стану: I don't know."
+        }
+      ]
+    },
+    {
+      "section": "extra",
+      "type": "personal",
+      "title": "Про себе",
+      "instruction": "Опиши близьку людину кількома словами або реченням. Правильної відповіді тут немає: після перевірки побачиш зразок — порівняй зі своєю.",
+      "items": [
+        {
+          "prompt": "Як виглядає твій найкращий друг чи подруга?",
+          "starter": "My best friend is …",
+          "sample": "My best friend is tall and slim, and she has curly hair."
+        },
+        {
+          "prompt": "Який він чи вона за характером?",
+          "starter": "She is very … / He is very …",
+          "sample": "She is very friendly and generous, but a bit shy."
+        },
+        {
+          "prompt": "Що ця людина зазвичай робить на вихідних?",
+          "starter": "At the weekend she usually … / he usually …",
+          "sample": "At the weekend she usually cooks for her family.",
+          "explanation": "Звичка — Present Simple: she cooks."
+        },
+        {
+          "prompt": "Як ти думаєш, що вона чи він робить просто зараз?",
+          "starter": "Right now she is … / he is …",
+          "sample": "Right now she is working in her office.",
+          "explanation": "Просто зараз — Present Continuous: she is working."
         }
       ]
     },

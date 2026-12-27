@@ -68,4 +68,5 @@ npm workspaces: один `npm install` і один `package-lock.json` у кор
 - Один файл або тест: шлях — від папки частини, після `--`: `npm test -w backend -- src/lessons/public-lesson.spec.ts -t "answer"`, `npm run test:e2e -w backend -- test/lessons.e2e-spec.ts`
 - `npm run format` — відформатувати все
 - `npm run content:validate -w backend` — перевірити всі уроки й теми слів у `content/`
+- `/new-lesson a2-u01-l03` — написати урок за стандартом (docs/lesson-format.md: ~40 завдань, ~55 хв), `/review-lesson a2-u01-l02` — перевірити урок (скіли в `.claude/skills/`)
 - `npm run words:import -w backend` — завантажити слова CEFR-J і теми з `content/words/` у базу (потрібен `backend/.env`)

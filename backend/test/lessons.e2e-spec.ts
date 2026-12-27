@@ -43,9 +43,9 @@ describe('Lessons API (e2e)', () => {
         'a2-u01-l02',
       ])
       expect(lessons[0]).toMatchObject({
-        minutes: 75,
+        minutes: 55,
         wordCount: 20,
-        exerciseCount: 17,
+        exerciseCount: 12,
       })
     })
   })
@@ -114,12 +114,12 @@ describe('Lessons API (e2e)', () => {
 
   describe('POST /api/lessons/:lessonId/answers', () => {
     const negation = {
-      setId: 'grammar-5',
+      setId: 'grammar-4',
       itemId: '1',
       answer: { type: 'write_sentence', text: 'She does not  cook dinner' },
     }
     const wrongForm = {
-      setId: 'grammar-1',
+      setId: 'grammar-2',
       itemId: '1',
       answer: { type: 'choose', optionId: 'a' },
     }
@@ -131,7 +131,7 @@ describe('Lessons API (e2e)', () => {
 
       expect(CheckAnswersResult.parse(response.body).results).toEqual([
         {
-          setId: 'grammar-5',
+          setId: 'grammar-4',
           itemId: '1',
           correct: true,
           correctAnswer: {
@@ -141,11 +141,12 @@ describe('Lessons API (e2e)', () => {
           explanation: "she → doesn't + дієслово без -s.",
         },
         {
-          setId: 'grammar-1',
+          setId: 'grammar-2',
           itemId: '1',
           correct: false,
           correctAnswer: { type: 'choose', optionId: 'b' },
-          explanation: 'Після he / she / it додаємо -s: she works.',
+          explanation:
+            'At about six — це час, тому What time. Далі does + she + get, без -s.',
         },
       ])
     })
@@ -171,7 +172,7 @@ describe('Lessons API (e2e)', () => {
 
     it('is 400 when an answer has another type than the exercise', async () => {
       const { body } = await answer('a2-u01-l01', {
-        answers: [{ ...negation, setId: 'grammar-1' }],
+        answers: [{ ...negation, setId: 'grammar-2' }],
       }).expect(400)
 
       expect(body.errorCode).toBe('ANSWER_TYPE_MISMATCH')
