@@ -1,10 +1,10 @@
-import {
-  type BestPercentByLesson,
-  type LessonStatus,
-  type LessonSummary,
-  lessonStatus,
+import type {
+  BestPercentByLesson,
+  LessonStatus,
+  LessonSummary,
 } from '@englishpath/domain'
 import type { CourseLevel } from '@/entities/course'
+import { lessonAccess } from '@/entities/lesson-progress'
 
 export type MapLesson =
   | {
@@ -49,7 +49,7 @@ export function buildLevelMap(
         const plan = planned[number - 1]
         const lesson = available.find((item) => item.lesson === number)
         if (lesson) {
-          const status = lessonStatus(lessons, lesson.id, bestPercents)
+          const status = lessonAccess(lessons, lesson.id, bestPercents)
           return [
             { type: 'available', number, topic: plan?.topic, lesson, status },
           ]

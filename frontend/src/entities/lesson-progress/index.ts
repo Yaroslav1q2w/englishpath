@@ -1,3 +1,4 @@
+export { lessonAccess } from './model/lesson-access'
 export {
   recordLessonResult,
   useBestPercents,

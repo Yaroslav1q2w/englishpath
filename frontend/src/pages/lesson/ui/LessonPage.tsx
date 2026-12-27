@@ -1,8 +1,7 @@
-import { lessonStatus } from '@englishpath/domain'
 import { useQuery } from '@tanstack/react-query'
 import { Link, useParams } from 'react-router'
 import { lessonQueries } from '@/entities/lesson'
-import { useBestPercents } from '@/entities/lesson-progress'
+import { lessonAccess, useBestPercents } from '@/entities/lesson-progress'
 import { ApiError } from '@/shared/api'
 import { paths } from '@/shared/config'
 import { Button } from '@/shared/ui/button'
@@ -45,7 +44,7 @@ export function LessonPage() {
   // Without the course list we can't know the order, so the lesson stays open.
   if (
     course.data &&
-    lessonStatus(course.data, lessonId, bestPercents) === 'locked'
+    lessonAccess(course.data, lessonId, bestPercents) === 'locked'
   ) {
     return <LockedLesson lessons={course.data} bestPercents={bestPercents} />
   }
